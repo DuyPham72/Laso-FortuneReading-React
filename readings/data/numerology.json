@@ -376,20 +376,6 @@
    "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
    "license_note": "Viết mới cho Laso, giấy phép MIT",
    "status": "draft",
-   "id": "numerology.arrow._fallback",
-   "key": "numerology.arrow._fallback",
-   "title": "{label} {value}",
-   "summary": "Biểu đồ ngày sinh của bạn có mũi tên {value}.",
-   "detail": "Mũi tên là một hàng ba ô đều có (hoặc đều trống) trong lưới 3×3. Phần luận giải chi tiết cho mũi tên này đang được soạn.",
-   "tone": "neutral",
-   "labels": []
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
    "id": "numerology._fallback",
    "key": "numerology._fallback",
    "title": "{label} {value}",
@@ -464,6 +450,278 @@
    "labels": [
     "independent",
     "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.full.1-2-3",
+   "key": "numerology.arrow.full.1-2-3",
+   "title": "Mũi tên 1-2-3: kế hoạch",
+   "summary": "Thích sắp xếp, tính trước các bước trước khi bắt tay vào việc.",
+   "detail": "Ba số 1, 2, 3 cùng có mặt thường được đọc là khả năng lên kế hoạch và tổ chức công việc gọn gàng. Bạn làm tốt khi có lộ trình rõ. Điều nên nhớ là chừa chỗ cho thay đổi, vì không phải việc gì cũng đi đúng như đã tính.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "practical"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.full.4-5-6",
+   "key": "numerology.arrow.full.4-5-6",
+   "title": "Mũi tên 4-5-6: ý chí",
+   "summary": "Bền bỉ và quyết tâm theo đuổi điều mình đã chọn.",
+   "detail": "Ba số 4, 5, 6 cùng có mặt thường gắn với ý chí mạnh: khi đã đặt mục tiêu, bạn ít bỏ cuộc giữa chừng. Bài học là lắng nghe góp ý của người khác, để sự kiên định không thành cứng nhắc.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.full.7-8-9",
+   "key": "numerology.arrow.full.7-8-9",
+   "title": "Mũi tên 7-8-9: hành động",
+   "summary": "Năng động, thích bắt tay làm ngay thay vì chỉ bàn bạc.",
+   "detail": "Ba số 7, 8, 9 cùng có mặt thường được đọc là năng lượng hành động dồi dào: bạn học nhanh nhất qua việc làm thật. Điều nên để ý là giữ nhịp nghỉ ngơi và hoàn tất việc này trước khi bắt đầu việc khác.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "practical"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.full.1-4-7",
+   "key": "numerology.arrow.full.1-4-7",
+   "title": "Mũi tên 1-4-7: thực tế",
+   "summary": "Khéo tay, chú trọng kết quả cụ thể và đời sống vật chất ổn định.",
+   "detail": "Ba số 1, 4, 7 cùng có mặt thường gắn với óc thực tế và khả năng làm việc bằng tay, bằng trải nghiệm trực tiếp. Bạn tin vào những gì nhìn thấy và làm được. Bài học là dành thêm chỗ cho cảm xúc và ý tưởng chưa thành hình.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.full.2-5-8",
+   "key": "numerology.arrow.full.2-5-8",
+   "title": "Mũi tên 2-5-8: cân bằng cảm xúc",
+   "summary": "Ổn định cảm xúc, biết lắng nghe và giữ hòa khí.",
+   "detail": "Ba số 2, 5, 8 cùng có mặt thường được đọc là sự cân bằng trong cảm xúc: bạn dễ đồng cảm và giữ được bình tĩnh khi người xung quanh căng thẳng. Bài học là nói ra cảm xúc của chính mình, không chỉ làm chỗ dựa cho người khác.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.full.3-6-9",
+   "key": "numerology.arrow.full.3-6-9",
+   "title": "Mũi tên 3-6-9: trí tuệ",
+   "summary": "Ham hiểu biết, trí nhớ tốt và thích suy nghĩ thấu đáo.",
+   "detail": "Ba số 3, 6, 9 cùng có mặt thường gắn với tư duy và trí nhớ: bạn tiếp thu nhanh và thích đào sâu vấn đề. Bài học là kết hợp suy nghĩ với trải nghiệm thực tế, để hiểu biết không chỉ nằm trên lý thuyết.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.full.1-5-9",
+   "key": "numerology.arrow.full.1-5-9",
+   "title": "Mũi tên 1-5-9: quyết tâm",
+   "summary": "Kiên trì, có mục tiêu rõ và đi đến cùng.",
+   "detail": "Ba số 1, 5, 9 cùng có mặt thường được đọc là sự quyết tâm: bạn có khả năng theo đuổi mục tiêu dài hạn dù gặp trở ngại. Bài học là mềm mỏng trong cách làm, để sự kiên trì không khiến người khác thấy áp lực.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.full.3-5-7",
+   "key": "numerology.arrow.full.3-5-7",
+   "title": "Mũi tên 3-5-7: thấu cảm",
+   "summary": "Nhạy bén với cảm xúc người khác và có đời sống nội tâm sâu.",
+   "detail": "Ba số 3, 5, 7 cùng có mặt thường gắn với sự thấu cảm và trực giác: bạn dễ hiểu điều người khác chưa nói ra. Bài học là giữ ranh giới, để sự quan tâm đến người khác không làm bạn kiệt sức.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "caring"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.empty.1-2-3",
+   "key": "numerology.arrow.empty.1-2-3",
+   "title": "Mũi tên trống 1-2-3: kế hoạch",
+   "summary": "Gợi ý luyện thói quen ghi chép và chia việc thành từng bước.",
+   "detail": "Khi cả ba ô 1, 2, 3 đều trống, nhiều người đọc đây là lời nhắc dành thời gian lên kế hoạch thay vì làm theo cảm hứng. (Với người sinh từ năm 1800 đến 2300, năm sinh luôn có số 1 hoặc 2 nên mũi tên này gần như không xuất hiện.)",
+   "tone": "neutral",
+   "labels": [
+    "learning",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.empty.4-5-6",
+   "key": "numerology.arrow.empty.4-5-6",
+   "title": "Mũi tên trống 4-5-6: kiên nhẫn",
+   "summary": "Gợi ý rèn sự kiên nhẫn khi mọi việc chưa như ý.",
+   "detail": "Khi cả ba ô 4, 5, 6 đều trống, người thực hành thường xem đây là bài học về sự kiên nhẫn: dễ nản khi kết quả đến chậm. Chia mục tiêu thành từng phần nhỏ và ghi nhận tiến bộ mỗi ngày giúp giữ được động lực.",
+   "tone": "neutral",
+   "labels": [
+    "learning",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.empty.7-8-9",
+   "key": "numerology.arrow.empty.7-8-9",
+   "title": "Mũi tên trống 7-8-9: chủ động",
+   "summary": "Gợi ý bắt đầu từ việc nhỏ để tạo đà hành động.",
+   "detail": "Khi cả ba ô 7, 8, 9 đều trống, nhiều người đọc đây là xu hướng chờ thời điểm thật hoàn hảo rồi mới bắt đầu. Một bước nhỏ làm ngay thường giúp ích hơn một kế hoạch lớn chưa thực hiện.",
+   "tone": "neutral",
+   "labels": [
+    "learning",
+    "newStart"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.empty.1-4-7",
+   "key": "numerology.arrow.empty.1-4-7",
+   "title": "Mũi tên trống 1-4-7: trật tự",
+   "summary": "Gợi ý xây thói quen sắp xếp đồ đạc, thời gian và công việc.",
+   "detail": "Khi cả ba ô 1, 4, 7 đều trống, người thực hành thường xem đây là bài học về sự ngăn nắp và nhịp sinh hoạt đều đặn. Những thói quen nhỏ lặp lại mỗi ngày giúp mọi việc nhẹ nhàng hơn.",
+   "tone": "neutral",
+   "labels": [
+    "learning",
+    "consolidate"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.empty.2-5-8",
+   "key": "numerology.arrow.empty.2-5-8",
+   "title": "Mũi tên trống 2-5-8: cảm xúc",
+   "summary": "Gợi ý chăm sóc cảm xúc và chia sẻ với người tin cậy.",
+   "detail": "Khi cả ba ô 2, 5, 8 đều trống, nhiều người đọc đây là sự nhạy cảm cao, dễ bị tác động bởi lời nói của người khác. Gọi tên cảm xúc của mình và trò chuyện với người mình tin tưởng giúp giữ được sự cân bằng.",
+   "tone": "neutral",
+   "labels": [
+    "sensitive",
+    "reflect"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.empty.3-6-9",
+   "key": "numerology.arrow.empty.3-6-9",
+   "title": "Mũi tên trống 3-6-9: ghi nhớ",
+   "summary": "Gợi ý ghi chép và ôn lại để giữ thông tin lâu hơn.",
+   "detail": "Khi cả ba ô 3, 6, 9 đều trống, người thực hành thường xem đây là lời nhắc dựa vào ghi chép, sơ đồ và sự lặp lại khi học điều mới. Đây là phương pháp học phù hợp, không phải hạn chế về trí tuệ.",
+   "tone": "neutral",
+   "labels": [
+    "learning",
+    "practical"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.empty.1-5-9",
+   "key": "numerology.arrow.empty.1-5-9",
+   "title": "Mũi tên trống 1-5-9: trì hoãn",
+   "summary": "Gợi ý đặt thời hạn rõ ràng để không để việc dồn lại.",
+   "detail": "Khi cả ba ô 1, 5, 9 đều trống, nhiều người đọc đây là xu hướng để việc sang ngày mai. Đặt mốc thời gian cụ thể và chia nhỏ công việc giúp biến ý định thành kết quả.",
+   "tone": "neutral",
+   "labels": [
+    "disciplined",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow.empty.3-5-7",
+   "key": "numerology.arrow.empty.3-5-7",
+   "title": "Mũi tên trống 3-5-7: niềm tin",
+   "summary": "Gợi ý mở lòng thử những điều chưa từng trải qua.",
+   "detail": "Khi cả ba ô 3, 5, 7 đều trống, người thực hành thường đọc đây là thói quen cần bằng chứng rõ ràng trước khi tin. Sự cẩn trọng ấy hữu ích; bài học là đôi khi cho phép mình thử điều mới mà chưa cần chắc chắn.",
+   "tone": "neutral",
+   "labels": [
+    "cautious",
+    "reflect"
    ]
   }
  ]

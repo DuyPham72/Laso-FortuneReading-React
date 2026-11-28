@@ -4,7 +4,8 @@ import { DrumSun } from './DrumMark';
 
 const C = 360;
 const SIGN_SHORT = ['Bạch Dương', 'Kim Ngưu', 'Song Tử', 'Cự Giải', 'Sư Tử', 'Xử Nữ', 'Thiên Bình', 'Bọ Cạp', 'Nhân Mã', 'Ma Kết', 'Bảo Bình', 'Song Ngư'];
-const ELEMENT_FILL = ['var(--sys-bazi)', 'var(--sys-numerology)', 'var(--sys-western)', 'var(--sys-tuvi)']; // lửa, đất, khí, nước
+export const ELEMENT_FILL = ['var(--sys-bazi)', 'var(--sys-numerology)', 'var(--sys-western)', 'var(--sys-tuvi)']; // lửa, đất, khí, nước
+export const ELEMENT_NAME = ['Lửa', 'Đất', 'Khí', 'Nước'];
 export const PLANET_SHORT: Record<string, string> = {
   Sun: 'Mặt Trời', Moon: 'Mặt Trăng', Mercury: 'Thủy', Venus: 'Kim', Mars: 'Hỏa', Jupiter: 'Mộc', Saturn: 'Thổ',
   Uranus: 'Th.Vương', Neptune: 'H.Vương', Pluto: 'D.Vương', TrueNode: 'Bắc GĐ', MeanNode: 'Bắc GĐ', MeanLilith: 'Lilith',
@@ -36,7 +37,7 @@ export function Wheel({ chart, selected, onSelect, showConstruction }: Props) {
         const lp = polar(C, C, 333, mid);
         return (
           <g key={s}>
-            <path d={bandPath(C, C, 312, 354, a0, a1)} fill={ELEMENT_FILL[s % 4]} fillOpacity={0.16} stroke="var(--line)" className="hair" />
+            <path d={bandPath(C, C, 312, 354, a0, a1)} fill={ELEMENT_FILL[s % 4]} fillOpacity={0.36} stroke="var(--line)" className="hair" />
             <text x={lp.x} y={lp.y} textAnchor="middle" dominantBaseline="middle" className="svg-text sign-label" fontWeight={500}>{name}</text>
           </g>
         );

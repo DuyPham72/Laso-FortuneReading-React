@@ -5,7 +5,7 @@ import { SYSTEM_META, TABS, RING_ORDER, fmtDeg, type TabId } from '../services/s
 import { DrumFace, THEME_SHORT } from '../charts/DrumFace';
 import { TuviBoard, EL_VAR, BRIGHT, isHoa } from '../charts/TuviBoard';
 import { TUVI_GLOSSARY, starPlain } from '@laso/readings/glossary';
-import { Wheel, PLANET_SHORT } from '../charts/Wheel';
+import { Wheel, PLANET_SHORT, ELEMENT_FILL, ELEMENT_NAME } from '../charts/Wheel';
 import { Pillars, ElementRing, ElementLegend, LuckBand } from '../charts/BaziChart';
 import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
@@ -98,6 +98,7 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
     <div className="split">
       <div className="chart-col">
         <Wheel chart={w} selected={sel} onSelect={setSel} showConstruction={build} />
+        <div className="legend" style={{ justifyContent: 'center', marginTop: 8 }} aria-label="Màu các cung theo nguyên tố"><span>Màu cung theo nguyên tố:</span>{ELEMENT_NAME.map((n, i) => <span key={n}><i className="dot" style={{ background: ELEMENT_FILL[i] }} />{n}</span>)}</div>
         <div className="chart-tools">
           <label className="switch"><input type="checkbox" checked={build} onChange={(e) => setBuild(e.target.checked)} disabled={!w.angles} />Hiện đường dựng (ASC, MC, vạch 10°)</label>
           <label>Hệ nhà{' '}<select value={opts.houseSystem} onChange={(e) => onOpts({ ...opts, houseSystem: e.target.value as ChartOptions['houseSystem'] })} style={{ width: 'auto', minHeight: 34 }}>

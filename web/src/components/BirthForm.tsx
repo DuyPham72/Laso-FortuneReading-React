@@ -98,7 +98,7 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
         {errors.date && <p className="err" role="alert">{errors.date}</p>}
       </fieldset>
 
-      <div className="row2">
+      <div className="row2 time-gender">
         <div className="field">
           <label htmlFor={`${ids}-t`}>Giờ sinh</label>
           <input id={`${ids}-t`} type="time" value={time} disabled={noTime} onChange={(e) => setTime(e.target.value)} aria-invalid={!!errors.time} />

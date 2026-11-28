@@ -83,11 +83,19 @@ button, input, select { font: inherit; color: inherit; }
 .btn.on-shell:hover { border-color: var(--shell-ink); }
 .btn svg { width: 16px; height: 16px; }
 
-.tabs { background: var(--shell-2); }
+.tabs { background: var(--shell-2); border-bottom: 1px solid var(--shell-line); }
 .tabs-in { display: flex; gap: 2px; padding: 0 16px; max-width: 1440px; margin: 0 auto; overflow-x: auto; scrollbar-width: none; }
-.tab { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px 12px; border: 0; background: none; color: var(--shell-muted); font-weight: 500; font-size: 14px; border-radius: var(--radius) var(--radius) 0 0; cursor: pointer; white-space: nowrap; }
-.tab:hover { color: var(--shell-ink); }
-.tab[aria-selected='true'] { background: var(--ground); color: var(--ink); font-weight: 600; }
+.tab { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px 12px; border: 0; background: none; color: var(--shell-ink); opacity: .78; font-weight: 500; font-size: 14px; border-radius: var(--radius) var(--radius) 0 0; cursor: pointer; white-space: nowrap; }
+.tab:hover { opacity: 1; }
+.tab[aria-selected='true'] { background: var(--ground); color: var(--ink); opacity: 1; font-weight: 700; box-shadow: inset 0 3px 0 var(--bronze); margin-bottom: -1px; }
+/* Phones: a light strip of pills, set apart from the dark header; the open tab is filled with bronze. */
+@media (max-width: 640px) {
+  .tabs { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .tabs-in { gap: 8px; padding: 10px 16px; }
+  .tab { color: var(--ink); opacity: 1; padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 14px; }
+  .tab[aria-selected='true'] { background: var(--bronze); color: var(--bronze-ink); border-color: var(--bronze); box-shadow: none; margin-bottom: 0; }
+  .tab[aria-selected='true'] .dot { box-shadow: 0 0 0 1.5px var(--bronze-ink); }
+}
 .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
 
 .page { max-width: 1440px; margin: 0 auto; padding: 24px; }
@@ -155,6 +163,10 @@ input[aria-invalid='true'] { border-color: var(--danger); }
 fieldset { border: 0; padding: 0; margin: 0 0 18px; }
 .row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .row2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+/* Time inputs keep a wide intrinsic size on some phones (iOS Safari): let it shrink, cap it, and give
+   the gender toggle only the room it needs. */
+.time-gender input[type='time'] { min-width: 0; width: 100%; max-width: 160px; }
+@media (max-width: 520px) { .time-gender { grid-template-columns: minmax(0, 1fr) auto; gap: 14px; } }
 @media (max-width: 520px) { .row { grid-template-columns: 1fr 1fr; } .row > :last-child { grid-column: 1 / -1; } }
 .seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: var(--radius); overflow: hidden; }
 .seg label { padding: 8px 14px; cursor: pointer; font-size: 14px; }
