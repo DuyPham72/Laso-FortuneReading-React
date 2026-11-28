@@ -20,7 +20,9 @@ for (const [tab, file] of [['Tử Vi', 'tuvi'], ['Bản đồ sao', 'western'], 
 }
 const phone = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, colorScheme: 'dark', isMobile: true, hasTouch: true });
 await fill(phone); await phone.getByRole('button', { name: 'Lập lá số' }).click(); await phone.locator('svg.chart-svg').first().waitFor(); await phone.waitForTimeout(600);
+await phone.evaluate(() => scrollTo(0, 0)); await phone.waitForTimeout(200);
 await phone.screenshot({ path: 'demo/phone-overview.png' });
 await phone.getByRole('tab', { name: /Tử Vi/ }).first().click(); await phone.waitForTimeout(700);
+await phone.evaluate(() => scrollTo(0, 0)); await phone.waitForTimeout(200);
 await phone.screenshot({ path: 'demo/phone-tuvi.png' });
 await b.close();

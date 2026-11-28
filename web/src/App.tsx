@@ -5,7 +5,7 @@ import { Results, ResultsSkeleton, type ChartOptions } from './components/Result
 import { MethodPage, ReliabilityPage } from './pages/Pages';
 import { useCompute } from './services/useCompute';
 import { loadLast, saveLast, clearAll, encodeShare, decodeShare } from './services/storage';
-import { sunPath } from './charts/drum';
+import { DrumMark } from './charts/DrumMark';
 import { downloadSummary } from './services/shareImage';
 import { TABS, type TabId } from './services/systems';
 
@@ -41,7 +41,7 @@ export function App() {
       <header className="topbar">
         <div className="topbar-in">
           <a className="brand" href="/" onClick={(e) => { e.preventDefault(); nav('app'); }}>
-            <svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="none" stroke="var(--sun)" strokeWidth="1.2" /><path d={sunPath(13, 13, 9, 3.4, 12)} fill="var(--sun)" /></svg>Laso
+            <DrumMark detail="small" className="brand-mark" />Laso
           </a>
           {route === 'app' && !editing && input && (
             // Rendered from the input immediately (same lines as the final summary) so the header never grows.

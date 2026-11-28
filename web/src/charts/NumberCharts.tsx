@@ -1,6 +1,7 @@
 import type { NumerologyResult } from '@laso/engines/numerology';
 import type { MatrixResult } from '@laso/engines/matrix';
-import { polar, sunPath } from './drum';
+import { polar } from './drum';
+import { DrumSun } from './DrumMark';
 
 /** Core numbers on a drum: Đường đời at the sun, the others around it. */
 export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; selected: string; onSelect: (k: string) => void }) {
@@ -27,7 +28,7 @@ export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; sel
       <g role="button" tabIndex={0} aria-pressed={selected === 'lifePath'} style={{ cursor: 'pointer' }}
         onClick={() => onSelect('lifePath')} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect('lifePath'); } }}>
         <circle cx={C} cy={C} r={104} fill="var(--shell)" />
-        <path d={sunPath(C, C, 98, 62, 12)} fill="var(--sun)" />
+        <DrumSun cx={C} cy={C} rOut={98} rIn={62} />
         <circle cx={C} cy={C} r={60} fill="var(--shell)" />
         <text x={C} y={C + 12} textAnchor="middle" fontSize={50} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{r.lifePath.value}</text>
         <text x={C} y={C + 34} textAnchor="middle" fontSize={11} className="svg-text" style={{ fill: 'var(--shell-muted)' }}>Đường đời</text>
@@ -77,7 +78,7 @@ export function MatrixStar({ r, showConstruction }: { r: MatrixResult; showConst
       })}
       {tail.map((t, i) => { const p = at(180, 175 - i * 42); return <g key={i}><circle cx={p.x} cy={p.y} r={16} fill="var(--surface)" stroke="var(--sys-matrix)" strokeDasharray="3 2" /><text x={p.x} y={p.y + 5} textAnchor="middle" fontSize={13} fontWeight={600} className="svg-text">{t.value}</text></g>; })}
       <circle cx={C} cy={C} r={64} fill="var(--shell)" />
-      <path d={sunPath(C, C, 60, 34, 12)} fill="var(--sun)" />
+      <DrumSun cx={C} cy={C} rOut={60} rIn={34} />
       <circle cx={C} cy={C} r={32} fill="var(--shell)" />
       <text x={C} y={C + 9} textAnchor="middle" fontSize={26} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{r.E.value}</text>
     </svg>

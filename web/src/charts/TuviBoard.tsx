@@ -1,5 +1,5 @@
 import type { TuviResult } from '@laso/engines/tuvi';
-import { sunPath } from './drum';
+import { DrumMark } from './DrumMark';
 
 /** Traditional 4×4 board: [row, col] for each earthly branch (0 = Tý … 11 = Hợi). */
 const CELL: Record<number, [number, number]> = {
@@ -43,7 +43,7 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
         })}
         <div className="tv-centre" style={{ gridRow: '2 / 4', gridColumn: '2 / 4' }}>
           <div className="tv-info">
-            <svg className="tv-sun" viewBox="0 0 40 40" aria-hidden="true"><path d={sunPath(20, 20, 19, 8, 12)} fill="var(--sys-tuvi)" /></svg>
+            <DrumMark detail="small" className="tv-sun" />
             <div className="tv-cuc">{chart.cuc.name}</div>
             <div className="tv-sub">{chart.yearCanChi} · tháng {chart.lunar.month}{chart.lunar.leap ? ' nhuận' : ''} · ngày {chart.lunar.day} · giờ {chart.hour}</div>
             <dl className="tv-facts">

@@ -1,5 +1,6 @@
 import type { BaziResult, Pillar } from '@laso/engines/bazi';
-import { bandPath, sunPath } from './drum';
+import { bandPath } from './drum';
+import { DrumSun } from './DrumMark';
 
 const EL_COLOR: Record<string, string> = { Mộc: 'var(--sys-tuvi)', Hỏa: 'var(--sys-bazi)', Thổ: 'var(--sys-numerology)', Kim: 'var(--line-strong)', Thủy: 'var(--sys-western)' };
 const COLS: [keyof BaziResult['pillars'], string][] = [['year', 'Năm'], ['month', 'Tháng'], ['day', 'Ngày'], ['hour', 'Giờ']];
@@ -38,7 +39,7 @@ export function ElementRing({ chart }: { chart: BaziResult }) {
         </g>;
       })}
       <circle cx={C} cy={C} r={90} fill="var(--shell)" />
-      <path d={sunPath(C, C, 84, 40, 12)} fill="var(--sun)" />
+      <DrumSun cx={C} cy={C} rOut={84} rIn={40} />
       <circle cx={C} cy={C} r={38} fill="var(--shell)" />
       <text x={C} y={C - 2} textAnchor="middle" fontSize={16} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{chart.dayMaster.stem}</text>
       <text x={C} y={C + 15} textAnchor="middle" fontSize={11} className="svg-text" style={{ fill: 'var(--shell-muted)' }}>{chart.dayMaster.element}</text>

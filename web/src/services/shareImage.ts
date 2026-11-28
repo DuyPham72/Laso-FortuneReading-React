@@ -1,5 +1,6 @@
 // Summary card (1080×1350 PNG) drawn on a canvas in the browser; nothing is uploaded.
 import type { ComputeResult } from './compute.worker';
+import { drumMark, dotRingPath, featherPath, sunPath, tangentRingPaths } from '../charts/drum';
 
 const W = 1080, H = 1350;
 const C = { ground: '#e7e4dd', surface: '#f3f1ec', ink: '#1f1b17', muted: '#5f564d', shell: '#2f2a24', shellInk: '#efe9df', sun: '#b07a3c', bronze: '#9c5f24' };
@@ -8,14 +9,18 @@ const SYS: [keyof ComputeResult['synthesis'][number]['bySystem'], string, string
 ];
 const FONT = "'Be Vietnam Pro', system-ui, sans-serif";
 
+/** The 14-ray drum star with lông công, in the current fill colour. */
 function sun(ctx: CanvasRenderingContext2D, cx: number, cy: number, rOut: number, rIn: number) {
-  ctx.beginPath();
-  for (let i = 0; i < 24; i++) {
-    const r = i % 2 ? rIn : rOut, a = ((i * 15 - 90) * Math.PI) / 180;
-    ctx.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a));
-  }
-  ctx.closePath();
-  ctx.fill();
+  ctx.fill(new Path2D(sunPath(cx, cy, rOut, rIn)));
+  ctx.strokeStyle = ctx.fillStyle; ctx.lineWidth = Math.max(1.5, rOut * 0.03); ctx.lineJoin = 'round';
+  ctx.stroke(new Path2D(featherPath(cx, cy, rOut, rIn)));
+}
+/** The Laso mark (200×200 design box) at (x, y) with the given size. */
+function mark(ctx: CanvasRenderingContext2D, x: number, y: number, size: number, color: string) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(size / 200, size / 200);
+  ctx.fillStyle = color; ctx.strokeStyle = color; ctx.lineJoin = 'round';
+  for (const p of drumMark('medium')) { if (p.stroke) { ctx.lineWidth = p.stroke; ctx.stroke(new Path2D(p.d)); } else ctx.fill(new Path2D(p.d)); }
+  ctx.restore();
 }
 
 export async function drawSummary(r: ComputeResult): Promise<Blob> {
@@ -26,8 +31,8 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
   ctx.fillStyle = C.ground; ctx.fillRect(0, 0, W, H);
   // shell band
   ctx.fillStyle = C.shell; ctx.fillRect(0, 0, W, 150);
-  ctx.fillStyle = C.sun; sun(ctx, 92, 75, 34, 13);
-  ctx.fillStyle = C.shellInk; ctx.font = `700 46px ${FONT}`; ctx.fillText('Laso', 142, 92);
+  mark(ctx, 52, 33, 84, C.sun);
+  ctx.fillStyle = C.shellInk; ctx.font = `700 46px ${FONT}`; ctx.fillText('Laso', 152, 92);
   const m = r.moment;
   ctx.font = `500 26px ${FONT}`; ctx.textAlign = 'right';
   ctx.fillText(m.input.name ?? '', W - 60, 68);
@@ -58,7 +63,10 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
     ctx.fillText(SHORT[t.theme] ?? t.title, cx + (rOut + 20) * Math.cos(mid), cy + (rOut + 20) * Math.sin(mid));
   });
   ctx.fillStyle = C.shell; ctx.beginPath(); ctx.arc(cx, cy, rIn, 0, Math.PI * 2); ctx.fill();
-  ctx.fillStyle = C.sun; sun(ctx, cx, cy, 100, 46);
+  const tan = tangentRingPaths(cx, cy, 101, 26, 4);
+  ctx.strokeStyle = C.sun; ctx.lineWidth = 1.6; ctx.stroke(new Path2D(tan.ring));
+  ctx.fillStyle = C.sun; ctx.fill(new Path2D(tan.dots)); ctx.fill(new Path2D(dotRingPath(cx, cy, 91, 44, 1.5)));
+  sun(ctx, cx, cy, 84, 46);
   ctx.fillStyle = C.shell; ctx.beginPath(); ctx.arc(cx, cy, 44, 0, Math.PI * 2); ctx.fill();
   ctx.fillStyle = C.shellInk; ctx.font = `700 28px ${FONT}`; ctx.fillText(`${m.lunar.day}/${m.lunar.month}`, cx, cy);
 

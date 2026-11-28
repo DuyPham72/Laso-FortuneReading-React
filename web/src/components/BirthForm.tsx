@@ -1,7 +1,6 @@
 import { useEffect, useId, useState } from 'react';
 import { searchPlaces, type Place } from '@laso/engines/time/places';
-import { sunPath } from '../charts/drum';
-import { RING_ORDER, SYSTEM_META } from '../services/systems';
+import { DrumMark } from '../charts/DrumMark';
 import type { BirthInput } from '@laso/engines/time';
 
 interface Props { initial: BirthInput | null; onSubmit: (input: BirthInput) => void; onClear: () => void }
@@ -73,12 +72,7 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
   return (
     <form className="form-wrap" onSubmit={submit} noValidate>
       <h1>
-        {/* the five system rings around the drum sun: what this one form will produce */}
-        <svg className="form-drum" viewBox="0 0 56 56" aria-hidden="true">
-          {RING_ORDER.map((s, i) => <circle key={s} cx="28" cy="28" r={26 - i * 3.4} fill="none" stroke={SYSTEM_META[s].color} strokeWidth="2.6" />)}
-          <circle cx="28" cy="28" r="9.5" fill="var(--shell)" />
-          <path d={sunPath(28, 28, 8.5, 3.4, 12)} fill="var(--sun)" />
-        </svg>
+        <DrumMark detail="medium" className="form-drum" />
         Lập lá số
       </h1>
       <p className="intro">Một lần nhập cho cả năm hệ thống: bản đồ sao, Tử Vi, Bát Tự, thần số học và Ma Trận Định Mệnh. Mọi phép tính chạy ngay trên trình duyệt của bạn.</p>
