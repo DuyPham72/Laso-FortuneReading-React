@@ -21,3 +21,6 @@ docs/
 # Environment
 .env
 .env.*
+
+# Reference documents kept locally
+*.pdf

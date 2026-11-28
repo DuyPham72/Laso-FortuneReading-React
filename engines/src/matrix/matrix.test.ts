@@ -51,3 +51,35 @@ describe(`vs ${bandosao.source}`, () => {
     });
   }
 });
+
+// The three charts in the project's reference worksheet (Google Doc), every point read off the chart image.
+describe('reference worksheet charts', () => {
+  const v = (p: { value: number }) => p.value;
+  const cases: [string, [number, number, number], Record<string, number[]>][] = [
+    ['Bùi Gia Khánh', [6, 4, 2006], {
+      main: [6, 4, 8, 18, 9], corners: [10, 12, 8, 6], arms: [15, 21, 6, 13, 17, 22, 17, 7, 9, 9],
+      ancestors: [19, 11, 21, 6, 17, 7, 15, 21], diagonal: [17, 8, 7], near: [9, 18],
+    }],
+    ['Khưu Quế Trân', [8, 9, 2006], {
+      main: [8, 9, 8, 7, 5], corners: [17, 17, 15, 15], arms: [13, 21, 18, 14, 5, 19, 13, 21, 12, 19],
+      ancestors: [9, 8, 9, 8, 7, 22, 7, 22], diagonal: [19, 7, 20], near: [10, 15],
+    }],
+    ['Lý Xuân An', [1, 6, 2006], {
+      main: [1, 6, 8, 15, 3], corners: [7, 14, 5, 16], arms: [4, 5, 7, 9, 15, 12, 11, 19, 18, 6],
+      ancestors: [13, 20, 20, 7, 11, 16, 22, 11], diagonal: [11, 11, 22], near: [6, 9],
+    }],
+  ];
+  for (const [name, [d, m, y], exp] of cases) {
+    it(name, () => {
+      const r = destinyMatrix({ birth: { y, m, d } }), a = r.arms, g = r.ancestors;
+      expect([r.A, r.B, r.C, r.D, r.E].map(v)).toEqual(exp.main);
+      expect([r.F, r.G, r.H, r.I].map(v)).toEqual(exp.corners);
+      expect([a.a1, a.a2, a.a3, a.b1, a.b2, a.b3, a.c1, a.c2, a.d1, a.d2].map(v)).toEqual(exp.arms);
+      expect([g.F1, g.F2, g.G1, g.G2, g.H1, g.H2, g.I1, g.I2].map(v)).toEqual(exp.ancestors);
+      // love/money diagonal from D+E to C+E: love present, heart, money growth
+      expect([r.love.present, r.money.block, r.money.growth].map(v)).toEqual(exp.diagonal);
+      // the two points beside the centre (their order differs on one chart, so compare as a set)
+      expect(r.nearCentre.map(v).sort((p, q) => p - q)).toEqual([...exp.near!].sort((p, q) => p - q));
+    });
+  }
+});

@@ -397,6 +397,74 @@
    "detail": "Phần luận giải chi tiết đang được soạn. Bạn có thể xem cách tính trong hộp “Cách tính”.",
    "tone": "neutral",
    "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.karmic_debt.13",
+   "key": "numerology.karmic_debt.13",
+   "title": "Số nợ nghiệp 13: bài học về sự bền bỉ",
+   "summary": "Gợi ý rèn tính kiên trì và làm việc có phương pháp.",
+   "detail": "Theo quan niệm thần số học, số nợ nghiệp 13 là bài học về sự chăm chỉ và đi đến cùng: kết quả tốt đến từ từng bước vững chắc hơn là đường tắt. Đây là điều để rèn luyện, không phải điềm xấu.",
+   "tone": "neutral",
+   "labels": [
+    "disciplined",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.karmic_debt.14",
+   "key": "numerology.karmic_debt.14",
+   "title": "Số nợ nghiệp 14: bài học về tự do và điều độ",
+   "summary": "Gợi ý cân bằng giữa mong muốn trải nghiệm và sự cam kết.",
+   "detail": "Theo quan niệm thần số học, số nợ nghiệp 14 là bài học dùng tự do một cách có trách nhiệm: giữ nhịp sống điều độ và theo đuổi điều đã chọn đủ lâu để thấy kết quả. Đây là điều để rèn luyện, không phải điềm xấu.",
+   "tone": "neutral",
+   "labels": [
+    "responsible",
+    "cautious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.karmic_debt.16",
+   "key": "numerology.karmic_debt.16",
+   "title": "Số nợ nghiệp 16: bài học về sự khiêm tốn và làm mới",
+   "summary": "Gợi ý sẵn sàng nhìn lại và xây lại khi kế hoạch thay đổi.",
+   "detail": "Theo quan niệm thần số học, số nợ nghiệp 16 là bài học về sự khiêm tốn: khi một kế hoạch không như ý, đó là dịp để nhìn lại và xây lại trên nền vững hơn. Đây là điều để rèn luyện, không phải điềm xấu.",
+   "tone": "neutral",
+   "labels": [
+    "reflect",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.karmic_debt.19",
+   "key": "numerology.karmic_debt.19",
+   "title": "Số nợ nghiệp 19: bài học về tự lập và nhờ giúp đỡ",
+   "summary": "Gợi ý tự đứng vững nhưng vẫn mở lòng đón sự hỗ trợ.",
+   "detail": "Theo quan niệm thần số học, số nợ nghiệp 19 là bài học cân bằng giữa tự lập và biết nhờ người khác: sức mạnh riêng đi xa hơn khi có sự hợp tác. Đây là điều để rèn luyện, không phải điềm xấu.",
+   "tone": "neutral",
+   "labels": [
+    "independent",
+    "learning"
+   ]
   }
  ]
 }

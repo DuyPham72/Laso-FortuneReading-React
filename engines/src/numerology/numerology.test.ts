@@ -22,11 +22,17 @@ describe('Nguyễn Văn An, 21/03/1998', () => {
     expect(numerology({ ...base, options: { lifePath: 'reduce-parts' } }).lifePath.value).toBe(6);
   });
   it('Expression: NGUYEN 32→5, VAN 10→1, AN 6 → 12 → 3', () => expect(r.expression.value).toBe(3));
-  it('Soul Urge (Y vowel): U3+Y7+E5 = 15→6, A1, A1 → 8', () => expect(r.soulUrge.value).toBe(8));
+  it('Soul Urge (Y always a vowel): U3+Y7+E5 = 15→6, A1, A1 → 8', () => {
+    expect(numerology({ ...base, options: { y: 'vowel' } }).soulUrge.value).toBe(8);
+  });
+  it('Soul Urge (Y auto: NGUYEN has U, E, so Y is a consonant): 8, 1, 1 → 10 → 1', () => expect(r.soulUrge.value).toBe(1));
   it('Soul Urge (Y consonant): U3+E5 = 8, 1, 1 → 10 → 1', () => {
     expect(numerology({ ...base, options: { y: 'consonant' } }).soulUrge.value).toBe(1);
   });
-  it('Personality: N5+G7+N5 = 17→8, V4+N5 = 9, N5 → 22 (master)', () => expect(r.personality).toMatchObject({ value: 22, master: true }));
+  it('Personality (Y auto): N5+G7+Y7+N5 = 24→6, V4+N5 = 9, N5 → 20 → 2', () => expect(r.personality.value).toBe(2));
+  it('Personality (Y vowel): N5+G7+N5 = 17→8, V4+N5 = 9, N5 → 22 (master)', () => {
+    expect(numerology({ ...base, options: { y: 'vowel' } }).personality).toMatchObject({ value: 22, master: true });
+  });
   it('Birthday 21 → 3; Maturity 33 + 3 = 36 → 9', () => {
     expect(r.birthday.value).toBe(3);
     expect(r.maturity.value).toBe(9);
@@ -52,4 +58,43 @@ describe('master numbers', () => {
 describe('input validation', () => {
   it('rejects names without letters', () => expect(() => numerology({ ...base, fullName: '123' })).toThrow(/no letters/));
   it('rejects month 13', () => expect(() => numerology({ ...base, birth: { y: 1990, m: 13, d: 1 } })).toThrow());
+});
+
+// The project's reference worksheet (three worked examples), every number as written there.
+describe('reference worksheet', () => {
+  const ws = (fullName: string, d: number, m: number, y: number) => numerology({ fullName, birth: { y, m, d }, forYear: 2026 });
+  const show = (r: ReturnType<typeof numerology>) =>
+    Object.fromEntries((['lifePath', 'expression', 'personality', 'soulUrge', 'attitude', 'birthday', 'maturity'] as const).map((k) => [k, r[k].display]));
+
+  it('Bùi Gia Khánh, 06/04/2006', () => {
+    const r = ws('Bùi Gia Khánh', 6, 4, 2006);
+    expect(show(r)).toEqual({ lifePath: '9', expression: '19/1', personality: '14/5', soulUrge: '5', attitude: '1', birthday: '6', maturity: '1' });
+    expect(r.karmicDebts).toEqual([{ number: 'expression', debt: 19 }, { number: 'personality', debt: 14 }]);
+  });
+  it('Khưu Quế Trân, 08/09/2006', () => {
+    const r = ws('Khưu Quế Trân', 8, 9, 2006);
+    expect(show(r)).toEqual({ lifePath: '7', expression: '22/4', personality: '16/7', soulUrge: '6', attitude: '8', birthday: '8', maturity: '11/2' });
+    expect(r.karmicDebts).toEqual([{ number: 'personality', debt: 16 }]);
+  });
+  it('Lý Xuân An, 01/06/2006', () => {
+    const r = ws('Lý Xuân An', 1, 6, 2006);
+    expect(show(r)).toEqual({ lifePath: '6', expression: '13/4', personality: '1', soulUrge: '3', attitude: '7', birthday: '1', maturity: '1' });
+    expect(r.karmicDebts).toEqual([{ number: 'expression', debt: 13 }]);
+  });
+  it('a name part that sums to 11 is reduced to 2 (XUAN consonants: X6+N5 = 11 → 2)', () => {
+    expect(ws('Lý Xuân An', 1, 6, 2006).personality.steps).toContain('XUAN: X6+N5 = 11 → 2');
+  });
+});
+
+// The worked example in Thần-số-học.pdf (Pythagorean, Vietnamese name without diacritics).
+describe('Thần-số-học.pdf: NGUYỄN ANH MINH, 15/06/1990', () => {
+  const r = numerology({ fullName: 'Nguyễn Anh Minh', birth: { y: 1990, m: 6, d: 15 }, forYear: 2026 });
+  it('Life Path 1+5+0+6+1+9+9+0 = 31 → 4', () => expect(r.lifePath.value).toBe(4));
+  it('Expression 32 + 14 + 26 → 9', () => expect(r.expression.value).toBe(9));
+  it('Soul Urge U+E+A+I = 18 → 9 (Y in NGUYEN is a consonant)', () => expect(r.soulUrge.value).toBe(9));
+  it('Personality N+G+Y+N+N+H+M+N+H = 54 → 9', () => expect(r.personality.value).toBe(9));
+  it('Maturity 4 + 9 = 13 → 4, written plain (karmic debt is read on the core numbers only)', () => {
+    expect(r.maturity).toMatchObject({ value: 4, display: '4', karmicDebt: null });
+  });
+  it('Personal Year 2026: 6 + 6 + 1 = 13 → 4', () => expect(r.personalYear.value).toBe(4));
 });

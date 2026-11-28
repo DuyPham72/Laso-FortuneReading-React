@@ -6,21 +6,22 @@ import { DrumSun } from './DrumMark';
 /** Core numbers on a drum: Đường đời at the sun, the others around it. */
 export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; selected: string; onSelect: (k: string) => void }) {
   const C = 300;
-  const ring: [string, string, number][] = [
-    ['soulUrge', 'Linh hồn', r.soulUrge.value], ['expression', 'Sứ mệnh', r.expression.value], ['personality', 'Nhân cách', r.personality.value],
-    ['birthday', 'Ngày sinh', r.birthday.value], ['maturity', 'Trưởng thành', r.maturity.value], ['personalYear', 'Năm cá nhân', r.personalYear.value],
+  const ring: [string, string, string][] = [
+    ['expression', 'Sứ mệnh', r.expression.display], ['personality', 'Nhân cách', r.personality.display], ['soulUrge', 'Linh hồn', r.soulUrge.display],
+    ['attitude', 'Thái độ', r.attitude.display], ['birthday', 'Ngày sinh', r.birthday.display], ['maturity', 'Trưởng thành', r.maturity.display],
+    ['personalYear', 'Năm cá nhân', r.personalYear.display],
   ];
   return (
     <svg className="chart-svg" viewBox="0 0 600 600" role="group" aria-label="Các chỉ số thần số học" style={{ maxWidth: 600 }}>
       <circle cx={C} cy={C} r={290} fill="var(--surface)" stroke="var(--line)" className="hair" />
-      <circle cx={C} cy={C} r={206} fill="none" stroke="var(--line)" className="hair" />
+      <circle cx={C} cy={C} r={210} fill="none" stroke="var(--line)" className="hair" />
       {ring.map(([k, label, v], i) => {
-        const p = polar(C, C, 206, i * 60), on = selected === k;
+        const p = polar(C, C, 210, (i * 360) / ring.length), on = selected === k;
         return (
           <g key={k} role="button" tabIndex={0} aria-pressed={on} style={{ cursor: 'pointer' }} className={selected !== 'lifePath' && !on ? 'dim' : ''}
             onClick={() => onSelect(k)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(k); } }}>
-            <circle cx={p.x} cy={p.y} r={58} fill={on ? 'var(--bronze-soft)' : 'var(--surface)'} stroke={on ? 'var(--bronze)' : 'var(--sys-numerology)'} strokeWidth={on ? 2 : 1} />
-            <text x={p.x} y={p.y + 4} textAnchor="middle" fontSize={34} fontWeight={700} className="svg-text">{v}</text>
+            <circle cx={p.x} cy={p.y} r={54} fill={on ? 'var(--bronze-soft)' : 'var(--surface)'} stroke={on ? 'var(--bronze)' : 'var(--sys-numerology)'} strokeWidth={on ? 2 : 1} />
+            <text x={p.x} y={p.y + 4} textAnchor="middle" fontSize={v.length > 2 ? 25 : 32} fontWeight={700} className="svg-text">{v}</text>
             <text x={p.x} y={p.y + 26} textAnchor="middle" fontSize={11.5} className="svg-text" style={{ fill: 'var(--muted)' }}>{label}</text>
           </g>
         );
@@ -30,7 +31,7 @@ export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; sel
         <circle cx={C} cy={C} r={104} fill="var(--shell)" />
         <DrumSun cx={C} cy={C} rOut={98} rIn={62} />
         <circle cx={C} cy={C} r={60} fill="var(--shell)" />
-        <text x={C} y={C + 12} textAnchor="middle" fontSize={50} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{r.lifePath.value}</text>
+        <text x={C} y={C + 12} textAnchor="middle" fontSize={50} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{r.lifePath.display}</text>
         <text x={C} y={C + 34} textAnchor="middle" fontSize={11} className="svg-text" style={{ fill: 'var(--shell-muted)' }}>Đường đời</text>
       </g>
     </svg>
@@ -50,37 +51,98 @@ export function BirthGrid({ r }: { r: NumerologyResult }) {
   );
 }
 
-/** Ma trận: the octagram of the main square (A B C D) and the ancestral square (F G H I) around E. */
-export function MatrixStar({ r, showConstruction }: { r: MatrixResult; showConstruction: boolean }) {
-  const C = 300, R = 230;
-  const pts: [string, number, number, string][] = [
-    ['A', 270, r.A.value, 'Ngày'], ['B', 0, r.B.value, 'Tháng'], ['C', 90, r.C.value, 'Năm'], ['D', 180, r.D.value, 'Đáy'],
-    ['F', 315, r.F.value, ''], ['G', 45, r.G.value, ''], ['H', 135, r.H.value, ''], ['I', 225, r.I.value, ''],
+/** Ma Trận Định Mệnh, laid out like the standard chart: the octagon of the main square (A B C D) and the
+ *  ancestral square (F G H I), the points on each arm, the ancestral lines, the love/money diagonal, and
+ *  the age cycle around the edge (0 years at A, counting clockwise in 10-year sides). */
+export function MatrixStar({ r, showAges }: { r: MatrixResult; showAges: boolean }) {
+  const C = 360, R = 250;
+  const at = (deg: number, f = 1) => polar(C, C, R * f, deg);
+  const xy = (p: { x: number; y: number }) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
+  const OCT: [number, number][] = [[270, r.A.value], [315, r.F.value], [0, r.B.value], [45, r.G.value], [90, r.C.value], [135, r.H.value], [180, r.D.value], [225, r.I.value]];
+  const a = r.arms, g = r.ancestors;
+  const dot = (p: { x: number; y: number }, v: number, rad: number, stroke: string, size = 14, key?: string) => (
+    <g key={key}>
+      <circle cx={p.x} cy={p.y} r={rad} fill="var(--surface)" stroke={stroke} strokeWidth={1.4} />
+      <text x={p.x} y={p.y + size * 0.36} textAnchor="middle" fontSize={size} fontWeight={600} className="svg-text">{v}</text>
+    </g>
+  );
+  // arms: [angle, fraction of R, point]
+  const arm: [number, number, { value: number }][] = [
+    [270, 0.8, a.a2], [270, 0.66, a.a1], [270, 0.38, a.a3], [0, 0.8, a.b2], [0, 0.66, a.b1], [0, 0.38, a.b3],
+    [90, 0.8, a.c2], [90, 0.66, a.c1], [180, 0.8, a.d2], [180, 0.66, a.d1],
   ];
-  const at = (deg: number, rad = R) => polar(C, C, rad, deg);
-  const poly = (degs: number[]) => degs.map((d) => { const p = at(d); return `${p.x},${p.y}`; }).join(' ');
-  const tail = [r.karmicTail[0], r.karmicTail[1], r.karmicTail[2]];
+  const anc: [number, { value: number }, { value: number }][] = [[315, g.F1, g.F2], [45, g.G1, g.G2], [135, g.H1, g.H2], [225, g.I1, g.I2]];
+  const d1 = at(180, 0.66), c1 = at(90, 0.66);
+  // a point on the love/money diagonal; `off` moves it toward the centre side
+  const along = (t: number, off = 0) => ({ x: d1.x + (c1.x - d1.x) * t - off * 0.7071, y: d1.y + (c1.y - d1.y) * t - off * 0.7071 });
+  const lines: [number, string][] = [[315, 'dòng nam'], [135, ''], [45, 'dòng nữ'], [225, '']];
   return (
-    <svg className="chart-svg" viewBox="0 0 600 600" role="img" aria-label={`Ma Trận Định Mệnh: trung tâm ${r.E.value}, A ${r.A.value}, B ${r.B.value}, C ${r.C.value}, D ${r.D.value}`} style={{ maxWidth: 600 }}>
-      <circle cx={C} cy={C} r={290} fill="var(--surface)" stroke="var(--line)" className="hair" />
-      <polygon points={poly([270, 0, 90, 180])} fill="none" stroke="var(--sys-matrix)" strokeWidth={1.5} />
-      <polygon points={poly([315, 45, 135, 225])} fill="none" stroke="var(--line-strong)" />
-      {showConstruction && pts.slice(0, 4).map(([k, d]) => { const p = at(d); return <line key={k} x1={p.x} y1={p.y} x2={C} y2={C} stroke="var(--bronze)" strokeDasharray="4 4" />; })}
-      {pts.map(([k, d, v, label]) => {
-        const p = at(d), main = k <= 'D';
+    <svg className="chart-svg" viewBox="0 0 720 720" role="img" style={{ maxWidth: 680 }}
+      aria-label={`Ma Trận Định Mệnh: trung tâm ${r.E.value}, A ${r.A.value}, B ${r.B.value}, C ${r.C.value}, D ${r.D.value}`}>
+      <circle cx={C} cy={C} r={352} fill="var(--surface)" stroke="var(--line)" className="hair" />
+      {/* frame: octagon (age ring), main square, ancestral square, axes */}
+      <polygon points={OCT.map(([d]) => xy(at(d))).join(' ')} fill="none" stroke="var(--line-strong)" />
+      <polygon points={[270, 0, 90, 180].map((d) => xy(at(d))).join(' ')} fill="none" stroke="var(--sys-matrix)" strokeWidth={1.6} />
+      <polygon points={[315, 45, 135, 225].map((d) => xy(at(d))).join(' ')} fill="none" stroke="var(--line-strong)" strokeWidth={1.2} />
+      {[[270, 90], [0, 180]].map(([p, q]) => { const u = at(p!), w = at(q!); return <line key={p} x1={u.x} y1={u.y} x2={w.x} y2={w.y} stroke="var(--line)" />; })}
+      {/* ancestral (generation) lines from the centre: solid = dòng nam (F–H), dashed = dòng nữ (G–I) */}
+      {lines.map(([d, label]) => {
+        const u = at(d, 0.2), w = at(d, 0.64), mid = at(d, 0.43), male = d === 315 || d === 135;
         return (
-          <g key={k}>
-            <circle cx={p.x} cy={p.y} r={main ? 30 : 24} fill="var(--surface)" stroke={main ? 'var(--sys-matrix)' : 'var(--line-strong)'} strokeWidth={main ? 2 : 1} />
-            <text x={p.x} y={p.y + 7} textAnchor="middle" fontSize={main ? 22 : 17} fontWeight={700} className="svg-text">{v}</text>
-            {label && <text x={p.x} y={p.y + (d === 0 ? -40 : 48)} textAnchor="middle" fontSize={11.5} className="svg-text" style={{ fill: 'var(--muted)' }}>{label}</text>}
+          <g key={d}>
+            <line x1={u.x} y1={u.y} x2={w.x} y2={w.y} stroke="var(--muted)" strokeDasharray={male ? undefined : '5 4'} strokeWidth={1.2} />
+            {label && <text x={mid.x} y={mid.y} transform={`rotate(${d === 315 ? 45 : -45} ${mid.x} ${mid.y})`} dy={-6} textAnchor="middle" fontSize={11} className="svg-text" style={{ fill: 'var(--muted)' }}>{label}</text>}
           </g>
         );
       })}
-      {tail.map((t, i) => { const p = at(180, 175 - i * 42); return <g key={i}><circle cx={p.x} cy={p.y} r={16} fill="var(--surface)" stroke="var(--sys-matrix)" strokeDasharray="3 2" /><text x={p.x} y={p.y + 5} textAnchor="middle" fontSize={13} fontWeight={600} className="svg-text">{t.value}</text></g>; })}
-      <circle cx={C} cy={C} r={64} fill="var(--shell)" />
-      <DrumSun cx={C} cy={C} rOut={60} rIn={34} />
-      <circle cx={C} cy={C} r={32} fill="var(--shell)" />
-      <text x={C} y={C + 9} textAnchor="middle" fontSize={26} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{r.E.value}</text>
+      {/* love / money diagonal from D+E to C+E */}
+      <line x1={d1.x} y1={d1.y} x2={c1.x} y2={c1.y} stroke="var(--bronze)" strokeDasharray="5 4" />
+      {dot(along(0.25), r.love.present.value, 15, 'var(--bronze)', 13)}
+      {dot(along(0.5), r.money.block.value, 15, 'var(--bronze)', 13)}
+      {dot(along(0.75), r.money.growth.value, 15, 'var(--bronze)', 13)}
+      <text {...along(0.36, 30)} textAnchor="middle" fontSize={20} style={{ fill: 'var(--bronze)' }} aria-hidden="true">♥</text>
+      <text {...along(0.66, 30)} textAnchor="middle" fontSize={20} fontWeight={700} style={{ fill: 'var(--bronze)' }} aria-hidden="true">$</text>
+      {/* age cycle on the octagon */}
+      {showAges && OCT.map(([deg], i) => {
+        const v0 = at(deg), v1 = at(OCT[(i + 1) % 8]![0]), mx = (v0.x + v1.x) / 2, my = (v0.y + v1.y) / 2;
+        const len = Math.hypot(mx - C, my - C), nx = (mx - C) / len, ny = (my - C) / len;
+        const lab = polar(C, C, R + 62, deg);
+        return (
+          <g key={deg}>
+            <text x={lab.x} y={lab.y + 4} textAnchor="middle" fontSize={11} fontWeight={600} className="svg-text" style={{ fill: 'var(--muted)' }}>{i * 10} tuổi</text>
+            {[1, 2, 3, 4, 5, 6, 7].map((k) => {
+              const t = k / 8, px = v0.x + (v1.x - v0.x) * t, py = v0.y + (v1.y - v0.y) * t;
+              const val = r.ageCycle[i * 8 + k]!.value, major = k === 4;
+              return (
+                <g key={k}>
+                  <circle cx={px} cy={py} r={major ? 3 : 1.6} fill="var(--line-strong)" />
+                  <text x={px + nx * 24} y={py + ny * 24 + 4} textAnchor="middle" fontSize={major ? 12 : 10.5} fontWeight={major ? 700 : 500} className="svg-text">{val}</text>
+                  {major && <text x={px - nx * 13} y={py - ny * 13 + 3} textAnchor="middle" fontSize={9} className="svg-text" style={{ fill: 'var(--muted)' }}>{i * 10 + 5}</text>}
+                </g>
+              );
+            })}
+          </g>
+        );
+      })}
+      {/* points on the arms, ancestral points, the two points beside the centre */}
+      {arm.map(([d, f, p], i) => dot(at(d, f), p.value, f === 0.38 ? 15 : 17, 'var(--sys-matrix)', 14, `arm${i}`))}
+      {anc.map(([d, x1, x2]) => <g key={d}>{dot(at(d, 0.7), x1.value, 15, 'var(--line-strong)', 13)}{dot(at(d, 0.83), x2.value, 16, 'var(--line-strong)', 13)}</g>)}
+      {dot(at(90, 0.27), r.nearCentre[0].value, 15, 'var(--line-strong)', 13)}
+      {dot(at(90, 0.39), r.nearCentre[1].value, 15, 'var(--line-strong)', 13)}
+      {/* main points and corners */}
+      {OCT.map(([d, v], i) => {
+        const p = at(d), main = i % 2 === 0;
+        return (
+          <g key={d}>
+            <circle cx={p.x} cy={p.y} r={main ? 26 : 23} fill="var(--surface)" stroke={main ? 'var(--sys-matrix)' : 'var(--line-strong)'} strokeWidth={main ? 2.4 : 1.4} />
+            <text x={p.x} y={p.y + (main ? 7 : 6)} textAnchor="middle" fontSize={main ? 21 : 17} fontWeight={700} className="svg-text">{v}</text>
+          </g>
+        );
+      })}
+      <circle cx={C} cy={C} r={50} fill="var(--shell)" />
+      <DrumSun cx={C} cy={C} rOut={47} rIn={29} />
+      <circle cx={C} cy={C} r={28} fill="var(--shell)" />
+      <text x={C} y={C + 9} textAnchor="middle" fontSize={25} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{r.E.value}</text>
     </svg>
   );
 }

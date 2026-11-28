@@ -263,7 +263,7 @@ function BaziTab({ result }: { result: ComputeResult }) {
 function NumerologyTab({ result, onEdit }: { result: ComputeResult; onEdit: () => void }) {
   const n = result.numerology;
   const [sel, setSel] = useState('lifePath');
-  const label: Record<string, string> = { lifePath: 'Số Đường đời', soulUrge: 'Số Linh hồn', expression: 'Số Sứ mệnh', personality: 'Số Nhân cách', birthday: 'Số Ngày sinh', maturity: 'Số Trưởng thành', personalYear: 'Năm cá nhân' };
+  const label: Record<string, string> = { lifePath: 'Số Đường đời', soulUrge: 'Số Linh hồn', expression: 'Số Sứ mệnh', personality: 'Số Nhân cách', attitude: 'Số Thái độ', birthday: 'Số Ngày sinh', maturity: 'Số Trưởng thành', personalYear: 'Năm cá nhân' };
   const items = useMemo(() => result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith(label[sel]!)), [result, sel]);
   if (!n) return (
     <section className="panel" style={{ maxWidth: 640 }}>
@@ -272,7 +272,7 @@ function NumerologyTab({ result, onEdit }: { result: ComputeResult; onEdit: () =
       <button type="button" className="btn primary" onClick={onEdit}>Thêm họ tên</button>
     </section>
   );
-  const num = (n as unknown as Record<string, { value: number; steps: string }>)[sel]!;
+  const num = (n as unknown as Record<string, { value: number; display: string; steps: string }>)[sel]!;
   return (
     <div className="split">
       <div className="chart-col">
@@ -281,12 +281,15 @@ function NumerologyTab({ result, onEdit }: { result: ComputeResult; onEdit: () =
         <BirthGrid r={n} />
       </div>
       <section className="panel">
-        <h2>{label[sel]} {num.value}</h2>
+        <h2>{label[sel]} {num.display}</h2>
         <p className="lead">{num.steps}</p>
         <Readings items={items.length ? items : result.readings.filter((r) => r.context.startsWith(label[sel]!))} />
+        <h3 className="section-title">Số nợ nghiệp</h3>
+        {n.karmicDebts.length ? <Readings items={result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith('Số nợ nghiệp'))} />
+          : <p className="hint">Không có số nợ nghiệp (13, 14, 16, 19) trong các chỉ số chính.</p>}
         <h3 className="section-title">Mũi tên</h3>
         <Readings items={result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith('Mũi tên'))} />
-        <HowBox lines={[`Tên đã chuẩn hoá: ${n.normalizedName} (bỏ dấu, đ → d).`, `Đường đời: ${n.options.lifePath === 'sum-all' ? 'cộng tất cả chữ số' : 'rút gọn ngày, tháng, năm rồi cộng'}.`, `Chữ Y: ${n.options.y === 'vowel' ? 'nguyên âm' : 'phụ âm'}. Giữ số Master 11/22/33: ${n.options.keepMasters ? 'có' : 'không'}.`]} />
+        <HowBox lines={[`Tên đã chuẩn hoá: ${n.normalizedName} (bỏ dấu, đ → d).`, `Đường đời: ${n.options.lifePath === 'sum-all' ? 'cộng tất cả chữ số' : 'rút gọn ngày, tháng, năm rồi cộng'}.`, `Chữ Y: ${n.options.y === 'auto' ? 'nguyên âm khi phần tên không có nguyên âm nào khác (LÝ), ngược lại là phụ âm (NGUYỄN)' : n.options.y === 'vowel' ? 'luôn là nguyên âm' : 'luôn là phụ âm'}. Giữ số Master 11/22/33 ở tổng cuối: ${n.options.keepMasters ? 'có' : 'không'}.`, 'Số từ tên: mỗi phần của tên rút về một chữ số rồi mới cộng các phần.', 'Số nợ nghiệp: 13, 14, 16, 19, ghi dạng 19/1.']} />
       </section>
     </div>
   );
@@ -294,13 +297,13 @@ function NumerologyTab({ result, onEdit }: { result: ComputeResult; onEdit: () =
 
 function MatrixTab({ result }: { result: ComputeResult }) {
   const m = result.matrix;
-  const [build, setBuild] = useState(false);
+  const [ages, setAges] = useState(true);
   const rows: [string, { value: number; steps: string }][] = [['A · ngày', m.A], ['B · tháng', m.B], ['C · năm', m.C], ['D · đáy', m.D], ['E · trung tâm', m.E], ['Mục đích cá nhân', m.purposes.personal], ['Mục đích xã hội', m.purposes.social], ['Mục đích tinh thần', m.purposes.spiritual]];
   return (
     <div className="split">
       <div className="chart-col">
-        <MatrixStar r={m} showConstruction={build} />
-        <div className="chart-tools"><label className="switch"><input type="checkbox" checked={build} onChange={(e) => setBuild(e.target.checked)} />Hiện đường cộng về trung tâm</label></div>
+        <MatrixStar r={m} showAges={ages} />
+        <div className="chart-tools"><label className="switch"><input type="checkbox" checked={ages} onChange={(e) => setAges(e.target.checked)} />Hiện chu kỳ tuổi quanh hình</label></div>
       </div>
       <section className="panel">
         <h2>Ma Trận Định Mệnh</h2>

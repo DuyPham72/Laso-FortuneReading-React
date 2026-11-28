@@ -45,8 +45,14 @@ export function numerologyRequests(r: NumerologyResult): Request[] {
     n('expression', 'Số Sứ mệnh', 'career', r.expression.value),
     n('personality', 'Số Nhân cách', 'relationships', r.personality.value),
     n('birthday', 'Số Ngày sinh', 'core', r.birthday.value),
+    n('attitude', 'Số Thái độ', 'relationships', r.attitude.value),
     n('personal_year', 'Năm cá nhân', 'now', r.personalYear.value),
   ];
+  const NAME: Record<string, string> = { lifePath: 'Đường đời', expression: 'Sứ mệnh', personality: 'Nhân cách', soulUrge: 'Linh hồn', birthday: 'Ngày sinh' };
+  for (const k of r.karmicDebts) {
+    const label = `Số nợ nghiệp ${r[k.number].display}`;
+    out.push({ system: 'numerology', key: `numerology.karmic_debt.${k.debt}`, themes: ['growth'], context: `${label} (số ${NAME[k.number]})`, vars: { value: r[k.number].display, label } });
+  }
   for (const a of r.arrows) {
     const [kind, digits] = a.split(':') as [string, string];
     out.push({ system: 'numerology', key: `numerology.arrow.${kind}.${digits}`, themes: ['mind'], context: `Mũi tên ${kind === 'full' ? '' : 'trống '}${digits}`, vars: { value: digits, label: 'Mũi tên' } });
@@ -143,6 +149,8 @@ export function allPossibleKeys(): Record<SystemId, string[]> {
   const k: Record<SystemId, string[]> = { numerology: [], matrix: [], bazi: [], western: [], tuvi: [] };
   for (const f of ['life_path', 'soul_urge', 'expression', 'personality']) for (const v of NUMBERS) k.numerology.push(`numerology.number.${v}.${f}`);
   for (const v of [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22]) k.numerology.push(`numerology.number.${v}.birthday`);
+  for (const v of NUMBERS) k.numerology.push(`numerology.number.${v}.attitude`);
+  for (const v of [13, 14, 16, 19]) k.numerology.push(`numerology.karmic_debt.${v}`);
   for (let v = 1; v <= 9; v++) k.numerology.push(`numerology.personal_year.${v}`);
   for (const kind of ['full', 'empty']) for (const a of ARROWS) k.numerology.push(`numerology.arrow.${kind}.${a}`);
   for (let v = 1; v <= 22; v++) for (const [, pos] of MATRIX_POS) k.matrix.push(`matrix.energy.${v}.${pos}`);

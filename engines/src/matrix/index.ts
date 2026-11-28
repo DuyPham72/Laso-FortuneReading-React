@@ -18,8 +18,14 @@ export const MatrixResult = z.object({
   A: Point, B: Point, C: Point, D: Point, E: Point,
   /** Ancestral square (diagonals): F top-left = A+B, G top-right = B+C, H bottom-right = C+D, I bottom-left = D+A. */
   F: Point, G: Point, H: Point, I: Point,
-  /** Karmic tail, from the bottom point inwards: D, D+(D+E), D+E. */
+  /** Karmic tail, from the bottom point inwards: D, D+(D+E), D+E (the bottom arm of the chart). */
   karmicTail: z.tuple([Point, Point, Point]),
+  /** Points on the four arms between a main point and E: x1 = X+E, x2 = X+x1, and a3/b3 = x1+E near the centre. */
+  arms: z.object({ a1: Point, a2: Point, a3: Point, b1: Point, b2: Point, b3: Point, c1: Point, c2: Point, d1: Point, d2: Point }),
+  /** Ancestral (generation) lines: n = F+G+H+I; for each corner X, X1 = X+n (inner), X2 = X+X1 (outer). */
+  ancestors: z.object({ n: Point, F1: Point, F2: Point, G1: Point, G2: Point, H1: Point, H2: Point, I1: Point, I2: Point }),
+  /** The two points beside the centre: E+E and E+E+E. */
+  nearCentre: z.tuple([Point, Point]),
   purposes: z.object({ sky: Point, earth: Point, personal: Point, male: Point, female: Point, social: Point, spiritual: Point }),
   /** Love line, from the karmic tail (D+E) to the heart point (C+E) + (D+E). */
   love: z.object({ past: Point, present: Point, future: Point }),
@@ -65,6 +71,16 @@ export function destinyMatrix(raw: MatrixInput): MatrixResult {
   const spiritual = add(['cá nhân', personal], ['xã hội', social]);
 
   const AE = add(['A', A], ['E', E]), BE = add(['B', B], ['E', E]), CE = add(['C', C], ['E', E]);
+  const arms = {
+    a1: AE, a2: add(['A', A], ['A+E', AE]), a3: add(['A+E', AE], ['E', E]),
+    b1: BE, b2: add(['B', B], ['B+E', BE]), b3: add(['B+E', BE], ['E', E]),
+    c1: CE, c2: add(['C', C], ['C+E', CE]), d1: DE, d2: tail[1],
+  };
+  const n = add(['F', F], ['G', G], ['H', H], ['I', I]);
+  const anc = (k: string, X: MatrixPoint) => { const x1 = add([k, X], ['n', n]); return [x1, add([k, X], [`${k}1`, x1])] as const; };
+  const [F1, F2] = anc('F', F), [G1, G2] = anc('G', G), [H1, H2] = anc('H', H), [I1, I2] = anc('I', I);
+  const EE = add(['E', E], ['E', E]);
+  const nearCentre: [MatrixPoint, MatrixPoint] = [EE, add(['E+E', EE], ['E', E])];
   const heart = add(['C+E', CE], ['D+E', DE]);
   const love = { past: DE, present: add(['D+E', DE], ['tim', heart]), future: heart };
   const money = { base: C, channel: CE, flow: add(['C', C], ['C+E', CE]), block: heart, growth: add(['C+E', CE], ['tim', heart]) };
@@ -83,5 +99,8 @@ export function destinyMatrix(raw: MatrixInput): MatrixResult {
     return ([[0, a], [1.25, r(a + q1)], [2.5, q1], [3.75, r(q1 + mid)], [5, mid], [6.25, r(mid + q3)], [7.5, q3], [8.75, r(q3 + z)]] as const)
       .map(([o, value]) => ({ age: i * 10 + o, value, major: o === 0 || o === 5 }));
   });
-  return MatrixResult.parse({ A, B, C, D, E, F, G, H, I, karmicTail: tail, purposes: { sky, earth, personal, male, female, social, spiritual }, love, money, health, ageCycle });
+  return MatrixResult.parse({
+    A, B, C, D, E, F, G, H, I, karmicTail: tail, arms, ancestors: { n, F1, F2, G1, G2, H1, H2, I1, I2 }, nearCentre,
+    purposes: { sky, earth, personal, male, female, social, spiritual }, love, money, health, ageCycle,
+  });
 }
