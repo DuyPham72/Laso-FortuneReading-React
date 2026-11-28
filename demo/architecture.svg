@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9c5f24"/>
+    </marker>
+    <style>
+      .box { fill: #fbfaf7; stroke: #cfc8bb; stroke-width: 1.5; }
+      .t { font-size: 17px; font-weight: 700; fill: #2f2a24; }
+      .s { font-size: 13.5px; fill: #5c554b; }
+      .line { stroke: #9c5f24; stroke-width: 2; fill: none; }
+      .lab { font-size: 12.5px; fill: #9c5f24; font-weight: 600; }
+      .en { font-size: 14.5px; font-weight: 700; fill: #2f2a24; }
+      .es { font-size: 12px; fill: #6b6458; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="640" rx="16" fill="#efece5"/>
+
+  <!-- Vercel -->
+  <rect x="420" y="22" width="360" height="62" rx="10" fill="#2f2a24"/>
+  <text x="600" y="48" text-anchor="middle" font-size="17" font-weight="700" fill="#f3efe6">Vercel · static hosting</text>
+  <text x="600" y="70" text-anchor="middle" font-size="13.5" fill="#cbbfa9">HTML, JS, CSS with a strict Content-Security-Policy</text>
+  <path class="line" d="M600 84 V128" marker-end="url(#a)"/>
+  <text x="612" y="111" class="lab">downloaded once, then works offline</text>
+
+  <!-- Browser frame -->
+  <rect x="24" y="132" width="1152" height="486" rx="14" fill="#f7f5f0" stroke="#9c5f24" stroke-width="2"/>
+  <rect x="24" y="132" width="1152" height="34" rx="14" fill="#9c5f24"/>
+  <rect x="24" y="150" width="1152" height="16" fill="#9c5f24"/>
+  <text x="44" y="155" font-size="14.5" font-weight="700" fill="#fff8ee">User's browser: every calculation runs here</text>
+
+  <!-- 1 Birth form -->
+  <rect class="box" x="52" y="262" width="160" height="128" rx="10"/>
+  <text class="t" x="132" y="296" text-anchor="middle">Birth form</text>
+  <text class="s" x="132" y="322" text-anchor="middle">date, time, place</text>
+  <text class="s" x="132" y="342" text-anchor="middle">solar or lunar date</text>
+  <text class="s" x="132" y="362" text-anchor="middle">time may be unknown</text>
+
+  <!-- 2 Normalize -->
+  <rect class="box" x="246" y="262" width="176" height="128" rx="10"/>
+  <text class="t" x="334" y="296" text-anchor="middle">Normalize</text>
+  <text class="s" x="334" y="322" text-anchor="middle">historical time zone</text>
+  <text class="s" x="334" y="342" text-anchor="middle">Vietnamese lunar date</text>
+  <text class="s" x="334" y="362" text-anchor="middle">hour branch</text>
+
+  <!-- 3 Web Worker with the five engines -->
+  <rect x="456" y="190" width="262" height="306" rx="12" fill="#e6e1d6" stroke="#cfc8bb" stroke-width="1.5"/>
+  <text class="t" x="587" y="220" text-anchor="middle">Web Worker · engines</text>
+  <g>
+    <rect x="472" y="236" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="236" width="7" height="44" rx="3" fill="#4f6787"/>
+    <text class="en" x="490" y="263">Bản đồ sao</text><text class="es" x="692" y="263" text-anchor="end">natal chart</text>
+    <rect x="472" y="288" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="288" width="7" height="44" rx="3" fill="#3f7f6b"/>
+    <text class="en" x="490" y="315">Tử Vi</text><text class="es" x="692" y="315" text-anchor="end">12 palaces, stars</text>
+    <rect x="472" y="340" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="340" width="7" height="44" rx="3" fill="#8a4a2a"/>
+    <text class="en" x="490" y="367">Bát Tự</text><text class="es" x="692" y="367" text-anchor="end">four pillars</text>
+    <rect x="472" y="392" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="392" width="7" height="44" rx="3" fill="#8a6d20"/>
+    <text class="en" x="490" y="419">Thần số học</text><text class="es" x="692" y="419" text-anchor="end">numerology</text>
+    <rect x="472" y="444" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="444" width="7" height="44" rx="3" fill="#9b5f63"/>
+    <text class="en" x="490" y="471">Ma Trận Định Mệnh</text><text class="es" x="692" y="471" text-anchor="end">matrix</text>
+  </g>
+
+  <!-- 4 Readings -->
+  <rect class="box" x="752" y="250" width="180" height="152" rx="10"/>
+  <text class="t" x="842" y="284" text-anchor="middle">Readings</text>
+  <text class="s" x="842" y="310" text-anchor="middle">rule-based keys</text>
+  <text class="s" x="842" y="330" text-anchor="middle">texts with fallbacks</text>
+  <text class="s" x="842" y="350" text-anchor="middle">synthesis by theme</text>
+  <text class="s" x="842" y="370" text-anchor="middle">agree / disagree</text>
+
+  <!-- 5 React UI -->
+  <rect class="box" x="966" y="250" width="180" height="152" rx="10"/>
+  <text class="t" x="1056" y="284" text-anchor="middle">React UI</text>
+  <text class="s" x="1056" y="310" text-anchor="middle">drum face (Tổng hợp)</text>
+  <text class="s" x="1056" y="330" text-anchor="middle">SVG chart per system</text>
+  <text class="s" x="1056" y="350" text-anchor="middle">reading cards</text>
+  <text class="s" x="1056" y="370" text-anchor="middle">light and dark theme</text>
+
+  <!-- storage + share -->
+  <rect class="box" x="52" y="452" width="160" height="72" rx="10"/>
+  <text class="t" x="132" y="482" text-anchor="middle">localStorage</text>
+  <text class="s" x="132" y="504" text-anchor="middle">last input only</text>
+  <rect class="box" x="966" y="452" width="180" height="72" rx="10"/>
+  <text class="t" x="1056" y="482" text-anchor="middle">Share</text>
+  <text class="s" x="1056" y="504" text-anchor="middle">#link and PNG summary</text>
+
+  <!-- connectors -->
+  <path class="line" d="M212 326 H242" marker-end="url(#a)"/>
+  <path class="line" d="M422 326 H452" marker-end="url(#a)"/>
+  <path class="line" d="M718 326 H748" marker-end="url(#a)"/>
+  <path class="line" d="M932 326 H962" marker-end="url(#a)"/>
+  <path class="line" d="M132 390 V448" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path class="line" d="M1056 402 V448" marker-end="url(#a)"/>
+
+  <!-- footer -->
+  <text x="600" y="590" text-anchor="middle" font-size="14" font-weight="600" fill="#9c5f24">No API · no database · no analytics · birth data never leaves the device</text>
+</svg>

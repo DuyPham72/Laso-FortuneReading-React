@@ -1,6 +1,6 @@
 # Five Systems of Vietnamese Fortune Reading in One Private Web App
 **Laso** is a free, Vietnamese-first web app that draws and explains a person's **Western natal chart**, **Tử Vi**
-(Vietnamese school), **Bát Tự**, **Thần số học** (Pythagorean numerology) and **Ma trận 22 năng lượng** (Destiny
+(Vietnamese school), **Bát Tự**, **Thần số học** (Pythagorean numerology) and **Ma Trận Định Mệnh** (Destiny
 Matrix) from one birth form.
 
 **Private by design**. Every calculation runs in the browser. There is no server, no database, no login and no
@@ -11,18 +11,12 @@ they disagree, with plain-language readings written for people who know nothing 
 
 ## Project Features
 
-1. **Five Engines, One Form** – Date, time and place of birth in; five charts out. Solar or lunar date input, unknown
-   birth time supported.
-2. **Correct Vietnamese Calendar** – The lunar calendar is computed from astronomy (Hồ Ngọc Đức's rules) for 1800–2300,
-   with the real historical time zones of Vietnam (UTC+8 before 1968, the South until 1975).
-3. **Tử Vi for Beginners** – Palace names as chips, stars coloured by ngũ hành, a plain-language panel for every palace,
-   and a "how to read this chart" guide.
-4. **Cross-System Synthesis** – A drum-face chart (Đông Sơn style) shows each theme across the five systems; agreement
-   needs three systems, opposite labels are shown as disagreement.
-5. **Transparent and Safe** – A Phương pháp page and a Về độ tin cậy page; no accuracy percentages, no predictions about
-   death, illness or accidents, no financial, medical or relationship advice, no paid remedies.
-6. **Works Offline** – Installable PWA, share link in the URL fragment (never sent to a server), summary image drawn in
-   the browser.
+1. **Five Systems, One Form** – Bản đồ sao, Tử Vi, Bát Tự, Thần số học and Ma Trận Định Mệnh from one birth date.
+2. **Accurate Lunar Calendar** – Vietnamese lunar dates computed from astronomy, with Vietnam's historical time zones.
+3. **Tử Vi for Beginners** – Ngũ hành colours, palace chips and a plain-language explanation for every palace.
+4. **Cross-System Synthesis** – A Đông Sơn drum chart shows where the five systems agree or disagree.
+5. **Private and Offline** – Runs fully in the browser: no server, no login, installable as an app.
+6. **Transparent and Safe** – Method and reliability pages; no accuracy scores, no health, money or death predictions.
 
 ---
 
@@ -43,7 +37,7 @@ laso/
 │       ├── main.tsx             # Entry point, service worker registration
 │       ├── styles.css           # Design tokens, light and dark theme
 │       ├── components/          # Birth form, result tabs, reading cards
-│       ├── charts/              # SVG charts: drum face, natal wheel, Tử Vi board, Bát Tự pillars, Ma trận
+│       ├── charts/              # SVG charts: drum face, natal wheel, Tử Vi board, Bát Tự pillars, Ma Trận Định Mệnh
 │       ├── pages/               # Phương pháp, Về độ tin cậy
 │       └── services/
 │           ├── compute.worker.ts# Runs every engine in a Web Worker
@@ -94,24 +88,17 @@ Every engine is checked by golden tests against an independent source.
 | Tử Vi | Every star's palace, brightness, palaces, hạn | 40 charts from [tuvi.cohoc.net](https://tuvi.cohoc.net), lasotuvi, iztro |
 | Bát Tự | Pillars, solar terms, đại vận | lunar-javascript |
 | Thần số học | Core numbers, birth grid | Hand-worked examples |
-| Ma trận | All points, love/money lines, chakra table, age cycle | 13 charts from [bandosao.me](https://bandosao.me/matrix-ca-nhan) |
+| Ma Trận Định Mệnh | All points, love/money lines, chakra table, age cycle | 13 charts from [bandosao.me](https://bandosao.me/matrix-ca-nhan) |
 
 Reference charts were fetched with made-up birth dates only (`tools/reference-charts/`).
 
 ---
 
 ## System Architecture
-```
-birth form ── normalize (time zone, lunar date, hour branch) ──┐
-                                                               ▼
-                         Web Worker: western · tuvi · bazi · numerology · matrix engines
-                                                               │  JSON results (zod schemas)
-                                                               ▼
-                         readings: rules → keys → texts with fallbacks → synthesis by theme
-                                                               │
-                                                               ▼
-                         React: drum face, charts per system, readings, share link / PNG
-```
+<p align="center">
+  <img src="demo/architecture.svg" width="900" />
+</p>
+
 - **TypeScript** – Engines, readings and app in one typed monorepo (npm workspaces)
 - **astronomy-engine** – Sun, Moon and planet positions, solar terms, new moons
 - **zod** – Schema for every engine result and every reading entry
@@ -129,7 +116,7 @@ birth form ── normalize (time zone, lunar date, hour branch) ──┐
 | Unit, golden and property tests | 402 passing |
 | End-to-end tests (desktop + phone, real CSP, offline) | 18 passing |
 | Tử Vi vs tuvi.cohoc.net | 40 / 40 charts match on every star position |
-| Ma trận vs bandosao.me | 13 / 13 charts match on every point |
+| Ma Trận Định Mệnh vs bandosao.me | 13 / 13 charts match on every point |
 | Lighthouse (mobile) | Performance 90–95, Accessibility 100, Best Practices 100, SEO 100 |
 
 ---
@@ -209,7 +196,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/matrix.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Ma trận 22 năng lượng</i></p>
+<p align="center"><i>Ma Trận Định Mệnh</i></p>
 
 <p align="center">
   <img src="demo/phone-overview.png" height="600" style="border-radius:12px; border:1px solid #ddd;" />
