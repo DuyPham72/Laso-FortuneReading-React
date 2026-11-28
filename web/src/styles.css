@@ -127,20 +127,6 @@ details.how { border-top: 1px solid var(--line); margin-top: 16px; }
 details.how summary { cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--bronze); list-style: none; display: flex; justify-content: space-between; }
 details.how summary::-webkit-details-marker { display: none; }
 details.how summary::after { content: '+'; font-weight: 500; }
-details.how[open] > summary::after { content: '\2212'; }
-details.how.fold { margin-top: 8px; }
-details.more summary { cursor: pointer; color: var(--bronze); font-weight: 600; font-size: 14px; margin-top: 4px; list-style: none; }
-details.more summary::-webkit-details-marker { display: none; }
-details.more summary::after { content: ' +'; }
-details.more[open] summary { margin-bottom: 4px; }
-details.more[open] summary::after { content: ' \2212'; }
-.show-more { margin-top: 12px; width: 100%; }
-/* Phones: essentials first, the rest one tap away */
-@media (max-width: 640px) {
-  .summary > span:nth-of-type(n+2) { display: none; }
-  .tuvi-board .tv-cell .tv-minor { display: none; }
-  .col-steps { display: none; }
-}
 details.how[open] summary::after { content: '−'; }
 details.how ol, details.how ul { padding-left: 20px; color: var(--muted); font-size: 14px; display: grid; gap: 4px; padding-bottom: 12px; }
 

@@ -8,8 +8,7 @@ import { TUVI_GLOSSARY, starPlain } from '@laso/readings/glossary';
 import { Wheel, PLANET_SHORT } from '../charts/Wheel';
 import { Pillars, ElementRing, ElementLegend, LuckBand } from '../charts/BaziChart';
 import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
-import { Readings, HowBox, Fold } from './Readings';
-import { useIsPhone } from '../services/useIsPhone';
+import { Readings, HowBox } from './Readings';
 
 export interface ChartOptions {
   houseSystem: 'placidus' | 'wholeSign' | 'equal';
@@ -167,7 +166,6 @@ function StarList({ title, stars }: { title: string; stars: Star[] }) {
 }
 function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartOptions; onOpts: (o: ChartOptions) => void }) {
   const t = result.tuvi;
-  const phone = useIsPhone();
   const [sel, setSel] = useState<number | null>(null);
   // The guide opens by default until the viewer closes it once (a per-viewer convenience).
   const [guideOpen] = useState(() => { try { return localStorage.getItem('laso:tuvi-guide') !== 'closed'; } catch { return true; } });
@@ -192,16 +190,13 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
     <div className="split">
       <div className="chart-col">
         <TuviBoard chart={t} selected={pal.branch} onSelect={setSel} />
-        {phone && <p className="hint" style={{ marginTop: 8 }}>Bảng đang hiện chính tinh. Chạm vào một cung để xem tất cả các sao và ý nghĩa.</p>}
         {!result.moment.timeKnown && <><p className="hint" style={{ marginTop: 12 }}>Không rõ giờ sinh: đang xem giờ {t.hour}. Chọn giờ khác:</p>{hourPicker}</>}
-        <Fold title="Tuỳ chọn trường phái" heading={false}>
         <div className="chart-tools">
           <label>Tứ Hóa{' '}<select value={opts.tuHoa} onChange={(e) => set('tuHoa', e.target.value as ChartOptions['tuHoa'])} style={{ width: 'auto', minHeight: 34 }}><option value="vietnam">Phổ biến ở Việt Nam</option><option value="thienLuong">Theo cụ Thiên Lương</option></select></label>
           <label>Khôi Việt{' '}<select value={opts.khoiViet} onChange={(e) => set('khoiViet', e.target.value as ChartOptions['khoiViet'])} style={{ width: 'auto', minHeight: 34 }}><option value="verse">Theo câu “Giáp Mậu Canh…”</option><option value="canhTan">Theo câu “Canh Tân phùng Mã Hổ”</option><option value="thienLuong">Theo Thiên Lương</option></select></label>
           {t.lunar.leap && <label>Tháng nhuận{' '}<select value={opts.leapMonth} onChange={(e) => set('leapMonth', e.target.value as ChartOptions['leapMonth'])} style={{ width: 'auto', minHeight: 34 }}><option value="same">Tính như tháng thường</option><option value="split15">Từ ngày 16 tính tháng sau</option></select></label>}
         </div>
-        </Fold>
-        <details className="guide" open={guideOpen && !phone} onToggle={(e) => rememberGuide((e.target as HTMLDetailsElement).open)}>
+        <details className="guide" open={guideOpen} onToggle={(e) => rememberGuide((e.target as HTMLDetailsElement).open)}>
           <summary>Cách đọc lá số Tử Vi</summary>
           <p className="hint">Chọn một cung trên bảng để xem cung đó nói về điều gì, các sao trong cung có ý nghĩa ra sao, và quan hệ ngũ hành với Bản mệnh của bạn.</p>
           <dl className="glossary">{TUVI_GLOSSARY.terms.map((x) => <div key={x.id}><dt>{x.term}</dt><dd>{x.plain}</dd></div>)}</dl>
@@ -309,28 +304,25 @@ function MatrixTab({ result }: { result: ComputeResult }) {
       </div>
       <section className="panel">
         <h2>Ma Trận Định Mệnh</h2>
-        <table className="data"><thead><tr><th scope="col">Điểm</th><th scope="col" className="num">Năng lượng</th><th scope="col" className="col-steps">Cách cộng</th></tr></thead><tbody>{rows.map(([k, p]) => <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint col-steps">{p.steps}</td></tr>)}</tbody></table>
+        <table className="data"><thead><tr><th scope="col">Điểm</th><th scope="col" className="num">Năng lượng</th><th scope="col">Cách cộng</th></tr></thead><tbody>{rows.map(([k, p]) => <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint">{p.steps}</td></tr>)}</tbody></table>
         <h3 className="section-title">Luận giải</h3>
         <Readings items={result.readings.filter((r) => r.system === 'matrix')} />
-        <Fold title="Đường tình cảm và đường tài chính">
-        <table className="data"><thead><tr><th scope="col">Điểm</th><th scope="col" className="num">Năng lượng</th><th scope="col" className="col-steps">Cách cộng</th></tr></thead><tbody>
+        <h3 className="section-title">Đường tình cảm và đường tài chính</h3>
+        <table className="data"><thead><tr><th scope="col">Điểm</th><th scope="col" className="num">Năng lượng</th><th scope="col">Cách cộng</th></tr></thead><tbody>
           {([['Tình cảm · quá khứ', m.love.past], ['Tình cảm · hiện tại', m.love.present], ['Tình cảm · tương lai', m.love.future], ['Tài chính · gốc', m.money.base], ['Tài chính · kênh', m.money.channel], ['Tài chính · dòng chảy', m.money.flow], ['Tài chính · điểm nghẽn', m.money.block], ['Tài chính · phát triển', m.money.growth]] as const).map(([k, p]) =>
-            <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint col-steps">{p.steps}</td></tr>)}
+            <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint">{p.steps}</td></tr>)}
         </tbody></table>
-        </Fold>
-        <Fold title="Bảng năng lượng 7 luân xa">
+        <h3 className="section-title">Bảng năng lượng 7 luân xa</h3>
         <table className="data"><thead><tr><th scope="col">Luân xa</th><th scope="col" className="num">Thể chất</th><th scope="col" className="num">Năng lượng</th><th scope="col" className="num">Cảm xúc</th></tr></thead><tbody>
           {m.health.rows.map((x) => <tr key={x.chakra}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{x.chakra}</th><td className="num">{x.physics}</td><td className="num">{x.energy}</td><td className="num">{x.emotions}</td></tr>)}
           <tr><th scope="row" style={{ fontSize: 14 }}>Tổng</th><td className="num"><b>{m.health.total.physics}</b></td><td className="num"><b>{m.health.total.energy}</b></td><td className="num"><b>{m.health.total.emotions}</b></td></tr>
         </tbody></table>
         <p className="hint">Bảng chỉ là cách sắp xếp các con số theo trục cơ thể của phương pháp gốc, không nói gì về sức khoẻ.</p>
-        </Fold>
-        <Fold title="Chu kỳ tuổi">
+        <h3 className="section-title">Chu kỳ tuổi</h3>
         <table className="data age-cycle"><thead><tr><th scope="col">Tuổi</th>{['+0', '+1¼', '+2½', '+3¾', '+5', '+6¼', '+7½', '+8¾'].map((h) => <th key={h} scope="col" className="num">{h}</th>)}</tr></thead><tbody>
           {Array.from({ length: 8 }, (_, i) => <tr key={i}><th scope="row" style={{ fontSize: 14 }}>{i * 10}</th>{m.ageCycle.slice(i * 8, i * 8 + 8).map((a) => <td key={a.age} className="num">{a.major ? <b>{a.value}</b> : a.value}</td>)}</tr>)}
         </tbody></table>
         <p className="hint">Mỗi cạnh của hình bát giác là 10 năm, chia đôi ba lần. Số in đậm là điểm chính của mỗi cạnh.</p>
-        </Fold>
         <HowBox lines={['Đường tình cảm, tài chính, bảng luân xa và chu kỳ tuổi: công thức đối chiếu với 13 lá số của bandosao.me.']} />
       </section>
     </div>
