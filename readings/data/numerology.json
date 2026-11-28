@@ -7,222 +7,6 @@
    "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
    "license_note": "Viết mới cho Laso, giấy phép MIT",
    "status": "draft",
-   "id": "numerology.number.1",
-   "key": "numerology.number.1",
-   "title": "{label} 1: Người khởi xướng",
-   "summary": "Thường muốn tự mình mở đường và quyết định theo cách riêng.",
-   "detail": "Số 1 gắn với sự chủ động: bạn có xu hướng thích bắt đầu việc mới, đặt mục tiêu rõ và chịu trách nhiệm về lựa chọn của mình. Điểm cần để ý là sự nóng vội hoặc ngại nhờ người khác giúp; học cách lắng nghe giúp năng lượng này đi xa hơn.",
-   "tone": "supportive",
-   "labels": [
-    "independent",
-    "leader",
-    "ambitious"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.2",
-   "key": "numerology.number.2",
-   "title": "{label} 2: Người kết nối",
-   "summary": "Nhạy với cảm xúc người khác, làm tốt khi có sự hợp tác.",
-   "detail": "Số 2 nghiêng về sự tinh tế và tinh thần đồng đội. Bạn thường giỏi lắng nghe, hòa giải và nhìn thấy điều người khác cần. Thử thách là đặt ranh giới cho bản thân và tin vào nhận định của chính mình, thay vì chỉ chiều theo người khác.",
-   "tone": "supportive",
-   "labels": [
-    "cooperative",
-    "sensitive",
-    "harmonious"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.3",
-   "key": "numerology.number.3",
-   "title": "{label} 3: Người truyền cảm hứng",
-   "summary": "Giàu ý tưởng, thích biểu đạt qua lời nói, chữ viết hay nghệ thuật.",
-   "detail": "Số 3 gắn với sự vui tươi và sáng tạo. Bạn thường dễ kết bạn và có cách kể chuyện cuốn hút. Điều nên luyện là sự tập trung: chọn ít việc hơn nhưng làm đến nơi giúp tài năng được nhìn thấy rõ.",
-   "tone": "supportive",
-   "labels": [
-    "expressive",
-    "creative",
-    "sociable"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.4",
-   "key": "numerology.number.4",
-   "title": "{label} 4: Người xây nền",
-   "summary": "Thực tế, có kế hoạch, coi trọng sự ổn định.",
-   "detail": "Số 4 nói về sự bền bỉ và trật tự. Bạn thường đáng tin cậy, làm việc có hệ thống và kiên nhẫn với kết quả lâu dài. Bài học là mềm dẻo hơn khi hoàn cảnh thay đổi, và cho phép bản thân nghỉ ngơi.",
-   "tone": "supportive",
-   "labels": [
-    "disciplined",
-    "practical",
-    "steady"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.5",
-   "key": "numerology.number.5",
-   "title": "{label} 5: Người trải nghiệm",
-   "summary": "Ưa tự do, tò mò, thích khám phá điều mới.",
-   "detail": "Số 5 mang năng lượng thay đổi và thích nghi. Bạn thường học nhanh qua trải nghiệm, hợp với môi trường năng động. Thử thách là duy trì cam kết đủ lâu để những gì bắt đầu có thể chín muồi.",
-   "tone": "supportive",
-   "labels": [
-    "free",
-    "adventurous",
-    "sociable"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.6",
-   "key": "numerology.number.6",
-   "title": "{label} 6: Người chăm lo",
-   "summary": "Có tinh thần trách nhiệm với gia đình và cộng đồng.",
-   "detail": "Số 6 gắn với sự quan tâm, hài hòa và cái đẹp. Bạn thường là chỗ dựa cho người xung quanh. Điều cần cân bằng là chăm lo cho chính mình và tránh ôm việc thay người khác.",
-   "tone": "supportive",
-   "labels": [
-    "caring",
-    "responsible",
-    "harmonious"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.7",
-   "key": "numerology.number.7",
-   "title": "{label} 7: Người tìm hiểu",
-   "summary": "Thích suy ngẫm, phân tích, cần không gian riêng.",
-   "detail": "Số 7 hướng về chiều sâu: bạn thường đặt câu hỏi, tìm hiểu bản chất sự việc và tin vào trải nghiệm tự mình kiểm chứng. Thử thách là chia sẻ suy nghĩ với người khác, để không bị hiểu lầm là xa cách.",
-   "tone": "supportive",
-   "labels": [
-    "analytical",
-    "reserved",
-    "learning"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.8",
-   "key": "numerology.number.8",
-   "title": "{label} 8: Người tổ chức",
-   "summary": "Có tham vọng, giỏi quản lý nguồn lực và mục tiêu dài hạn.",
-   "detail": "Số 8 gắn với năng lực điều hành và tính thực tế về vật chất. Bạn thường muốn thấy kết quả cụ thể và sẵn sàng nỗ lực vì nó. Bài học là cân bằng giữa thành tựu và các mối quan hệ, giữa kiểm soát và tin tưởng.",
-   "tone": "supportive",
-   "labels": [
-    "ambitious",
-    "practical",
-    "leader"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.9",
-   "key": "numerology.number.9",
-   "title": "{label} 9: Người bao dung",
-   "summary": "Rộng lượng, quan tâm đến những điều lớn hơn bản thân.",
-   "detail": "Số 9 mang tinh thần nhân ái và lý tưởng. Bạn thường đồng cảm với nhiều kiểu người và muốn đóng góp cho cộng đồng. Thử thách là buông bỏ những gì đã qua và chăm lo nhu cầu của chính mình.",
-   "tone": "supportive",
-   "labels": [
-    "idealistic",
-    "caring",
-    "creative"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.11",
-   "key": "numerology.number.11",
-   "title": "{label} 11 (số Master): người truyền tải",
-   "summary": "Trực giác nhạy, dễ xúc động, thường truyền cảm hứng cho người khác.",
-   "detail": "Số 11 được xem là bản nâng cao của số 2: nhạy cảm và giàu trực giác, đôi khi kèm áp lực nội tâm. Bạn có thể là người gợi mở cho người khác. Giữ nhịp sống cân bằng và thời gian tĩnh lặng giúp năng lượng này ổn định.",
-   "tone": "supportive",
-   "labels": [
-    "intuitive",
-    "idealistic",
-    "sensitive"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.22",
-   "key": "numerology.number.22",
-   "title": "{label} 22 (số Master): người kiến tạo",
-   "summary": "Kết hợp tầm nhìn lớn với khả năng làm việc thực tế.",
-   "detail": "Số 22 được xem là bản nâng cao của số 4: có thể biến ý tưởng lớn thành việc cụ thể. Kỳ vọng cao vào bản thân là điểm cần để ý; chia mục tiêu thành từng bước nhỏ giúp đường đi nhẹ nhàng hơn.",
-   "tone": "supportive",
-   "labels": [
-    "practical",
-    "leader",
-    "ambitious"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
-   "id": "numerology.number.33",
-   "key": "numerology.number.33",
-   "title": "{label} 33 (số Master): người nâng đỡ",
-   "summary": "Tinh thần phục vụ và chăm lo mạnh mẽ.",
-   "detail": "Số 33 được xem là bản nâng cao của số 6: hướng về sự chữa lành, dạy dỗ và chăm sóc. Bài học lớn là không hy sinh quá mức; bạn chỉ giúp người khác bền lâu khi chính mình được nuôi dưỡng.",
-   "tone": "supportive",
-   "labels": [
-    "caring",
-    "responsible",
-    "idealistic"
-   ]
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho Laso, giấy phép MIT",
-   "status": "draft",
    "id": "numerology.personal_year.1",
    "key": "numerology.personal_year.1",
    "title": "Năm cá nhân 1: Năm khởi đầu",
@@ -722,6 +506,1410 @@
    "labels": [
     "cautious",
     "reflect"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.1.life_path",
+   "key": "numerology.number.1.life_path",
+   "title": "{label} 1: Người khởi xướng",
+   "summary": "Con đường của bạn là học cách tự đứng vững và dám đi trước.",
+   "detail": "Đường đời 1 thường đặt bạn vào những tình huống cần tự quyết và mở lối riêng. Bài học xuyên suốt là tin vào lựa chọn của mình mà vẫn biết lắng nghe người khác.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.2.life_path",
+   "key": "numerology.number.2.life_path",
+   "title": "{label} 2: Người kết nối",
+   "summary": "Con đường của bạn xoay quanh hợp tác, kết nối và giữ hòa khí.",
+   "detail": "Đường đời 2 thường phát huy tốt nhất trong vai trò người kết nối, hòa giải. Bài học lớn là tin vào giá trị của chính mình, không chỉ sống vì sự hài lòng của người khác.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "sensitive",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.3.life_path",
+   "key": "numerology.number.3.life_path",
+   "title": "{label} 3: Người truyền cảm hứng",
+   "summary": "Con đường của bạn gắn với biểu đạt: lời nói, chữ viết, nghệ thuật.",
+   "detail": "Đường đời 3 thường tìm thấy niềm vui khi được sáng tạo và chia sẻ. Bài học là giữ sự tập trung để tài năng có kết quả cụ thể.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "creative",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.4.life_path",
+   "key": "numerology.number.4.life_path",
+   "title": "{label} 4: Người xây nền",
+   "summary": "Con đường của bạn là xây nền móng vững chắc bằng sự chăm chỉ.",
+   "detail": "Đường đời 4 thường được tin cậy nhờ tính kỷ luật và cách làm có hệ thống. Bài học là linh hoạt khi hoàn cảnh thay đổi và cho phép mình nghỉ ngơi.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.5.life_path",
+   "key": "numerology.number.5.life_path",
+   "title": "{label} 5: Người trải nghiệm",
+   "summary": "Con đường của bạn là trải nghiệm, thay đổi và học từ tự do.",
+   "detail": "Đường đời 5 thường đi qua nhiều môi trường và vai trò khác nhau. Bài học là dùng tự do một cách có trách nhiệm và theo đuổi điều đã chọn đủ lâu.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.6.life_path",
+   "key": "numerology.number.6.life_path",
+   "title": "{label} 6: Người chăm lo",
+   "summary": "Con đường của bạn gắn với trách nhiệm và việc chăm lo cho người khác.",
+   "detail": "Đường đời 6 thường là chỗ dựa cho gia đình và cộng đồng. Bài học là cân bằng giữa chăm lo cho người khác và cho chính mình.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.7.life_path",
+   "key": "numerology.number.7.life_path",
+   "title": "{label} 7: Người tìm hiểu",
+   "summary": "Con đường của bạn là tìm hiểu, suy ngẫm và đi tìm bản chất, kể cả chiều sâu tinh thần.",
+   "detail": "Đường đời 7 thường cần thời gian riêng để học hỏi và tự kiểm chứng. Bài học là chia sẻ hiểu biết và mở lòng với người xung quanh.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "reserved",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.8.life_path",
+   "key": "numerology.number.8.life_path",
+   "title": "{label} 8: Người tổ chức",
+   "summary": "Con đường của bạn là học cách tổ chức, quản lý và tạo thành quả.",
+   "detail": "Đường đời 8 thường gắn với tham vọng, đời sống vật chất và những việc cần năng lực điều hành. Bài học là cân bằng giữa thành tựu và các mối quan hệ, và giữ nhịp để không quá căng thẳng.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "practical",
+    "leader"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.9.life_path",
+   "key": "numerology.number.9.life_path",
+   "title": "{label} 9: Người bao dung",
+   "summary": "Con đường của bạn hướng tới sự bao dung và đóng góp cho cộng đồng.",
+   "detail": "Đường đời 9 thường đồng cảm với nhiều kiểu người và muốn làm điều có ý nghĩa rộng. Bài học là biết khép lại điều đã qua và chăm lo nhu cầu của mình.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.11.life_path",
+   "key": "numerology.number.11.life_path",
+   "title": "{label} 11 (số Master): người truyền tải",
+   "summary": "Con đường của bạn gắn với trực giác và khả năng truyền cảm hứng.",
+   "detail": "Đường đời 11 được xem là bản nâng cao của số 2: nhạy cảm, giàu tầm nhìn, đôi khi kèm áp lực nội tâm. Bài học là giữ nhịp sống cân bằng để trực giác trở thành sức mạnh.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "idealistic",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.22.life_path",
+   "key": "numerology.number.22.life_path",
+   "title": "{label} 22 (số Master): người kiến tạo",
+   "summary": "Con đường của bạn là biến tầm nhìn lớn thành việc cụ thể.",
+   "detail": "Đường đời 22 được xem là bản nâng cao của số 4, kết hợp ý tưởng lớn với khả năng thực hiện. Bài học là chia mục tiêu thành từng bước và không đòi hỏi quá mức ở bản thân.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.33.life_path",
+   "key": "numerology.number.33.life_path",
+   "title": "{label} 33 (số Master): người nâng đỡ",
+   "summary": "Con đường của bạn gắn với phụng sự, dạy dỗ và nâng đỡ người khác.",
+   "detail": "Đường đời 33 được xem là bản nâng cao của số 6, với tinh thần chăm sóc mạnh mẽ. Bài học là giữ sức cho mình để sự giúp đỡ được bền lâu.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.1.expression",
+   "key": "numerology.number.1.expression",
+   "title": "{label} 1: Người khởi xướng",
+   "summary": "Tài năng tự nhiên của bạn là khởi xướng và dẫn dắt.",
+   "detail": "Sứ mệnh 1 cho thấy bạn thường phát huy tốt khi được tự chủ và mở đầu công việc mới. Hãy dùng khả năng này để tạo động lực cho cả nhóm, không chỉ cho riêng mình.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.2.expression",
+   "key": "numerology.number.2.expression",
+   "title": "{label} 2: Người kết nối",
+   "summary": "Tài năng tự nhiên của bạn là kết nối và làm việc nhóm.",
+   "detail": "Sứ mệnh 2 cho thấy bạn giỏi nhận ra điều người khác cần và giúp các bên hiểu nhau. Vai trò cố vấn, hòa giải hay hỗ trợ thường hợp với bạn. Bài học là tự tin vào quyết định của mình, không để cảm xúc của người khác làm bạn chùn bước.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "sensitive",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.3.expression",
+   "key": "numerology.number.3.expression",
+   "title": "{label} 3: Người truyền cảm hứng",
+   "summary": "Tài năng tự nhiên của bạn là diễn đạt và truyền cảm hứng.",
+   "detail": "Sứ mệnh 3 cho thấy bạn có khiếu trình bày, viết lách hoặc sáng tạo. Môi trường được chia sẻ ý tưởng giúp bạn tỏa sáng. Bài học là giữ sự tập trung và đi sâu vào các mối quan hệ, không chỉ dừng ở bề mặt.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "creative",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.4.expression",
+   "key": "numerology.number.4.expression",
+   "title": "{label} 4: Người xây nền",
+   "summary": "Tài năng tự nhiên của bạn là tổ chức và làm việc đến nơi đến chốn.",
+   "detail": "Sứ mệnh 4 cho thấy bạn làm tốt những việc cần quy trình, độ chính xác và sự bền bỉ. Người khác thường yên tâm giao việc quan trọng cho bạn. Bài học là linh hoạt hơn khi có cách làm mới tốt hơn.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.5.expression",
+   "key": "numerology.number.5.expression",
+   "title": "{label} 5: Người trải nghiệm",
+   "summary": "Tài năng tự nhiên của bạn là thích nghi và kết nối với nhiều người.",
+   "detail": "Sứ mệnh 5 cho thấy bạn học nhanh, giao tiếp linh hoạt và hợp với công việc nhiều chuyển động. Giữ cam kết giúp tài năng ấy đi xa.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.6.expression",
+   "key": "numerology.number.6.expression",
+   "title": "{label} 6: Người chăm lo",
+   "summary": "Tài năng tự nhiên của bạn là chăm sóc và tạo sự hài hòa.",
+   "detail": "Sứ mệnh 6 cho thấy bạn hợp với vai trò hỗ trợ, giáo dục, chăm sóc hoặc làm đẹp không gian chung. Bạn thường khiến người khác thấy mình được quan tâm. Bài học là chăm sóc chính mình cũng chu đáo như với người khác.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.7.expression",
+   "key": "numerology.number.7.expression",
+   "title": "{label} 7: Người tìm hiểu",
+   "summary": "Tài năng tự nhiên của bạn là phân tích và nghiên cứu sâu.",
+   "detail": "Sứ mệnh 7 cho thấy bạn giỏi đặt câu hỏi, tìm ra bản chất vấn đề và có chiều sâu tinh thần. Công việc chuyên môn, nghiên cứu hay cần tư duy độc lập thường hợp với bạn. Bài học là bớt hoài nghi và mở lòng với người xung quanh.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "reserved",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.8.expression",
+   "key": "numerology.number.8.expression",
+   "title": "{label} 8: Người tổ chức",
+   "summary": "Tài năng tự nhiên của bạn là điều hành và quản lý nguồn lực.",
+   "detail": "Sứ mệnh 8 cho thấy bạn nhìn ra cách biến mục tiêu thành kết quả đo được. Vai trò quản lý, kinh doanh hay tổ chức lớn thường phát huy khả năng này. Bài học là kiên nhẫn với người khác và giữ tham vọng ở mức lành mạnh.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "practical",
+    "leader"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.9.expression",
+   "key": "numerology.number.9.expression",
+   "title": "{label} 9: Người bao dung",
+   "summary": "Tài năng tự nhiên của bạn là thấu hiểu và đóng góp cho số đông.",
+   "detail": "Sứ mệnh 9 cho thấy bạn hợp với việc mang lại giá trị cho cộng đồng: giáo dục, nghệ thuật, hoạt động xã hội. Bạn dễ tạo được sự tin cậy với nhiều kiểu người.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.11.expression",
+   "key": "numerology.number.11.expression",
+   "title": "{label} 11 (số Master): người truyền tải",
+   "summary": "Tài năng tự nhiên của bạn là trực giác và khả năng gợi mở cho người khác.",
+   "detail": "Sứ mệnh 11 cho thấy bạn có thể trở thành người truyền cảm hứng, cố vấn hay người sáng tạo giàu tầm nhìn. Bài học là biến ý tưởng thành kế hoạch cụ thể, từng bước một.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "idealistic",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.22.expression",
+   "key": "numerology.number.22.expression",
+   "title": "{label} 22 (số Master): người kiến tạo",
+   "summary": "Tài năng tự nhiên của bạn là kiến tạo những việc có quy mô lớn.",
+   "detail": "Sứ mệnh 22 cho thấy bạn có thể kết hợp tầm nhìn với khả năng tổ chức thực tế. Những dự án cần nhiều người và kế hoạch dài hạn thường hợp với bạn. Bài học là lắng nghe đồng đội, để tầm nhìn lớn có được sự ủng hộ của mọi người.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.33.expression",
+   "key": "numerology.number.33.expression",
+   "title": "{label} 33 (số Master): người nâng đỡ",
+   "summary": "Tài năng tự nhiên của bạn là dạy dỗ, chữa lành và nâng đỡ.",
+   "detail": "Sứ mệnh 33 cho thấy bạn có khả năng khiến người khác thấy được an ủi và được dẫn dắt. Chăm lo cho bản thân giúp sự cho đi của bạn được bền lâu.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.1.personality",
+   "key": "numerology.number.1.personality",
+   "title": "{label} 1: Người khởi xướng",
+   "summary": "Người khác thường thấy bạn tự tin, quyết đoán.",
+   "detail": "Nhân cách 1 tạo ấn tượng về một người biết mình muốn gì và dám hành động. Đôi khi sự thẳng thắn có thể bị hiểu là cứng rắn, nên một lời hỏi han nhẹ nhàng giúp người khác dễ gần bạn hơn.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.2.personality",
+   "key": "numerology.number.2.personality",
+   "title": "{label} 2: Người kết nối",
+   "summary": "Người khác thường thấy bạn dịu dàng, dễ gần.",
+   "detail": "Nhân cách 2 tạo ấn tượng về một người biết lắng nghe và tôn trọng người khác. Hãy để mọi người thấy cả chính kiến của bạn, không chỉ sự nhã nhặn.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "sensitive",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.3.personality",
+   "key": "numerology.number.3.personality",
+   "title": "{label} 3: Người truyền cảm hứng",
+   "summary": "Người khác thường thấy bạn vui vẻ, hoạt bát.",
+   "detail": "Nhân cách 3 tạo ấn tượng về một người cởi mở, nói chuyện cuốn hút. Sự chân thành và giữ lời giúp ấn tượng ban đầu ấy trở thành niềm tin lâu dài.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "creative",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.4.personality",
+   "key": "numerology.number.4.personality",
+   "title": "{label} 4: Người xây nền",
+   "summary": "Người khác thường thấy bạn đáng tin cậy, nghiêm túc.",
+   "detail": "Nhân cách 4 tạo ấn tượng về một người chỉn chu và có trách nhiệm. Thêm một chút cởi mở giúp người mới gặp bớt e dè với bạn.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.5.personality",
+   "key": "numerology.number.5.personality",
+   "title": "{label} 5: Người trải nghiệm",
+   "summary": "Người khác thường thấy bạn năng động, thú vị.",
+   "detail": "Nhân cách 5 tạo ấn tượng về một người linh hoạt, thích trải nghiệm mới. Sự ổn định trong cách hành xử giúp người khác yên tâm đồng hành cùng bạn.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.6.personality",
+   "key": "numerology.number.6.personality",
+   "title": "{label} 6: Người chăm lo",
+   "summary": "Người khác thường thấy bạn ấm áp, chu đáo.",
+   "detail": "Nhân cách 6 tạo ấn tượng về một người đáng tin để chia sẻ. Bạn không cần lúc nào cũng phải giúp đỡ mới được quý mến.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.7.personality",
+   "key": "numerology.number.7.personality",
+   "title": "{label} 7: Người tìm hiểu",
+   "summary": "Người khác thường thấy bạn điềm tĩnh, sâu sắc và hơi kín đáo.",
+   "detail": "Nhân cách 7 tạo ấn tượng về một người suy nghĩ kỹ trước khi nói. Chủ động chia sẻ một chút giúp người khác hiểu rằng sự trầm lặng của bạn không phải là xa cách.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "reserved",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.8.personality",
+   "key": "numerology.number.8.personality",
+   "title": "{label} 8: Người tổ chức",
+   "summary": "Người khác thường thấy bạn bản lĩnh, có năng lực.",
+   "detail": "Nhân cách 8 tạo ấn tượng về một người làm chủ tình huống. Sự quan tâm và lắng nghe giúp người khác thấy bạn gần gũi chứ không chỉ mạnh mẽ.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "practical",
+    "leader"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.9.personality",
+   "key": "numerology.number.9.personality",
+   "title": "{label} 9: Người bao dung",
+   "summary": "Người khác thường thấy bạn rộng lượng, dễ cảm thông và có phong thái cuốn hút.",
+   "detail": "Nhân cách 9 tạo ấn tượng về một người quan tâm đến điều lớn hơn bản thân. Giữ ranh giới rõ giúp bạn không ôm quá nhiều việc của người khác.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.11.personality",
+   "key": "numerology.number.11.personality",
+   "title": "{label} 11 (số Master): người truyền tải",
+   "summary": "Người khác thường thấy bạn nhạy cảm, tinh ý và biết lắng nghe.",
+   "detail": "Nhân cách 11 tạo ấn tượng về một người hiền hòa, hiểu người khác nhanh bằng trực giác. Bài học là giữ bình tĩnh và đặt ranh giới rõ, vì sự nhạy cảm có thể khiến bạn dễ bị người khác lợi dụng.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "idealistic",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.22.personality",
+   "key": "numerology.number.22.personality",
+   "title": "{label} 22 (số Master): người kiến tạo",
+   "summary": "Người khác thường thấy bạn vững vàng, có tầm nhìn lớn.",
+   "detail": "Nhân cách 22 tạo ấn tượng về một người đáng tin, có thể gánh vác việc lớn. Bài học là tin vào khả năng của mình và giữ sức, không ôm mọi việc một mình.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.33.personality",
+   "key": "numerology.number.33.personality",
+   "title": "{label} 33 (số Master): người nâng đỡ",
+   "summary": "Người khác thường thấy bạn bao dung, như một người thầy.",
+   "detail": "Nhân cách 33 tạo ấn tượng về một người sẵn lòng nâng đỡ. Hãy cho phép mình được nhận sự giúp đỡ, không chỉ cho đi.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.1.soul_urge",
+   "key": "numerology.number.1.soul_urge",
+   "title": "{label} 1: Người khởi xướng",
+   "summary": "Sâu bên trong, bạn mong được tự chủ và tạo dấu ấn riêng.",
+   "detail": "Linh hồn 1 cho thấy động lực lớn nhất của bạn là được tự quyết và đi con đường của mình. Bạn thấy thỏa mãn khi được ghi nhận vì những gì tự tay làm ra. Bài học là kiên nhẫn và tránh áp đặt khi làm việc cùng người khác.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.2.soul_urge",
+   "key": "numerology.number.2.soul_urge",
+   "title": "{label} 2: Người kết nối",
+   "summary": "Sâu bên trong, bạn mong có sự gắn kết và bình yên trong các mối quan hệ.",
+   "detail": "Linh hồn 2 cho thấy bạn cần cảm giác được thấu hiểu và có người đồng hành. Những mối quan hệ chân thành là nguồn năng lượng quan trọng nhất của bạn. Bài học là đừng nhường nhịn đến mức đánh mất tiếng nói của mình.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "sensitive",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.3.soul_urge",
+   "key": "numerology.number.3.soul_urge",
+   "title": "{label} 3: Người truyền cảm hứng",
+   "summary": "Sâu bên trong, bạn mong được thể hiện và chia sẻ niềm vui.",
+   "detail": "Linh hồn 3 cho thấy bạn cần không gian để sáng tạo và được lắng nghe. Khi được tự do biểu đạt, bạn tràn đầy năng lượng. Bài học là tập trung vào một vài điều để ý tưởng không bị phân tán.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "creative",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.4.soul_urge",
+   "key": "numerology.number.4.soul_urge",
+   "title": "{label} 4: Người xây nền",
+   "summary": "Sâu bên trong, bạn mong có sự ổn định và trật tự.",
+   "detail": "Linh hồn 4 cho thấy bạn thấy an tâm khi mọi việc rõ ràng, có kế hoạch. Một nền tảng vững chắc là điều bạn luôn muốn xây dựng. Bài học là chừa chỗ cho sự linh hoạt và nghỉ ngơi, tránh ôm việc hay muốn kiểm soát mọi thứ.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.5.soul_urge",
+   "key": "numerology.number.5.soul_urge",
+   "title": "{label} 5: Người trải nghiệm",
+   "summary": "Sâu bên trong, bạn mong được tự do khám phá.",
+   "detail": "Linh hồn 5 cho thấy bạn cần sự mới mẻ và trải nghiệm để thấy mình đang sống trọn vẹn. Sự gò bó lâu ngày dễ khiến bạn mất hứng thú. Bài học là dùng tự do một cách có trách nhiệm và đi trọn những gì đã bắt đầu.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.6.soul_urge",
+   "key": "numerology.number.6.soul_urge",
+   "title": "{label} 6: Người chăm lo",
+   "summary": "Sâu bên trong, bạn mong được yêu thương và chăm lo cho người thân.",
+   "detail": "Linh hồn 6 cho thấy mái ấm và những người bạn quan tâm là động lực lớn. Bạn thấy hạnh phúc khi mọi người xung quanh được bình an. Bài học là yêu thương mà không can thiệp quá sâu vào cuộc sống của người khác.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.7.soul_urge",
+   "key": "numerology.number.7.soul_urge",
+   "title": "{label} 7: Người tìm hiểu",
+   "summary": "Sâu bên trong, bạn mong được hiểu sâu và có thời gian cho riêng mình.",
+   "detail": "Linh hồn 7 cho thấy bạn cần sự yên tĩnh để suy ngẫm và tìm câu trả lời. Tri thức và sự thật là điều bạn trân trọng. Bài học là học cách tin tưởng và mở lòng, để chiều sâu không trở thành khoảng cách.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "reserved",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.8.soul_urge",
+   "key": "numerology.number.8.soul_urge",
+   "title": "{label} 8: Người tổ chức",
+   "summary": "Sâu bên trong, bạn mong đạt được thành tựu và sự công nhận.",
+   "detail": "Linh hồn 8 cho thấy bạn được thúc đẩy bởi mục tiêu rõ ràng và kết quả cụ thể. Cảm giác làm chủ cuộc sống mang lại cho bạn sự an tâm. Bài học là dùng ảnh hưởng của mình một cách công bằng và tinh tế.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "practical",
+    "leader"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.9.soul_urge",
+   "key": "numerology.number.9.soul_urge",
+   "title": "{label} 9: Người bao dung",
+   "summary": "Sâu bên trong, bạn mong sống có ý nghĩa và giúp ích cho đời.",
+   "detail": "Linh hồn 9 cho thấy bạn cần cảm giác mình đang đóng góp cho điều lớn hơn bản thân. Lòng trắc ẩn là động lực sâu xa của bạn. Bài học là biết tha thứ, chăm lo cả nhu cầu của chính mình và cho người khác cơ hội được giúp bạn.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.11.soul_urge",
+   "key": "numerology.number.11.soul_urge",
+   "title": "{label} 11 (số Master): người truyền tải",
+   "summary": "Sâu bên trong, bạn mong tìm thấy ý nghĩa và truyền cảm hứng.",
+   "detail": "Linh hồn 11 cho thấy bạn khao khát kết nối với những giá trị tinh thần và chia sẻ chúng. Thời gian tĩnh lặng giúp bạn nghe rõ tiếng nói bên trong.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "idealistic",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.22.soul_urge",
+   "key": "numerology.number.22.soul_urge",
+   "title": "{label} 22 (số Master): người kiến tạo",
+   "summary": "Sâu bên trong, bạn mong để lại một công trình có giá trị lâu dài.",
+   "detail": "Linh hồn 22 cho thấy bạn muốn biến lý tưởng thành điều hữu ích cho nhiều người. Kiên nhẫn với từng bước nhỏ giúp mong muốn lớn ấy thành hình. Bài học là giữ sự khiêm tốn và bắt đầu từ những viên gạch đầu tiên.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.33.soul_urge",
+   "key": "numerology.number.33.soul_urge",
+   "title": "{label} 33 (số Master): người nâng đỡ",
+   "summary": "Sâu bên trong, bạn mong được nâng đỡ và chữa lành cho người khác.",
+   "detail": "Linh hồn 33 cho thấy niềm vui lớn nhất của bạn đến từ việc giúp người khác trưởng thành. Hãy dành cho mình sự dịu dàng mà bạn vẫn dành cho người khác.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.1.attitude",
+   "key": "numerology.number.1.attitude",
+   "title": "{label} 1: Người khởi xướng",
+   "summary": "Trước tình huống mới, bạn thường chủ động xử lý ngay.",
+   "detail": "Thái độ 1 cho thấy phản xạ tự nhiên của bạn là đứng ra quyết định. Dừng lại một chút để nghe ý kiến người khác giúp quyết định thêm vững.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.2.attitude",
+   "key": "numerology.number.2.attitude",
+   "title": "{label} 2: Người kết nối",
+   "summary": "Trước tình huống mới, bạn thường quan sát và tìm cách dung hòa.",
+   "detail": "Thái độ 2 cho thấy bạn phản ứng nhẹ nhàng, ưu tiên giữ hòa khí. Đôi khi cần mạnh dạn nói rõ mong muốn của mình.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "sensitive",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.3.attitude",
+   "key": "numerology.number.3.attitude",
+   "title": "{label} 3: Người truyền cảm hứng",
+   "summary": "Trước tình huống mới, bạn thường phản ứng lạc quan và cởi mở.",
+   "detail": "Thái độ 3 cho thấy bạn dễ tìm ra mặt tích cực và làm không khí nhẹ nhàng hơn. Cân nhắc kỹ trước khi hứa giúp bạn giữ được sự tin cậy.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "creative",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.4.attitude",
+   "key": "numerology.number.4.attitude",
+   "title": "{label} 4: Người xây nền",
+   "summary": "Trước tình huống mới, bạn thường cẩn trọng và muốn làm có trình tự.",
+   "detail": "Thái độ 4 cho thấy bạn muốn hiểu rõ quy tắc trước khi hành động. Sự linh hoạt giúp bạn thích nghi nhanh hơn khi kế hoạch thay đổi.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.5.attitude",
+   "key": "numerology.number.5.attitude",
+   "title": "{label} 5: Người trải nghiệm",
+   "summary": "Trước tình huống mới, bạn thường hào hứng và thích nghi nhanh.",
+   "detail": "Thái độ 5 cho thấy bạn đón nhận thay đổi dễ dàng. Hãy để ý đến những cam kết đang có trước khi lao vào điều mới.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.6.attitude",
+   "key": "numerology.number.6.attitude",
+   "title": "{label} 6: Người chăm lo",
+   "summary": "Trước tình huống mới, bạn thường nghĩ đến người khác trước.",
+   "detail": "Thái độ 6 cho thấy phản xạ tự nhiên của bạn là chăm lo và nhận trách nhiệm. Đừng quên hỏi xem chính mình cần gì.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.7.attitude",
+   "key": "numerology.number.7.attitude",
+   "title": "{label} 7: Người tìm hiểu",
+   "summary": "Trước tình huống mới, bạn thường quan sát và phân tích trước khi phản ứng.",
+   "detail": "Thái độ 7 cho thấy bạn cần thời gian để hiểu rõ vấn đề. Người khác có thể nghĩ bạn dè dặt, nên chia sẻ suy nghĩ giúp họ hiểu bạn hơn.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "reserved",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.8.attitude",
+   "key": "numerology.number.8.attitude",
+   "title": "{label} 8: Người tổ chức",
+   "summary": "Trước tình huống mới, bạn thường đánh giá nhanh và nắm thế chủ động.",
+   "detail": "Thái độ 8 cho thấy bạn phản ứng thực tế, hướng đến kết quả. Sự mềm mỏng trong lời nói giúp người khác dễ cùng bạn hành động.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "practical",
+    "leader"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.9.attitude",
+   "key": "numerology.number.9.attitude",
+   "title": "{label} 9: Người bao dung",
+   "summary": "Trước tình huống mới, bạn thường bao dung và nhìn bức tranh lớn.",
+   "detail": "Thái độ 9 cho thấy bạn phản ứng bằng sự thấu hiểu thay vì phán xét. Giữ ranh giới giúp bạn không ôm việc quá sức.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.1.birthday",
+   "key": "numerology.number.1.birthday",
+   "title": "{label} 1: Người khởi xướng",
+   "summary": "Điểm mạnh bẩm sinh của bạn là sự chủ động và độc lập.",
+   "detail": "Số Ngày sinh 1 là một năng lực hỗ trợ: khi cần, bạn có thể tự mình bắt đầu và dẫn dắt. Điểm mạnh này bổ sung cho con đường chính của bạn.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.2.birthday",
+   "key": "numerology.number.2.birthday",
+   "title": "{label} 2: Người kết nối",
+   "summary": "Điểm mạnh bẩm sinh của bạn là sự tinh tế và khả năng hợp tác.",
+   "detail": "Số Ngày sinh 2 giúp bạn dễ làm việc nhóm và nhận ra cảm xúc của người khác. Đây là năng lực hỗ trợ quý trong mọi mối quan hệ.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "sensitive",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.3.birthday",
+   "key": "numerology.number.3.birthday",
+   "title": "{label} 3: Người truyền cảm hứng",
+   "summary": "Điểm mạnh bẩm sinh của bạn là khả năng diễn đạt và sáng tạo.",
+   "detail": "Số Ngày sinh 3 giúp bạn truyền đạt ý tưởng sinh động và tạo không khí vui vẻ. Hãy dùng nó để làm cầu nối với mọi người.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "creative",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.4.birthday",
+   "key": "numerology.number.4.birthday",
+   "title": "{label} 4: Người xây nền",
+   "summary": "Điểm mạnh bẩm sinh của bạn là sự chăm chỉ và làm việc có phương pháp.",
+   "detail": "Số Ngày sinh 4 giúp bạn hoàn thành việc khó bằng sự kiên trì. Đây là nền tảng vững cho bất kỳ mục tiêu nào bạn theo đuổi.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.5.birthday",
+   "key": "numerology.number.5.birthday",
+   "title": "{label} 5: Người trải nghiệm",
+   "summary": "Điểm mạnh bẩm sinh của bạn là sự linh hoạt và nhanh nhạy.",
+   "detail": "Số Ngày sinh 5 giúp bạn thích nghi tốt với môi trường mới và học hỏi nhanh. Năng lực này đặc biệt hữu ích khi hoàn cảnh thay đổi.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.6.birthday",
+   "key": "numerology.number.6.birthday",
+   "title": "{label} 6: Người chăm lo",
+   "summary": "Điểm mạnh bẩm sinh của bạn là tinh thần trách nhiệm và sự chu đáo.",
+   "detail": "Số Ngày sinh 6 giúp bạn tạo sự gắn kết và chăm lo cho tập thể. Người khác thường tìm đến bạn khi cần sự hỗ trợ.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.7.birthday",
+   "key": "numerology.number.7.birthday",
+   "title": "{label} 7: Người tìm hiểu",
+   "summary": "Điểm mạnh bẩm sinh của bạn là óc phân tích, trực giác và chiều sâu tinh thần.",
+   "detail": "Số Ngày sinh 7 giúp bạn nhìn sâu vào vấn đề và tìm ra điều người khác bỏ qua. Đây là năng lực quý trong học tập và công việc chuyên môn.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "reserved",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.8.birthday",
+   "key": "numerology.number.8.birthday",
+   "title": "{label} 8: Người tổ chức",
+   "summary": "Điểm mạnh bẩm sinh của bạn là khả năng tổ chức và quản lý.",
+   "detail": "Số Ngày sinh 8 giúp bạn sắp xếp nguồn lực hợp lý và hướng đến kết quả. Năng lực này hỗ trợ tốt cho những mục tiêu dài hạn.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "practical",
+    "leader"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.9.birthday",
+   "key": "numerology.number.9.birthday",
+   "title": "{label} 9: Người bao dung",
+   "summary": "Điểm mạnh bẩm sinh của bạn là lòng bao dung và tầm nhìn rộng.",
+   "detail": "Số Ngày sinh 9 giúp bạn kết nối với nhiều kiểu người và thấy được bức tranh chung. Đây là năng lực hỗ trợ cho các hoạt động vì cộng đồng.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.11.birthday",
+   "key": "numerology.number.11.birthday",
+   "title": "{label} 11 (số Master): người truyền tải",
+   "summary": "Điểm mạnh bẩm sinh của bạn là trực giác nhạy bén.",
+   "detail": "Số Ngày sinh 11 (sinh ngày 11 hoặc 29) giúp bạn cảm nhận nhanh tình huống và truyền cảm hứng cho người khác. Giữ sự bình tĩnh giúp trực giác này phát huy tốt nhất.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "idealistic",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.22.birthday",
+   "key": "numerology.number.22.birthday",
+   "title": "{label} 22 (số Master): người kiến tạo",
+   "summary": "Điểm mạnh bẩm sinh của bạn là khả năng biến ý tưởng thành thực tế.",
+   "detail": "Số Ngày sinh 22 giúp bạn kết hợp tầm nhìn với sự chăm chỉ. Đây là năng lực hỗ trợ cho những dự án cần kiên trì lâu dài.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.1.maturity",
+   "key": "numerology.number.1.maturity",
+   "title": "{label} 1: Người khởi xướng",
+   "summary": "Càng trưởng thành, bạn càng tự tin đi con đường của riêng mình.",
+   "detail": "Số Trưởng thành 1 gợi ý rằng từ khoảng 30–35 tuổi bạn có xu hướng chủ động và độc lập hơn. Những trải nghiệm tích lũy giúp bạn sẵn sàng đứng ra dẫn dắt. Điều cần để ý là đừng để sự độc lập biến thành cô lập.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.2.maturity",
+   "key": "numerology.number.2.maturity",
+   "title": "{label} 2: Người kết nối",
+   "summary": "Càng trưởng thành, bạn càng coi trọng sự kết nối và hợp tác.",
+   "detail": "Số Trưởng thành 2 gợi ý rằng từ khoảng 30–35 tuổi những mối quan hệ gắn bó trở thành trọng tâm. Bạn có xu hướng trở thành người hòa giải, nâng đỡ người khác. Điều cần để ý là giữ tiếng nói của mình, không để sự hòa hợp làm bạn thụ động.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "sensitive",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.3.maturity",
+   "key": "numerology.number.3.maturity",
+   "title": "{label} 3: Người truyền cảm hứng",
+   "summary": "Càng trưởng thành, bạn càng có nhu cầu sáng tạo và chia sẻ.",
+   "detail": "Số Trưởng thành 3 gợi ý rằng từ khoảng 30–35 tuổi bạn có thể tìm thấy niềm vui lớn trong việc biểu đạt: viết, dạy, nghệ thuật. Đây là lúc tài năng ấy có không gian nở rộ. Điều cần để ý là giữ sự tập trung cho những mục tiêu dài hạn.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "creative",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.4.maturity",
+   "key": "numerology.number.4.maturity",
+   "title": "{label} 4: Người xây nền",
+   "summary": "Càng trưởng thành, bạn càng hướng đến sự ổn định và nền tảng vững chắc.",
+   "detail": "Số Trưởng thành 4 gợi ý rằng từ khoảng 30–35 tuổi bạn coi trọng việc xây dựng những điều bền lâu. Sự kiên trì tích lũy từ trước bắt đầu cho thấy kết quả. Điều cần để ý là tránh cứng nhắc khi hoàn cảnh thay đổi.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.5.maturity",
+   "key": "numerology.number.5.maturity",
+   "title": "{label} 5: Người trải nghiệm",
+   "summary": "Càng trưởng thành, bạn càng muốn tự do trải nghiệm.",
+   "detail": "Số Trưởng thành 5 gợi ý rằng từ khoảng 30–35 tuổi bạn có thể tìm đến những chuyến đi, công việc hay sở thích mới. Sự linh hoạt giúp giai đoạn này nhiều niềm vui. Điều cần để ý là giữ sự gắn bó để năng lượng không bị phân tán.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.6.maturity",
+   "key": "numerology.number.6.maturity",
+   "title": "{label} 6: Người chăm lo",
+   "summary": "Càng trưởng thành, bạn càng gắn bó với gia đình và trách nhiệm cộng đồng.",
+   "detail": "Số Trưởng thành 6 gợi ý rằng từ khoảng 30–35 tuổi bạn thấy ý nghĩa trong việc chăm lo, dìu dắt người khác. Nhớ giữ thời gian cho chính mình.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.7.maturity",
+   "key": "numerology.number.7.maturity",
+   "title": "{label} 7: Người tìm hiểu",
+   "summary": "Càng trưởng thành, bạn càng hướng về chiều sâu tri thức và nội tâm.",
+   "detail": "Số Trưởng thành 7 gợi ý rằng từ khoảng 30–35 tuổi bạn có thể dành nhiều thời gian cho học hỏi, chiêm nghiệm. Hiểu biết tích lũy trở thành điều bạn chia sẻ được với người khác. Điều cần để ý là đừng khép mình quá lâu; hãy chia sẻ với những người thân thiết.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "reserved",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.8.maturity",
+   "key": "numerology.number.8.maturity",
+   "title": "{label} 8: Người tổ chức",
+   "summary": "Càng trưởng thành, bạn càng có năng lực quản lý và tạo thành quả.",
+   "detail": "Số Trưởng thành 8 gợi ý rằng từ khoảng 30–35 tuổi bạn có xu hướng đảm nhận vai trò điều hành. Cân bằng giữa công việc và các mối quan hệ giúp thành quả thêm trọn vẹn.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "practical",
+    "leader"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.9.maturity",
+   "key": "numerology.number.9.maturity",
+   "title": "{label} 9: Người bao dung",
+   "summary": "Càng trưởng thành, bạn càng muốn sống vì những điều lớn hơn bản thân.",
+   "detail": "Số Trưởng thành 9 gợi ý rằng từ khoảng 30–35 tuổi bạn tìm thấy ý nghĩa trong việc đóng góp và chia sẻ. Lòng bao dung trở thành điểm mạnh nổi bật của bạn. Điều cần để ý là biết buông điều đã qua và sống cho chính mình nữa.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa phổ thông của thần số học Pythagoras, đối chiếu với numerology.com, worldnumerology.com, numerologist.com và các trang tiếng Việt (CareerLink, Mytour); diễn đạt mới, không trích sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.11.maturity",
+   "key": "numerology.number.11.maturity",
+   "title": "{label} 11 (số Master): người truyền tải",
+   "summary": "Càng trưởng thành, trực giác và khả năng truyền cảm hứng của bạn càng rõ.",
+   "detail": "Số Trưởng thành 11 gợi ý rằng từ khoảng 30–35 tuổi bạn có thể trở thành người gợi mở, dẫn dắt về tinh thần cho người khác. Giữ nhịp sống cân bằng giúp năng lượng ấy bền vững.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "idealistic",
+    "sensitive"
    ]
   }
  ]

@@ -285,6 +285,8 @@ function NumerologyTab({ result, onEdit }: { result: ComputeResult; onEdit: () =
         <h2>{label[sel]} {num.display}</h2>
         <p className="lead">{num.steps}</p>
         <Readings items={items.length ? items : result.readings.filter((r) => r.context.startsWith(label[sel]!))} />
+        <h3 className="section-title">Các chỉ số khác</h3>
+        <Readings items={result.readings.filter((r) => r.system === 'numerology' && Object.entries(label).some(([k, l]) => k !== sel && r.context.startsWith(`${l} `)))} />
         <h3 className="section-title">Số nợ nghiệp</h3>
         {n.karmicDebts.length ? <Readings items={result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith('Số nợ nghiệp'))} />
           : <p className="hint">Không có số nợ nghiệp (13, 14, 16, 19) trong các chỉ số chính.</p>}

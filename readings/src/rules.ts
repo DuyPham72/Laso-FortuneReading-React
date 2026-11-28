@@ -38,15 +38,19 @@ const BRIGHT_VI: Record<string, string> = { M: 'miếu', V: 'vượng', 'Đ': '�
 export function numerologyRequests(r: NumerologyResult): Request[] {
   // A number keeps its core meaning in every position: key = numerology.number.<n>.<position>, so the
   // chain falls back to the general text for <n> and the position is shown as context.
-  const n = (key: string, label: string, theme: Theme, v: number): Request => ({ system: 'numerology', key: key === 'personal_year' ? `numerology.personal_year.${v}` : `numerology.number.${v}.${key}`, themes: [theme], context: `${label} ${v}`, vars: { value: v, label } });
+  const n = (key: string, label: string, theme: Theme, num: { value: number; display: string }): Request => {
+    const v = num.value;
+    return { system: 'numerology', key: key === 'personal_year' ? `numerology.personal_year.${v}` : `numerology.number.${v}.${key}`, themes: [theme], context: `${label} ${num.display}`, vars: { value: v, label } };
+  };
   const out = [
-    n('life_path', 'Số Đường đời', 'core', r.lifePath.value),
-    n('soul_urge', 'Số Linh hồn', 'emotion', r.soulUrge.value),
-    n('expression', 'Số Sứ mệnh', 'career', r.expression.value),
-    n('personality', 'Số Nhân cách', 'relationships', r.personality.value),
-    n('birthday', 'Số Ngày sinh', 'core', r.birthday.value),
-    n('attitude', 'Số Thái độ', 'relationships', r.attitude.value),
-    n('personal_year', 'Năm cá nhân', 'now', r.personalYear.value),
+    n('life_path', 'Số Đường đời', 'core', r.lifePath),
+    n('expression', 'Số Sứ mệnh', 'career', r.expression),
+    n('personality', 'Số Nhân cách', 'relationships', r.personality),
+    n('soul_urge', 'Số Linh hồn', 'emotion', r.soulUrge),
+    n('attitude', 'Số Thái độ', 'relationships', r.attitude),
+    n('birthday', 'Số Ngày sinh', 'core', r.birthday),
+    n('maturity', 'Số Trưởng thành', 'growth', r.maturity),
+    n('personal_year', 'Năm cá nhân', 'now', r.personalYear),
   ];
   const NAME: Record<string, string> = { lifePath: 'Đường đời', expression: 'Sứ mệnh', personality: 'Nhân cách', soulUrge: 'Linh hồn', birthday: 'Ngày sinh' };
   for (const k of r.karmicDebts) {
@@ -149,7 +153,10 @@ export function allPossibleKeys(): Record<SystemId, string[]> {
   const k: Record<SystemId, string[]> = { numerology: [], matrix: [], bazi: [], western: [], tuvi: [] };
   for (const f of ['life_path', 'soul_urge', 'expression', 'personality']) for (const v of NUMBERS) k.numerology.push(`numerology.number.${v}.${f}`);
   for (const v of [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22]) k.numerology.push(`numerology.number.${v}.birthday`);
-  for (const v of NUMBERS) k.numerology.push(`numerology.number.${v}.attitude`);
+  // Thái độ is reduced to 1–9.
+  for (let v = 1; v <= 9; v++) k.numerology.push(`numerology.number.${v}.attitude`);
+  // Trưởng thành adds two single digits (at most 18), so it is 1–9 or 11.
+  for (const v of [1, 2, 3, 4, 5, 6, 7, 8, 9, 11]) k.numerology.push(`numerology.number.${v}.maturity`);
   for (const v of [13, 14, 16, 19]) k.numerology.push(`numerology.karmic_debt.${v}`);
   for (let v = 1; v <= 9; v++) k.numerology.push(`numerology.personal_year.${v}`);
   for (const kind of ['full', 'empty']) for (const a of ARROWS) k.numerology.push(`numerology.arrow.${kind}.${a}`);

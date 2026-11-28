@@ -4,7 +4,7 @@
 //   (11/22/33 kept only at the end);
 // - a number is written "compound/reduced" when it is a master number (22/4) or passes through a
 //   karmic debt number 13, 14, 16 or 19 (19/1);
-// - Thái độ = day + month; Trưởng thành = Đường đời + Sứ mệnh, each taken as one digit.
+// - Thái độ = day + month, reduced to 1–9; Trưởng thành = Đường đời + Sứ mệnh, each taken as one digit.
 import { z } from 'zod';
 
 export const NumerologyInput = z.object({
@@ -136,7 +136,8 @@ export function numerology(raw: NumerologyInput): NumerologyResult {
   const expression = nameNumber(parts, () => true, keep);
   const soulUrge = nameNumber(parts, isVowel, keep);
   const personality = nameNumber(parts, (c, p) => !isVowel(c, p), keep);
-  const attitude = result(`ngày ${b.d} + tháng ${b.m}`, b.d + b.m, keep, false);
+  // Thái độ is always reduced to 1–9 (Decoz, and the Vietnamese references): no master numbers here.
+  const attitude = result(`ngày ${b.d} + tháng ${b.m}`, b.d + b.m, false, false);
   const birthday = result(`ngày ${b.d}`, b.d, keep);
   const lp1 = digit(lifePath.value), ex1 = digit(expression.value);
   const maturity = result(`Đường đời ${lp1} + Sứ mệnh ${ex1}`, lp1 + ex1, keep, false);

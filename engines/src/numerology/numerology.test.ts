@@ -47,6 +47,13 @@ describe('Nguyễn Văn An, 21/03/1998', () => {
   });
 });
 
+describe('Thái độ is reduced to 1–9', () => {
+  it('29/4 → 33 → 6, not a master number', () => {
+    const r = numerology({ ...base, birth: { y: 1990, m: 4, d: 29 } });
+    expect(r.attitude).toMatchObject({ value: 6, master: false, display: '6' });
+  });
+});
+
 describe('master numbers', () => {
   it('day 29 → 11 kept, or 2 when masters are off', () => {
     const b = { ...base, birth: { y: 1990, m: 1, d: 29 } };
