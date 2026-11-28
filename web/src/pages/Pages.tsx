@@ -25,7 +25,7 @@ export function MethodPage() {
         <h2>Thần số học</h2>
         <p>Hệ Pythagoras (A=1 … I=9). Tên tiếng Việt được bỏ dấu và đổi đ thành d. Số Đường đời mặc định cộng tất cả chữ số của ngày sinh; chữ Y mặc định là nguyên âm. Mỗi chỉ số hiển thị đủ các bước cộng.</p>
 
-        <h2>Ma trận 22 năng lượng</h2>
+        <h2>Ma Trận Định Mệnh</h2>
         <p>Phương pháp do Natalia Ladini phát triển: mọi điểm suy ra từ ngày, tháng và tổng chữ số năm sinh bằng phép cộng, giá trị lớn hơn 22 được cộng chữ số cho đến khi không quá 22. Mọi điểm, kể cả đường tình cảm, tài chính, bảng luân xa và chu kỳ tuổi, được đối chiếu với 13 lá số của bandosao.me.</p>
 
         <h2>Luận giải</h2>
@@ -47,7 +47,7 @@ export function ReliabilityPage() {
     <main className="page">
       <article className="prose">
         <h1>Về độ tin cậy</h1>
-        <p>Chiêm tinh, Tử Vi, Bát Tự, thần số học và Ma trận định mệnh là những truyền thống văn hoá có lịch sử và ý nghĩa với nhiều người. Laso tính chúng chính xác theo quy tắc của từng truyền thống. Tính đúng quy tắc không có nghĩa là các hệ thống này dự đoán được tính cách hay tương lai.</p>
+        <p>Chiêm tinh, Tử Vi, Bát Tự, thần số học và Ma Trận Định Mệnh là những truyền thống văn hoá có lịch sử và ý nghĩa với nhiều người. Laso tính chúng chính xác theo quy tắc của từng truyền thống. Tính đúng quy tắc không có nghĩa là các hệ thống này dự đoán được tính cách hay tương lai.</p>
 
         <h2>Nghiên cứu nói gì</h2>
         <ul>

@@ -4,7 +4,7 @@ import type { ComputeResult } from './compute.worker';
 const W = 1080, H = 1350;
 const C = { ground: '#e7e4dd', surface: '#f3f1ec', ink: '#1f1b17', muted: '#5f564d', shell: '#2f2a24', shellInk: '#efe9df', sun: '#b07a3c', bronze: '#9c5f24' };
 const SYS: [keyof ComputeResult['synthesis'][number]['bySystem'], string, string][] = [
-  ['western', '#4f6787', 'Bản đồ sao'], ['tuvi', '#3f7f6b', 'Tử Vi'], ['bazi', '#8a4a2a', 'Bát Tự'], ['numerology', '#8a6d20', 'Thần số học'], ['matrix', '#9b5f63', 'Ma trận'],
+  ['western', '#4f6787', 'Bản đồ sao'], ['tuvi', '#3f7f6b', 'Tử Vi'], ['bazi', '#8a4a2a', 'Bát Tự'], ['numerology', '#8a6d20', 'Thần số học'], ['matrix', '#9b5f63', 'Ma Trận Định Mệnh'],
 ];
 const FONT = "'Be Vietnam Pro', system-ui, sans-serif";
 
@@ -70,14 +70,16 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
     ['#3f7f6b', 'Tử Vi', r.tuvi && menh ? `Mệnh ${menh.majorStars.map((s) => s.name).join(', ') || 'vô chính diệu'} · ${r.tuvi.cuc.name}` : 'Cần giờ sinh'],
     ['#8a4a2a', 'Bát Tự', `Nhật chủ ${r.bazi.dayMaster.stem} ${r.bazi.dayMaster.element} · ${r.bazi.strength.verdict}`],
     ['#8a6d20', 'Thần số học', r.numerology ? `Đường đời ${r.numerology.lifePath.value}` : 'Cần họ tên'],
-    ['#9b5f63', 'Ma trận', `Năng lượng trung tâm ${r.matrix.E.value}`],
+    ['#9b5f63', 'Ma Trận Định Mệnh', `Năng lượng trung tâm ${r.matrix.E.value}`],
   ];
   ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+  ctx.font = `500 24px ${FONT}`;
+  const col = 104 + Math.max(...lines.map(([, label]) => ctx.measureText(label).width)) + 28;
   lines.forEach(([color, label, text], i) => {
     const y = 1000 + i * 54;
     ctx.fillStyle = color; ctx.beginPath(); ctx.arc(80, y - 9, 10, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = C.muted; ctx.font = `500 24px ${FONT}`; ctx.fillText(label, 104, y);
-    ctx.fillStyle = C.ink; ctx.font = `600 28px ${FONT}`; ctx.fillText(text, 290, y);
+    ctx.fillStyle = C.ink; ctx.font = `600 28px ${FONT}`; ctx.fillText(text, col, y);
   });
   ctx.fillStyle = C.muted; ctx.font = `400 20px ${FONT}`;
   ctx.fillText('Laso · tính trên trình duyệt · để tham khảo, chiêm nghiệm và giải trí', 60, H - 40);

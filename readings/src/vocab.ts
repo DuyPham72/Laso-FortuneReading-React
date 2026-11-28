@@ -33,7 +33,7 @@ export const OPPOSITES: [Label, Label][] = [
   ['intuitive', 'analytical'], ['idealistic', 'practical'], ['free', 'steady'], ['change', 'consolidate'],
 ];
 
-export const SYSTEMS = { numerology: 'Thần số học', matrix: 'Ma trận 22 năng lượng', bazi: 'Bát Tự', western: 'Bản đồ sao', tuvi: 'Tử Vi' } as const;
+export const SYSTEMS = { numerology: 'Thần số học', matrix: 'Ma Trận Định Mệnh', bazi: 'Bát Tự', western: 'Bản đồ sao', tuvi: 'Tử Vi' } as const;
 export type SystemId = keyof typeof SYSTEMS;
 
 export const SYNTHESIS_NOTE =

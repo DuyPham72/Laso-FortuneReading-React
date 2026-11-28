@@ -76,7 +76,7 @@ function Synthesis({ result }: { result: ComputeResult }) {
       </div>
       <section className="panel" aria-live="polite">
         <h2>{THEMES[sel]}</h2>
-        <p className="lead">Các hệ thống nói gì về cùng một chủ đề. Vòng ngoài cùng là Bản đồ sao, vòng trong cùng là Ma trận.{t.convergent.length ? ' Vạch đồng trên mặt trống nối các hệ thống cùng hướng.' : ''}</p>
+        <p className="lead">Các hệ thống nói gì về cùng một chủ đề. Vòng ngoài cùng là Bản đồ sao, vòng trong cùng là Ma Trận Định Mệnh.{t.convergent.length ? ' Vạch đồng trên mặt trống nối các hệ thống cùng hướng.' : ''}</p>
         {t.convergent.map((c) => <p key={c.label} className="callout"><b>Cùng hướng: {c.text}</b> — {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}.</p>)}
         {t.divergent.map((d) => <p key={d.a.label + d.b.label} className="callout diff"><b>Khác nhau:</b> {d.a.text} ({d.a.systems.map((s) => SYSTEM_META[s].label).join(', ')}) và {d.b.text} ({d.b.systems.map((s) => SYSTEM_META[s].label).join(', ')}).</p>)}
         {items.length > 0 && !t.convergent.length && <p className="callout">Ở chủ đề này chưa có ba hệ thống nào cùng hướng{t.divergent.length ? '' : ', và cũng không có nhận định trái ngược'}.</p>}
@@ -303,7 +303,7 @@ function MatrixTab({ result }: { result: ComputeResult }) {
         <div className="chart-tools"><label className="switch"><input type="checkbox" checked={build} onChange={(e) => setBuild(e.target.checked)} />Hiện đường cộng về trung tâm</label></div>
       </div>
       <section className="panel">
-        <h2>Ma trận 22 năng lượng</h2>
+        <h2>Ma Trận Định Mệnh</h2>
         <table className="data"><thead><tr><th scope="col">Điểm</th><th scope="col" className="num">Năng lượng</th><th scope="col">Cách cộng</th></tr></thead><tbody>{rows.map(([k, p]) => <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint">{p.steps}</td></tr>)}</tbody></table>
         <h3 className="section-title">Luận giải</h3>
         <Readings items={result.readings.filter((r) => r.system === 'matrix')} />

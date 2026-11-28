@@ -6,7 +6,7 @@ export const SYSTEM_META: Record<SystemId, { label: string; color: string }> = {
   tuvi: { label: 'Tử Vi', color: 'var(--sys-tuvi)' },
   bazi: { label: 'Bát Tự', color: 'var(--sys-bazi)' },
   numerology: { label: 'Thần số học', color: 'var(--sys-numerology)' },
-  matrix: { label: 'Ma trận', color: 'var(--sys-matrix)' },
+  matrix: { label: 'Ma Trận Định Mệnh', color: 'var(--sys-matrix)' },
 };
 /** Order of the drum rings, outermost first. */
 export const RING_ORDER: SystemId[] = ['western', 'tuvi', 'bazi', 'numerology', 'matrix'];
@@ -18,7 +18,7 @@ export const TABS: { id: TabId; label: string }[] = [
   { id: 'tuvi', label: 'Tử Vi' },
   { id: 'bazi', label: 'Bát Tự' },
   { id: 'numerology', label: 'Thần số học' },
-  { id: 'matrix', label: 'Ma trận' },
+  { id: 'matrix', label: 'Ma Trận Định Mệnh' },
 ];
 
 export const fmtDeg = (lon: number) => {

@@ -12,7 +12,7 @@ they disagree, with plain-language readings written for people who know nothing 
 ## Project Features
 
 1. **Five Systems, One Form** – Bản đồ sao, Tử Vi, Bát Tự, Thần số học and Ma Trận Định Mệnh from one birth date.
-2. **Accurate Lunar Calendar** – Vietnamese lunar dates computed from astronomy, with Vietnam's historical time zones.
+2. **Accurate Lunar Calendar** – Computed from astronomy, with Vietnam's historical time zones.
 3. **Tử Vi for Beginners** – Ngũ hành colours, palace chips and a plain-language explanation for every palace.
 4. **Cross-System Synthesis** – A Đông Sơn drum chart shows where the five systems agree or disagree.
 5. **Private and Offline** – Runs fully in the browser: no server, no login, installable as an app.

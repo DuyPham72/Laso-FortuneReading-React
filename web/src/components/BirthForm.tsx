@@ -81,7 +81,7 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
         </svg>
         Lập lá số
       </h1>
-      <p className="intro">Một lần nhập cho cả năm hệ thống: bản đồ sao, Tử Vi, Bát Tự, thần số học và Ma trận 22 năng lượng. Mọi phép tính chạy ngay trên trình duyệt của bạn.</p>
+      <p className="intro">Một lần nhập cho cả năm hệ thống: bản đồ sao, Tử Vi, Bát Tự, thần số học và Ma Trận Định Mệnh. Mọi phép tính chạy ngay trên trình duyệt của bạn.</p>
 
       <div className="field">
         <label htmlFor={`${ids}-name`}>Họ tên khai sinh <span className="hint">(không bắt buộc)</span></label>

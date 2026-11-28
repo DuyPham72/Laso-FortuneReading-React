@@ -1,4 +1,4 @@
-// Ma trận 22 năng lượng (method by Natalia Ladini, ~2006). Everything derives from day, month and
+// Ma Trận Định Mệnh (method by Natalia Ladini, ~2006). Everything derives from day, month and
 // year digit-sum by addition; any value > 22 is replaced by its digit sum until ≤ 22.
 // Every point is checked against reference charts (golden tests); love/money lines, the health table and the
 // age cycle follow bandosao.me (13 charts, fetched 2026-11-28 by tools/reference-charts/fetch-bandosao.mjs).

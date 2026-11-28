@@ -60,7 +60,7 @@ export function MatrixStar({ r, showConstruction }: { r: MatrixResult; showConst
   const poly = (degs: number[]) => degs.map((d) => { const p = at(d); return `${p.x},${p.y}`; }).join(' ');
   const tail = [r.karmicTail[0], r.karmicTail[1], r.karmicTail[2]];
   return (
-    <svg className="chart-svg" viewBox="0 0 600 600" role="img" aria-label={`Ma trận: trung tâm ${r.E.value}, A ${r.A.value}, B ${r.B.value}, C ${r.C.value}, D ${r.D.value}`} style={{ maxWidth: 600 }}>
+    <svg className="chart-svg" viewBox="0 0 600 600" role="img" aria-label={`Ma Trận Định Mệnh: trung tâm ${r.E.value}, A ${r.A.value}, B ${r.B.value}, C ${r.C.value}, D ${r.D.value}`} style={{ maxWidth: 600 }}>
       <circle cx={C} cy={C} r={290} fill="var(--surface)" stroke="var(--line)" className="hair" />
       <polygon points={poly([270, 0, 90, 180])} fill="none" stroke="var(--sys-matrix)" strokeWidth={1.5} />
       <polygon points={poly([315, 45, 135, 225])} fill="none" stroke="var(--line-strong)" />
