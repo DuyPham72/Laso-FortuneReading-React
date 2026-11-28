@@ -1,0 +1,19 @@
+{
+  "name": "@laso/engines",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./time": "./src/time/index.ts",
+    "./numerology": "./src/numerology/index.ts",
+    "./matrix": "./src/matrix/index.ts",
+    "./bazi": "./src/bazi/index.ts",
+    "./western": "./src/western/index.ts",
+    "./tuvi": "./src/tuvi/index.ts",
+    "./time/places": "./src/time/places.ts"
+  },
+  "dependencies": {
+    "astronomy-engine": "^2.1.19",
+    "zod": "^4.6.7"
+  }
+}

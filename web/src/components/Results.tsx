@@ -1,0 +1,330 @@
+import { useEffect, useMemo, useState } from 'react';
+import { SYNTHESIS_NOTE, THEMES, type Theme } from '@laso/readings/vocab';
+import type { ComputeResult } from '../services/compute.worker';
+import { SYSTEM_META, TABS, RING_ORDER, fmtDeg, type TabId } from '../services/systems';
+import { DrumFace, THEME_SHORT } from '../charts/DrumFace';
+import { TuviBoard, EL_VAR, BRIGHT, isHoa } from '../charts/TuviBoard';
+import { TUVI_GLOSSARY, starPlain } from '@laso/readings/glossary';
+import { Wheel, PLANET_SHORT } from '../charts/Wheel';
+import { Pillars, ElementRing, ElementLegend, LuckBand } from '../charts/BaziChart';
+import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
+import { Readings, HowBox } from './Readings';
+
+export interface ChartOptions {
+  houseSystem: 'placidus' | 'wholeSign' | 'equal';
+  tuHoa: 'vietnam' | 'thienLuong';
+  khoiViet: 'verse' | 'canhTan' | 'thienLuong';
+  leapMonth: 'same' | 'split15';
+  tuviHour?: number;
+}
+interface Props { result: ComputeResult; tab: TabId; onTab: (t: TabId) => void; opts: ChartOptions; onOpts: (o: ChartOptions) => void; onEdit: () => void }
+
+/** Same tab bar and chart area while the worker computes, so nothing shifts when results land. */
+export function ResultsSkeleton({ tab }: { tab: TabId }) {
+  return (
+    <>
+      <nav className="tabs" aria-label="Hệ thống">
+        <div className="tabs-in">{TABS.map((t) => <span key={t.id} className="tab" aria-selected={tab === t.id}>{t.id !== 'tong-hop' && <span className="dot" style={{ background: SYSTEM_META[t.id].color }} aria-hidden="true" />}{t.label}</span>)}</div>
+      </nav>
+      <main className="page" aria-busy="true">
+        <div className="split">
+          <div className="chart-col"><div className="skeleton-chart" /></div>
+          <section className="panel"><p className="hint">Đang tính lá số trên máy của bạn…</p></section>
+        </div>
+      </main>
+    </>
+  );
+}
+
+export function Results({ result, tab, onTab, opts, onOpts, onEdit }: Props) {
+  const go = (dir: number) => { const i = TABS.findIndex((t) => t.id === tab); onTab(TABS[(i + dir + TABS.length) % TABS.length]!.id); };
+  return (
+    <>
+      <nav className="tabs" aria-label="Hệ thống">
+        <div className="tabs-in" role="tablist" onKeyDown={(e) => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); }}>
+          {TABS.map((t) => (
+            <button key={t.id} role="tab" id={`tab-${t.id}`} aria-controls={`panel-${t.id}`} aria-selected={tab === t.id} tabIndex={tab === t.id ? 0 : -1} className="tab" onClick={() => onTab(t.id)}>
+              {t.id !== 'tong-hop' && <span className="dot" style={{ background: SYSTEM_META[t.id].color }} aria-hidden="true" />}{t.label}
+            </button>
+          ))}
+        </div>
+      </nav>
+      <main className="page"><div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
+        {result.moment.warnings.filter((w) => w.code !== 'time.unknown').map((w) => <p key={w.code} className="callout warn" role="note">{w.message}</p>)}
+        {tab === 'tong-hop' && <Synthesis result={result} />}
+        {tab === 'western' && <WesternTab result={result} opts={opts} onOpts={onOpts} />}
+        {tab === 'tuvi' && <TuviTab result={result} opts={opts} onOpts={onOpts} />}
+        {tab === 'bazi' && <BaziTab result={result} />}
+        {tab === 'numerology' && <NumerologyTab result={result} onEdit={onEdit} />}
+        {tab === 'matrix' && <MatrixTab result={result} />}
+      </div></main>
+    </>
+  );
+}
+
+function Synthesis({ result }: { result: ComputeResult }) {
+  const [sel, setSel] = useState<Theme>('core');
+  const t = result.synthesis.find((x) => x.theme === sel)!;
+  const items = RING_ORDER.flatMap((s) => t.bySystem[s] ?? []);
+  const l = result.moment.lunar;
+  return (
+    <div className="split">
+      <div className="chart-col">
+        <DrumFace themes={result.synthesis} selected={sel} onSelect={setSel} centre={`${l.day}/${l.month}${l.leap ? 'N' : ''}`} centreSub={`âm lịch ${l.year}`} showLabels={false} />
+        <div className="chart-tools"><div className="legend">{RING_ORDER.map((s) => <span key={s}><i className="dot" style={{ background: SYSTEM_META[s].color }} />{SYSTEM_META[s].label}</span>)}</div></div>
+        <ul className="theme-list" aria-label="Chủ đề">{result.synthesis.map((x) => <li key={x.theme}><button type="button" aria-pressed={x.theme === sel} onClick={() => setSel(x.theme)}>{THEME_SHORT[x.theme]}</button></li>)}</ul>
+      </div>
+      <section className="panel" aria-live="polite">
+        <h2>{THEMES[sel]}</h2>
+        <p className="lead">Các hệ thống nói gì về cùng một chủ đề. Vòng ngoài cùng là Bản đồ sao, vòng trong cùng là Ma trận.{t.convergent.length ? ' Vạch đồng trên mặt trống nối các hệ thống cùng hướng.' : ''}</p>
+        {t.convergent.map((c) => <p key={c.label} className="callout"><b>Cùng hướng: {c.text}</b> — {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}.</p>)}
+        {t.divergent.map((d) => <p key={d.a.label + d.b.label} className="callout diff"><b>Khác nhau:</b> {d.a.text} ({d.a.systems.map((s) => SYSTEM_META[s].label).join(', ')}) và {d.b.text} ({d.b.systems.map((s) => SYSTEM_META[s].label).join(', ')}).</p>)}
+        {items.length > 0 && !t.convergent.length && <p className="callout">Ở chủ đề này chưa có ba hệ thống nào cùng hướng{t.divergent.length ? '' : ', và cũng không có nhận định trái ngược'}.</p>}
+        {!items.length && <p className="hint">Chưa hệ thống nào có luận giải cho chủ đề này.</p>}
+        <Readings items={items} showSystem />
+        <p className="hint" style={{ marginTop: 16 }}>{SYNTHESIS_NOTE}</p>
+      </section>
+    </div>
+  );
+}
+
+function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartOptions; onOpts: (o: ChartOptions) => void }) {
+  const w = result.western;
+  const [sel, setSel] = useState<string | null>(null);
+  const [build, setBuild] = useState(false);
+  const selName = sel ? w.positions.find((p) => p.body === sel)?.name : undefined;
+  const items = result.readings.filter((r) => r.system === 'western' && (!selName || r.context.startsWith(selName)));
+  return (
+    <div className="split">
+      <div className="chart-col">
+        <Wheel chart={w} selected={sel} onSelect={setSel} showConstruction={build} />
+        <div className="chart-tools">
+          <label className="switch"><input type="checkbox" checked={build} onChange={(e) => setBuild(e.target.checked)} disabled={!w.angles} />Hiện đường dựng (ASC, MC, vạch 10°)</label>
+          <label>Hệ nhà{' '}<select value={opts.houseSystem} onChange={(e) => onOpts({ ...opts, houseSystem: e.target.value as ChartOptions['houseSystem'] })} style={{ width: 'auto', minHeight: 34 }}>
+            <option value="placidus">Placidus</option><option value="wholeSign">Whole Sign</option><option value="equal">Equal</option></select></label>
+        </div>
+      </div>
+      <section className="panel">
+        <h2>{selName ?? 'Bản đồ sao'}</h2>
+        {w.warnings.map((x) => <p key={x.code} className="callout warn">{x.message}</p>)}
+        <table className="data">
+          <thead><tr><th>Điểm</th><th>Cung</th><th className="num">Độ</th><th className="num">Nhà</th></tr></thead>
+          <tbody>
+            {w.positions.filter((p) => p.body !== 'MeanNode').map((p) => (
+              <tr key={p.body} aria-selected={sel === p.body} onClick={() => setSel(sel === p.body ? null : p.body)} style={{ cursor: 'pointer', background: sel === p.body ? 'var(--bronze-soft)' : undefined }}>
+                <td>{p.name}{p.retrograde && !p.body.includes('Node') ? ' (nghịch hành)' : ''}</td><td>{p.signName}</td><td className="num">{fmtDeg(p.lon)}</td><td className="num">{p.house ?? '—'}</td>
+              </tr>
+            ))}
+            {w.angles && <><tr><td>Cung Mọc (ASC)</td><td>{SIGN(w.angles.asc)}</td><td className="num">{fmtDeg(w.angles.asc)}</td><td className="num">1</td></tr>
+              <tr><td>Thiên đỉnh (MC)</td><td>{SIGN(w.angles.mc)}</td><td className="num">{fmtDeg(w.angles.mc)}</td><td className="num">10</td></tr></>}
+          </tbody>
+        </table>
+        <h3 className="section-title">Luận giải</h3>
+        <Readings items={items} />
+        <details className="how"><summary>Góc chiếu ({w.aspects.length})</summary>
+          <table className="data"><tbody>{w.aspects.map((a, i) => <tr key={i}><td>{PLANET_SHORT[a.a] ?? a.a} – {PLANET_SHORT[a.b] ?? a.b}</td><td>{ASPECT_VI[a.type]}</td><td className="num">orb {a.orb.toFixed(1)}°</td><td>{a.applying ? 'áp sát' : 'rời xa'}</td></tr>)}</tbody></table>
+        </details>
+        <HowBox lines={[...w.method, `Thời điểm UTC: ${result.moment.utc.replace('T', ' ').slice(0, 16)} (${result.moment.zone}).`]} />
+      </section>
+    </div>
+  );
+}
+const SIGNS = ['Bạch Dương', 'Kim Ngưu', 'Song Tử', 'Cự Giải', 'Sư Tử', 'Xử Nữ', 'Thiên Bình', 'Bọ Cạp', 'Nhân Mã', 'Ma Kết', 'Bảo Bình', 'Song Ngư'];
+const SIGN = (lon: number) => SIGNS[Math.floor(lon / 30)];
+const ASPECT_VI: Record<string, string> = { conjunction: 'Hợp', opposition: 'Đối', trine: 'Tam hợp', square: 'Vuông', sextile: 'Lục hợp', quincunx: 'Bất toàn', semisextile: 'Bán lục hợp' };
+
+const HOUR_NAMES = ['Tý', 'Sửu', 'Dần', 'Mão', 'Thìn', 'Tỵ', 'Ngọ', 'Mùi', 'Thân', 'Dậu', 'Tuất', 'Hợi'];
+const PALACE_SLUG: Record<string, string> = {
+  'Mệnh': 'menh', 'Phụ mẫu': 'phu_mau', 'Phúc đức': 'phuc_duc', 'Điền trạch': 'dien_trach', 'Quan lộc': 'quan_loc', 'Nô bộc': 'no_boc',
+  'Thiên di': 'thien_di', 'Tật ách': 'tat_ach', 'Tài bạch': 'tai_bach', 'Tử tức': 'tu_tuc', 'Phu thê': 'phu_the', 'Huynh đệ': 'huynh_de',
+};
+type Rel = NonNullable<ComputeResult['tuvi']>['palaces'][number]['menhRelation'];
+const REL_TEXT: Record<Rel, (menh: string, cung: string) => string> = {
+  hoa: (m) => `cùng hành ${m}: hòa hợp`,
+  menh_sinh_cung: (m, c) => `${m} sinh ${c}: bạn nuôi dưỡng lĩnh vực này`,
+  cung_sinh_menh: (m, c) => `${c} sinh ${m}: lĩnh vực này nâng đỡ bạn`,
+  menh_khac_cung: (m, c) => `${m} khắc ${c}: bạn muốn chủ động ở đây`,
+  cung_khac_menh: (m, c) => `${c} khắc ${m}: nơi cần rèn luyện`,
+};
+type Star = NonNullable<ComputeResult['tuvi']>['palaces'][number]['stars'][number];
+function StarList({ title, stars }: { title: string; stars: Star[] }) {
+  if (!stars.length) return null;
+  return (
+    <div className="star-list">
+      <h4>{title}</h4>
+      <ul>
+        {stars.map((s) => (
+          <li key={s.key}>
+            <b style={isHoa(s.key) ? { color: 'var(--bronze)' } : { color: EL_VAR[s.element] }}>{s.name}</b>
+            <span className="hint"> · {s.element}{s.brightness ? ` · ${BRIGHT[s.brightness]}` : ''}</span>
+            <span className="star-plain">{starPlain(s.key, s.kind)}{s.brightness ? ` Độ sáng ${TUVI_GLOSSARY.brightness[s.brightness]}.` : ''}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartOptions; onOpts: (o: ChartOptions) => void }) {
+  const t = result.tuvi;
+  const [sel, setSel] = useState<number | null>(null);
+  // The guide opens by default until the viewer closes it once (a per-viewer convenience).
+  const [guideOpen] = useState(() => { try { return localStorage.getItem('laso:tuvi-guide') !== 'closed'; } catch { return true; } });
+  const rememberGuide = (open: boolean) => { try { localStorage.setItem('laso:tuvi-guide', open ? 'open' : 'closed'); } catch { /* storage unavailable */ } };
+  const hourPicker = (
+    <div className="hours" role="group" aria-label="Chọn giờ sinh cho Tử Vi">
+      {HOUR_NAMES.map((h, i) => <button key={h} type="button" className="btn" aria-pressed={opts.tuviHour === i} onClick={() => onOpts({ ...opts, tuviHour: i })}>{h}</button>)}
+    </div>
+  );
+  if (!t) return (
+    <section className="panel" style={{ maxWidth: 640 }}>
+      <h2>Tử Vi cần giờ sinh</h2>
+      <p className="lead">Lá số Tử Vi an sao theo giờ sinh. Bạn có thể chọn một giờ để xem thử, hoặc xem lần lượt từng giờ.</p>
+      {hourPicker}
+    </section>
+  );
+  const pal = t.palaces[sel ?? t.menhPalace]!;
+  const info = TUVI_GLOSSARY.palaces[PALACE_SLUG[pal.name]!]!;
+  const items = result.readings.filter((r) => r.system === 'tuvi' && (r.context.includes(`cung ${pal.name}`) || r.context.startsWith(`Cung ${pal.name}`)));
+  const set = <K extends keyof ChartOptions>(k: K, v: ChartOptions[K]) => onOpts({ ...opts, [k]: v });
+  return (
+    <div className="split">
+      <div className="chart-col">
+        <TuviBoard chart={t} selected={pal.branch} onSelect={setSel} />
+        {!result.moment.timeKnown && <><p className="hint" style={{ marginTop: 12 }}>Không rõ giờ sinh: đang xem giờ {t.hour}. Chọn giờ khác:</p>{hourPicker}</>}
+        <div className="chart-tools">
+          <label>Tứ Hóa{' '}<select value={opts.tuHoa} onChange={(e) => set('tuHoa', e.target.value as ChartOptions['tuHoa'])} style={{ width: 'auto', minHeight: 34 }}><option value="vietnam">Phổ biến ở Việt Nam</option><option value="thienLuong">Theo cụ Thiên Lương</option></select></label>
+          <label>Khôi Việt{' '}<select value={opts.khoiViet} onChange={(e) => set('khoiViet', e.target.value as ChartOptions['khoiViet'])} style={{ width: 'auto', minHeight: 34 }}><option value="verse">Theo câu “Giáp Mậu Canh…”</option><option value="canhTan">Theo câu “Canh Tân phùng Mã Hổ”</option><option value="thienLuong">Theo Thiên Lương</option></select></label>
+          {t.lunar.leap && <label>Tháng nhuận{' '}<select value={opts.leapMonth} onChange={(e) => set('leapMonth', e.target.value as ChartOptions['leapMonth'])} style={{ width: 'auto', minHeight: 34 }}><option value="same">Tính như tháng thường</option><option value="split15">Từ ngày 16 tính tháng sau</option></select></label>}
+        </div>
+        <details className="guide" open={guideOpen} onToggle={(e) => rememberGuide((e.target as HTMLDetailsElement).open)}>
+          <summary>Cách đọc lá số Tử Vi</summary>
+          <p className="hint">Chọn một cung trên bảng để xem cung đó nói về điều gì, các sao trong cung có ý nghĩa ra sao, và quan hệ ngũ hành với Bản mệnh của bạn.</p>
+          <dl className="glossary">{TUVI_GLOSSARY.terms.map((x) => <div key={x.id}><dt>{x.term}</dt><dd>{x.plain}</dd></div>)}</dl>
+        </details>
+      </div>
+      <section className="panel">
+        <h2><span className="tv-chip big-chip">{pal.name}</span> <span className="h-sub">cung {pal.branchName}</span></h2>
+        <p className="lead">{info.plain}</p>
+        <p className="hint" style={{ marginTop: -8, marginBottom: 16, maxWidth: '62ch' }}>{info.detail}</p>
+        <dl className="facts">
+          <dt>Ngũ hành của cung</dt><dd><i className="dot" style={{ background: EL_VAR[pal.element] }} aria-hidden="true" /> {pal.element} · {pal.yang ? 'dương' : 'âm'}</dd>
+          <dt>So với Bản mệnh ({t.banMenh.element})</dt><dd>{REL_TEXT[pal.menhRelation](t.banMenh.element, pal.element)}</dd>
+          <dt>Chính tinh</dt><dd>{pal.majorStars.map((s) => s.name).join(', ') || 'Vô chính diệu'}</dd>
+          <dt>Đại hạn</dt><dd>{pal.daiHan}–{pal.daiHan + 9} tuổi</dd>
+          <dt>Tiểu hạn rơi vào cung này</dt><dd>năm {pal.tieuHan}</dd>
+        </dl>
+        {t.annual && <p className="callout" style={{ marginTop: 16 }}><b>Năm {t.annual.year}</b> ({t.annual.age} tuổi): đại hạn tại cung {t.palaces[t.annual.daiHanPalace]?.name}, tiểu hạn tại cung {t.palaces[t.annual.tieuHanPalace]!.name}.</p>}
+
+        <h3 className="section-title">Luận giải</h3>
+        {pal.name === 'Tật ách' ? <p className="hint">Laso không luận giải cung Tật ách: các hệ thống này không phải là căn cứ về sức khoẻ.</p>
+          : items.length ? <Readings items={items} /> : <p className="hint">Bản tổng quan hiện luận giải các cung Mệnh, Quan lộc, Tài bạch, Phu thê, Phụ mẫu và Phúc đức. Dưới đây là ý nghĩa của từng sao trong cung này.</p>}
+
+        <h3 className="section-title">Các sao trong cung</h3>
+        <StarList title="Chính tinh" stars={pal.majorStars} />
+        {pal.majorStars.length === 0 && <p className="hint">{TUVI_GLOSSARY.terms.find((x) => x.id === 'vo_chinh_dieu')!.plain}</p>}
+        <StarList title="Sao hỗ trợ" stars={pal.stars.filter((s) => s.kind < 10)} />
+        <StarList title="Sao thử thách" stars={pal.stars.filter((s) => s.kind >= 10)} />
+        {(pal.tuan || pal.triet) && <p className="hint" style={{ marginTop: 8 }}><b>{[pal.tuan && 'Tuần', pal.triet && 'Triệt'].filter(Boolean).join(' và ')}:</b> {TUVI_GLOSSARY.terms.find((x) => x.id === 'tuan_triet')!.plain}</p>}
+        <HowBox lines={t.method} />
+      </section>
+    </div>
+  );
+}
+
+// Hán glyphs only load when shown (the font CSS alone is ~150 KB of unicode ranges).
+const loadHan = () => import('@fontsource/noto-serif-tc/500.css');
+function BaziTab({ result }: { result: ComputeResult }) {
+  const b = result.bazi;
+  // Hán labels are optional (brief §8); off by default so the CJK font only loads on request.
+  const [han, setHan] = useState(false);
+  useEffect(() => { if (han) void loadHan(); }, [han]);
+  const age = new Date().getFullYear() - result.moment.civil.y;
+  return (
+    <div className="split">
+      <div className="chart-col">
+        <Pillars chart={b} showHan={han} />
+        <div className="chart-tools"><label className="switch"><input type="checkbox" checked={han} onChange={(e) => setHan(e.target.checked)} />Hiện chữ Hán</label></div>
+        <h3 className="section-title">Đại vận {b.luck.forward ? '(thuận)' : '(nghịch)'} · khởi vận {b.luck.start.years} năm {b.luck.start.months} tháng</h3>
+        <LuckBand chart={b} age={age} />
+      </div>
+      <section className="panel">
+        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 220px) 1fr', gap: 20, alignItems: 'center' }}>
+          <div><ElementRing chart={b} /><ElementLegend chart={b} /></div>
+          <div><h2>Nhật chủ {b.dayMaster.stem} {b.dayMaster.element}</h2><p className="lead">Nhật chủ {b.strength.verdict}. Hành gợi ý để cân bằng: {b.usefulElements.elements.join(', ')}.</p></div>
+        </div>
+        <h3 className="section-title">Luận giải</h3>
+        <Readings items={result.readings.filter((r) => r.system === 'bazi')} />
+        <HowBox lines={b.method} />
+      </section>
+    </div>
+  );
+}
+
+function NumerologyTab({ result, onEdit }: { result: ComputeResult; onEdit: () => void }) {
+  const n = result.numerology;
+  const [sel, setSel] = useState('lifePath');
+  const label: Record<string, string> = { lifePath: 'Số Đường đời', soulUrge: 'Số Linh hồn', expression: 'Số Sứ mệnh', personality: 'Số Nhân cách', birthday: 'Số Ngày sinh', maturity: 'Số Trưởng thành', personalYear: 'Năm cá nhân' };
+  const items = useMemo(() => result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith(label[sel]!)), [result, sel]);
+  if (!n) return (
+    <section className="panel" style={{ maxWidth: 640 }}>
+      <h2>Thần số học cần họ tên</h2>
+      <p className="lead">Các chỉ số Sứ mệnh, Linh hồn và Nhân cách tính từ họ tên khai sinh đầy đủ. Họ tên chỉ dùng trên máy của bạn.</p>
+      <button type="button" className="btn primary" onClick={onEdit}>Thêm họ tên</button>
+    </section>
+  );
+  const num = (n as unknown as Record<string, { value: number; steps: string }>)[sel]!;
+  return (
+    <div className="split">
+      <div className="chart-col">
+        <NumberDrum r={n} selected={sel} onSelect={setSel} />
+        <h3 className="section-title">Biểu đồ ngày sinh</h3>
+        <BirthGrid r={n} />
+      </div>
+      <section className="panel">
+        <h2>{label[sel]} {num.value}</h2>
+        <p className="lead">{num.steps}</p>
+        <Readings items={items.length ? items : result.readings.filter((r) => r.context.startsWith(label[sel]!))} />
+        <h3 className="section-title">Mũi tên</h3>
+        <Readings items={result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith('Mũi tên'))} />
+        <HowBox lines={[`Tên đã chuẩn hoá: ${n.normalizedName} (bỏ dấu, đ → d).`, `Đường đời: ${n.options.lifePath === 'sum-all' ? 'cộng tất cả chữ số' : 'rút gọn ngày, tháng, năm rồi cộng'}.`, `Chữ Y: ${n.options.y === 'vowel' ? 'nguyên âm' : 'phụ âm'}. Giữ số Master 11/22/33: ${n.options.keepMasters ? 'có' : 'không'}.`]} />
+      </section>
+    </div>
+  );
+}
+
+function MatrixTab({ result }: { result: ComputeResult }) {
+  const m = result.matrix;
+  const [build, setBuild] = useState(false);
+  const rows: [string, { value: number; steps: string }][] = [['A · ngày', m.A], ['B · tháng', m.B], ['C · năm', m.C], ['D · đáy', m.D], ['E · trung tâm', m.E], ['Mục đích cá nhân', m.purposes.personal], ['Mục đích xã hội', m.purposes.social], ['Mục đích tinh thần', m.purposes.spiritual]];
+  return (
+    <div className="split">
+      <div className="chart-col">
+        <MatrixStar r={m} showConstruction={build} />
+        <div className="chart-tools"><label className="switch"><input type="checkbox" checked={build} onChange={(e) => setBuild(e.target.checked)} />Hiện đường cộng về trung tâm</label></div>
+      </div>
+      <section className="panel">
+        <h2>Ma trận 22 năng lượng</h2>
+        <table className="data"><thead><tr><th scope="col">Điểm</th><th scope="col" className="num">Năng lượng</th><th scope="col">Cách cộng</th></tr></thead><tbody>{rows.map(([k, p]) => <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint">{p.steps}</td></tr>)}</tbody></table>
+        <h3 className="section-title">Luận giải</h3>
+        <Readings items={result.readings.filter((r) => r.system === 'matrix')} />
+        <h3 className="section-title">Đường tình cảm và đường tài chính</h3>
+        <table className="data"><thead><tr><th scope="col">Điểm</th><th scope="col" className="num">Năng lượng</th><th scope="col">Cách cộng</th></tr></thead><tbody>
+          {([['Tình cảm · quá khứ', m.love.past], ['Tình cảm · hiện tại', m.love.present], ['Tình cảm · tương lai', m.love.future], ['Tài chính · gốc', m.money.base], ['Tài chính · kênh', m.money.channel], ['Tài chính · dòng chảy', m.money.flow], ['Tài chính · điểm nghẽn', m.money.block], ['Tài chính · phát triển', m.money.growth]] as const).map(([k, p]) =>
+            <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint">{p.steps}</td></tr>)}
+        </tbody></table>
+        <h3 className="section-title">Bảng năng lượng 7 luân xa</h3>
+        <table className="data"><thead><tr><th scope="col">Luân xa</th><th scope="col" className="num">Thể chất</th><th scope="col" className="num">Năng lượng</th><th scope="col" className="num">Cảm xúc</th></tr></thead><tbody>
+          {m.health.rows.map((x) => <tr key={x.chakra}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{x.chakra}</th><td className="num">{x.physics}</td><td className="num">{x.energy}</td><td className="num">{x.emotions}</td></tr>)}
+          <tr><th scope="row" style={{ fontSize: 14 }}>Tổng</th><td className="num"><b>{m.health.total.physics}</b></td><td className="num"><b>{m.health.total.energy}</b></td><td className="num"><b>{m.health.total.emotions}</b></td></tr>
+        </tbody></table>
+        <p className="hint">Bảng chỉ là cách sắp xếp các con số theo trục cơ thể của phương pháp gốc, không nói gì về sức khoẻ.</p>
+        <h3 className="section-title">Chu kỳ tuổi</h3>
+        <table className="data age-cycle"><thead><tr><th scope="col">Tuổi</th>{['+0', '+1¼', '+2½', '+3¾', '+5', '+6¼', '+7½', '+8¾'].map((h) => <th key={h} scope="col" className="num">{h}</th>)}</tr></thead><tbody>
+          {Array.from({ length: 8 }, (_, i) => <tr key={i}><th scope="row" style={{ fontSize: 14 }}>{i * 10}</th>{m.ageCycle.slice(i * 8, i * 8 + 8).map((a) => <td key={a.age} className="num">{a.major ? <b>{a.value}</b> : a.value}</td>)}</tr>)}
+        </tbody></table>
+        <p className="hint">Mỗi cạnh của hình bát giác là 10 năm, chia đôi ba lần. Số in đậm là điểm chính của mỗi cạnh.</p>
+        <HowBox lines={['Đường tình cảm, tài chính, bảng luân xa và chu kỳ tuổi: công thức đối chiếu với 13 lá số của bandosao.me.']} />
+      </section>
+    </div>
+  );
+}

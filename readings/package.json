@@ -1,0 +1,15 @@
+{
+  "name": "@laso/readings",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema.ts",
+    "./vocab": "./src/vocab.ts",
+    "./glossary": "./src/glossary.ts"
+  },
+  "dependencies": {
+    "@laso/engines": "*"
+  }
+}

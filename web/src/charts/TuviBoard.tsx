@@ -1,0 +1,70 @@
+import type { TuviResult } from '@laso/engines/tuvi';
+import { sunPath } from './drum';
+
+/** Traditional 4×4 board: [row, col] for each earthly branch (0 = Tý … 11 = Hợi). */
+const CELL: Record<number, [number, number]> = {
+  5: [1, 1], 6: [1, 2], 7: [1, 3], 8: [1, 4], 4: [2, 1], 9: [2, 4], 3: [3, 1], 10: [3, 4], 2: [4, 1], 1: [4, 2], 0: [4, 3], 11: [4, 4],
+};
+export const BRIGHT: Record<string, string> = { M: 'miếu', V: 'vượng', 'Đ': 'đắc', B: 'bình', H: 'hãm' };
+/** Ngũ hành colour token for an element name. */
+export const EL_VAR: Record<string, string> = { Kim: 'var(--el-kim)', Mộc: 'var(--el-moc)', Thủy: 'var(--el-thuy)', Hỏa: 'var(--el-hoa)', Thổ: 'var(--el-tho)' };
+export const isHoa = (key: string) => /^Hoa(Loc|Quyen|Khoa|Ky)$/.test(key);
+
+interface Props { chart: TuviResult; selected: number; onSelect: (branch: number) => void }
+
+export function TuviBoard({ chart, selected, onSelect }: Props) {
+  const starStyle = (key: string, element: string) => (isHoa(key) ? undefined : { color: EL_VAR[element] });
+  return (
+    <>
+      <div className="tuvi-board" role="group" aria-label="Lá số Tử Vi, 12 cung">
+        {chart.palaces.map((p) => {
+          const [row, col] = CELL[p.branch]!;
+          const good = p.stars.filter((s) => s.kind < 10), bad = p.stars.filter((s) => s.kind >= 10);
+          const on = p.branch === selected, menh = p.branch === chart.menhPalace;
+          return (
+            <button key={p.branch} type="button" className={`tv-cell${on ? ' on' : ''}`} style={{ gridRow: row, gridColumn: col }}
+              aria-pressed={on} onClick={() => onSelect(p.branch)}>
+              <span className="tv-head">
+                <b className={`tv-chip${menh ? ' menh' : ''}`}>{p.name}{p.isBody ? ' · Thân' : ''}</b>
+                <span className="tv-branch">{p.branchName} <i className="dot" style={{ background: EL_VAR[p.element] }} aria-hidden="true" /><span className="visually-hidden">hành {p.element}</span></span>
+              </span>
+              <span className="tv-major">
+                {p.majorStars.length ? p.majorStars.map((s) => (
+                  <span key={s.key} style={{ color: EL_VAR[s.element] }}>{s.name}{s.brightness ? <small> {BRIGHT[s.brightness]}</small> : null}</span>
+                )) : <span className="tv-empty">Vô chính diệu</span>}
+              </span>
+              <span className="tv-minor">
+                <span>{good.map((s) => <span key={s.key} className={isHoa(s.key) ? 'hoa' : ''} style={starStyle(s.key, s.element)}>{s.name}</span>)}</span>
+                <span className="bad">{bad.map((s) => <span key={s.key} className={isHoa(s.key) ? 'hoa' : ''} style={starStyle(s.key, s.element)}>{s.name}</span>)}</span>
+              </span>
+              <span className="tv-foot"><span>{p.tuan ? 'Tuần ' : ''}{p.triet ? 'Triệt' : ''}</span><span>{p.daiHan}</span></span>
+            </button>
+          );
+        })}
+        <div className="tv-centre" style={{ gridRow: '2 / 4', gridColumn: '2 / 4' }}>
+          <div className="tv-info">
+            <svg className="tv-sun" viewBox="0 0 40 40" aria-hidden="true"><path d={sunPath(20, 20, 19, 8, 12)} fill="var(--sys-tuvi)" /></svg>
+            <div className="tv-cuc">{chart.cuc.name}</div>
+            <div className="tv-sub">{chart.yearCanChi} · tháng {chart.lunar.month}{chart.lunar.leap ? ' nhuận' : ''} · ngày {chart.lunar.day} · giờ {chart.hour}</div>
+            <dl className="tv-facts">
+              <dt>Mệnh</dt><dd>{chart.palaces[chart.menhPalace]!.branchName}</dd>
+              <dt>Thân</dt><dd>{chart.palaces[chart.thanPalace]!.branchName}</dd>
+              <dt>Bản mệnh</dt><dd><i className="dot" style={{ background: EL_VAR[chart.banMenh.element] }} aria-hidden="true" />{chart.banMenh.name}</dd>
+              <dt>Cục</dt><dd><i className="dot" style={{ background: EL_VAR[chart.cuc.element] }} aria-hidden="true" />hành {chart.cuc.element}</dd>
+              <dt>Âm dương</dt><dd>{chart.amDuongMenh}</dd>
+              <dt>Mệnh chủ</dt><dd>{chart.menhChu}</dd>
+              <dt>Thân chủ</dt><dd>{chart.thanChu}</dd>
+            </dl>
+            <div className="tv-sub">{chart.cucMenhRelation}</div>
+          </div>
+        </div>
+      </div>
+      <div className="legend tv-legend" aria-label="Chú thích">
+        <span>Màu chữ của sao là ngũ hành:</span>
+        {Object.entries(EL_VAR).map(([el, v]) => <span key={el}><i className="dot" style={{ background: v }} />{el}</span>)}
+        <span><b className="tv-chip">Tên cung</b>lĩnh vực</span>
+        <span style={{ color: 'var(--bronze)', fontWeight: 600 }}>Tứ Hóa</span>
+      </div>
+    </>
+  );
+}

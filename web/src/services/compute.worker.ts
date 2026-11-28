@@ -1,0 +1,57 @@
+// Runs every engine off the main thread. Input is untrusted (form or URL fragment): normalizeBirth validates it.
+import { normalizeBirth, type BirthInput, type BirthMoment } from '@laso/engines/time';
+import { numerology, type NumerologyResult } from '@laso/engines/numerology';
+import { destinyMatrix, type MatrixResult } from '@laso/engines/matrix';
+import { bazi, type BaziResult } from '@laso/engines/bazi';
+import { westernChart, type WesternResult, type WesternOptions } from '@laso/engines/western';
+import { tuvi, type TuviResult, type TuviOptions } from '@laso/engines/tuvi';
+import { read, synthesize, numerologyRequests, matrixRequests, baziRequests, westernRequests, tuviRequests, type Reading, type ThemeSynthesis } from '@laso/readings';
+
+export interface ComputeRequest {
+  input: BirthInput;
+  /** Hour branch (0 = Tý … 11 = Hợi) chosen for Tử Vi when the birth time is unknown. */
+  tuviHour?: number;
+  western?: WesternOptions;
+  tuviOptions?: TuviOptions;
+  forYear: number;
+}
+export interface ComputeResult {
+  moment: BirthMoment;
+  numerology: NumerologyResult | null;
+  matrix: MatrixResult;
+  bazi: BaziResult;
+  western: WesternResult;
+  tuvi: TuviResult | null;
+  readings: Reading[];
+  synthesis: ThemeSynthesis[];
+}
+export type WorkerReply = { ok: true; result: ComputeResult } | { ok: false; error: string };
+
+function compute(req: ComputeRequest): ComputeResult {
+  const moment = normalizeBirth(req.input);
+  const birth = moment.civil;
+  const name = moment.input.name?.trim();
+  const num = name ? numerology({ fullName: name, birth, forYear: req.forYear, forMonth: new Date().getMonth() + 1 }) : null;
+  const mat = destinyMatrix({ birth });
+  const bz = bazi(moment, { forYear: req.forYear });
+  const we = westernChart(moment, req.western ?? {});
+  let tv: TuviResult | null = null;
+  if (moment.timeKnown) tv = tuvi(moment, { ...req.tuviOptions, forYear: req.forYear });
+  else if (req.tuviHour !== undefined) {
+    const withHour = normalizeBirth({ ...moment.input, time: { h: 2 * req.tuviHour, mi: 0 } });
+    tv = tuvi(withHour, { ...req.tuviOptions, forYear: req.forYear });
+  }
+  const requests = [
+    ...(num ? numerologyRequests(num) : []), ...matrixRequests(mat), ...baziRequests(bz), ...westernRequests(we), ...(tv ? tuviRequests(tv) : []),
+  ];
+  const readings = read(requests);
+  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, synthesis: synthesize(readings) };
+}
+
+self.onmessage = (e: MessageEvent<ComputeRequest>) => {
+  try {
+    self.postMessage({ ok: true, result: compute(e.data) } satisfies WorkerReply);
+  } catch (err) {
+    self.postMessage({ ok: false, error: err instanceof Error ? err.message : String(err) } satisfies WorkerReply);
+  }
+};

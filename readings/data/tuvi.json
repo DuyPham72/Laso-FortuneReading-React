@@ -1,0 +1,437 @@
+{
+ "system": "tuvi",
+ "entries": [
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.tu_vi",
+   "key": "tuvi.star.tu_vi",
+   "title": "Tử Vi tại cung {palace}",
+   "summary": "Đế tinh: tự trọng, có trách nhiệm, thích tổ chức và dẫn dắt.",
+   "detail": "Tử Vi là sao chủ của cả hệ, tượng trưng cho sự đứng đắn và khả năng gánh vác. Bài học là lắng nghe và không ôm hết mọi việc. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "leader",
+    "responsible"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.liem_trinh",
+   "key": "tuvi.star.liem_trinh",
+   "title": "Liêm Trinh tại cung {palace}",
+   "summary": "Có nguyên tắc riêng, nhiệt huyết, cá tính rõ.",
+   "detail": "Liêm Trinh gắn với sự cương trực và tinh thần cầu tiến. Bài học là mềm mỏng hơn khi khác quan điểm với người khác. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "expressive"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.thien_dong",
+   "key": "tuvi.star.thien_dong",
+   "title": "Thiên Đồng tại cung {palace}",
+   "summary": "Phúc tinh: hiền hòa, dễ gần, thích sự thoải mái.",
+   "detail": "Thiên Đồng gắn với tính lạc quan, biết hưởng thụ và hòa đồng. Bài học là chủ động hơn với mục tiêu của mình. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "caring"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.vu_khuc",
+   "key": "tuvi.star.vu_khuc",
+   "title": "Vũ Khúc tại cung {palace}",
+   "summary": "Tài tinh: quyết đoán, thực tế, giỏi quản lý tiền bạc.",
+   "detail": "Vũ Khúc gắn với sự cương nghị và năng lực làm kinh tế. Bài học là cởi mở cảm xúc trong các quan hệ thân thiết. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.thai_duong",
+   "key": "tuvi.star.thai_duong",
+   "title": "Thái Dương tại cung {palace}",
+   "summary": "Nhiệt tình, hào phóng, thích cống hiến cho tập thể.",
+   "detail": "Thái Dương như mặt trời: sáng, ấm và muốn lan tỏa. Bài học là giữ sức, không cho đi đến kiệt quệ. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "sociable",
+    "leader"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.thien_co",
+   "key": "tuvi.star.thien_co",
+   "title": "Thiên Cơ tại cung {palace}",
+   "summary": "Mưu trí, linh hoạt, thích suy tính và cải tiến.",
+   "detail": "Thiên Cơ gắn với trí óc nhanh và khả năng lập kế hoạch. Bài học là bớt lo nghĩ và tin vào quyết định đã chọn. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "learning"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.thien_phu",
+   "key": "tuvi.star.thien_phu",
+   "title": "Thiên Phủ tại cung {palace}",
+   "summary": "Kho tàng: ổn định, cẩn trọng, biết giữ gìn và tích lũy.",
+   "detail": "Thiên Phủ gắn với sự điềm đạm, khoan hòa và quản lý tốt. Bài học là dám thay đổi khi cần. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "cautious",
+    "responsible"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.thai_am",
+   "key": "tuvi.star.thai_am",
+   "title": "Thái Âm tại cung {palace}",
+   "summary": "Dịu dàng, nhạy cảm, chu đáo và giàu trí tưởng tượng.",
+   "detail": "Thái Âm như mặt trăng: tĩnh, mềm và có chiều sâu cảm xúc. Bài học là nói ra mong muốn của mình. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "sensitive",
+    "caring",
+    "intuitive"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.tham_lang",
+   "key": "tuvi.star.tham_lang",
+   "title": "Tham Lang tại cung {palace}",
+   "summary": "Đa tài, ham trải nghiệm, giỏi giao thiệp.",
+   "detail": "Tham Lang gắn với sức hút, nhiều sở thích và khả năng thích nghi. Bài học là chọn lọc điều mình theo đuổi. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "sociable",
+    "adventurous",
+    "creative"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.cu_mon",
+   "key": "tuvi.star.cu_mon",
+   "title": "Cự Môn tại cung {palace}",
+   "summary": "Giỏi ngôn ngữ, lý luận, hay đặt câu hỏi.",
+   "detail": "Cự Môn gắn với khả năng phân tích và tranh luận. Bài học là chọn lời nói nhẹ nhàng để tránh hiểu lầm. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "expressive"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.thien_tuong",
+   "key": "tuvi.star.thien_tuong",
+   "title": "Thiên Tướng tại cung {palace}",
+   "summary": "Ấn tinh: công bằng, sẵn lòng giúp đỡ, giữ lễ nghĩa.",
+   "detail": "Thiên Tướng gắn với sự chính trực và vai trò người hỗ trợ đáng tin. Bài học là đặt ưu tiên cho bản thân đúng lúc. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "responsible"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.thien_luong",
+   "key": "tuvi.star.thien_luong",
+   "title": "Thiên Lương tại cung {palace}",
+   "summary": "Ấm tinh: che chở, nguyên tắc, giống người thầy.",
+   "detail": "Thiên Lương gắn với sự bao dung, hiểu biết và tinh thần bảo bọc. Bài học là để người khác tự trưởng thành. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "learning"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.that_sat",
+   "key": "tuvi.star.that_sat",
+   "title": "Thất Sát tại cung {palace}",
+   "summary": "Tướng tinh: dũng cảm, độc lập, quyết đoán.",
+   "detail": "Thất Sát gắn với ý chí mạnh và khả năng đương đầu thử thách. Bài học là cân nhắc trước khi hành động và chăm sóc sức bền của mình. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.pha_quan",
+   "key": "tuvi.star.pha_quan",
+   "title": "Phá Quân tại cung {palace}",
+   "summary": "Đổi mới, dám bỏ cái cũ để xây cái mới.",
+   "detail": "Phá Quân gắn với tinh thần tiên phong và không ngại thay đổi. Bài học là hoàn thành trước khi bắt đầu chặng tiếp theo. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "change",
+    "adventurous",
+    "free"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.star.tu_vi.menh",
+   "key": "tuvi.star.tu_vi.menh",
+   "title": "Tử Vi tại cung Mệnh",
+   "summary": "Người có lòng tự trọng cao, muốn làm chủ cuộc đời và gánh vác cho người thân.",
+   "detail": "Tử Vi thủ Mệnh thường được xem là cách cục có phong thái điềm đạm và tinh thần trách nhiệm. Bài học là tránh cầu toàn và biết nhờ người khác hỗ trợ. Ý nghĩa cụ thể còn tùy cung đóng, độ sáng của sao và các sao đi cùng.",
+   "tone": "supportive",
+   "labels": [
+    "leader",
+    "responsible",
+    "independent"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.palace.menh.empty",
+   "key": "tuvi.palace.menh.empty",
+   "title": "Mệnh vô chính diệu",
+   "summary": "Cung Mệnh không có chính tinh: tính cách chịu ảnh hưởng nhiều từ cung đối diện (Thiên Di) và các phụ tinh.",
+   "detail": "Theo truyền thống, Mệnh vô chính diệu thường được đọc qua chính tinh ở cung Thiên Di. Nhiều người hiểu đây là tính cách linh hoạt, dễ thích nghi với hoàn cảnh.",
+   "tone": "neutral",
+   "labels": [
+    "free"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.palace._fallback",
+   "key": "tuvi.palace._fallback",
+   "title": "Cung {palace} vô chính diệu",
+   "summary": "Cung {palace} không có chính tinh.",
+   "detail": "Theo truyền thống, cung vô chính diệu thường được đọc qua chính tinh ở cung xung chiếu và các phụ tinh. Phần luận giải chi tiết đang được soạn.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi.annual.tieu_han._fallback",
+   "key": "tuvi.annual.tieu_han._fallback",
+   "title": "Năm {year}: tiểu hạn tại cung {palace}",
+   "summary": "Năm {year}, tiểu hạn đi vào cung {palace}.",
+   "detail": "Tiểu hạn chỉ ra lĩnh vực được chú ý nhiều trong năm, theo quan niệm truyền thống. Hãy xem như gợi ý để quan tâm đến mảng {palace}; phần luận giải chi tiết đang được soạn.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi._fallback",
+   "key": "tuvi._fallback",
+   "title": "{star}",
+   "summary": "Chưa có luận giải riêng cho mục này.",
+   "detail": "Phần luận giải chi tiết đang được soạn.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Quy luật tương sinh, tương khắc của ngũ hành; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "tuvi.element.relation.hoa",
+   "key": "tuvi.element.relation.hoa",
+   "title": "Cung {palace} cùng hành với Bản mệnh",
+   "summary": "Cung {palace} hành {palaceElement}, cùng hành {menhElement} với Bản mệnh của bạn.",
+   "detail": "Hai hành giống nhau thường được hiểu là sự hòa hợp: lĩnh vực {area} hợp với bản tính của bạn và dễ tạo cảm giác quen thuộc. Đây là một cách nhìn theo ngũ hành để tham khảo, không phải lời phán định.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Quy luật tương sinh, tương khắc của ngũ hành; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "tuvi.element.relation.menh_sinh_cung",
+   "key": "tuvi.element.relation.menh_sinh_cung",
+   "title": "Bản mệnh sinh cung {palace}",
+   "summary": "{menhElement} sinh {palaceElement}: Bản mệnh nuôi dưỡng lĩnh vực {area}.",
+   "detail": "Bạn có xu hướng dành nhiều tâm sức cho lĩnh vực {area}. Điều này giúp nó phát triển; chỉ cần nhớ giữ sức cho chính mình. Đây là một cách nhìn theo ngũ hành để tham khảo, không phải lời phán định.",
+   "tone": "neutral",
+   "labels": [
+    "caring"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Quy luật tương sinh, tương khắc của ngũ hành; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "tuvi.element.relation.cung_sinh_menh",
+   "key": "tuvi.element.relation.cung_sinh_menh",
+   "title": "Cung {palace} sinh Bản mệnh",
+   "summary": "{palaceElement} sinh {menhElement}: lĩnh vực {area} nâng đỡ bạn.",
+   "detail": "Theo vòng tương sinh, lĩnh vực {area} thường là nguồn năng lượng và sự hỗ trợ cho bạn. Đây là một cách nhìn theo ngũ hành để tham khảo, không phải lời phán định.",
+   "tone": "supportive",
+   "labels": [
+    "connect"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Quy luật tương sinh, tương khắc của ngũ hành; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "tuvi.element.relation.menh_khac_cung",
+   "key": "tuvi.element.relation.menh_khac_cung",
+   "title": "Bản mệnh khắc cung {palace}",
+   "summary": "{menhElement} khắc {palaceElement}: bạn muốn chủ động với lĩnh vực {area}.",
+   "detail": "Bạn có thể muốn tự quyết và kiểm soát lĩnh vực {area}. Sự mềm mỏng và lắng nghe giúp mọi việc ở đây trơn tru hơn. Đây là một cách nhìn theo ngũ hành để tham khảo, không phải lời phán định.",
+   "tone": "challenge",
+   "labels": [
+    "independent"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Quy luật tương sinh, tương khắc của ngũ hành; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "tuvi.element.relation.cung_khac_menh",
+   "key": "tuvi.element.relation.cung_khac_menh",
+   "title": "Cung {palace} khắc Bản mệnh",
+   "summary": "{palaceElement} khắc {menhElement}: lĩnh vực {area} đòi hỏi bạn rèn luyện.",
+   "detail": "Lĩnh vực {area} có thể cần bạn nỗ lực và kiên nhẫn hơn những lĩnh vực khác. Đó cũng là nơi bạn trưởng thành nhiều nhất. Đây là một cách nhìn theo ngũ hành để tham khảo, không phải lời phán định.",
+   "tone": "challenge",
+   "labels": [
+    "steady"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Quy luật tương sinh, tương khắc của ngũ hành; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "tuvi.amduong.thuan",
+   "key": "tuvi.amduong.thuan",
+   "title": "Âm dương thuận lý",
+   "summary": "Năm sinh và cung Mệnh cùng âm dương.",
+   "detail": "Theo truyền thống, thuận lý gợi ý nhịp sống ít trái chiều giữa bản tính và hoàn cảnh. Đây chỉ là một sắc thái của lá số.",
+   "tone": "neutral",
+   "labels": [
+    "harmonious"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Quy luật tương sinh, tương khắc của ngũ hành; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "tuvi.amduong.nghich",
+   "key": "tuvi.amduong.nghich",
+   "title": "Âm dương nghịch lý",
+   "summary": "Năm sinh và cung Mệnh khác âm dương.",
+   "detail": "Theo truyền thống, nghịch lý gợi ý bạn hay tự tìm con đường riêng, khác với dự tính ban đầu. Đây chỉ là một sắc thái của lá số, không phải điều xấu.",
+   "tone": "neutral",
+   "labels": [
+    "independent"
+   ]
+  }
+ ]
+}

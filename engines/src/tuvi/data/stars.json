@@ -1,0 +1,768 @@
+{
+ "source": "lasotuvi (MIT, (c) 2016 doanguyen) — Sao.py",
+ "stars": {
+  "saoTuVi": {
+   "id": 1,
+   "name": "Tử vi",
+   "element": "O",
+   "kind": 1,
+   "group": "Đế tinh"
+  },
+  "saoLiemTrinh": {
+   "id": 2,
+   "name": "Liêm trinh",
+   "element": "H",
+   "kind": 1,
+   "group": "Bắc đẩu tinh"
+  },
+  "saoThienDong": {
+   "id": 3,
+   "name": "Thiên đồng",
+   "element": "T",
+   "kind": 1,
+   "group": "Bắc đẩu tinh"
+  },
+  "saoVuKhuc": {
+   "id": 4,
+   "name": "Vũ khúc",
+   "element": "K",
+   "kind": 1,
+   "group": "Bắc đẩu tinh"
+  },
+  "saoThaiDuong": {
+   "id": 5,
+   "name": "Thái Dương",
+   "element": "H",
+   "kind": 1,
+   "group": "Nam đẩu tinh"
+  },
+  "saoThienCo": {
+   "id": 6,
+   "name": "Thiên cơ",
+   "element": "M",
+   "kind": 1,
+   "group": "Nam đẩu tinh"
+  },
+  "saoThienPhu": {
+   "id": 7,
+   "name": "Thiên phủ",
+   "element": "O",
+   "kind": 1,
+   "group": "Nam đẩu tinh"
+  },
+  "saoThaiAm": {
+   "id": 8,
+   "name": "Thái âm",
+   "element": "T",
+   "kind": 1,
+   "group": "Bắc đẩu tinh"
+  },
+  "saoThamLang": {
+   "id": 9,
+   "name": "Tham lang",
+   "element": "T",
+   "kind": 1,
+   "group": "Bắc đẩu tinh"
+  },
+  "saoCuMon": {
+   "id": 10,
+   "name": "Cự môn",
+   "element": "T",
+   "kind": 1,
+   "group": "Bắc đẩu tinh"
+  },
+  "saoThienTuong": {
+   "id": 11,
+   "name": "Thiên tướng",
+   "element": "T",
+   "kind": 1,
+   "group": "Nam đẩu tinh"
+  },
+  "saoThienLuong": {
+   "id": 12,
+   "name": "Thiên lương",
+   "element": "M",
+   "kind": 1,
+   "group": "Nam đẩu tinh"
+  },
+  "saoThatSat": {
+   "id": 13,
+   "name": "Thất sát",
+   "element": "K",
+   "kind": 1,
+   "group": "Nam đẩu tinh"
+  },
+  "saoPhaQuan": {
+   "id": 14,
+   "name": "Phá quân",
+   "element": "T",
+   "kind": 1,
+   "group": "Bắc đẩu tinh"
+  },
+  "saoThaiTue": {
+   "id": 15,
+   "name": "Thái tuế",
+   "element": "H",
+   "kind": 15,
+   "group": ""
+  },
+  "saoThieuDuong": {
+   "id": 16,
+   "name": "Thiếu dương",
+   "element": "H",
+   "kind": 5,
+   "group": ""
+  },
+  "saoTangMon": {
+   "id": 17,
+   "name": "Tang môn",
+   "element": "M",
+   "kind": 12,
+   "group": ""
+  },
+  "saoThieuAm": {
+   "id": 18,
+   "name": "Thiếu âm",
+   "element": "T",
+   "kind": 5,
+   "group": ""
+  },
+  "saoQuanPhu3": {
+   "id": 19,
+   "name": "Quan phù",
+   "element": "H",
+   "kind": 12,
+   "group": ""
+  },
+  "saoTuPhu": {
+   "id": 20,
+   "name": "Tử phù",
+   "element": "K",
+   "kind": 12,
+   "group": ""
+  },
+  "saoTuePha": {
+   "id": 21,
+   "name": "Tuế phá",
+   "element": "H",
+   "kind": 12,
+   "group": ""
+  },
+  "saoLongDuc": {
+   "id": 22,
+   "name": "Long đức",
+   "element": "T",
+   "kind": 5,
+   "group": ""
+  },
+  "saoBachHo": {
+   "id": 23,
+   "name": "Bạch hổ",
+   "element": "K",
+   "kind": 12,
+   "group": ""
+  },
+  "saoPhucDuc": {
+   "id": 24,
+   "name": "Phúc đức",
+   "element": "O",
+   "kind": 5,
+   "group": ""
+  },
+  "saoDieuKhach": {
+   "id": 25,
+   "name": "Điếu khách",
+   "element": "H",
+   "kind": 12,
+   "group": ""
+  },
+  "saoTrucPhu": {
+   "id": 26,
+   "name": "Trực phù",
+   "element": "K",
+   "kind": 16,
+   "group": ""
+  },
+  "saoLocTon": {
+   "id": 27,
+   "name": "Lộc tồn",
+   "element": "O",
+   "kind": 3,
+   "group": "Bắc đẩu tinh"
+  },
+  "saoBacSy": {
+   "id": 109,
+   "name": "Bác sỹ",
+   "element": "T",
+   "kind": 5,
+   "group": ""
+  },
+  "saoLucSi": {
+   "id": 28,
+   "name": "Lực sĩ",
+   "element": "H",
+   "kind": 2,
+   "group": ""
+  },
+  "saoThanhLong": {
+   "id": 29,
+   "name": "Thanh long",
+   "element": "T",
+   "kind": 5,
+   "group": ""
+  },
+  "saoTieuHao": {
+   "id": 30,
+   "name": "Tiểu hao",
+   "element": "H",
+   "kind": 12,
+   "group": ""
+  },
+  "saoTuongQuan": {
+   "id": 31,
+   "name": "Tướng quân",
+   "element": "M",
+   "kind": 4,
+   "group": ""
+  },
+  "saoTauThu": {
+   "id": 32,
+   "name": "Tấu thư",
+   "element": "K",
+   "kind": 3,
+   "group": ""
+  },
+  "saoPhiLiem": {
+   "id": 33,
+   "name": "Phi liêm",
+   "element": "H",
+   "kind": 2,
+   "group": ""
+  },
+  "saoHyThan": {
+   "id": 34,
+   "name": "Hỷ thần",
+   "element": "H",
+   "kind": 5,
+   "group": ""
+  },
+  "saoBenhPhu": {
+   "id": 35,
+   "name": "Bệnh phù",
+   "element": "O",
+   "kind": 12,
+   "group": ""
+  },
+  "saoDaiHao": {
+   "id": 36,
+   "name": "Đại hao",
+   "element": "H",
+   "kind": 12,
+   "group": ""
+  },
+  "saoPhucBinh": {
+   "id": 37,
+   "name": "Phục binh",
+   "element": "H",
+   "kind": 13,
+   "group": ""
+  },
+  "saoQuanPhu2": {
+   "id": 38,
+   "name": "Quan phù",
+   "element": "H",
+   "kind": 12,
+   "group": ""
+  },
+  "saoTrangSinh": {
+   "id": 39,
+   "name": "Tràng sinh",
+   "element": "T",
+   "kind": 5,
+   "group": ""
+  },
+  "saoMocDuc": {
+   "id": 40,
+   "name": "Mộc dục",
+   "element": "T",
+   "kind": 14,
+   "group": ""
+  },
+  "saoQuanDoi": {
+   "id": 41,
+   "name": "Quan đới",
+   "element": "K",
+   "kind": 4,
+   "group": ""
+  },
+  "saoLamQuan": {
+   "id": 42,
+   "name": "Lâm quan",
+   "element": "K",
+   "kind": 7,
+   "group": ""
+  },
+  "saoDeVuong": {
+   "id": 43,
+   "name": "Đế vượng",
+   "element": "K",
+   "kind": 5,
+   "group": ""
+  },
+  "saoSuy": {
+   "id": 44,
+   "name": "Suy",
+   "element": "T",
+   "kind": 12,
+   "group": ""
+  },
+  "saoBenh": {
+   "id": 45,
+   "name": "Bệnh",
+   "element": "H",
+   "kind": 12,
+   "group": ""
+  },
+  "saoTu": {
+   "id": 46,
+   "name": "Tử",
+   "element": "H",
+   "kind": 12,
+   "group": ""
+  },
+  "saoMo": {
+   "id": 47,
+   "name": "Mộ",
+   "element": "O",
+   "kind": 2,
+   "group": ""
+  },
+  "saoTuyet": {
+   "id": 48,
+   "name": "Tuyệt",
+   "element": "O",
+   "kind": 12,
+   "group": ""
+  },
+  "saoThai": {
+   "id": 49,
+   "name": "Thai",
+   "element": "O",
+   "kind": 14,
+   "group": ""
+  },
+  "saoDuong": {
+   "id": 50,
+   "name": "Dưỡng",
+   "element": "M",
+   "kind": 2,
+   "group": ""
+  },
+  "saoDaLa": {
+   "id": 51,
+   "name": "Đà la",
+   "element": "K",
+   "kind": 11,
+   "group": ""
+  },
+  "saoKinhDuong": {
+   "id": 52,
+   "name": "Kình dương",
+   "element": "K",
+   "kind": 11,
+   "group": ""
+  },
+  "saoDiaKhong": {
+   "id": 53,
+   "name": "Địa không",
+   "element": "H",
+   "kind": 11,
+   "group": ""
+  },
+  "saoDiaKiep": {
+   "id": 54,
+   "name": "Địa kiếp",
+   "element": "H",
+   "kind": 11,
+   "group": ""
+  },
+  "saoLinhTinh": {
+   "id": 55,
+   "name": "Linh tinh",
+   "element": "H",
+   "kind": 11,
+   "group": ""
+  },
+  "saoHoaTinh": {
+   "id": 56,
+   "name": "Hỏa tinh",
+   "element": "H",
+   "kind": 11,
+   "group": ""
+  },
+  "saoVanXuong": {
+   "id": 57,
+   "name": "Văn xương",
+   "element": "K",
+   "kind": 6,
+   "group": ""
+  },
+  "saoVanKhuc": {
+   "id": 58,
+   "name": "Văn Khúc",
+   "element": "T",
+   "kind": 6,
+   "group": ""
+  },
+  "saoThienKhoi": {
+   "id": 59,
+   "name": "Thiên khôi",
+   "element": "H",
+   "kind": 6,
+   "group": ""
+  },
+  "saoThienViet": {
+   "id": 60,
+   "name": "Thiên việt",
+   "element": "H",
+   "kind": 6,
+   "group": ""
+  },
+  "saoTaPhu": {
+   "id": 61,
+   "name": "Tả phù",
+   "element": "O",
+   "kind": 2,
+   "group": ""
+  },
+  "saoHuuBat": {
+   "id": 62,
+   "name": "Hữu bật",
+   "element": "O",
+   "kind": 2,
+   "group": ""
+  },
+  "saoLongTri": {
+   "id": 63,
+   "name": "Long trì",
+   "element": "T",
+   "kind": 3,
+   "group": ""
+  },
+  "saoPhuongCac": {
+   "id": 64,
+   "name": "Phượng các",
+   "element": "O",
+   "kind": 3,
+   "group": ""
+  },
+  "saoTamThai": {
+   "id": 65,
+   "name": "Tam thai",
+   "element": "M",
+   "kind": 7,
+   "group": ""
+  },
+  "saoBatToa": {
+   "id": 66,
+   "name": "Bát tọa",
+   "element": "T",
+   "kind": 7,
+   "group": ""
+  },
+  "saoAnQuang": {
+   "id": 67,
+   "name": "Ân quang",
+   "element": "M",
+   "kind": 3,
+   "group": ""
+  },
+  "saoThienQuy": {
+   "id": 68,
+   "name": "Thiên quý",
+   "element": "O",
+   "kind": 3,
+   "group": ""
+  },
+  "saoThienKhoc": {
+   "id": 69,
+   "name": "Thiên khốc",
+   "element": "T",
+   "kind": 12,
+   "group": ""
+  },
+  "saoThienHu": {
+   "id": 70,
+   "name": "Thiên hư",
+   "element": "T",
+   "kind": 12,
+   "group": ""
+  },
+  "saoThienDuc": {
+   "id": 71,
+   "name": "Thiên đức",
+   "element": "H",
+   "kind": 5,
+   "group": ""
+  },
+  "saoNguyetDuc": {
+   "id": 72,
+   "name": "Nguyệt đức",
+   "element": "H",
+   "kind": 5,
+   "group": ""
+  },
+  "saoThienHinh": {
+   "id": 73,
+   "name": "Thiên hình",
+   "element": "H",
+   "kind": 15,
+   "group": ""
+  },
+  "saoThienRieu": {
+   "id": 74,
+   "name": "Thiên riêu",
+   "element": "T",
+   "kind": 13,
+   "group": ""
+  },
+  "saoThienY": {
+   "id": 75,
+   "name": "Thiên y",
+   "element": "T",
+   "kind": 5,
+   "group": ""
+  },
+  "saoQuocAn": {
+   "id": 76,
+   "name": "Quốc ấn",
+   "element": "O",
+   "kind": 6,
+   "group": ""
+  },
+  "saoDuongPhu": {
+   "id": 77,
+   "name": "Đường phù",
+   "element": "M",
+   "kind": 4,
+   "group": ""
+  },
+  "saoDaoHoa": {
+   "id": 78,
+   "name": "Đào hoa",
+   "element": "M",
+   "kind": 8,
+   "group": ""
+  },
+  "saoHongLoan": {
+   "id": 79,
+   "name": "Hồng loan",
+   "element": "T",
+   "kind": 8,
+   "group": ""
+  },
+  "saoThienHy": {
+   "id": 80,
+   "name": "Thiên hỷ",
+   "element": "T",
+   "kind": 5,
+   "group": ""
+  },
+  "saoThienGiai": {
+   "id": 81,
+   "name": "Thiên giải",
+   "element": "H",
+   "kind": 5,
+   "group": ""
+  },
+  "saoDiaGiai": {
+   "id": 82,
+   "name": "Địa giải",
+   "element": "O",
+   "kind": 5,
+   "group": ""
+  },
+  "saoGiaiThan": {
+   "id": 83,
+   "name": "Giải thần",
+   "element": "M",
+   "kind": 5,
+   "group": ""
+  },
+  "saoThaiPhu": {
+   "id": 84,
+   "name": "Thai phụ",
+   "element": "K",
+   "kind": 6,
+   "group": ""
+  },
+  "saoPhongCao": {
+   "id": 85,
+   "name": "Phong cáo",
+   "element": "O",
+   "kind": 4,
+   "group": ""
+  },
+  "saoThienTai": {
+   "id": 86,
+   "name": "Thiên tài",
+   "element": "O",
+   "kind": 2,
+   "group": ""
+  },
+  "saoThienTho": {
+   "id": 87,
+   "name": "Thiên thọ",
+   "element": "O",
+   "kind": 5,
+   "group": ""
+  },
+  "saoThienThuong": {
+   "id": 88,
+   "name": "Thiên thương",
+   "element": "O",
+   "kind": 12,
+   "group": ""
+  },
+  "saoThienSu": {
+   "id": 89,
+   "name": "Thiên sứ",
+   "element": "T",
+   "kind": 12,
+   "group": ""
+  },
+  "saoThienLa": {
+   "id": 90,
+   "name": "Thiên la",
+   "element": "O",
+   "kind": 12,
+   "group": ""
+  },
+  "saoDiaVong": {
+   "id": 91,
+   "name": "Địa võng",
+   "element": "O",
+   "kind": 12,
+   "group": ""
+  },
+  "saoHoaKhoa": {
+   "id": 92,
+   "name": "Hóa khoa",
+   "element": "T",
+   "kind": 5,
+   "group": ""
+  },
+  "saoHoaQuyen": {
+   "id": 93,
+   "name": "Hóa quyền",
+   "element": "T",
+   "kind": 4,
+   "group": ""
+  },
+  "saoHoaLoc": {
+   "id": 94,
+   "name": "Hóa lộc",
+   "element": "M",
+   "kind": 3,
+   "group": ""
+  },
+  "saoHoaKy": {
+   "id": 95,
+   "name": "Hóa kỵ",
+   "element": "T",
+   "kind": 13,
+   "group": ""
+  },
+  "saoCoThan": {
+   "id": 96,
+   "name": "Cô thần",
+   "element": "O",
+   "kind": 13,
+   "group": ""
+  },
+  "saoQuaTu": {
+   "id": 97,
+   "name": "Quả tú",
+   "element": "O",
+   "kind": 13,
+   "group": ""
+  },
+  "saoThienMa": {
+   "id": 98,
+   "name": "Thiên mã",
+   "element": "H",
+   "kind": 3,
+   "group": ""
+  },
+  "saoPhaToai": {
+   "id": 99,
+   "name": "Phá toái",
+   "element": "H",
+   "kind": 12,
+   "group": ""
+  },
+  "saoThienQuan": {
+   "id": 100,
+   "name": "Thiên quan",
+   "element": "H",
+   "kind": 5,
+   "group": ""
+  },
+  "saoThienPhuc": {
+   "id": 101,
+   "name": "Thiên phúc",
+   "element": "H",
+   "kind": 5,
+   "group": ""
+  },
+  "saoLuuHa": {
+   "id": 102,
+   "name": "Lưu hà",
+   "element": "T",
+   "kind": 12,
+   "group": ""
+  },
+  "saoThienTru": {
+   "id": 103,
+   "name": "Thiên trù",
+   "element": "O",
+   "kind": 5,
+   "group": ""
+  },
+  "saoKiepSat": {
+   "id": 104,
+   "name": "Kiếp sát",
+   "element": "H",
+   "kind": 11,
+   "group": ""
+  },
+  "saoHoaCai": {
+   "id": 105,
+   "name": "Hoa cái",
+   "element": "K",
+   "kind": 14,
+   "group": ""
+  },
+  "saoVanTinh": {
+   "id": 106,
+   "name": "Văn tinh",
+   "element": "H",
+   "kind": 6,
+   "group": ""
+  },
+  "saoDauQuan": {
+   "id": 107,
+   "name": "Đẩu quân",
+   "element": "H",
+   "kind": 5,
+   "group": ""
+  },
+  "saoThienKhong": {
+   "id": 108,
+   "name": "Thiên không",
+   "element": "T",
+   "kind": 11,
+   "group": ""
+  }
+ }
+}

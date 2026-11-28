@@ -1,0 +1,98 @@
+// Summary card (1080×1350 PNG) drawn on a canvas in the browser; nothing is uploaded.
+import type { ComputeResult } from './compute.worker';
+
+const W = 1080, H = 1350;
+const C = { ground: '#e7e4dd', surface: '#f3f1ec', ink: '#1f1b17', muted: '#5f564d', shell: '#2f2a24', shellInk: '#efe9df', sun: '#b07a3c', bronze: '#9c5f24' };
+const SYS: [keyof ComputeResult['synthesis'][number]['bySystem'], string, string][] = [
+  ['western', '#4f6787', 'Bản đồ sao'], ['tuvi', '#3f7f6b', 'Tử Vi'], ['bazi', '#8a4a2a', 'Bát Tự'], ['numerology', '#8a6d20', 'Thần số học'], ['matrix', '#9b5f63', 'Ma trận'],
+];
+const FONT = "'Be Vietnam Pro', system-ui, sans-serif";
+
+function sun(ctx: CanvasRenderingContext2D, cx: number, cy: number, rOut: number, rIn: number) {
+  ctx.beginPath();
+  for (let i = 0; i < 24; i++) {
+    const r = i % 2 ? rIn : rOut, a = ((i * 15 - 90) * Math.PI) / 180;
+    ctx.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a));
+  }
+  ctx.closePath();
+  ctx.fill();
+}
+
+export async function drawSummary(r: ComputeResult): Promise<Blob> {
+  await document.fonts.ready;
+  const canvas = document.createElement('canvas');
+  canvas.width = W; canvas.height = H;
+  const ctx = canvas.getContext('2d')!;
+  ctx.fillStyle = C.ground; ctx.fillRect(0, 0, W, H);
+  // shell band
+  ctx.fillStyle = C.shell; ctx.fillRect(0, 0, W, 150);
+  ctx.fillStyle = C.sun; sun(ctx, 92, 75, 34, 13);
+  ctx.fillStyle = C.shellInk; ctx.font = `700 46px ${FONT}`; ctx.fillText('Laso', 142, 92);
+  const m = r.moment;
+  ctx.font = `500 26px ${FONT}`; ctx.textAlign = 'right';
+  ctx.fillText(m.input.name ?? '', W - 60, 68);
+  ctx.fillStyle = '#cfc5b7';
+  ctx.fillText(`${m.civil.d}/${m.civil.m}/${m.civil.y}${m.timeKnown ? ` · ${String(m.civil.h).padStart(2, '0')}:${String(m.civil.mi).padStart(2, '0')}` : ''} · âm lịch ${m.lunar.day}/${m.lunar.month}/${m.lunar.year}`, W - 60, 108);
+  ctx.textAlign = 'left';
+
+  // drum face: 5 rings × 9 themes
+  const cx = W / 2, cy = 560, rIn = 110, rOut = 360, ring = (rOut - rIn) / 5, step = (Math.PI * 2) / r.synthesis.length;
+  ctx.fillStyle = C.surface; ctx.beginPath(); ctx.arc(cx, cy, rOut + 40, 0, Math.PI * 2); ctx.fill();
+  r.synthesis.forEach((t, i) => {
+    const a0 = i * step - Math.PI / 2, a1 = a0 + step;
+    SYS.forEach(([s, color], k) => {
+      const rs = t.bySystem[s] ?? [], real = rs.some((x) => !x.fallback);
+      const r1 = rOut - k * ring, r0 = r1 - ring;
+      ctx.beginPath(); ctx.arc(cx, cy, r1, a0, a1); ctx.arc(cx, cy, r0, a1, a0, true); ctx.closePath();
+      ctx.globalAlpha = real ? 0.85 : rs.length ? 0.32 : 0.07; ctx.fillStyle = color; ctx.fill(); ctx.globalAlpha = 1;
+    });
+    t.convergent.forEach((_, k) => {
+      const a = a0 + (step * (k + 1)) / (t.convergent.length + 1);
+      ctx.strokeStyle = C.bronze; ctx.lineWidth = 4; ctx.beginPath();
+      ctx.moveTo(cx + rIn * Math.cos(a), cy + rIn * Math.sin(a)); ctx.lineTo(cx + rOut * Math.cos(a), cy + rOut * Math.sin(a)); ctx.stroke();
+    });
+    ctx.strokeStyle = C.surface; ctx.lineWidth = 3; ctx.beginPath();
+    ctx.moveTo(cx + rIn * Math.cos(a0), cy + rIn * Math.sin(a0)); ctx.lineTo(cx + (rOut + 40) * Math.cos(a0), cy + (rOut + 40) * Math.sin(a0)); ctx.stroke();
+    const mid = a0 + step / 2;
+    ctx.fillStyle = C.ink; ctx.font = `600 22px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(SHORT[t.theme] ?? t.title, cx + (rOut + 20) * Math.cos(mid), cy + (rOut + 20) * Math.sin(mid));
+  });
+  ctx.fillStyle = C.shell; ctx.beginPath(); ctx.arc(cx, cy, rIn, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = C.sun; sun(ctx, cx, cy, 100, 46);
+  ctx.fillStyle = C.shell; ctx.beginPath(); ctx.arc(cx, cy, 44, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = C.shellInk; ctx.font = `700 28px ${FONT}`; ctx.fillText(`${m.lunar.day}/${m.lunar.month}`, cx, cy);
+
+  // one line per system
+  const sun_ = r.western.positions.find((p) => p.body === 'Sun')!;
+  const menh = r.tuvi?.palaces[r.tuvi.menhPalace];
+  const lines: [string, string, string][] = [
+    ['#4f6787', 'Bản đồ sao', `Mặt Trời ở ${sun_.signName}${r.western.angles ? ` · Cung Mọc ${SIGNS[Math.floor(r.western.angles.asc / 30)]}` : ''}`],
+    ['#3f7f6b', 'Tử Vi', r.tuvi && menh ? `Mệnh ${menh.majorStars.map((s) => s.name).join(', ') || 'vô chính diệu'} · ${r.tuvi.cuc.name}` : 'Cần giờ sinh'],
+    ['#8a4a2a', 'Bát Tự', `Nhật chủ ${r.bazi.dayMaster.stem} ${r.bazi.dayMaster.element} · ${r.bazi.strength.verdict}`],
+    ['#8a6d20', 'Thần số học', r.numerology ? `Đường đời ${r.numerology.lifePath.value}` : 'Cần họ tên'],
+    ['#9b5f63', 'Ma trận', `Năng lượng trung tâm ${r.matrix.E.value}`],
+  ];
+  ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+  lines.forEach(([color, label, text], i) => {
+    const y = 1000 + i * 54;
+    ctx.fillStyle = color; ctx.beginPath(); ctx.arc(80, y - 9, 10, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = C.muted; ctx.font = `500 24px ${FONT}`; ctx.fillText(label, 104, y);
+    ctx.fillStyle = C.ink; ctx.font = `600 28px ${FONT}`; ctx.fillText(text, 290, y);
+  });
+  ctx.fillStyle = C.muted; ctx.font = `400 20px ${FONT}`;
+  ctx.fillText('Laso · tính trên trình duyệt · để tham khảo, chiêm nghiệm và giải trí', 60, H - 40);
+
+  return new Promise((ok, fail) => canvas.toBlob((b) => (b ? ok(b) : fail(new Error('Không tạo được ảnh'))), 'image/png'));
+}
+
+const SHORT: Record<string, string> = { core: 'Cốt lõi', emotion: 'Cảm xúc', mind: 'Tư duy', career: 'Sự nghiệp', money: 'Tiền bạc', relationships: 'Tình cảm', family: 'Gia đình', growth: 'Bài học', now: 'Hiện tại' };
+const SIGNS = ['Bạch Dương', 'Kim Ngưu', 'Song Tử', 'Cự Giải', 'Sư Tử', 'Xử Nữ', 'Thiên Bình', 'Bọ Cạp', 'Nhân Mã', 'Ma Kết', 'Bảo Bình', 'Song Ngư'];
+
+export async function downloadSummary(r: ComputeResult) {
+  const blob = await drawSummary(r);
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = `laso-${r.moment.civil.y}${String(r.moment.civil.m).padStart(2, '0')}${String(r.moment.civil.d).padStart(2, '0')}.png`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 5000);
+}

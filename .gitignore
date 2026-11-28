@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Test output
+test-results/
+playwright-report/
+
+# Data fetched by dev scripts
+tools/reference-charts/raw/
+
+# Claude Code and design-tool files (kept locally, not published)
+.claude/
+.impeccable/
+**/.impeccable/
+CLAUDE.md
+DESIGN.md
+PRODUCT.md
+docs/
+
+# Environment
+.env
+.env.*

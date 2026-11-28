@@ -1,0 +1,402 @@
+{
+ "system": "numerology",
+ "entries": [
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.1",
+   "key": "numerology.number.1",
+   "title": "{label} 1: Người khởi xướng",
+   "summary": "Thường muốn tự mình mở đường và quyết định theo cách riêng.",
+   "detail": "Số 1 gắn với sự chủ động: bạn có xu hướng thích bắt đầu việc mới, đặt mục tiêu rõ và chịu trách nhiệm về lựa chọn của mình. Điểm cần để ý là sự nóng vội hoặc ngại nhờ người khác giúp; học cách lắng nghe giúp năng lượng này đi xa hơn.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.2",
+   "key": "numerology.number.2",
+   "title": "{label} 2: Người kết nối",
+   "summary": "Nhạy với cảm xúc người khác, làm tốt khi có sự hợp tác.",
+   "detail": "Số 2 nghiêng về sự tinh tế và tinh thần đồng đội. Bạn thường giỏi lắng nghe, hòa giải và nhìn thấy điều người khác cần. Thử thách là đặt ranh giới cho bản thân và tin vào nhận định của chính mình, thay vì chỉ chiều theo người khác.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "sensitive",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.3",
+   "key": "numerology.number.3",
+   "title": "{label} 3: Người truyền cảm hứng",
+   "summary": "Giàu ý tưởng, thích biểu đạt qua lời nói, chữ viết hay nghệ thuật.",
+   "detail": "Số 3 gắn với sự vui tươi và sáng tạo. Bạn thường dễ kết bạn và có cách kể chuyện cuốn hút. Điều nên luyện là sự tập trung: chọn ít việc hơn nhưng làm đến nơi giúp tài năng được nhìn thấy rõ.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "creative",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.4",
+   "key": "numerology.number.4",
+   "title": "{label} 4: Người xây nền",
+   "summary": "Thực tế, có kế hoạch, coi trọng sự ổn định.",
+   "detail": "Số 4 nói về sự bền bỉ và trật tự. Bạn thường đáng tin cậy, làm việc có hệ thống và kiên nhẫn với kết quả lâu dài. Bài học là mềm dẻo hơn khi hoàn cảnh thay đổi, và cho phép bản thân nghỉ ngơi.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.5",
+   "key": "numerology.number.5",
+   "title": "{label} 5: Người trải nghiệm",
+   "summary": "Ưa tự do, tò mò, thích khám phá điều mới.",
+   "detail": "Số 5 mang năng lượng thay đổi và thích nghi. Bạn thường học nhanh qua trải nghiệm, hợp với môi trường năng động. Thử thách là duy trì cam kết đủ lâu để những gì bắt đầu có thể chín muồi.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.6",
+   "key": "numerology.number.6",
+   "title": "{label} 6: Người chăm lo",
+   "summary": "Có tinh thần trách nhiệm với gia đình và cộng đồng.",
+   "detail": "Số 6 gắn với sự quan tâm, hài hòa và cái đẹp. Bạn thường là chỗ dựa cho người xung quanh. Điều cần cân bằng là chăm lo cho chính mình và tránh ôm việc thay người khác.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.7",
+   "key": "numerology.number.7",
+   "title": "{label} 7: Người tìm hiểu",
+   "summary": "Thích suy ngẫm, phân tích, cần không gian riêng.",
+   "detail": "Số 7 hướng về chiều sâu: bạn thường đặt câu hỏi, tìm hiểu bản chất sự việc và tin vào trải nghiệm tự mình kiểm chứng. Thử thách là chia sẻ suy nghĩ với người khác, để không bị hiểu lầm là xa cách.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "reserved",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.8",
+   "key": "numerology.number.8",
+   "title": "{label} 8: Người tổ chức",
+   "summary": "Có tham vọng, giỏi quản lý nguồn lực và mục tiêu dài hạn.",
+   "detail": "Số 8 gắn với năng lực điều hành và tính thực tế về vật chất. Bạn thường muốn thấy kết quả cụ thể và sẵn sàng nỗ lực vì nó. Bài học là cân bằng giữa thành tựu và các mối quan hệ, giữa kiểm soát và tin tưởng.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "practical",
+    "leader"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.9",
+   "key": "numerology.number.9",
+   "title": "{label} 9: Người bao dung",
+   "summary": "Rộng lượng, quan tâm đến những điều lớn hơn bản thân.",
+   "detail": "Số 9 mang tinh thần nhân ái và lý tưởng. Bạn thường đồng cảm với nhiều kiểu người và muốn đóng góp cho cộng đồng. Thử thách là buông bỏ những gì đã qua và chăm lo nhu cầu của chính mình.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.11",
+   "key": "numerology.number.11",
+   "title": "{label} 11 (số Master): người truyền tải",
+   "summary": "Trực giác nhạy, dễ xúc động, thường truyền cảm hứng cho người khác.",
+   "detail": "Số 11 được xem là bản nâng cao của số 2: nhạy cảm và giàu trực giác, đôi khi kèm áp lực nội tâm. Bạn có thể là người gợi mở cho người khác. Giữ nhịp sống cân bằng và thời gian tĩnh lặng giúp năng lượng này ổn định.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "idealistic",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.22",
+   "key": "numerology.number.22",
+   "title": "{label} 22 (số Master): người kiến tạo",
+   "summary": "Kết hợp tầm nhìn lớn với khả năng làm việc thực tế.",
+   "detail": "Số 22 được xem là bản nâng cao của số 4: có thể biến ý tưởng lớn thành việc cụ thể. Kỳ vọng cao vào bản thân là điểm cần để ý; chia mục tiêu thành từng bước nhỏ giúp đường đi nhẹ nhàng hơn.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.number.33",
+   "key": "numerology.number.33",
+   "title": "{label} 33 (số Master): người nâng đỡ",
+   "summary": "Tinh thần phục vụ và chăm lo mạnh mẽ.",
+   "detail": "Số 33 được xem là bản nâng cao của số 6: hướng về sự chữa lành, dạy dỗ và chăm sóc. Bài học lớn là không hy sinh quá mức; bạn chỉ giúp người khác bền lâu khi chính mình được nuôi dưỡng.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.personal_year.1",
+   "key": "numerology.personal_year.1",
+   "title": "Năm cá nhân 1: Năm khởi đầu",
+   "summary": "Thời điểm hợp để bắt đầu dự định mới và chủ động hơn.",
+   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "tone": "neutral",
+   "labels": [
+    "newStart",
+    "independent"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.personal_year.2",
+   "key": "numerology.personal_year.2",
+   "title": "Năm cá nhân 2: Năm kết nối",
+   "summary": "Nhịp chậm hơn, hợp để vun đắp quan hệ và hợp tác.",
+   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "tone": "neutral",
+   "labels": [
+    "connect",
+    "cooperative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.personal_year.3",
+   "key": "numerology.personal_year.3",
+   "title": "Năm cá nhân 3: Năm biểu đạt",
+   "summary": "Hợp để sáng tạo, giao lưu và thể hiện bản thân.",
+   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "tone": "neutral",
+   "labels": [
+    "expressive",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.personal_year.4",
+   "key": "numerology.personal_year.4",
+   "title": "Năm cá nhân 4: Năm xây nền",
+   "summary": "Hợp để sắp xếp, làm việc có kế hoạch và củng cố.",
+   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "tone": "neutral",
+   "labels": [
+    "consolidate",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.personal_year.5",
+   "key": "numerology.personal_year.5",
+   "title": "Năm cá nhân 5: Năm thay đổi",
+   "summary": "Nhiều chuyển động và cơ hội mới; giữ sự linh hoạt.",
+   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "tone": "neutral",
+   "labels": [
+    "change",
+    "free"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.personal_year.6",
+   "key": "numerology.personal_year.6",
+   "title": "Năm cá nhân 6: Năm trách nhiệm",
+   "summary": "Gia đình và cam kết được chú ý nhiều hơn.",
+   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "tone": "neutral",
+   "labels": [
+    "responsible",
+    "caring"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.personal_year.7",
+   "key": "numerology.personal_year.7",
+   "title": "Năm cá nhân 7: Năm chiêm nghiệm",
+   "summary": "Hợp để học hỏi, nghỉ ngơi và nhìn lại bản thân.",
+   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "tone": "neutral",
+   "labels": [
+    "reflect",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.personal_year.8",
+   "key": "numerology.personal_year.8",
+   "title": "Năm cá nhân 8: Năm gặt hái",
+   "summary": "Hợp để tập trung vào mục tiêu và thành quả cụ thể.",
+   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "tone": "neutral",
+   "labels": [
+    "harvest",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.personal_year.9",
+   "key": "numerology.personal_year.9",
+   "title": "Năm cá nhân 9: Năm khép lại",
+   "summary": "Hợp để hoàn tất, buông bỏ điều không còn phù hợp và chuẩn bị chu kỳ mới.",
+   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "tone": "neutral",
+   "labels": [
+    "reflect",
+    "change"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.arrow._fallback",
+   "key": "numerology.arrow._fallback",
+   "title": "{label} {value}",
+   "summary": "Biểu đồ ngày sinh của bạn có mũi tên {value}.",
+   "detail": "Mũi tên là một hàng ba ô đều có (hoặc đều trống) trong lưới 3×3. Phần luận giải chi tiết cho mũi tên này đang được soạn.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology._fallback",
+   "key": "numerology._fallback",
+   "title": "{label} {value}",
+   "summary": "Chưa có luận giải riêng cho {label} {value}.",
+   "detail": "Phần luận giải chi tiết đang được soạn. Bạn có thể xem cách tính trong hộp “Cách tính”.",
+   "tone": "neutral",
+   "labels": []
+  }
+ ]
+}

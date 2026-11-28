@@ -1,0 +1,53 @@
+import { describe, expect, it } from 'vitest';
+import fc from 'fast-check';
+import { destinyMatrix, reduce22 } from './index.js';
+import bandosao from './golden-bandosao.json' with { type: 'json' };
+
+describe('reduce22', () => {
+  it.each([[22, 22], [23, 5], [39, 12], [98, 17], [49, 13]])('%i → %i', (n, v) => expect(reduce22(n).value).toBe(v));
+});
+
+describe('reference chart: bandosao.me/matrix-ca-nhan, "Nguyễn Văn A", 21/03/1998', () => {
+  // Values the site prints as text for this example (fetched 2026-11-27).
+  const r = destinyMatrix({ birth: { y: 1998, m: 3, d: 21 } });
+  it('Cách bạn nhìn chính mình = A = 21', () => expect(r.A.value).toBe(21));
+  it('Cách người khác nhìn bạn = B = 3', () => expect(r.B.value).toBe(3));
+  it('Năng lượng trung tâm = E = 21+3+9+6 = 39 → 12', () => expect(r.E.value).toBe(12));
+  it('Bài học chính = D = 21+3+9 = 33 → 6', () => expect(r.D.value).toBe(6));
+  it('Đuôi nghiệp: trung gian D+E = 18, quá khứ D+(D+E) = 24 → 6', () => {
+    expect(r.karmicTail.map((p) => p.value)).toEqual([6, 6, 18]);
+  });
+  it('C = 1+9+9+8 = 27 → 9, with steps', () => expect(r.C.steps).toBe('năm 1998: 1+9+9+8 = 27 → 9'));
+});
+
+describe('properties', () => {
+  it('every point is in 1–22 for any date 1800–2300', () => {
+    fc.assert(fc.property(fc.integer({ min: 1800, max: 2300 }), fc.integer({ min: 1, max: 12 }), fc.integer({ min: 1, max: 28 }), (y, m, d) => {
+      const r = destinyMatrix({ birth: { y, m, d } });
+      const all = [r.A, r.B, r.C, r.D, r.E, r.F, r.G, r.H, r.I, ...r.karmicTail, ...Object.values(r.purposes)];
+      return all.every((p) => p.value >= 1 && p.value <= 22);
+    }), { numRuns: 1000 });
+  });
+});
+
+describe(`vs ${bandosao.source}`, () => {
+  for (const c of bandosao.cases) {
+    const [d, m, y] = c.date as [number, number, number];
+    it(`${d}/${m}/${y}: every point, love and money lines, health table, age cycle`, () => {
+      const r = destinyMatrix({ birth: { y, m, d } }), n = c.nodes, p = r.purposes;
+      const ours = {
+        character_self: r.A, character_social: r.B, soul_task: r.C, main_lesson: r.D, center: r.E,
+        generation_top: r.F, generation_right: r.G, generation_bottom: r.H, generation_left: r.I,
+        karmic_tail_1: r.karmicTail[2], karmic_tail_2: r.karmicTail[1],
+        sky_line: p.sky, earth_line: p.earth, purpose_personal: p.personal, line_father: p.male, line_mother: p.female, purpose_social: p.social, purpose_spiritual: p.spiritual,
+        love_past: r.love.past, love_present: r.love.present, love_future: r.love.future,
+        money_base: r.money.base, money_channel: r.money.channel, money_flow: r.money.flow, money_block: r.money.block, money_growth: r.money.growth,
+      };
+      for (const [k, v] of Object.entries(ours)) expect(v.value, k).toBe(n[k as keyof typeof n]);
+      expect(r.health.rows.map((x) => [x.chakra.toLowerCase(), x.physics, x.energy, x.emotions])).toEqual(c.chakras);
+      expect(r.health.total).toEqual(c.chakraTotal);
+      const age = new Map(r.ageCycle.map((a) => [a.age, a]));
+      for (const [a, v, major] of c.ageCycle as [number, number, boolean][]) expect([a, age.get(a)?.value, age.get(a)?.major]).toEqual([a, v, major]);
+    });
+  }
+});

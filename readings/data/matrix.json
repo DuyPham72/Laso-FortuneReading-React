@@ -1,0 +1,393 @@
+{
+ "system": "matrix",
+ "entries": [
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.1",
+   "key": "matrix.energy.1",
+   "title": "Năng lượng 1: Nhà Ảo Thuật",
+   "summary": "Khả năng bắt tay vào việc và biến ý tưởng thành hành động.",
+   "detail": "Năng lượng 1 nói về sự chủ động, khéo léo và tự tin vào kỹ năng của mình. Bài học thường là dùng sức thuyết phục một cách trung thực và theo đuổi việc đến cùng.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "creative"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.2",
+   "key": "matrix.energy.2",
+   "title": "Năng lượng 2: Nữ Tư Tế",
+   "summary": "Trực giác, sự tĩnh lặng và hiểu biết bên trong.",
+   "detail": "Năng lượng 2 nghiêng về lắng nghe, quan sát và tri thức sâu. Bạn có thể cần thời gian riêng để nạp lại năng lượng. Bài học là tin vào cảm nhận của mình mà vẫn chia sẻ nó.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "reserved"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.3",
+   "key": "matrix.energy.3",
+   "title": "Năng lượng 3: Nữ Hoàng",
+   "summary": "Sự ấm áp, sáng tạo và khả năng nuôi dưỡng.",
+   "detail": "Năng lượng 3 gắn với cái đẹp, sự sung túc và chăm sóc. Bạn thường làm nơi mình ở trở nên dễ chịu. Bài học là đón nhận sự chăm sóc từ người khác, không chỉ cho đi.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.4",
+   "key": "matrix.energy.4",
+   "title": "Năng lượng 4: Hoàng Đế",
+   "summary": "Cấu trúc, kỷ luật và tinh thần trách nhiệm.",
+   "detail": "Năng lượng 4 nói về khả năng tổ chức, bảo vệ và giữ cam kết. Bài học là lãnh đạo bằng sự tin tưởng thay vì kiểm soát.",
+   "tone": "supportive",
+   "labels": [
+    "leader",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.5",
+   "key": "matrix.energy.5",
+   "title": "Năng lượng 5: Giáo Hoàng",
+   "summary": "Học hỏi, truyền đạt và giá trị truyền thống.",
+   "detail": "Năng lượng 5 gắn với vai trò người thầy, người cố vấn và sự gắn bó với giá trị chung. Bài học là cởi mở với cách nghĩ khác mình.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "responsible"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.6",
+   "key": "matrix.energy.6",
+   "title": "Năng lượng 6: Người Yêu",
+   "summary": "Lựa chọn từ trái tim và các mối quan hệ.",
+   "detail": "Năng lượng 6 nói về sự hòa hợp, cái đẹp và những quyết định dựa trên giá trị của bạn. Bài học là chọn rõ ràng và chịu trách nhiệm với lựa chọn đó.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "sociable"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.7",
+   "key": "matrix.energy.7",
+   "title": "Năng lượng 7: Cỗ Xe",
+   "summary": "Ý chí tiến lên và khả năng tập trung vào mục tiêu.",
+   "detail": "Năng lượng 7 mang tính chủ động, thích chuyển động và chinh phục. Bài học là biết khi nào nên dừng lại để định hướng.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.8",
+   "key": "matrix.energy.8",
+   "title": "Năng lượng 8: Công Lý",
+   "summary": "Sự công bằng, rõ ràng và cân nhắc hệ quả.",
+   "detail": "Năng lượng 8 nói về trách nhiệm với hành động của mình và mong muốn mọi việc minh bạch. Bài học là cân bằng giữa lý trí và lòng trắc ẩn.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "responsible"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.9",
+   "key": "matrix.energy.9",
+   "title": "Năng lượng 9: Ẩn Sĩ",
+   "summary": "Chiều sâu, sự tự soi chiếu và trí tuệ.",
+   "detail": "Năng lượng 9 hướng về tìm hiểu bản thân và kiến thức chuyên sâu. Bài học là chia sẻ hiểu biết thay vì thu mình quá lâu.",
+   "tone": "supportive",
+   "labels": [
+    "reserved",
+    "learning"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.10",
+   "key": "matrix.energy.10",
+   "title": "Năng lượng 10: Bánh Xe",
+   "summary": "Chu kỳ, sự linh hoạt và khả năng nắm bắt thời điểm.",
+   "detail": "Năng lượng 10 gợi nhắc rằng mọi giai đoạn đều thay đổi. Bài học là thích nghi và tin vào nhịp phát triển của mình.",
+   "tone": "supportive",
+   "labels": [
+    "change",
+    "free"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.11",
+   "key": "matrix.energy.11",
+   "title": "Năng lượng 11: Sức Mạnh",
+   "summary": "Nghị lực, sự bền bỉ và sức mạnh dịu dàng.",
+   "detail": "Năng lượng 11 nói về khả năng vượt khó bằng sự kiên trì và tự chủ. Bài học là dùng sức mạnh với sự mềm mỏng.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.12",
+   "key": "matrix.energy.12",
+   "title": "Năng lượng 12: Người Bị Treo",
+   "summary": "Góc nhìn khác, sự kiên nhẫn và chấp nhận chờ đợi.",
+   "detail": "Năng lượng 12 mời bạn nhìn sự việc từ một hướng mới, đôi khi bằng cách tạm dừng. Bài học là không hy sinh bản thân quá mức cho người khác.",
+   "tone": "supportive",
+   "labels": [
+    "reflect",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.13",
+   "key": "matrix.energy.13",
+   "title": "Năng lượng 13: Chuyển Hóa",
+   "summary": "Kết thúc một giai đoạn để mở ra giai đoạn mới.",
+   "detail": "Lá XIII trong Tarot tượng trưng cho sự chuyển hóa, không phải điềm xấu. Năng lượng 13 nói về khả năng buông bỏ cái cũ và làm mới bản thân.",
+   "tone": "supportive",
+   "labels": [
+    "change",
+    "newStart"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.14",
+   "key": "matrix.energy.14",
+   "title": "Năng lượng 14: Tiết Độ",
+   "summary": "Sự cân bằng, điều độ và hòa giải.",
+   "detail": "Năng lượng 14 gắn với khả năng dung hòa các mặt đối lập và giữ nhịp sống vừa phải. Bài học là kiên nhẫn với tiến trình.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "steady"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.15",
+   "key": "matrix.energy.15",
+   "title": "Năng lượng 15: Cám Dỗ",
+   "summary": "Sức hút, ham muốn và bài học về sự tự do bên trong.",
+   "detail": "Lá XV nói về những ràng buộc ta tự tạo ra. Năng lượng 15 mang sức hấp dẫn và nhiệt huyết; bài học là nhận ra thói quen nào phục vụ mình và thói quen nào không.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.16",
+   "key": "matrix.energy.16",
+   "title": "Năng lượng 16: Tòa Tháp",
+   "summary": "Thay đổi đột ngột giúp gỡ bỏ cấu trúc cũ.",
+   "detail": "Năng lượng 16 nói về sự thật được bộc lộ và cơ hội xây lại trên nền vững hơn. Bài học là đón nhận thay đổi thay vì níu giữ.",
+   "tone": "supportive",
+   "labels": [
+    "change",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.17",
+   "key": "matrix.energy.17",
+   "title": "Năng lượng 17: Ngôi Sao",
+   "summary": "Hy vọng, cảm hứng và tài năng tỏa sáng.",
+   "detail": "Năng lượng 17 gắn với sự lạc quan, sáng tạo và khả năng truyền cảm hứng. Bài học là tin vào giá trị của mình.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.18",
+   "key": "matrix.energy.18",
+   "title": "Năng lượng 18: Mặt Trăng",
+   "summary": "Trí tưởng tượng, cảm xúc sâu và trực giác.",
+   "detail": "Năng lượng 18 nói về thế giới nội tâm phong phú, đôi khi kèm những lo lắng chưa gọi tên. Bài học là phân biệt cảm nhận với nỗi sợ.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.19",
+   "key": "matrix.energy.19",
+   "title": "Năng lượng 19: Mặt Trời",
+   "summary": "Niềm vui, sự rõ ràng và sức sống.",
+   "detail": "Năng lượng 19 gắn với sự ấm áp, cởi mở và thành công đến từ sự chân thành. Bài học là chia sẻ ánh sáng mà không cần được công nhận.",
+   "tone": "supportive",
+   "labels": [
+    "sociable",
+    "expressive"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.20",
+   "key": "matrix.energy.20",
+   "title": "Năng lượng 20: Thức Tỉnh",
+   "summary": "Sự nhìn lại, kết nối với gia đình và tiếng gọi bên trong.",
+   "detail": "Năng lượng 20 nói về khả năng tự đánh giá, tha thứ và bước sang chặng mới. Bài học là lắng nghe điều thật sự quan trọng với mình.",
+   "tone": "supportive",
+   "labels": [
+    "reflect",
+    "connect"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.21",
+   "key": "matrix.energy.21",
+   "title": "Năng lượng 21: Thế Giới",
+   "summary": "Sự trọn vẹn, tầm nhìn rộng và kết nối với nhiều người.",
+   "detail": "Năng lượng 21 gắn với sự hoàn tất, du lịch, học hỏi từ nhiều nền văn hóa. Bài học là hoàn thành điều đã bắt đầu.",
+   "tone": "supportive",
+   "labels": [
+    "connect",
+    "free"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix.energy.22",
+   "key": "matrix.energy.22",
+   "title": "Năng lượng 22: Kẻ Khờ",
+   "summary": "Tinh thần tự do, hồn nhiên và dám bắt đầu.",
+   "detail": "Năng lượng 22 mang sự tò mò, nhẹ nhõm và sẵn sàng thử. Bài học là kết hợp sự tự do với sự tỉnh táo.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "matrix",
+   "school": "Ma trận 22 năng lượng (theo phương pháp của Natalia Ladini)",
+   "source": "Ý nghĩa chung của 22 lá Ẩn Chính Tarot, tổng hợp phổ thông; không trích tài liệu hay khóa học có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "matrix._fallback",
+   "key": "matrix._fallback",
+   "title": "{label}: năng lượng {value}",
+   "summary": "Chưa có luận giải riêng cho vị trí này.",
+   "detail": "Phần luận giải chi tiết đang được soạn.",
+   "tone": "neutral",
+   "labels": []
+  }
+ ]
+}

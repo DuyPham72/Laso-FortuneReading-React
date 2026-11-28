@@ -1,0 +1,32 @@
+{
+  "name": "laso",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "engines",
+    "readings",
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @laso/web",
+    "build": "npm run build -w @laso/web",
+    "preview": "npm run preview -w @laso/web",
+    "test": "vitest run --exclude \"tests/e2e/**\"",
+    "e2e": "playwright test",
+    "typecheck": "tsc -p engines --noEmit && tsc -p readings --noEmit && tsc -p web --noEmit",
+    "readings:coverage": "vitest run readings/src/coverage.test.ts"
+  },
+  "devDependencies": {
+    "@nghiavuive/lunar_date_vi": "^2.0.1",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "fast-check": "^4.11.0",
+    "iztro": "^2.6.5",
+    "lunar-javascript": "^1.7.8",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

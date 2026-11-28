@@ -1,0 +1,67 @@
+import type { BaziResult, Pillar } from '@laso/engines/bazi';
+import { bandPath, sunPath } from './drum';
+
+const EL_COLOR: Record<string, string> = { Mộc: 'var(--sys-tuvi)', Hỏa: 'var(--sys-bazi)', Thổ: 'var(--sys-numerology)', Kim: 'var(--line-strong)', Thủy: 'var(--sys-western)' };
+const COLS: [keyof BaziResult['pillars'], string][] = [['year', 'Năm'], ['month', 'Tháng'], ['day', 'Ngày'], ['hour', 'Giờ']];
+
+/** Tứ Trụ table: four pillars as columns, Năm → Giờ. */
+export function Pillars({ chart, showHan }: { chart: BaziResult; showHan: boolean }) {
+  const cell = (p: Pillar | null, part: 'stem' | 'branch') => {
+    if (!p) return <span className="hint">—</span>;
+    const [vi, han] = part === 'stem' ? [p.name.split(' ')[0], p.han[0]] : [p.name.split(' ')[1], p.han[1]];
+    return <><span className="pl-big">{vi}</span>{showHan && <span className="han pl-han">{han}</span>}</>;
+  };
+  return (
+    <table className="pillars">
+      <thead><tr><th scope="col"><span className="visually-hidden">Hàng</span></th>{COLS.map(([k, l]) => <th key={k} scope="col">{l}</th>)}</tr></thead>
+      <tbody>
+        <tr><th scope="row">Thập thần</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? (p.tenGod ?? 'Nhật chủ') : '—'}</td>; })}</tr>
+        <tr className="pl-row"><th scope="row">Thiên can</th>{COLS.map(([k]) => <td key={k} className={k === 'day' ? 'dm' : ''}>{cell(chart.pillars[k], 'stem')}</td>)}</tr>
+        <tr className="pl-row"><th scope="row">Địa chi</th>{COLS.map(([k]) => <td key={k}>{cell(chart.pillars[k], 'branch')}</td>)}</tr>
+        <tr><th scope="row">Tàng can</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.hidden.map((h) => <div key={h.stem}>{h.stem} <span className="hint">{h.tenGod}</span></div>) : '—'}</td>; })}</tr>
+        <tr><th scope="row">Nạp âm</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.nayin : '—'}</td>; })}</tr>
+      </tbody>
+    </table>
+  );
+}
+
+/** Five-element balance as a drum ring around the day master. */
+export function ElementRing({ chart }: { chart: BaziResult }) {
+  const C = 160, entries = Object.entries(chart.elements), total = entries.reduce((s, [, v]) => s + v, 0) || 1;
+  let a = 0;
+  return (
+    <svg className="chart-svg" viewBox="0 0 320 320" role="img" aria-label={`Ngũ hành: ${entries.map(([e, v]) => `${e} ${v}`).join(', ')}`} style={{ maxWidth: 320 }}>
+      {entries.map(([el, v]) => {
+        const a0 = a, a1 = a + (v / total) * 360; a = a1;
+        if (v === 0) return null;
+        return <g key={el}><path d={bandPath(C, C, 96, 154, a0, a1 - 0.6)} fill={EL_COLOR[el]} fillOpacity={0.75} />
+        </g>;
+      })}
+      <circle cx={C} cy={C} r={90} fill="var(--shell)" />
+      <path d={sunPath(C, C, 84, 40, 12)} fill="var(--sun)" />
+      <circle cx={C} cy={C} r={38} fill="var(--shell)" />
+      <text x={C} y={C - 2} textAnchor="middle" fontSize={16} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{chart.dayMaster.stem}</text>
+      <text x={C} y={C + 15} textAnchor="middle" fontSize={11} className="svg-text" style={{ fill: 'var(--shell-muted)' }}>{chart.dayMaster.element}</text>
+    </svg>
+  );
+}
+
+export function ElementLegend({ chart }: { chart: BaziResult }) {
+  return (
+    <ul className="legend" aria-label="Số lượng ngũ hành" style={{ listStyle: 'none', padding: 0, marginTop: 8 }}>
+      {Object.entries(chart.elements).map(([el, v]) => <li key={el}><span><i className="dot" style={{ background: EL_COLOR[el] }} />{el} <b>{v}</b></span></li>)}
+    </ul>
+  );
+}
+
+export function LuckBand({ chart, age }: { chart: BaziResult; age: number }) {
+  return (
+    <ol className="luck" aria-label="Đại vận">
+      {chart.luck.periods.slice(0, 9).map((p, i) => {
+        const next = chart.luck.periods[i + 1]?.startAge ?? p.startAge + 10;
+        const now = age >= p.startAge && age < next;
+        return <li key={i} className={now ? 'now' : ''} aria-current={now ? 'step' : undefined}><b>{p.name}</b><span>{Math.floor(p.startAge)}–{Math.floor(next) - 1} tuổi</span><span className="hint">{p.startYear}</span></li>;
+      })}
+    </ol>
+  );
+}

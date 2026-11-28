@@ -1,0 +1,21 @@
+{
+  "name": "laso-tools",
+  "version": "1.0.0",
+  "description": "Dev-only scripts: reference charts, test fixtures, cross-checks, data builders. Not part of the app.",
+  "scripts": {
+    "lunar": "node checks/lunar-compare.mjs && node checks/lunar-arbiter.mjs && node checks/lunar-history.mjs",
+    "bazi": "node checks/bazi-check.mjs",
+    "tuvi": "node checks/tuvi-iztro.mjs",
+    "charts:cohoc": "node reference-charts/fetch-cohoc.mjs",
+    "charts:bandosao": "node reference-charts/fetch-bandosao.mjs",
+    "charts:solve-matrix": "node reference-charts/solve-matrix.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@nghiavuive/lunar_date_vi": "^2.0.1",
+    "astronomy-engine": "^2.1.19",
+    "iztro": "^2.6.5",
+    "lunar-javascript": "^1.7.8"
+  },
+  "private": true
+}

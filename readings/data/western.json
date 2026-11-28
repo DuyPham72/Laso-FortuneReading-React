@@ -1,0 +1,328 @@
+{
+ "system": "western",
+ "entries": [
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.aries",
+   "key": "western.planet.sun.aries",
+   "title": "Mặt Trời ở Bạch Dương",
+   "summary": "Nhiệt huyết, thẳng thắn, thích đi đầu.",
+   "detail": "Mặt Trời ở Bạch Dương thường gắn với sự can đảm và mong muốn hành động ngay. Bài học là kiên nhẫn với người và việc cần thời gian.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "adventurous",
+    "leader"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.taurus",
+   "key": "western.planet.sun.taurus",
+   "title": "Mặt Trời ở Kim Ngưu",
+   "summary": "Kiên định, thực tế, trân trọng sự ổn định và cái đẹp.",
+   "detail": "Mặt Trời ở Kim Ngưu thường gắn với sự bền bỉ và tận hưởng điều giản dị. Bài học là cởi mở hơn với thay đổi.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "practical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.gemini",
+   "key": "western.planet.sun.gemini",
+   "title": "Mặt Trời ở Song Tử",
+   "summary": "Tò mò, nhanh nhạy, thích trò chuyện và học hỏi.",
+   "detail": "Mặt Trời ở Song Tử thường gắn với trí óc linh hoạt và nhiều mối quan tâm. Bài học là đi sâu vào một vài điều.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "sociable",
+    "free"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.cancer",
+   "key": "western.planet.sun.cancer",
+   "title": "Mặt Trời ở Cự Giải",
+   "summary": "Giàu cảm xúc, gắn bó gia đình, biết chăm sóc.",
+   "detail": "Mặt Trời ở Cự Giải thường gắn với sự che chở và trí nhớ cảm xúc tốt. Bài học là chia sẻ nhu cầu của mình thay vì thu vào vỏ.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.leo",
+   "key": "western.planet.sun.leo",
+   "title": "Mặt Trời ở Sư Tử",
+   "summary": "Ấm áp, tự tin, thích sáng tạo và được ghi nhận.",
+   "detail": "Mặt Trời ở Sư Tử thường gắn với sự hào phóng và khả năng truyền cảm hứng. Bài học là tỏa sáng mà vẫn chừa chỗ cho người khác.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "leader",
+    "creative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.virgo",
+   "key": "western.planet.sun.virgo",
+   "title": "Mặt Trời ở Xử Nữ",
+   "summary": "Tỉ mỉ, chu đáo, muốn mọi thứ hữu ích và trật tự.",
+   "detail": "Mặt Trời ở Xử Nữ thường gắn với óc phân tích và tinh thần phục vụ. Bài học là dịu dàng hơn với chính mình.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "practical",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.libra",
+   "key": "western.planet.sun.libra",
+   "title": "Mặt Trời ở Thiên Bình",
+   "summary": "Hòa nhã, coi trọng công bằng và các mối quan hệ.",
+   "detail": "Mặt Trời ở Thiên Bình thường gắn với khiếu thẩm mỹ và khả năng nhìn nhiều phía. Bài học là quyết định dứt khoát khi cần.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "cooperative",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.scorpio",
+   "key": "western.planet.sun.scorpio",
+   "title": "Mặt Trời ở Bọ Cạp",
+   "summary": "Sâu sắc, kín đáo, dồn hết tâm sức cho điều mình chọn.",
+   "detail": "Mặt Trời ở Bọ Cạp thường gắn với cường độ cảm xúc và khả năng tái tạo bản thân. Bài học là tin tưởng và buông bỏ.",
+   "tone": "supportive",
+   "labels": [
+    "reserved",
+    "intuitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.sagittarius",
+   "key": "western.planet.sun.sagittarius",
+   "title": "Mặt Trời ở Nhân Mã",
+   "summary": "Lạc quan, ham khám phá, tìm kiếm ý nghĩa.",
+   "detail": "Mặt Trời ở Nhân Mã thường gắn với tinh thần phiêu lưu, triết lý và học hỏi. Bài học là theo đuổi chi tiết của những ý tưởng lớn.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.capricorn",
+   "key": "western.planet.sun.capricorn",
+   "title": "Mặt Trời ở Ma Kết",
+   "summary": "Có trách nhiệm, kỷ luật, kiên trì với mục tiêu dài hạn.",
+   "detail": "Mặt Trời ở Ma Kết thường gắn với sự chín chắn và tinh thần xây dựng. Bài học là cho phép mình vui chơi và nghỉ ngơi.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "ambitious",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.aquarius",
+   "key": "western.planet.sun.aquarius",
+   "title": "Mặt Trời ở Bảo Bình",
+   "summary": "Độc lập, khác biệt, quan tâm đến cộng đồng và ý tưởng mới.",
+   "detail": "Mặt Trời ở Bảo Bình thường gắn với tư duy cởi mở và tinh thần nhân văn. Bài học là kết nối cảm xúc gần gũi, không chỉ ở tầm ý tưởng.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "idealistic",
+    "free"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet.sun.pisces",
+   "key": "western.planet.sun.pisces",
+   "title": "Mặt Trời ở Song Ngư",
+   "summary": "Giàu trí tưởng tượng, đồng cảm, nhạy với cảm xúc.",
+   "detail": "Mặt Trời ở Song Ngư thường gắn với sự mềm mại, sáng tạo và lòng trắc ẩn. Bài học là giữ ranh giới rõ ràng.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "sensitive",
+    "creative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.element.dominant.fire",
+   "key": "western.element.dominant.fire",
+   "title": "Nguyên tố Lửa nổi trội",
+   "summary": "Nhiều hành tinh ở các cung Lửa: nhiệt tình, chủ động, thích hành động.",
+   "detail": "Đây là cách đếm đơn giản trên 10 hành tinh; người đọc chiêm tinh thường cân nhắc thêm vị trí cung nhà và góc chiếu.",
+   "tone": "neutral",
+   "labels": [
+    "adventurous",
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.element.dominant.earth",
+   "key": "western.element.dominant.earth",
+   "title": "Nguyên tố Đất nổi trội",
+   "summary": "Nhiều hành tinh ở các cung Đất: thực tế, bền bỉ, chú trọng kết quả cụ thể.",
+   "detail": "Đây là cách đếm đơn giản trên 10 hành tinh; người đọc chiêm tinh thường cân nhắc thêm vị trí cung nhà và góc chiếu.",
+   "tone": "neutral",
+   "labels": [
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.element.dominant.air",
+   "key": "western.element.dominant.air",
+   "title": "Nguyên tố Khí nổi trội",
+   "summary": "Nhiều hành tinh ở các cung Khí: thích ý tưởng, giao tiếp và kết nối.",
+   "detail": "Đây là cách đếm đơn giản trên 10 hành tinh; người đọc chiêm tinh thường cân nhắc thêm vị trí cung nhà và góc chiếu.",
+   "tone": "neutral",
+   "labels": [
+    "learning",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.element.dominant.water",
+   "key": "western.element.dominant.water",
+   "title": "Nguyên tố Nước nổi trội",
+   "summary": "Nhiều hành tinh ở các cung Nước: giàu cảm xúc, trực giác và đồng cảm.",
+   "detail": "Đây là cách đếm đơn giản trên 10 hành tinh; người đọc chiêm tinh thường cân nhắc thêm vị trí cung nhà và góc chiếu.",
+   "tone": "neutral",
+   "labels": [
+    "intuitive",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.planet._fallback",
+   "key": "western.planet._fallback",
+   "title": "{planet} ở {value}",
+   "summary": "{planet} nằm ở cung {value}.",
+   "detail": "Phần luận giải chi tiết cho vị trí này đang được soạn.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western.asc._fallback",
+   "key": "western.asc._fallback",
+   "title": "Cung Mọc (Ascendant) ở {value}",
+   "summary": "Cung Mọc mô tả ấn tượng ban đầu và cách bạn tiếp cận thế giới.",
+   "detail": "Cung Mọc của bạn ở {value}. Phần luận giải chi tiết đang được soạn.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "western._fallback",
+   "key": "western._fallback",
+   "title": "{value}",
+   "summary": "Chưa có luận giải riêng cho mục này.",
+   "detail": "Phần luận giải chi tiết đang được soạn.",
+   "tone": "neutral",
+   "labels": []
+  }
+ ]
+}

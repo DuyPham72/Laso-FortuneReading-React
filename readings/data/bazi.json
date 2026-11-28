@@ -1,0 +1,417 @@
+{
+ "system": "bazi",
+ "entries": [
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.day_master.giap",
+   "key": "bazi.day_master.giap",
+   "title": "Nhật chủ Giáp Mộc — cây lớn",
+   "summary": "Ngay thẳng, có nguyên tắc, hướng về sự phát triển lâu dài.",
+   "detail": "Giáp thường được ví với cây cổ thụ: vững, vươn lên và che chở. Người nhật chủ Giáp thường có chí hướng rõ và muốn đi đường thẳng. Bài học là uyển chuyển khi gặp trở ngại thay vì cố đối đầu.",
+   "tone": "supportive",
+   "labels": [
+    "leader",
+    "independent",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.day_master.at",
+   "key": "bazi.day_master.at",
+   "title": "Nhật chủ Ất Mộc — dây leo, hoa cỏ",
+   "summary": "Mềm dẻo, khéo thích nghi, giỏi tìm đường đi qua khó khăn.",
+   "detail": "Ất được ví với cây cỏ, dây leo: nhỏ nhưng bền và biết dựa vào môi trường để lớn lên. Bạn thường khéo léo trong giao tiếp. Bài học là giữ vững chính kiến khi cần.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "harmonious",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.day_master.binh",
+   "key": "bazi.day_master.binh",
+   "title": "Nhật chủ Bính Hỏa — mặt trời",
+   "summary": "Ấm áp, rộng rãi, thích lan tỏa năng lượng.",
+   "detail": "Bính như mặt trời: sáng, nhiệt tình và hào phóng. Bạn thường dễ gây thiện cảm và truyền động lực. Bài học là giữ nhịp, tránh cháy hết năng lượng một lúc.",
+   "tone": "supportive",
+   "labels": [
+    "sociable",
+    "expressive",
+    "leader"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.day_master.dinh",
+   "key": "bazi.day_master.dinh",
+   "title": "Nhật chủ Đinh Hỏa — ngọn đèn",
+   "summary": "Tinh tế, chu đáo, soi sáng cho người gần mình.",
+   "detail": "Đinh như ngọn nến, ngọn đèn: ánh sáng dịu nhưng bền. Bạn thường quan tâm đến chi tiết và cảm xúc người khác. Bài học là tin vào sức ảnh hưởng của mình.",
+   "tone": "supportive",
+   "labels": [
+    "sensitive",
+    "caring",
+    "intuitive"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.day_master.mau",
+   "key": "bazi.day_master.mau",
+   "title": "Nhật chủ Mậu Thổ — núi đá",
+   "summary": "Vững vàng, đáng tin, chịu được áp lực.",
+   "detail": "Mậu như núi: ổn định và bao bọc. Bạn thường là người giữ nhịp cho tập thể. Bài học là cởi mở với thay đổi và nói ra nhu cầu của mình.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "responsible",
+    "reserved"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.day_master.ky",
+   "key": "bazi.day_master.ky",
+   "title": "Nhật chủ Kỷ Thổ — ruộng vườn",
+   "summary": "Chăm chỉ, thực tế, giỏi vun trồng.",
+   "detail": "Kỷ như đất ruộng: mềm, màu mỡ và nuôi dưỡng. Bạn thường kiên nhẫn chăm lo từng việc nhỏ. Bài học là không ôm hết trách nhiệm về mình.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "practical",
+    "cooperative"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.day_master.canh",
+   "key": "bazi.day_master.canh",
+   "title": "Nhật chủ Canh Kim — kim loại thô",
+   "summary": "Quyết đoán, thẳng thắn, thích hành động.",
+   "detail": "Canh như sắt thép chưa rèn: mạnh, cứng và có tinh thần nghĩa hiệp. Bạn thường làm việc dứt khoát. Bài học là mài giũa cách nói để sức mạnh trở nên tinh tế.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "disciplined",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.day_master.tan",
+   "key": "bazi.day_master.tan",
+   "title": "Nhật chủ Tân Kim — trang sức",
+   "summary": "Tinh tế, cầu toàn, coi trọng giá trị và cái đẹp.",
+   "detail": "Tân như đồ trang sức đã được gọt giũa: sáng, tinh và nhạy cảm. Bạn thường có óc thẩm mỹ và tiêu chuẩn cao. Bài học là chấp nhận sự chưa hoàn hảo.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "sensitive",
+    "creative"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.day_master.nham",
+   "key": "bazi.day_master.nham",
+   "title": "Nhật chủ Nhâm Thủy — sông lớn",
+   "summary": "Thông minh, năng động, thích khám phá.",
+   "detail": "Nhâm như sông biển: rộng, chảy mạnh và kết nối nhiều nơi. Bạn thường học nhanh và thích tự do. Bài học là đặt bờ cho dòng chảy để năng lượng không tản mát.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous",
+    "learning"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.day_master.quy",
+   "key": "bazi.day_master.quy",
+   "title": "Nhật chủ Quý Thủy — mưa sương",
+   "summary": "Nhạy bén, giàu trí tưởng tượng, thấm sâu và lặng lẽ.",
+   "detail": "Quý như mưa, sương: nhẹ nhưng nuôi dưỡng mọi thứ. Bạn thường có trực giác tốt và suy nghĩ sâu. Bài học là thể hiện mình rõ ràng hơn.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "reserved",
+    "creative"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.strength.vuong",
+   "key": "bazi.strength.vuong",
+   "title": "Nhật chủ vượng",
+   "summary": "Năng lượng bản thân mạnh, chủ động và có sức bật.",
+   "detail": "Theo cách chấm điểm của Laso, các hành hỗ trợ nhật chủ chiếm ưu thế. Nhiều người hiểu đây là sự tự tin và sức làm việc lớn; bài học là điều tiết và chia sẻ. Hành gợi ý để cân bằng: {elements}.",
+   "tone": "neutral",
+   "labels": [
+    "independent",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.strength.nhuoc",
+   "key": "bazi.strength.nhuoc",
+   "title": "Nhật chủ nhược",
+   "summary": "Nhạy với môi trường, phát huy tốt khi có sự hỗ trợ.",
+   "detail": "Theo cách chấm điểm của Laso, các hành hỗ trợ nhật chủ chiếm ít hơn. Đây không phải điểm yếu: nó gợi ý bạn làm tốt nhất khi được hợp tác và có nhịp nghỉ hợp lý. Hành gợi ý để cân bằng: {elements}.",
+   "tone": "neutral",
+   "labels": [
+    "cooperative",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.element.lacking._fallback",
+   "key": "bazi.element.lacking._fallback",
+   "title": "Không thấy hành {value}",
+   "summary": "Hành {value} không xuất hiện trong can lộ và tàng can của lá số.",
+   "detail": "Trong cách đếm của Laso, hành {value} vắng mặt. Nhiều người xem đây là gợi ý về điều có thể bổ sung trong lối sống, công việc hay môi trường, không phải một thiếu sót.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.annual.ten_god.ty_kien",
+   "key": "bazi.annual.ten_god.ty_kien",
+   "title": "Lưu niên: Tỷ Kiên",
+   "summary": "Năm đề cao sự tự lập và các mối quan hệ ngang hàng.",
+   "detail": "Thập thần của can năm so với nhật chủ là một cách đọc nhịp của năm; hãy xem như gợi ý tham khảo.",
+   "tone": "neutral",
+   "labels": [
+    "independent",
+    "connect"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.annual.ten_god.kiep_tai",
+   "key": "bazi.annual.ten_god.kiep_tai",
+   "title": "Lưu niên: Kiếp Tài",
+   "summary": "Năm có nhiều tương tác cạnh tranh; rõ ràng trong hợp tác, nhất là chuyện tiền bạc.",
+   "detail": "Thập thần của can năm so với nhật chủ là một cách đọc nhịp của năm; hãy xem như gợi ý tham khảo.",
+   "tone": "neutral",
+   "labels": [
+    "connect",
+    "cautious"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.annual.ten_god.thuc_than",
+   "key": "bazi.annual.ten_god.thuc_than",
+   "title": "Lưu niên: Thực Thần",
+   "summary": "Năm thuận cho sáng tạo, thư thái và thể hiện tài năng.",
+   "detail": "Thập thần của can năm so với nhật chủ là một cách đọc nhịp của năm; hãy xem như gợi ý tham khảo.",
+   "tone": "neutral",
+   "labels": [
+    "creative",
+    "expressive"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.annual.ten_god.thuong_quan",
+   "key": "bazi.annual.ten_god.thuong_quan",
+   "title": "Lưu niên: Thương Quan",
+   "summary": "Năm muốn đổi mới, phá khuôn; hợp với dự án cá nhân, cần mềm mỏng khi góp ý.",
+   "detail": "Thập thần của can năm so với nhật chủ là một cách đọc nhịp của năm; hãy xem như gợi ý tham khảo.",
+   "tone": "neutral",
+   "labels": [
+    "change",
+    "expressive"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.annual.ten_god.thien_tai",
+   "key": "bazi.annual.ten_god.thien_tai",
+   "title": "Lưu niên: Thiên Tài",
+   "summary": "Năm có cơ hội linh hoạt và nhiều giao thiệp.",
+   "detail": "Thập thần của can năm so với nhật chủ là một cách đọc nhịp của năm; hãy xem như gợi ý tham khảo.",
+   "tone": "neutral",
+   "labels": [
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.annual.ten_god.chinh_tai",
+   "key": "bazi.annual.ten_god.chinh_tai",
+   "title": "Lưu niên: Chính Tài",
+   "summary": "Năm hợp để làm việc đều đặn và thấy thành quả từ sự chăm chỉ.",
+   "detail": "Thập thần của can năm so với nhật chủ là một cách đọc nhịp của năm; hãy xem như gợi ý tham khảo.",
+   "tone": "neutral",
+   "labels": [
+    "harvest",
+    "consolidate"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.annual.ten_god.that_sat",
+   "key": "bazi.annual.ten_god.that_sat",
+   "title": "Lưu niên: Thất Sát",
+   "summary": "Năm có áp lực thúc đẩy hành động quyết đoán; nên chia nhỏ mục tiêu và nghỉ ngơi đủ.",
+   "detail": "Thập thần của can năm so với nhật chủ là một cách đọc nhịp của năm; hãy xem như gợi ý tham khảo.",
+   "tone": "neutral",
+   "labels": [
+    "ambitious",
+    "change"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.annual.ten_god.chinh_quan",
+   "key": "bazi.annual.ten_god.chinh_quan",
+   "title": "Lưu niên: Chính Quan",
+   "summary": "Năm đề cao trách nhiệm, quy củ và vai trò xã hội.",
+   "detail": "Thập thần của can năm so với nhật chủ là một cách đọc nhịp của năm; hãy xem như gợi ý tham khảo.",
+   "tone": "neutral",
+   "labels": [
+    "responsible",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.annual.ten_god.thien_an",
+   "key": "bazi.annual.ten_god.thien_an",
+   "title": "Lưu niên: Thiên Ấn",
+   "summary": "Năm hợp để học điều mới, chiêm nghiệm và đổi góc nhìn.",
+   "detail": "Thập thần của can năm so với nhật chủ là một cách đọc nhịp của năm; hãy xem như gợi ý tham khảo.",
+   "tone": "neutral",
+   "labels": [
+    "learning",
+    "reflect"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi.annual.ten_god.chinh_an",
+   "key": "bazi.annual.ten_god.chinh_an",
+   "title": "Lưu niên: Chính Ấn",
+   "summary": "Năm có sự hỗ trợ, hợp để học tập và ổn định.",
+   "detail": "Thập thần của can năm so với nhật chủ là một cách đọc nhịp của năm; hãy xem như gợi ý tham khảo.",
+   "tone": "neutral",
+   "labels": [
+    "learning",
+    "consolidate"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép MIT; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi._fallback",
+   "key": "bazi._fallback",
+   "title": "{value}",
+   "summary": "Chưa có luận giải riêng cho mục này.",
+   "detail": "Phần luận giải chi tiết đang được soạn.",
+   "tone": "neutral",
+   "labels": []
+  }
+ ]
+}

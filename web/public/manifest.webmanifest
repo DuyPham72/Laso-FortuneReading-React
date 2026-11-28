@@ -1,0 +1,16 @@
+{
+  "name": "Laso — lá số của bạn",
+  "short_name": "Laso",
+  "description": "Lập và luận giải miễn phí bản đồ sao, Tử Vi, Bát Tự, Thần số học và Ma trận 22 năng lượng ngay trên trình duyệt.",
+  "lang": "vi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#e7e4dd",
+  "theme_color": "#2f2a24",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
