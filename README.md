@@ -153,18 +153,6 @@ npm run dev          # http://localhost:5173
 
 ---
 
-## Deploy to Vercel
-1. Push the repository to GitHub.
-2. On Vercel, choose **Add New → Project** and import the repository.
-3. Keep every setting as it is: **Root Directory** stays the repository root, and `vercel.json` already sets the
-   install command (`npm ci`), the build command (`npm run build`), the output folder (`web/dist`), the security
-   headers and the SPA rewrite. No environment variables are needed.
-4. Click **Deploy**. Every push to `main` becomes the production site; every pull request gets a preview URL.
-
-> The Vercel Hobby plan is for non-commercial use. If the site ever shows ads or takes sponsorship, move to a paid plan.
-
----
-
 ## User Interface
 <p align="center">
   <img src="demo/form.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />

@@ -1,4 +1,4 @@
-import { drumMark, featherPath, sunPath } from './drum';
+import { drumMark, sunPath } from './drum';
 
 /** The Laso mark (Ngọc Lũ drum face) in currentColor. */
 export function DrumMark({ detail, className }: { detail: 'small' | 'medium' | 'full'; className?: string }) {
@@ -11,12 +11,7 @@ export function DrumMark({ detail, className }: { detail: 'small' | 'medium' | '
   );
 }
 
-/** The drum's 14-ray star with lông công between the rays, for chart centres. */
+/** The drum's 14-ray star, for chart centres. */
 export function DrumSun({ cx, cy, rOut, rIn, fill = 'var(--sun)' }: { cx: number; cy: number; rOut: number; rIn: number; fill?: string }) {
-  return (
-    <g>
-      <path d={sunPath(cx, cy, rOut, rIn)} fill={fill} />
-      <path d={featherPath(cx, cy, rOut, rIn)} fill="none" stroke={fill} strokeWidth={Math.max(1, rOut * 0.03)} strokeLinejoin="round" />
-    </g>
-  );
+  return <path d={sunPath(cx, cy, rOut, rIn)} fill={fill} />;
 }

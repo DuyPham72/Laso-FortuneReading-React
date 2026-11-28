@@ -26,26 +26,12 @@ export function bandPath(cx: number, cy: number, r0: number, r1: number, a0: num
 }
 
 // ── Ngọc Lũ drum-face motifs ────────────────────────────────────────────────────────────────────
-// After the Ngọc Lũ drum: a 14-ray star with peacock-feather (lông công) chevrons between the rays,
-// bands of dots, of circles with a centre dot joined by tangent lines, of sawtooth, and a band of
-// long-beaked flying birds (chim Lạc) moving counterclockwise. One bronze colour: the drum is cast metal.
+// After the Ngọc Lũ drum: a 14-ray star, bands of dots and of circles with a centre dot joined by tangent
+// lines, and a band of long-beaked flying birds (chim Lạc) moving counterclockwise. The centre is kept
+// simple. One bronze colour: the drum is cast metal.
 
 const pt = (p: { x: number; y: number }) => `${p.x.toFixed(2)},${p.y.toFixed(2)}`;
 const dot = (x: number, y: number, r: number) => `M${(x - r).toFixed(2)},${y.toFixed(2)}a${r},${r} 0 1,0 ${2 * r},0a${r},${r} 0 1,0 ${-2 * r},0`;
-
-/** Lông công: nested chevrons in each gap between the star's rays, opening outward. Stroke it. */
-export function featherPath(cx: number, cy: number, rOut: number, rIn: number, rays = 14) {
-  const g = 180 / rays, span = rOut - rIn;
-  let d = '';
-  for (let i = 0; i < rays; i++) {
-    const m = (i * 360) / rays + g;
-    for (const k of [1, 2]) {
-      const a = rIn + span * 0.24 * k, f = 1 - 0.3 * k;
-      d += `M${pt(polar(cx, cy, rOut * 0.97, m - g * f))}L${pt(polar(cx, cy, a, m))}L${pt(polar(cx, cy, rOut * 0.97, m + g * f))}`;
-    }
-  }
-  return d;
-}
 
 /** A ring of `n` small dots at radius r. Fill it. */
 export function dotRingPath(cx: number, cy: number, r: number, n: number, dr: number) {
@@ -64,13 +50,6 @@ export function tangentRingPaths(cx: number, cy: number, r: number, n: number, c
     ring += `M${pt(polar(cx, cy, r + cr, a))}L${pt(polar(cx, cy, r - cr, b))}`;
   }
   return { ring, dots };
-}
-
-/** A band of sawtooth between r0 and r1. Stroke it. */
-export function sawRingPath(cx: number, cy: number, r0: number, r1: number, n: number) {
-  const pts: string[] = [];
-  for (let i = 0; i <= n * 2; i++) pts.push(pt(polar(cx, cy, i % 2 ? r1 : r0, (i * 180) / n)));
-  return `M${pts.join('L')}`;
 }
 
 // Flying chim Lạc in profile, local units, heading toward -x with the back toward -y (outward on the ring):
@@ -98,13 +77,12 @@ export function drumMark(detail: 'small' | 'medium' | 'full'): MarkPart[] {
   if (detail === 'small') return [ring(93, 9), { d: dotRingPath(c, c, 80, 16, 4.2) }, { d: sunPath(c, c, 68, 26) }];
   if (detail === 'medium') {
     const t = tangentRingPaths(c, c, 79, 14, 7.5);
-    return [ring(95, 5), { d: t.ring, stroke: 2.6 }, { d: t.dots }, ring(66, 2.6), { d: sunPath(c, c, 58, 22) }, { d: featherPath(c, c, 58, 22), stroke: 2.4 }];
+    return [ring(95, 5), { d: t.ring, stroke: 2.6 }, { d: t.dots }, ring(66, 2.6), { d: sunPath(c, c, 56, 20) }];
   }
   const t = tangentRingPaths(c, c, 62.5, 22, 3.6);
   return [
     ring(97, 2.6), { d: dotRingPath(c, c, 91, 64, 1.2) }, { d: birdRingPath(c, c, 80, 18, 17) }, ring(71, 1.3),
-    { d: t.ring, stroke: 1 }, { d: t.dots }, ring(54.5, 1.3), { d: sawRingPath(c, c, 48.5, 53, 44), stroke: 1 },
-    { d: dotRingPath(c, c, 45, 40, 0.9) }, { d: sunPath(c, c, 41, 16) }, { d: featherPath(c, c, 41, 16), stroke: 1.1 },
+    { d: t.ring, stroke: 1 }, { d: t.dots }, ring(54.5, 1.3), { d: sunPath(c, c, 46, 16) },
   ];
 }
 /** The mark as SVG markup (for static files and scripts). */
