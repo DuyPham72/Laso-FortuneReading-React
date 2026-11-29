@@ -171,3 +171,29 @@ test('Bát Tự relations and Ma Trận tables only in the expert view; form exp
   await expect(page.getByText('Năm hệ thống này là gì?')).toBeVisible();
   expect(problems).toEqual([]);
 });
+
+test('phone: guides start folded; Tử Vi lists all twelve palaces and a tap on the board opens one', async ({ page }) => {
+  test.skip((page.viewportSize()?.width ?? 1000) > 640, 'phone layout only');
+  const problems = guard(page);
+  await page.addInitScript(() => localStorage.setItem('laso:tuvi-guide', 'open')); // an "open" remembered from an older version
+  await page.goto(`/?tab=tuvi${shareHash(SAMPLE)}`);
+  await expect(page.locator('details.guide')).not.toHaveAttribute('open', '');
+  await expect(page.locator('details.tv-pal')).toHaveCount(12);
+  await expect(page.locator('details.tv-pal[open]')).toHaveCount(1); // Mệnh
+  await page.getByRole('button', { name: /^Quan lộc/ }).click();
+  await expect(page.locator('details.tv-pal[open]')).toHaveCount(2);
+  await expect(page.locator('details.tv-pal[open]').filter({ has: page.locator('summary .tv-chip', { hasText: /^Quan lộc$/ }) })).toBeInViewport();
+  expect(problems).toEqual([]);
+});
+
+test('phone: Tổng hợp theme chips stay pinned while reading and jump to the new theme', async ({ page }) => {
+  test.skip((page.viewportSize()?.width ?? 1000) > 640, 'phone layout only');
+  const problems = guard(page);
+  await page.goto(`/${shareHash(SAMPLE)}`);
+  await page.evaluate(() => scrollTo(0, 2200));
+  const bar = page.locator('.theme-sticky');
+  await expect(bar).toBeInViewport();
+  await bar.getByRole('button', { name: 'Tình cảm' }).click();
+  await expect(page.getByRole('heading', { name: 'Quan hệ, tình cảm' })).toBeInViewport();
+  expect(problems).toEqual([]);
+});

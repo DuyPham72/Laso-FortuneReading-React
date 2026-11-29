@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode, type Ref } from 'react';
 import { SYNTHESIS_NOTE, THEMES, type Theme } from '@laso/readings/vocab';
 import type { ComputeResult } from '../services/compute.worker';
 import { SYSTEM_META, SYSTEM_ABOUT, TABS, RING_ORDER, fmtDeg, type TabId } from '../services/systems';
@@ -11,6 +11,19 @@ import { Pillars, ElementRing, ElementLegend, LuckBand, Relations } from '../cha
 import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
 import { GUIDES } from '../services/guides';
+
+/** True on phone-width screens; follows rotation and resizing. */
+function usePhone() {
+  const q = '(max-width: 640px)';
+  const [phone, setPhone] = useState(() => typeof matchMedia === 'function' && matchMedia(q).matches);
+  useEffect(() => {
+    if (typeof matchMedia !== 'function') return;
+    const m = matchMedia(q), f = () => setPhone(m.matches);
+    m.addEventListener('change', f);
+    return () => m.removeEventListener('change', f);
+  }, []);
+  return phone;
+}
 
 /** Cơ bản / Chuyên sâu: expert mode shows the practitioner tables, grids and school settings. */
 const ExpertCtx = createContext(false);
@@ -62,7 +75,8 @@ function GuideBox({ id, title, intro, terms }: { id: string; title: string; intr
   // Default: open beside the chart on wide screens; closed on phones, where it would sit above the readings.
   const [open] = useState(() => {
     const wide = typeof matchMedia === 'function' && matchMedia('(min-width: 981px)').matches;
-    try { const v = localStorage.getItem(key); return v ? v === 'open' : wide; } catch { return wide; }
+    if (!wide) return false; // phones and tablets: always start folded, the readings come first
+    try { const v = localStorage.getItem(key); return v ? v === 'open' : true; } catch { return true; }
   });
   const remember = (o: boolean) => { try { localStorage.setItem(key, o ? 'open' : 'closed'); } catch { /* storage unavailable */ } };
   return (
@@ -150,19 +164,37 @@ function Synthesis({ result }: { result: ComputeResult }) {
   const t = result.synthesis.find((x) => x.theme === sel)!;
   const items = RING_ORDER.flatMap((s) => t.bySystem[s] ?? []);
   const l = result.moment.lunar;
+  // Phones: the theme chips ride along at the top of the screen while the readings scroll; choosing a theme from
+  // further down brings the new readings to their start.
+  const phone = usePhone();
+  const readRef = useRef<HTMLDivElement>(null), barRef = useRef<HTMLUListElement>(null);
+  const choose = (th: Theme) => {
+    setSel(th);
+    const el = readRef.current;
+    if (phone && el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ block: 'start' });
+  };
+  useEffect(() => { // keep the chosen chip in view inside the one-line strip
+    const bar = barRef.current, btn = bar?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (bar && btn) bar.scrollTo({ left: btn.offsetLeft - bar.clientWidth / 2 + btn.offsetWidth / 2, behavior: 'smooth' });
+  }, [sel, phone]);
+  const chips = (ref?: Ref<HTMLUListElement>) => (
+    <ul className="theme-list" aria-label="Chủ đề" ref={ref}>{result.synthesis.map((x) => <li key={x.theme}><button type="button" aria-pressed={x.theme === sel} onClick={() => choose(x.theme)}>{THEME_SHORT[x.theme]}</button></li>)}</ul>
+  );
   return (
     <>
     <div className="split">
       <div className="chart-col">
-        <DrumFace themes={result.synthesis} selected={sel} onSelect={setSel} centre={`${l.day}/${l.month}${l.leap ? 'N' : ''}`} centreSub={`âm lịch ${l.year}`} showLabels={false} />
+        <DrumFace themes={result.synthesis} selected={sel} onSelect={choose} centre={`${l.day}/${l.month}${l.leap ? 'N' : ''}`} centreSub={`âm lịch ${l.year}`} showLabels={false} />
         <div className="chart-tools"><div className="legend legend-pills">{RING_ORDER.map((s) => <span key={s} style={{ '--c': SYSTEM_META[s].color } as CSSProperties}><i className="dot" />{SYSTEM_META[s].label}</span>)}</div></div>
         <div className="legend drum-key" aria-label="Cách đọc mặt trống">
           <span><i className="key-cell" style={{ opacity: 0.22 }} /><i className="key-cell" style={{ opacity: 0.58 }} /><i className="key-cell" style={{ opacity: 0.92 }} />ô càng đậm, càng nhiều hệ thống nói giống nhau</span>
           <span><i className="key-agree" />cùng hướng</span>
           <span><b className="key-count">· 1</b>số điểm cùng hướng</span>
         </div>
-        <ul className="theme-list" aria-label="Chủ đề">{result.synthesis.map((x) => <li key={x.theme}><button type="button" aria-pressed={x.theme === sel} onClick={() => setSel(x.theme)}>{THEME_SHORT[x.theme]}</button></li>)}</ul>
+        {!phone && chips()}
       </div>
+      <div className="synth-read" ref={readRef}>
+      {phone && <nav className="theme-sticky" aria-label="Chọn chủ đề">{chips(barRef)}</nav>}
       <section className="panel" aria-live="polite">
         <div className="agree-card">
           <h2 className="agree-title">Các điểm cùng hướng</h2>
@@ -171,7 +203,7 @@ function Synthesis({ result }: { result: ComputeResult }) {
           <ul className="agree-list">
             {result.synthesis.filter((x) => x.convergent.length).map((x) => (
               <li key={x.theme} className={x.theme === sel ? 'on' : ''}>
-                <button type="button" className="agree-theme" aria-pressed={x.theme === sel} onClick={() => setSel(x.theme)}>{THEME_SHORT[x.theme]}</button>
+                <button type="button" className="agree-theme" aria-pressed={x.theme === sel} onClick={() => choose(x.theme)}>{THEME_SHORT[x.theme]}</button>
                 <div className="agree-items">
                   {x.convergent.map((c) => <p key={c.label}><b>{c.text}</b> <span>— {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}</span></p>)}
                 </div>
@@ -187,6 +219,7 @@ function Synthesis({ result }: { result: ComputeResult }) {
         <Readings items={items} showSystem />
         <p className="hint" style={{ marginTop: 16 }}>{SYNTHESIS_NOTE}</p>
       </section>
+      </div>
     </div>
     </>
   );
@@ -286,6 +319,14 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
   const t = result.tuvi;
   const [sel, setSel] = useState<number | null>(null);
   const [annualOn, setAnnual] = useState(false);
+  const phone = usePhone();
+  const [openPal, setOpenPal] = useState<Set<number>>(() => new Set(result.tuvi ? [result.tuvi.menhPalace] : []));
+  const pick = (b: number) => {
+    setSel(b);
+    if (!phone) return;
+    setOpenPal((s) => new Set(s).add(b));
+    requestAnimationFrame(() => document.getElementById(`cung-${b}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  };
   const expert = useExpert();
   const annual = expert && annualOn;
   const hourPicker = (
@@ -302,13 +343,12 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
   );
   const pal = t.palaces[sel ?? t.menhPalace]!;
   const info = TUVI_GLOSSARY.palaces[PALACE_SLUG[pal.name]!]!;
-  const items = result.readings.filter((r) => r.system === 'tuvi' && (r.context.includes(`cung ${pal.name}`) || r.context.startsWith(`Cung ${pal.name}`)));
   const set = <K extends keyof ChartOptions>(k: K, v: ChartOptions[K]) => onOpts({ ...opts, [k]: v });
   return (
     <div className="split">
       <div className="chart-col">
         <p className="tv-start"><b>Bắt đầu từ ô Mệnh</b> (chữ trên nền đồng): cung nói về chính bạn. Bấm vào ô bất kỳ để xem cung đó nói về điều gì.</p>
-        <TuviBoard chart={t} selected={pal.branch} onSelect={setSel} showAnnual={annual} />
+        <TuviBoard chart={t} selected={pal.branch} onSelect={pick} showAnnual={annual} />
         {expert && t.annual && <div className="chart-tools"><label className="switch"><input type="checkbox" checked={annualOn} onChange={(e) => setAnnual(e.target.checked)} />Hiện lưu niên năm {t.annual.year} ({t.annual.canChi}): đại hạn, tiểu hạn, lưu sao, Lưu Tứ Hóa</label></div>}
         {!result.moment.timeKnown && <><p className="hint" style={{ marginTop: 12 }}>Không rõ giờ sinh: đang xem giờ {t.hour}. Chọn giờ khác:</p>{hourPicker}</>}
         <ExpertOptions current={`Tứ Hóa ${TUHOA_LABEL[opts.tuHoa]} · Khôi Việt ${KHOIVIET_LABEL[opts.khoiViet]}${t.lunar.leap ? ` · tháng nhuận ${opts.leapMonth === 'same' ? 'như tháng thường' : 'chia ở ngày 16'}` : ''}`}>
@@ -319,34 +359,67 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
         </ExpertOptions>
         <GuideBox id="tuvi" title="Cách đọc lá số Tử Vi" intro="Chọn một cung trên bảng để xem cung đó nói về điều gì, các sao trong cung có ý nghĩa ra sao, và quan hệ ngũ hành với Bản mệnh của bạn." terms={TUVI_GLOSSARY.terms} />
       </div>
+      {phone ? (
+        <section className="panel">
+        {t.annual && <p className="callout" style={{ marginTop: 16 }}><b>Năm {t.annual.year}</b> ({t.annual.age} tuổi): đại hạn tại cung {t.palaces[t.annual.daiHanPalace]?.name}, tiểu hạn tại cung {t.palaces[t.annual.tieuHanPalace]!.name}.</p>}
+          <h3 className="section-title">12 cung của bạn</h3>
+          <p className="hint" style={{ marginTop: -6, marginBottom: 10 }}>Bấm một cung để mở ra đọc, hoặc bấm ô trên lá số để nhảy tới cung đó.</p>
+          {[...t.palaces].sort((a, b) => ((a.branch - t.menhPalace + 12) % 12) - ((b.branch - t.menhPalace + 12) % 12)).map((p) => (
+            <details key={p.branch} id={`cung-${p.branch}`} className="tv-pal" open={openPal.has(p.branch)}
+              onToggle={(e) => { const o = (e.target as HTMLDetailsElement).open; setOpenPal((s) => { const n = new Set(s); if (o) n.add(p.branch); else n.delete(p.branch); return n; }); }}>
+              <summary>
+                <span className="tv-pal-head"><b className={`tv-chip${p.branch === t.menhPalace ? ' menh' : ''}`}>{p.name}{p.isBody ? ' · Thân' : ''}</b><span className="tv-pal-cung">cung {p.stem} {p.branchName}</span></span>
+                <span className="tv-pal-stars">{p.majorStars.map((s) => s.name).join(', ') || 'Vô chính diệu'}</span>
+                <span className="tv-pal-plain">{TUVI_GLOSSARY.palaces[PALACE_SLUG[p.name]!]!.plain}</span>
+              </summary>
+              <div className="tv-pal-body"><PalaceBody result={result} pal={p} /></div>
+            </details>
+          ))}
+          <HowBox lines={t.method} />
+        </section>
+      ) : (
       <section className="panel">
         <header className="panel-head">
           <h2><span className="tv-chip big-chip">{pal.name}</span> <span className="h-sub">cung {pal.stem} {pal.branchName}</span></h2>
           <p className="lead">{info.plain}</p>
         </header>
-        <p className="hint" style={{ marginTop: -8, marginBottom: 16, maxWidth: '62ch' }}>{info.detail}</p>
-        <dl className="facts">
-          <dt>Ngũ hành của cung</dt><dd><i className="dot" style={{ background: EL_VAR[pal.element] }} aria-hidden="true" /> {pal.element} · {pal.yang ? 'dương' : 'âm'}</dd>
-          <dt>So với Bản mệnh ({t.banMenh.element})</dt><dd>{REL_TEXT[pal.menhRelation](t.banMenh.element, pal.element)}</dd>
-          <dt>Chính tinh</dt><dd>{pal.majorStars.map((s) => s.name).join(', ') || 'Vô chính diệu'}</dd>
-          <dt>Đại hạn</dt><dd>{pal.daiHan}–{pal.daiHan + 9} tuổi</dd>
-          <dt>Tiểu hạn rơi vào cung này</dt><dd>năm {pal.tieuHan}</dd>
-        </dl>
         {t.annual && <p className="callout" style={{ marginTop: 16 }}><b>Năm {t.annual.year}</b> ({t.annual.age} tuổi): đại hạn tại cung {t.palaces[t.annual.daiHanPalace]?.name}, tiểu hạn tại cung {t.palaces[t.annual.tieuHanPalace]!.name}.</p>}
-
-        <h3 className="section-title">Luận giải</h3>
-        {pal.name === 'Tật ách' ? <p className="hint">Laso không luận giải cung Tật ách: các hệ thống này không phải là căn cứ về sức khoẻ.</p>
-          : items.length ? <Readings items={items} /> : <p className="hint">Dưới đây là ý nghĩa của từng sao trong cung này.</p>}
-
-        <h3 className="section-title">Các sao trong cung</h3>
-        <StarList title="Chính tinh" stars={pal.majorStars} />
-        {pal.majorStars.length === 0 && <p className="hint">{TUVI_GLOSSARY.terms.find((x) => x.id === 'vo_chinh_dieu')!.plain}</p>}
-        <StarList title="Sao hỗ trợ" stars={pal.stars.filter((s) => s.kind < 10)} />
-        <StarList title="Sao thử thách" stars={pal.stars.filter((s) => s.kind >= 10)} />
-        {(pal.tuan || pal.triet) && <p className="hint" style={{ marginTop: 8 }}><b>{[pal.tuan && 'Tuần', pal.triet && 'Triệt'].filter(Boolean).join(' và ')}:</b> {TUVI_GLOSSARY.terms.find((x) => x.id === 'tuan_triet')!.plain}</p>}
+        <PalaceBody result={result} pal={pal} />
         <HowBox lines={t.method} />
       </section>
+      )}
     </div>
+  );
+}
+
+type Palace = NonNullable<ComputeResult['tuvi']>['palaces'][number];
+/** One palace explained: what it covers, its facts, readings and stars (desktop panel and phone list alike). */
+function PalaceBody({ result, pal }: { result: ComputeResult; pal: Palace }) {
+  const t = result.tuvi!;
+  const info = TUVI_GLOSSARY.palaces[PALACE_SLUG[pal.name]!]!;
+  const items = result.readings.filter((r) => r.system === 'tuvi' && (r.context.includes(`cung ${pal.name}`) || r.context.startsWith(`Cung ${pal.name}`)));
+  return (
+    <>
+      <p className="hint palace-detail" style={{ marginTop: -8, marginBottom: 16, maxWidth: '62ch' }}>{info.detail}</p>
+      <dl className="facts">
+        <dt>Ngũ hành của cung</dt><dd><i className="dot" style={{ background: EL_VAR[pal.element] }} aria-hidden="true" /> {pal.element} · {pal.yang ? 'dương' : 'âm'}</dd>
+        <dt>So với Bản mệnh ({t.banMenh.element})</dt><dd>{REL_TEXT[pal.menhRelation](t.banMenh.element, pal.element)}</dd>
+        <dt>Chính tinh</dt><dd>{pal.majorStars.map((s) => s.name).join(', ') || 'Vô chính diệu'}</dd>
+        <dt>Đại hạn</dt><dd>{pal.daiHan}–{pal.daiHan + 9} tuổi</dd>
+        <dt>Tiểu hạn rơi vào cung này</dt><dd>năm {pal.tieuHan}</dd>
+      </dl>
+
+      <h3 className="section-title">Luận giải</h3>
+      {pal.name === 'Tật ách' ? <p className="hint">Laso không luận giải cung Tật ách: các hệ thống này không phải là căn cứ về sức khoẻ.</p>
+        : items.length ? <Readings items={items} /> : <p className="hint">Dưới đây là ý nghĩa của từng sao trong cung này.</p>}
+
+      <h3 className="section-title">Các sao trong cung</h3>
+      <StarList title="Chính tinh" stars={pal.majorStars} />
+      {pal.majorStars.length === 0 && <p className="hint">{TUVI_GLOSSARY.terms.find((x) => x.id === 'vo_chinh_dieu')!.plain}</p>}
+      <StarList title="Sao hỗ trợ" stars={pal.stars.filter((s) => s.kind < 10)} />
+      <StarList title="Sao thử thách" stars={pal.stars.filter((s) => s.kind >= 10)} />
+      {(pal.tuan || pal.triet) && <p className="hint" style={{ marginTop: 8 }}><b>{[pal.tuan && 'Tuần', pal.triet && 'Triệt'].filter(Boolean).join(' và ')}:</b> {TUVI_GLOSSARY.terms.find((x) => x.id === 'tuan_triet')!.plain}</p>}
+    </>
   );
 }
 

@@ -512,3 +512,25 @@ td.dig { font-weight: 600; color: var(--ink); }
 .sys-intro dd { color: var(--muted); margin: 0; }
 @media (max-width: 640px) { .sys-intro dl > div { grid-template-columns: minmax(0, 1fr); } .sys-intro { margin-top: -6px; } }
 @media (max-width: 640px) { .viewbar .seg label { padding: 6px 11px; font-size: 13px; } .year-pick .btn { width: 30px; min-height: 30px; } }
+
+/* Tử Vi on phones: all twelve palaces as a list; Mệnh open first. */
+.tv-pal { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); margin-bottom: 8px; scroll-margin-top: 12px; }
+.tv-pal > summary { display: grid; gap: 3px; padding: 12px 14px; cursor: pointer; list-style: none; }
+.tv-pal > summary::-webkit-details-marker { display: none; }
+.tv-pal-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.tv-pal-head::after { content: ''; width: 7px; height: 7px; border-right: 1.6px solid var(--muted); border-bottom: 1.6px solid var(--muted); transform: rotate(45deg); transition: transform 180ms ease-out; margin-left: auto; }
+.tv-pal[open] .tv-pal-head::after { transform: rotate(-135deg); }
+.tv-pal-head .tv-chip { font-size: 13px; padding: 2px 8px; }
+.tv-pal-cung { font-size: 13px; color: var(--muted); }
+.tv-pal-stars { font-size: 15px; font-weight: 700; color: var(--ink); }
+.tv-pal-plain { font-size: 13.5px; color: var(--muted); }
+.tv-pal-body { padding: 0 14px 12px; border-top: 1px solid var(--line); padding-top: 12px; }
+.tv-pal-body .section-title { font-size: 18px !important; margin-top: 20px !important; }
+.tv-pal-body .palace-detail { margin-top: 0 !important; }
+
+/* Tổng hợp on phones: the theme chips stay pinned at the top of the screen over the readings, one scrolling line. */
+.theme-sticky { position: sticky; top: 0; z-index: 5; margin: 0 -16px 12px; padding: 8px 16px; background: var(--ground); border-bottom: 1px solid var(--line); }
+.theme-sticky .theme-list { flex-wrap: nowrap; overflow-x: auto; margin: 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.theme-sticky .theme-list::-webkit-scrollbar { display: none; }
+.theme-sticky .theme-list li { flex: none; }
+.synth-read { scroll-margin-top: 0; min-width: 0; }
