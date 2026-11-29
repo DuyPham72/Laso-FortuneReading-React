@@ -290,8 +290,8 @@ details.advanced[open] { padding-bottom: 6px; }
 .tv-info { position: relative; text-align: center; padding: 16px; max-width: 280px; }
 /* Tam hợp and xung chiếu lines out of the selected palace (dashed), drawn under the centre text. */
 .tv-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
-.tv-tri { stroke: color-mix(in oklab, var(--bronze) 75%, transparent); stroke-width: 2; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
-.tv-opp { stroke: color-mix(in oklab, var(--bronze) 75%, transparent); stroke-width: 2; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
+.tv-tri { stroke: color-mix(in oklab, var(--bronze) 38%, transparent); stroke-width: 1.5; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
+.tv-opp { stroke: color-mix(in oklab, var(--bronze) 38%, transparent); stroke-width: 1.5; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
 .tv-cell.tam-hop { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--sys-tuvi) 70%, transparent); }
 .tv-cell.xung { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--bronze) 45%, transparent); }
 .tv-key-tri { display: inline-block; width: 18px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 2px dashed var(--bronze); }
@@ -331,10 +331,17 @@ td.dm .pl-big { color: var(--sys-bazi); }
 .luck li { background: var(--surface); padding: 8px 10px; display: grid; font-size: 13px; }
 .luck li b { font-size: 15px; }
 .luck li.now { background: var(--bronze-soft); box-shadow: inset 0 0 0 2px var(--bronze); }
-.bgrid { display: grid; gap: 1px; background: var(--line-strong); border: 1px solid var(--line-strong); width: min(100%, 300px); margin: 8px 0; }
-.bgrid-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; }
-.bgrid-row > div { background: var(--surface); aspect-ratio: 1; display: grid; place-items: center; font-size: 22px; font-weight: 700; color: color-mix(in oklab, var(--sys-numerology) 62%, var(--ink)); }
-.bgrid-row > div:not(.has) { background: var(--surface-2); }
+/* Birth grid (Lo Shu): digits present are bold on a numerology tint; missing digits are faint outlines of themselves. */
+.bgrid { display: grid; gap: 6px; width: min(100%, 360px); margin: 8px auto 0; }
+.bgrid-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.bgrid-row > div { aspect-ratio: 1.15; display: grid; place-items: center; border-radius: 10px; border: 1px dashed var(--line-strong); background: transparent; font-size: 18px; font-weight: 500; color: var(--muted); }
+.bgrid-row > div.has { border: 1px solid color-mix(in oklab, var(--sys-numerology) 45%, var(--line)); background: color-mix(in oklab, var(--sys-numerology) 16%, var(--surface)); color: var(--ink); font-size: 30px; font-weight: 800; letter-spacing: 0.04em; }
+.bgrid-row > div.long { font-size: 22px; letter-spacing: 0; }
+.bgrid-key { display: flex; justify-content: center; gap: 16px; margin-top: 10px; font-size: 13px; color: var(--muted); }
+.bgrid-key i { display: inline-block; width: 14px; height: 14px; border-radius: 4px; vertical-align: -2px; margin-right: 6px; }
+.bgrid-key .k-has { border: 1px solid color-mix(in oklab, var(--sys-numerology) 45%, var(--line)); background: color-mix(in oklab, var(--sys-numerology) 16%, var(--surface)); }
+.bgrid-key .k-none { border: 1px dashed var(--line-strong); }
+.chart-col > .section-title.bgrid-title { text-align: center; margin-top: 28px; }
 .section-title { font-size: 18px; font-weight: 700; margin: 24px 0 8px; }
 .theme-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
 .theme-list button { border: 1px solid var(--line-strong); background: var(--surface); border-radius: 20px; padding: 5px 12px; font-size: 13px; cursor: pointer; }

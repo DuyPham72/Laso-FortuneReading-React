@@ -42,12 +42,15 @@ export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; sel
 export function BirthGrid({ r }: { r: NumerologyResult }) {
   const rows = [[3, 6, 9], [2, 5, 8], [1, 4, 7]];
   return (
-    <div className="bgrid" role="table" aria-label="Biểu đồ ngày sinh">
-      {rows.map((row, i) => <div role="row" key={i} className="bgrid-row">{row.map((n) => {
-        const c = r.chart[n] ?? 0;
-        return <div role="cell" key={n} className={c ? 'has' : ''} aria-label={`Số ${n}: ${c} lần`}>{c ? String(n).repeat(c) : <span className="hint">{n}</span>}</div>;
-      })}</div>)}
-    </div>
+    <>
+      <div className="bgrid" role="table" aria-label="Biểu đồ ngày sinh">
+        {rows.map((row, i) => <div role="row" key={i} className="bgrid-row">{row.map((n) => {
+          const c = r.chart[n] ?? 0;
+          return <div role="cell" key={n} className={c ? (c > 3 ? 'has long' : 'has') : ''} aria-label={`Số ${n}: ${c} lần`}>{c ? String(n).repeat(c) : n}</div>;
+        })}</div>)}
+      </div>
+      <p className="bgrid-key" aria-hidden="true"><span><i className="k-has" />có trong ngày sinh</span><span><i className="k-none" />còn thiếu</span></p>
+    </>
   );
 }
 

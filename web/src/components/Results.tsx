@@ -308,7 +308,7 @@ function NumerologyTab({ result, onEdit }: { result: ComputeResult; onEdit: () =
     <div className="split">
       <div className="chart-col">
         <NumberDrum r={n} selected={sel} onSelect={setSel} />
-        <h3 className="section-title">Biểu đồ ngày sinh</h3>
+        <h3 className="section-title bgrid-title">Biểu đồ ngày sinh</h3>
         <BirthGrid r={n} />
       </div>
       <section className="panel">
