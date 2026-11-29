@@ -9,7 +9,7 @@ export const THEME_SHORT: Record<Theme, string> = {
   relationships: 'Tình cảm', family: 'Gia đình', growth: 'Bài học', now: 'Hiện tại',
 };
 
-const C = 360, R_IN = 100, R_OUT = 296, R_LABEL = 330;
+const C = 360, R_IN = 100, R_OUT = 296, R_LABEL = 324;
 const RING_W = (R_OUT - R_IN) / RING_ORDER.length;
 /** Ring radii for a system (outermost = western). */
 export const ringOf = (s: SystemId) => {
@@ -23,7 +23,7 @@ interface Props { themes: ThemeSynthesis[]; selected: Theme; onSelect: (t: Theme
 export function DrumFace({ themes, selected, onSelect, centre, centreSub, showLabels }: Props) {
   const step = 360 / themes.length;
   return (
-    <svg className="chart-svg" viewBox="-44 -8 808 736" role="group" aria-label="Mặt trống: năm hệ thống theo chín chủ đề">
+    <svg className="chart-svg" viewBox="0 0 720 720" role="group" aria-label="Mặt trống: năm hệ thống theo chín chủ đề">
       <circle cx={C} cy={C} r={352} fill="var(--surface)" stroke="var(--line)" className="hair" />
       {themes.map((t, i) => {
         const a0 = i * step, a1 = a0 + step, mid = a0 + step / 2;
@@ -53,7 +53,7 @@ export function DrumFace({ themes, selected, onSelect, centre, centreSub, showLa
             })}
             </g>
             {/* labels stay at full contrast; only the bands dim */}
-            <text x={lp.x} y={lp.y} textAnchor="middle" dominantBaseline="middle" className="svg-text drum-label" fontWeight={on ? 700 : 500} style={{ fill: on ? 'var(--ink)' : 'var(--muted)' }}>{THEME_SHORT[t.theme]}</text>
+            <text x={lp.x} y={lp.y} transform={`rotate(${(mid > 90 && mid < 270 ? mid + 180 : mid).toFixed(2)} ${lp.x.toFixed(2)} ${lp.y.toFixed(2)})`} textAnchor="middle" dominantBaseline="middle" className="svg-text drum-label" fontWeight={on ? 700 : 500} style={{ fill: on ? 'var(--ink)' : 'var(--muted)' }}>{THEME_SHORT[t.theme]}</text>
             <path d={bandPath(C, C, R_IN, 352, a0, a1)} fill="none" className="focus-ring" stroke="transparent" />
           </g>
         );
