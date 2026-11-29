@@ -9,6 +9,21 @@ import { Wheel, PLANET_SHORT, ELEMENT_FILL, ELEMENT_NAME } from '../charts/Wheel
 import { Pillars, ElementRing, ElementLegend, LuckBand } from '../charts/BaziChart';
 import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
+import { GUIDES } from '../services/guides';
+
+/** "Cách đọc …": a plain key to the chart beside it. Open until the viewer closes it once (per-viewer convenience). */
+function GuideBox({ id, title, intro, terms }: { id: string; title: string; intro: string; terms: { term: string; plain: string }[] }) {
+  const key = id === 'tuvi' ? 'laso:tuvi-guide' : `laso:guide-${id}`;
+  const [open] = useState(() => { try { return localStorage.getItem(key) !== 'closed'; } catch { return true; } });
+  const remember = (o: boolean) => { try { localStorage.setItem(key, o ? 'open' : 'closed'); } catch { /* storage unavailable */ } };
+  return (
+    <details className="guide" open={open} onToggle={(e) => remember((e.target as HTMLDetailsElement).open)}>
+      <summary>{title}</summary>
+      <p className="hint">{intro}</p>
+      <dl className="glossary">{terms.map((x) => <div key={x.term}><dt>{x.term}</dt><dd>{x.plain}</dd></div>)}</dl>
+    </details>
+  );
+}
 
 export interface ChartOptions {
   houseSystem: 'placidus' | 'wholeSign' | 'equal';
@@ -136,6 +151,7 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
           <label>Hệ nhà{' '}<select value={opts.houseSystem} onChange={(e) => onOpts({ ...opts, houseSystem: e.target.value as ChartOptions['houseSystem'] })} style={{ width: 'auto', minHeight: 34 }}>
             <option value="placidus">Placidus</option><option value="wholeSign">Whole Sign</option><option value="equal">Equal</option></select></label>
         </div>
+        <GuideBox id="western" {...GUIDES.western} />
       </div>
       <section className="panel">
         <header className="panel-head"><h2>{selName ?? 'Bản đồ sao'}</h2></header>
@@ -200,9 +216,6 @@ function StarList({ title, stars }: { title: string; stars: Star[] }) {
 function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartOptions; onOpts: (o: ChartOptions) => void }) {
   const t = result.tuvi;
   const [sel, setSel] = useState<number | null>(null);
-  // The guide opens by default until the viewer closes it once (a per-viewer convenience).
-  const [guideOpen] = useState(() => { try { return localStorage.getItem('laso:tuvi-guide') !== 'closed'; } catch { return true; } });
-  const rememberGuide = (open: boolean) => { try { localStorage.setItem('laso:tuvi-guide', open ? 'open' : 'closed'); } catch { /* storage unavailable */ } };
   const hourPicker = (
     <div className="hours" role="group" aria-label="Chọn giờ sinh cho Tử Vi">
       {HOUR_NAMES.map((h, i) => <button key={h} type="button" className="btn" aria-pressed={opts.tuviHour === i} onClick={() => onOpts({ ...opts, tuviHour: i })}>{h}</button>)}
@@ -229,11 +242,7 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
           <label>Khôi Việt{' '}<select value={opts.khoiViet} onChange={(e) => set('khoiViet', e.target.value as ChartOptions['khoiViet'])} style={{ width: 'auto', minHeight: 34 }}><option value="verse">Theo câu “Giáp Mậu Canh…”</option><option value="canhTan">Theo câu “Canh Tân phùng Mã Hổ”</option><option value="thienLuong">Theo Thiên Lương</option></select></label>
           {t.lunar.leap && <label>Tháng nhuận{' '}<select value={opts.leapMonth} onChange={(e) => set('leapMonth', e.target.value as ChartOptions['leapMonth'])} style={{ width: 'auto', minHeight: 34 }}><option value="same">Tính như tháng thường</option><option value="split15">Từ ngày 16 tính tháng sau</option></select></label>}
         </div>
-        <details className="guide" open={guideOpen} onToggle={(e) => rememberGuide((e.target as HTMLDetailsElement).open)}>
-          <summary>Cách đọc lá số Tử Vi</summary>
-          <p className="hint">Chọn một cung trên bảng để xem cung đó nói về điều gì, các sao trong cung có ý nghĩa ra sao, và quan hệ ngũ hành với Bản mệnh của bạn.</p>
-          <dl className="glossary">{TUVI_GLOSSARY.terms.map((x) => <div key={x.id}><dt>{x.term}</dt><dd>{x.plain}</dd></div>)}</dl>
-        </details>
+        <GuideBox id="tuvi" title="Cách đọc lá số Tử Vi" intro="Chọn một cung trên bảng để xem cung đó nói về điều gì, các sao trong cung có ý nghĩa ra sao, và quan hệ ngũ hành với Bản mệnh của bạn." terms={TUVI_GLOSSARY.terms} />
       </div>
       <section className="panel">
         <header className="panel-head">
@@ -281,6 +290,7 @@ function BaziTab({ result }: { result: ComputeResult }) {
         <div className="chart-tools"><label className="switch"><input type="checkbox" checked={han} onChange={(e) => setHan(e.target.checked)} />Hiện chữ Hán</label></div>
         <h3 className="section-title">Đại vận {b.luck.forward ? '(thuận)' : '(nghịch)'} · khởi vận {b.luck.start.years} năm {b.luck.start.months} tháng</h3>
         <LuckBand chart={b} age={age} />
+        <GuideBox id="bazi" {...GUIDES.bazi} />
       </div>
       <section className="panel">
         <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 220px) 1fr', gap: 20, alignItems: 'center' }}>
@@ -314,6 +324,7 @@ function NumerologyTab({ result, onEdit }: { result: ComputeResult; onEdit: () =
         <NumberDrum r={n} selected={sel} onSelect={setSel} />
         <h3 className="section-title bgrid-title">Biểu đồ ngày sinh</h3>
         <BirthGrid r={n} />
+        <GuideBox id="numerology" {...GUIDES.numerology} />
       </div>
       <section className="panel">
         <header className="panel-head">
@@ -343,6 +354,7 @@ function MatrixTab({ result }: { result: ComputeResult }) {
       <div className="chart-col">
         <MatrixStar r={m} showAges={ages} />
         <div className="chart-tools"><label className="switch"><input type="checkbox" checked={ages} onChange={(e) => setAges(e.target.checked)} />Hiện chu kỳ tuổi quanh hình</label></div>
+        <GuideBox id="matrix" {...GUIDES.matrix} />
       </div>
       <section className="panel">
         <header className="panel-head"><h2>Ma Trận Định Mệnh</h2></header>
