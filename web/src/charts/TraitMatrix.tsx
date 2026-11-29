@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
 import type { Reading } from '@laso/readings';
 import { RING_ORDER, SYSTEM_META } from '../services/systems';
-import { traits, axisLeans } from '../services/synthesis';
+import { traits } from '../services/synthesis';
 
 const SHORT: Record<string, string> = { tuvi: 'Tử Vi', western: 'Sao', numerology: 'Số', matrix: 'Ma trận', bazi: 'Bát Tự' };
 const MAX_ROWS = 6;
@@ -34,34 +34,5 @@ export function TraitMatrix({ readings }: { readings: Reading[] }) {
         ))}
       </tbody>
     </table>
-  );
-}
-
-/** Four MBTI-style axes: each system that speaks to an axis sits on the side its descriptions lean to
- *  (middle when it says both). The pole more systems lean to is set in bold. */
-export function TraitAxes({ readings }: { readings: Reading[] }) {
-  const axes = axisLeans(readings);
-  return (
-    <ul className="axes">
-      {axes.map((ax) => {
-        const left = ax.leans.filter((l) => l.lean < 0).length, right = ax.leans.filter((l) => l.lean > 0).length;
-        const win = left > right ? 0 : right > left ? 1 : -1;
-        const zone = (z: number) => ax.leans.filter((l) => l.lean === z).map((l) => <i key={l.system} className="axis-dot" style={sysVar(l.system)} title={SYSTEM_META[l.system].label} />);
-        const say = ax.leans.length
-          ? `${left} hệ thống nghiêng về ${ax.poles[0].name}, ${right} về ${ax.poles[1].name}${ax.leans.length - left - right ? `, ${ax.leans.length - left - right} ở giữa` : ''}`
-          : 'chưa hệ thống nào nói tới';
-        return (
-          <li key={ax.id} className="axis" aria-label={`${ax.poles[0].name} hay ${ax.poles[1].name}: ${say}`}>
-            <span className={`axis-pole${win === 0 ? ' win' : ''}`}><small>{ax.poles[0].letter}</small>{ax.poles[0].name}</span>
-            <span className="axis-track" aria-hidden="true">
-              <span className="axis-zone">{zone(-1)}</span>
-              <span className="axis-zone mid">{zone(0)}</span>
-              <span className="axis-zone">{zone(1)}</span>
-            </span>
-            <span className={`axis-pole end${win === 1 ? ' win' : ''}`}>{ax.poles[1].name}<small>{ax.poles[1].letter}</small></span>
-          </li>
-        );
-      })}
-    </ul>
   );
 }

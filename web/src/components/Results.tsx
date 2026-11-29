@@ -9,7 +9,7 @@ import { Wheel, PLANET_SHORT, ELEMENT_FILL, ELEMENT_NAME } from '../charts/Wheel
 import { Pillars, ElementRing, ElementLegend, LuckBand } from '../charts/BaziChart';
 import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
-import { TraitMatrix, TraitAxes } from '../charts/TraitMatrix';
+import { TraitMatrix } from '../charts/TraitMatrix';
 
 export interface ChartOptions {
   houseSystem: 'placidus' | 'wholeSign' | 'equal';
@@ -70,24 +70,6 @@ function Synthesis({ result }: { result: ComputeResult }) {
   const l = result.moment.lunar;
   return (
     <>
-    <section className="traits-panel" aria-labelledby="traits-h">
-      <header className="panel-head">
-        <h2 id="traits-h">Nét nổi bật của bạn</h2>
-        <p className="lead">Gộp lại từ cả năm hệ thống. Mỗi chấm màu là một hệ thống.</p>
-      </header>
-      <div className="ov-cards">
-        <div className="ov-card">
-          <h3>Được nhiều hệ thống nhắc tới</h3>
-          <TraitMatrix readings={result.readings} />
-        </div>
-        <div className="ov-card">
-          <h3>4 trục tính cách</h3>
-          <p className="ov-note">Chia theo 4 cặp đối lập của MBTI, để thấy mô tả của các hệ thống nghiêng về phía nào. Đây không phải kết quả trắc nghiệm MBTI.</p>
-          <TraitAxes readings={result.readings} />
-        </div>
-      </div>
-    </section>
-    <h2 className="section-title synth-title">Theo từng chủ đề</h2>
     <div className="split">
       <div className="chart-col">
         <DrumFace themes={result.synthesis} selected={sel} onSelect={setSel} centre={`${l.day}/${l.month}${l.leap ? 'N' : ''}`} centreSub={`âm lịch ${l.year}`} showLabels={false} />
@@ -113,6 +95,11 @@ function Synthesis({ result }: { result: ComputeResult }) {
         <p className="hint" style={{ marginTop: 16 }}>{SYNTHESIS_NOTE}</p>
       </section>
     </div>
+    <section className="traits-panel ov-card" aria-labelledby="traits-h">
+      <h2 id="traits-h">Được nhiều hệ thống nhắc tới</h2>
+      <p className="ov-note">Những nét tính cách mà ít nhất hai hệ thống cùng nói về bạn, gộp từ mọi chủ đề. Mỗi chấm màu là một hệ thống.</p>
+      <TraitMatrix readings={result.readings} />
+    </section>
     </>
   );
 }
