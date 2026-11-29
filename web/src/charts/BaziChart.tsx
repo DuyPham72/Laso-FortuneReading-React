@@ -1,12 +1,17 @@
+import { useState } from 'react';
 import type { BaziResult, Pillar } from '@laso/engines/bazi';
 import { bandPath } from './drum';
-import { DrumSun } from './DrumMark';
 
 const EL_COLOR: Record<string, string> = { Mộc: 'var(--sys-tuvi)', Hỏa: 'var(--sys-bazi)', Thổ: 'var(--sys-numerology)', Kim: 'var(--line-strong)', Thủy: 'var(--sys-western)' };
 const COLS: [keyof BaziResult['pillars'], string][] = [['year', 'Năm'], ['month', 'Tháng'], ['day', 'Ngày'], ['hour', 'Giờ']];
 
 /** Tứ Trụ table: four pillars as columns, Năm → Giờ. */
-export function Pillars({ chart, showHan, detail = true }: { chart: BaziResult; showHan: boolean; detail?: boolean }) {
+export type PillarKey = keyof BaziResult['pillars'];
+/** Tứ Trụ table; with `onSelect`, each pillar (column) is a button: hover lights the column, the chosen one stays lit. */
+export function Pillars({ chart, showHan, detail = true, selected, onSelect }: { chart: BaziResult; showHan: boolean; detail?: boolean; selected?: PillarKey; onSelect?: (k: PillarKey) => void }) {
+  const [hover, setHover] = useState<PillarKey | null>(null);
+  const colCls = (k: PillarKey) => (onSelect ? `pl-col${k === selected ? ' on' : ''}${k === hover ? ' hover' : ''}` : '');
+  const cellProps = (k: PillarKey) => (onSelect && chart.pillars[k] ? { className: colCls(k), onClick: () => onSelect(k), onMouseEnter: () => setHover(k), onMouseLeave: () => setHover(null) } : {});
   const cell = (p: Pillar | null, part: 'stem' | 'branch') => {
     if (!p) return <span className="hint">—</span>;
     const [vi, han] = part === 'stem' ? [p.name.split(' ')[0], p.han[0]] : [p.name.split(' ')[1], p.han[1]];
@@ -14,14 +19,18 @@ export function Pillars({ chart, showHan, detail = true }: { chart: BaziResult; 
   };
   return (
     <table className="pillars">
-      <thead><tr><th scope="col"><span className="visually-hidden">Hàng</span></th>{COLS.map(([k, l]) => <th key={k} scope="col">{l}</th>)}</tr></thead>
+      <thead><tr><th scope="col"><span className="visually-hidden">Hàng</span></th>{COLS.map(([k, l]) => (
+        <th key={k} scope="col" {...cellProps(k)}>{onSelect && chart.pillars[k]
+          ? <button type="button" className="pl-pick" aria-pressed={k === selected} title={`Trụ ${l.toLowerCase()}: bấm để xem trụ này nói về điều gì`} onFocus={() => setHover(k)} onBlur={() => setHover(null)}>{l}</button>
+          : l}</th>
+      ))}</tr></thead>
       <tbody>
-        <tr><th scope="row">Thập thần</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? (p.tenGod ?? 'Nhật chủ') : '—'}</td>; })}</tr>
-        <tr className="pl-row"><th scope="row">Thiên can</th>{COLS.map(([k]) => <td key={k} className={k === 'day' ? 'dm' : ''}>{cell(chart.pillars[k], 'stem')}</td>)}</tr>
-        <tr className="pl-row"><th scope="row">Địa chi</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{cell(p, 'branch')}{detail && p?.void && <span className="pl-void">không vong</span>}</td>; })}</tr>
-        {detail && <><tr><th scope="row">Tàng can</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.hidden.map((h) => <div key={h.stem}>{h.stem} <span className="hint">{h.tenGod}</span></div>) : '—'}</td>; })}</tr>
-        <tr><th scope="row">Nạp âm</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.nayin : '—'}</td>; })}</tr>
-        <tr><th scope="row">Trường sinh</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.lifeStage : '—'}</td>; })}</tr></>}
+        <tr><th scope="row">Thập thần</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? (p.tenGod ?? 'Nhật chủ') : '—'}</td>; })}</tr>
+        <tr className="pl-row"><th scope="row">Thiên can</th>{COLS.map(([k]) => <td key={k} {...cellProps(k)} {...(k === 'day' ? { 'data-dm': '' } : {})}>{cell(chart.pillars[k], 'stem')}</td>)}</tr>
+        <tr className="pl-row"><th scope="row">Địa chi</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{cell(p, 'branch')}{detail && p?.void && <span className="pl-void">không vong</span>}</td>; })}</tr>
+        {detail && <><tr><th scope="row">Tàng can</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? p.hidden.map((h) => <div key={h.stem}>{h.stem} <span className="hint">{h.tenGod}</span></div>) : '—'}</td>; })}</tr>
+        <tr><th scope="row">Nạp âm</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? p.nayin : '—'}</td>; })}</tr>
+        <tr><th scope="row">Trường sinh</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? p.lifeStage : '—'}</td>; })}</tr></>}
       </tbody>
       {detail && <caption className="pl-caption">Trường sinh: trạng thái của Nhật chủ trên chi của từng trụ. Không vong (theo trụ ngày): {chart.voidBranches.join(', ')}.</caption>}
     </table>
@@ -58,11 +67,8 @@ export function ElementRing({ chart }: { chart: BaziResult }) {
         return <g key={el}><path d={bandPath(C, C, 96, 154, a0, a1 - 0.6)} fill={EL_COLOR[el]} fillOpacity={0.75} />
         </g>;
       })}
-      <circle cx={C} cy={C} r={90} fill="var(--shell)" />
-      <DrumSun cx={C} cy={C} rOut={84} rIn={40} />
-      <circle cx={C} cy={C} r={38} fill="var(--shell)" />
-      <text x={C} y={C - 2} textAnchor="middle" fontSize={16} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{chart.dayMaster.stem}</text>
-      <text x={C} y={C + 15} textAnchor="middle" fontSize={11} className="svg-text" style={{ fill: 'var(--shell-muted)' }}>{chart.dayMaster.element}</text>
+      <text x={C} y={C + 2} textAnchor="middle" fontSize={26} fontWeight={700} className="svg-text">{chart.dayMaster.stem}</text>
+      <text x={C} y={C + 24} textAnchor="middle" fontSize={13} className="svg-text" style={{ fill: 'var(--muted)' }}>Nhật chủ · {chart.dayMaster.element}</text>
     </svg>
   );
 }
@@ -84,5 +90,63 @@ export function LuckBand({ chart, age }: { chart: BaziResult; age: number }) {
         return <li key={i} className={now ? 'now' : ''} aria-current={now ? 'step' : undefined}><b>{p.name}</b><span>{Math.floor(p.startAge)}–{Math.floor(next) - 1} tuổi</span><span className="hint">{p.startYear}</span></li>;
       })}
     </ol>
+  );
+}
+
+const PILLAR_ABOUT: Record<PillarKey, [string, string]> = {
+  year: ['Trụ năm', 'Gốc gác, gia đình lớn và những năm đầu đời (khoảng 0–16 tuổi).'],
+  month: ['Trụ tháng', 'Cha mẹ, anh chị em và môi trường học tập, làm việc (khoảng 16–32 tuổi). Chi tháng cũng cho biết mùa sinh.'],
+  day: ['Trụ ngày', 'Chính bạn: thiên can ngày là Nhật chủ; địa chi ngày gắn với người bạn đời (khoảng 32–48 tuổi).'],
+  hour: ['Trụ giờ', 'Con cái, ước mơ và những năm về sau (từ khoảng 48 tuổi).'],
+};
+const TEN_GOD_PLAIN: Record<string, string> = {
+  'Tỷ Kiên': 'người ngang hàng: bạn bè, sự tự lập',
+  'Kiếp Tài': 'cạnh tranh: dám làm, bạn cùng chí hướng',
+  'Thực Thần': 'thể hiện nhẹ nhàng: tài năng, sự thong thả',
+  'Thương Quan': 'sáng tạo, phá cách, lời nói sắc sảo',
+  'Thiên Tài': 'cơ hội bên ngoài, nguồn lực linh hoạt',
+  'Chính Tài': 'thành quả từ công sức, sự ổn định',
+  'Thất Sát': 'áp lực và thử thách, sự quyết đoán',
+  'Chính Quan': 'khuôn phép, trách nhiệm, danh dự',
+  'Thiên Ấn': 'học hỏi điều khác lạ, trực giác',
+  'Chính Ấn': 'được nâng đỡ: học vấn, sự che chở',
+};
+const STAGE_PLAIN: Record<string, string> = {
+  'Trường sinh': 'bắt đầu lớn lên', 'Mộc dục': 'còn non, dễ đổi thay', 'Quan đới': 'trưởng thành dần', 'Lâm quan': 'vững vàng',
+  'Đế vượng': 'mạnh nhất', Suy: 'bắt đầu chậm lại', Bệnh: 'yếu dần', Tử: 'lặng xuống', Mộ: 'cất giữ, thu vào',
+  Tuyệt: 'cạn, chuẩn bị đổi mới', Thai: 'mầm mới hình thành', Dưỡng: 'được nuôi dưỡng',
+};
+const ZODIAC = ['Chuột', 'Trâu', 'Hổ', 'Mèo', 'Rồng', 'Rắn', 'Ngựa', 'Dê', 'Khỉ', 'Gà', 'Chó', 'Lợn'];
+const EL = ['Mộc', 'Hỏa', 'Thổ', 'Kim', 'Thủy'];
+const BRANCH_EL = [4, 2, 0, 0, 2, 1, 1, 2, 3, 3, 2, 4];
+
+/** What one pillar says: its place in life, its stem (element, ten god) and branch (zodiac animal); in the expert
+ *  view also the hidden stems, nạp âm, life stage, không vong and the relations it takes part in. */
+export function PillarCard({ chart, k, detail }: { chart: BaziResult; k: PillarKey; detail: boolean }) {
+  const p = chart.pillars[k];
+  if (!p) return null;
+  const [title, about] = PILLAR_ABOUT[k];
+  const [stem, branch] = p.name.split(' ');
+  const yy = (i: number) => (i % 2 === 0 ? 'dương' : 'âm');
+  const rel = chart.relations.filter((r) => r.pillars.includes(k));
+  return (
+    <section className="pl-card" aria-live="polite">
+      <header className="panel-head">
+        <h2>{title}: {p.name}</h2>
+        <p className="lead">{about}</p>
+      </header>
+      <dl className="facts">
+        <dt>Thiên can</dt><dd>{stem} · {EL[Math.floor(p.stem / 2)]} {yy(p.stem)}</dd>
+        <dt>{k === 'day' ? 'Vai trò' : 'Thập thần'}</dt><dd>{p.tenGod ? <>{p.tenGod}: {TEN_GOD_PLAIN[p.tenGod]}</> : 'Nhật chủ, đại diện cho chính bạn'}</dd>
+        <dt>Địa chi</dt><dd>{branch} (con {ZODIAC[p.branch]}) · {EL[BRANCH_EL[p.branch]!]} {yy(p.branch)}</dd>
+        {detail && <>
+          <dt>Tàng can</dt><dd>{p.hidden.map((h) => `${h.stem} (${h.tenGod})`).join(', ')}</dd>
+          <dt>Nạp âm</dt><dd>{p.nayin}</dd>
+          <dt>Trường sinh</dt><dd>{p.lifeStage}: {STAGE_PLAIN[p.lifeStage]}</dd>
+          {p.void && <><dt>Không vong</dt><dd>chi {branch} rơi vào không vong</dd></>}
+        </>}
+      </dl>
+      {detail && rel.length > 0 && <ul className="bz-rel pl-rel">{rel.map((r, i) => <li key={i} className={r.tone === 'hợp' ? 'hop' : 'xung'}><b>{r.kind}</b><span>{r.text}</span></li>)}</ul>}
+    </section>
   );
 }

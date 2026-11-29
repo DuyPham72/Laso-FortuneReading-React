@@ -1,6 +1,5 @@
 import type { WesternResult } from '@laso/engines/western';
 import { bandPath, polar } from './drum';
-import { DrumSun } from './DrumMark';
 
 const C = 360;
 const SIGN_SHORT = ['Bạch Dương', 'Kim Ngưu', 'Song Tử', 'Cự Giải', 'Sư Tử', 'Xử Nữ', 'Thiên Bình', 'Bọ Cạp', 'Nhân Mã', 'Ma Kết', 'Bảo Bình', 'Song Ngư'];
@@ -99,8 +98,6 @@ export function Wheel({ chart, selected, onSelect, showConstruction, glyphs = fa
           {Array.from({ length: 36 }, (_, i) => { const a = polar(C, C, 312, ang(i * 10)), b = polar(C, C, 304, ang(i * 10)); return <line key={i} x1={a.x} y1={a.y} x2={b.x} y2={b.y} stroke="var(--muted)" />; })}
         </g>
       )}
-      <circle cx={C} cy={C} r={78} fill="var(--shell)" />
-      <DrumSun cx={C} cy={C} rOut={70} rIn={27} />
 
     </svg>
   );

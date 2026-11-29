@@ -363,15 +363,15 @@ td.dm .pl-big { color: var(--sys-bazi); }
 
 /* chart labels scale up on small screens (sizes are in SVG units) */
 .drum-label { font-size: 15px; }
-.drum-centre { font-size: 16px; }
-.drum-centre-sub { font-size: 11px; }
+.drum-centre { font-size: 24px; }
+.drum-centre-sub { font-size: 13px; }
 .chart-label { paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
 .wheel-label { font-size: 14px; }
 .sign-label { font-size: 13px; }
 .house-num { font-size: 12px; }
 @media (max-width: 640px) {
   .drum-label { font-size: 22px; }
-  .drum-centre { font-size: 26px; transform: translateY(8px); }
+  .drum-centre { font-size: 30px; transform: translateY(8px); }
   .drum-centre-sub { display: none; }
   .wheel-label { font-size: 21px; }
   .sign-label { font-size: 19px; }
@@ -527,8 +527,6 @@ td.dig { font-weight: 600; color: var(--ink); }
 .num-disc { fill: var(--surface); stroke: var(--sys-numerology); stroke-width: 1.2; transition: fill 150ms ease-out, stroke 150ms ease-out, stroke-width 150ms ease-out; }
 .num-node:hover .num-disc, .num-node:focus-visible .num-disc { fill: color-mix(in oklab, var(--bronze-soft) 55%, var(--surface)); stroke: var(--bronze); stroke-width: 2.5; }
 .num-node.on .num-disc { fill: var(--bronze-soft); stroke: var(--bronze); stroke-width: 3; }
-.num-ring { fill: none; stroke: transparent; stroke-width: 3; transition: stroke 150ms ease-out; }
-.num-centre:hover .num-ring, .num-centre:focus-visible .num-ring, .num-centre.on .num-ring { stroke: var(--bronze); }
 
 /* Tổng hợp drum: the rim band of a theme lights up on hover/focus, as the numerology discs and Tử Vi cells do. */
 .drum-sector { cursor: pointer; outline: none; }
@@ -545,3 +543,18 @@ td.dig { font-weight: 600; color: var(--ink); }
   .legend-pills.wheel-legend > span:not(.legend-title) { padding: 3px 8px 3px 7px; gap: 5px; }
 }
 @media (max-width: 360px) { .legend-pills.wheel-legend { font-size: 11.5px; gap: 3px; } .legend-pills.wheel-legend > span:not(.legend-title) { padding: 2px 6px; gap: 4px; } .legend-pills.wheel-legend .dot { width: 7px; height: 7px; } }
+
+/* Bát Tự: each pillar column is a button; hover lights the column, the chosen pillar stays lit. */
+table.pillars .pl-col { cursor: pointer; transition: background-color 150ms ease-out; }
+table.pillars .pl-col.hover { background: color-mix(in oklab, var(--bronze-soft) 45%, transparent); }
+table.pillars .pl-col.on { background: color-mix(in oklab, var(--bronze-soft) 80%, transparent); }
+table.pillars thead .pl-col.on { box-shadow: inset 0 -3px 0 var(--bronze); }
+.pl-pick { border: 0; background: none; padding: 0; font: inherit; color: inherit; font-weight: 700; cursor: pointer; }
+table.pillars td[data-dm] .pl-big { color: var(--sys-bazi); }
+.pl-card { margin-bottom: 8px; }
+.pl-rel { margin-top: 12px; }
+.pl-rel li { grid-template-columns: 150px minmax(0, 1fr); }
+.bz-top { display: grid; grid-template-columns: minmax(0, 220px) 1fr; gap: 20px; align-items: center; margin-top: 24px; }
+@media (max-width: 640px) { .bz-top { grid-template-columns: minmax(0, 1fr); gap: 12px; } .bz-top .chart-svg { max-width: 240px !important; } }
+.num-disc-main { stroke-width: 2; }
+.num-centre.on .num-disc-main { stroke-width: 3.5; }

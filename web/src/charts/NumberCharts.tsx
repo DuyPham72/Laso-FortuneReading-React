@@ -1,7 +1,6 @@
 import type { NumerologyResult } from '@laso/engines/numerology';
 import type { MatrixResult } from '@laso/engines/matrix';
 import { polar } from './drum';
-import { DrumSun } from './DrumMark';
 
 /** Core numbers on a drum: Đường đời at the sun, the others around it. */
 export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; selected: string; onSelect: (k: string) => void }) {
@@ -27,15 +26,12 @@ export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; sel
           </g>
         );
       })}
-      <g role="button" tabIndex={0} aria-pressed={selected === 'lifePath'} className={`num-centre${selected === 'lifePath' ? ' on' : ''}`}
+      <g role="button" tabIndex={0} aria-pressed={selected === 'lifePath'} className={`num-node num-centre${selected === 'lifePath' ? ' on' : ''}`}
         onClick={() => onSelect('lifePath')} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect('lifePath'); } }}>
         <title>{`Đường đời ${r.lifePath.display}: bấm để xem luận giải`}</title>
-        <circle cx={C} cy={C} r={112} className="num-ring" />
-        <circle cx={C} cy={C} r={104} fill="var(--shell)" />
-        <DrumSun cx={C} cy={C} rOut={100} rIn={68} />
-        <circle cx={C} cy={C} r={66} fill="var(--shell)" />
-        <text x={C} y={C + 12} textAnchor="middle" fontSize={r.lifePath.display.length > 2 ? 36 : 50} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{r.lifePath.display}</text>
-        <text x={C} y={C + 34} textAnchor="middle" fontSize={11} className="svg-text" style={{ fill: 'var(--shell-muted)' }}>Đường đời</text>
+        <circle cx={C} cy={C} r={82} className="num-disc num-disc-main" />
+        <text x={C} y={C + 12} textAnchor="middle" fontSize={r.lifePath.display.length > 2 ? 40 : 52} fontWeight={700} className="svg-text">{r.lifePath.display}</text>
+        <text x={C} y={C + 38} textAnchor="middle" fontSize={13} className="svg-text" style={{ fill: 'var(--muted)' }}>Đường đời</text>
       </g>
     </svg>
   );
@@ -152,10 +148,9 @@ export function MatrixStar({ r, showAges }: { r: MatrixResult; showAges: boolean
           </g>
         );
       })}
-      <circle cx={C} cy={C} r={55} fill="var(--shell)" />
-      <DrumSun cx={C} cy={C} rOut={52} rIn={32} />
-      <circle cx={C} cy={C} r={31} fill="var(--shell)" />
-      <text x={C} y={C + 10} textAnchor="middle" fontSize={28} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{r.E.value}</text>
+      {/* centre point E: a main point, drawn a little heavier than the corners */}
+      <circle cx={C} cy={C} r={34} fill="var(--surface)" stroke="var(--sys-matrix)" strokeWidth={3} />
+      <text x={C} y={C + 10} textAnchor="middle" fontSize={28} fontWeight={700} className="svg-text">{r.E.value}</text>
     </svg>
   );
 }

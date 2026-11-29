@@ -215,3 +215,13 @@ test('phone: Thần số học number names pinned while reading', async ({ page
   await expect(page.getByRole('heading', { name: /^Số Sứ mệnh/ })).toBeInViewport();
   expect(problems).toEqual([]);
 });
+
+test('Bát Tự: a pillar is a button; its card explains it', async ({ page }) => {
+  const problems = guard(page);
+  await page.goto(`/?tab=bazi${shareHash(SAMPLE)}`);
+  await expect(page.getByRole('heading', { name: /^Trụ ngày:/ })).toBeVisible(); // the day pillar by default
+  await page.getByRole('button', { name: 'Năm', exact: true }).click();
+  await expect(page.getByRole('heading', { name: /^Trụ năm:/ })).toBeInViewport();
+  await expect(page.getByText(/Gốc gác, gia đình lớn/)).toBeVisible();
+  expect(problems).toEqual([]);
+});

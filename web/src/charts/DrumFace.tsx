@@ -1,7 +1,6 @@
 import type { ThemeSynthesis } from '@laso/readings';
 import type { Theme, SystemId } from '@laso/readings/vocab';
 import { bandPath, polar } from './drum';
-import { DrumSun } from './DrumMark';
 import { RING_ORDER, SYSTEM_META } from '../services/systems';
 import { echo, echoOpacity } from '../services/synthesis';
 
@@ -64,13 +63,9 @@ export function DrumFace({ themes, selected, onSelect, centre, centreSub, showLa
       {RING_ORDER.map((s) => <circle key={s} cx={C} cy={C} r={ringOf(s).r1} stroke="var(--surface)" className="hair" />)}
       {themes.map((_, i) => { const p0 = polar(C, C, R_IN, i * step), p1 = polar(C, C, 352, i * step); return <line key={i} x1={p0.x} y1={p0.y} x2={p1.x} y2={p1.y} stroke="var(--surface)" strokeWidth={2} />; })}
       {showLabels && RING_ORDER.map((s) => { const { r0, r1 } = ringOf(s); const p = polar(C, C, (r0 + r1) / 2, 0); return <text key={s} x={p.x + 4} y={p.y} dominantBaseline="middle" fontSize={11} className="svg-text" fill="var(--surface)" fontWeight={600}>{SYSTEM_META[s].label}</text>; })}
-      <circle cx={C} cy={C} r={R_IN} fill="var(--shell)" />
-      {/* Ngọc Lũ centre, kept simple: one ring and the 14-ray star */}
-      <circle cx={C} cy={C} r={90} fill="none" stroke="var(--sun)" strokeWidth={1.2} />
-      <DrumSun cx={C} cy={C} rOut={80} rIn={50} />
-      <circle cx={C} cy={C} r={48} fill="var(--shell)" />
-      <text x={C} y={C - 2} textAnchor="middle" fontWeight={700} className="svg-text drum-centre" style={{ fill: 'var(--shell-ink)' }}>{centre}</text>
-      <text x={C} y={C + 18} textAnchor="middle" className="svg-text drum-centre-sub" style={{ fill: 'var(--shell-muted)' }}>{centreSub}</text>
+      {/* centre: the lunar birth date, plain text in the hole of the rings */}
+      <text x={C} y={C - 2} textAnchor="middle" fontWeight={700} className="svg-text drum-centre">{centre}</text>
+      <text x={C} y={C + 20} textAnchor="middle" className="svg-text drum-centre-sub" style={{ fill: 'var(--muted)' }}>{centreSub}</text>
     </svg>
   );
 }

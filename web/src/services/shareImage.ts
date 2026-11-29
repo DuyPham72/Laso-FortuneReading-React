@@ -1,7 +1,7 @@
 // Summary card (1080×1350 PNG) drawn on a canvas in the browser; nothing is uploaded.
 import type { ComputeResult } from './compute.worker';
 import { echo, echoOpacity } from './synthesis';
-import { drumMark, sunPath } from '../charts/drum';
+import { drumMark } from '../charts/drum';
 import { RING_ORDER, SYSTEM_META } from './systems';
 
 const W = 1080, H = 1350;
@@ -11,10 +11,6 @@ const HUE: Record<string, string> = { western: '#3d6fd1', tuvi: '#1f9a7a', bazi:
 const SYS = RING_ORDER.map((s) => [s, HUE[s]!, SYSTEM_META[s].label] as const);
 const FONT = "'Be Vietnam Pro', system-ui, sans-serif";
 
-/** The 14-ray drum star, in the current fill colour. */
-function sun(ctx: CanvasRenderingContext2D, cx: number, cy: number, rOut: number, rIn: number) {
-  ctx.fill(new Path2D(sunPath(cx, cy, rOut, rIn)));
-}
 /** The Laso mark (200×200 design box) at (x, y) with the given size. */
 function mark(ctx: CanvasRenderingContext2D, x: number, y: number, size: number, color: string) {
   ctx.save(); ctx.translate(x, y); ctx.scale(size / 200, size / 200);
@@ -64,11 +60,9 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
     ctx.fillText(SHORT[t.theme] ?? t.title, 0, 0);
     ctx.restore();
   });
-  ctx.fillStyle = C.shell; ctx.beginPath(); ctx.arc(cx, cy, rIn, 0, Math.PI * 2); ctx.fill();
-  ctx.strokeStyle = C.sun; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.arc(cx, cy, 100, 0, Math.PI * 2); ctx.stroke();
-  ctx.fillStyle = C.sun; sun(ctx, cx, cy, 96, 60);
-  ctx.fillStyle = C.shell; ctx.beginPath(); ctx.arc(cx, cy, 58, 0, Math.PI * 2); ctx.fill();
-  ctx.fillStyle = C.shellInk; ctx.font = `700 30px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(`${m.lunar.day}/${m.lunar.month}`, cx, cy);
+  // centre: the lunar date, plain text in the hole of the rings
+  ctx.fillStyle = C.ink; ctx.font = `700 40px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(`${m.lunar.day}/${m.lunar.month}`, cx, cy - 8);
+  ctx.fillStyle = C.muted; ctx.font = `500 20px ${FONT}`; ctx.fillText(`âm lịch ${m.lunar.year}`, cx, cy + 28);
 
   // one line per system
   const sun_ = r.western.positions.find((p) => p.body === 'Sun')!;

@@ -7,7 +7,7 @@ import { TuviBoard, EL_VAR, BRIGHT, isHoa } from '../charts/TuviBoard';
 import { TUVI_GLOSSARY, starPlain } from '@laso/readings/glossary';
 import { Wheel, ELEMENT_FILL, ELEMENT_NAME, GLYPH } from '../charts/Wheel';
 import { AspectGrid, Balance, HouseRulers } from '../charts/AspectGrid';
-import { Pillars, ElementRing, ElementLegend, LuckBand, Relations } from '../charts/BaziChart';
+import { Pillars, ElementRing, ElementLegend, LuckBand, Relations, PillarCard, type PillarKey } from '../charts/BaziChart';
 import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
 import { GUIDES } from '../services/guides';
@@ -434,17 +434,31 @@ function BaziTab({ result }: { result: ComputeResult }) {
   const han = expert && hanOn;
   useEffect(() => { if (han) void loadHan(); }, [han]);
   const age = new Date().getFullYear() - result.moment.civil.y;
+  const [pil, setPil] = useState<PillarKey>('day');
+  const { phone, readRef, barRef, reveal } = usePinnedStrip(pil);
+  const pickPillar = (k: PillarKey, fromChart = true) => { setPil(k); reveal(fromChart); };
+  const PILLAR_VI: Record<PillarKey, string> = { year: 'năm', month: 'tháng', day: 'ngày', hour: 'giờ' };
   return (
     <div className="split">
       <div className="chart-col">
-        <Pillars chart={b} showHan={han} detail={expert} />
+        <p className="chart-hint"><TapIcon /><span><b>Bấm vào một trụ</b> (một cột) để xem trụ đó nói về mảng nào của cuộc sống.</span></p>
+        <Pillars chart={b} showHan={han} detail={expert} selected={pil} onSelect={pickPillar} />
         {expert && <div className="chart-tools"><label className="switch"><input type="checkbox" checked={hanOn} onChange={(e) => setHan(e.target.checked)} />Hiện chữ Hán</label></div>}
         <h3 className="section-title">Đại vận {b.luck.forward ? '(thuận)' : '(nghịch)'} · khởi vận {b.luck.start.years} năm {b.luck.start.months} tháng</h3>
         <LuckBand chart={b} age={age} />
         <GuideBox id="bazi" {...GUIDES.bazi} />
       </div>
+      <div className="synth-read" ref={readRef}>
+      {phone && (
+        <nav className="theme-sticky" aria-label="Chọn trụ">
+          <ul className="theme-list" ref={barRef}>
+            {(['year', 'month', 'day', 'hour'] as const).filter((k) => b.pillars[k]).map((k) => <li key={k}><button type="button" aria-pressed={k === pil} onClick={() => pickPillar(k, false)}>Trụ {PILLAR_VI[k]} {b.pillars[k]!.name}</button></li>)}
+          </ul>
+        </nav>
+      )}
       <section className="panel">
-        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 220px) 1fr', gap: 20, alignItems: 'center' }}>
+        <PillarCard chart={b} k={pil} detail={expert} />
+        <div className="bz-top">
           <div><ElementRing chart={b} /><ElementLegend chart={b} /></div>
           <div className="panel-head"><h2>Nhật chủ {b.dayMaster.stem} {b.dayMaster.element}</h2><p className="lead">Nhật chủ {b.strength.verdict}. Hành gợi ý để cân bằng: {b.usefulElements.elements.join(', ')}.</p></div>
         </div>
@@ -457,6 +471,7 @@ function BaziTab({ result }: { result: ComputeResult }) {
         </>}
         <HowBox lines={b.method} />
       </section>
+      </div>
     </div>
   );
 }
