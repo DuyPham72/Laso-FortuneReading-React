@@ -16,7 +16,7 @@ they disagree, with plain-language readings written for people who know nothing 
 3. **A Reading for Every Case** – Over 1,300 results, each with its own text.
 4. **Written for Beginners** – Plain Vietnamese, every term explained, 109 stars glossed.
 5. **Easy to Scan** – Colour-coded cards: summary first, a highlighted tip, details on tap.
-6. **Your Traits at a Glance** – Traits shared by 2+ systems, opposite sides, agreement drum.
+6. **Your Traits at a Glance** – Traits shared across systems, 4 MBTI-style axes, agreement drum.
 7. **Đông Sơn Look** – Bronze palette balanced 70/20/10 in light and dark, AA contrast.
 8. **Vietnamese Numerology** – Vietnamese vowels (Y included), every step shown.
 9. **Private and Offline** – Runs in the browser: no server, no login, installable.
@@ -170,13 +170,13 @@ npm run dev          # http://localhost:5173
   <img src="demo/overview.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Tổng hợp: traits shared across systems, "two sides" where they disagree, and the drum shaded by agreement</i></p>
+<p align="center"><i>Tổng hợp: traits shared across systems, four MBTI-style axes, and the drum shaded by agreement</i></p>
 
 <p align="center">
   <img src="demo/tuvi.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Tử Vi board: tam hợp triangle and xung chiếu line for the selected palace, ngũ hành colours, plain-language panel</i></p>
+<p align="center"><i>Tử Vi board: dashed tam hợp and xung chiếu lines from the selected palace, ngũ hành colours, plain-language panel</i></p>
 
 <p align="center">
   <img src="demo/western.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />

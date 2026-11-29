@@ -55,7 +55,8 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
         })}
         <div className="tv-centre" style={{ gridRow: '2 / 4', gridColumn: '2 / 4' }}>
           <svg className="tv-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-            <polygon points={tri.map((a) => `${a.x},${a.y}`).join(' ')} className="tv-tri" />
+            {/* Three dashed lines out of the selected palace: to its two tam hợp palaces and to the one opposite. */}
+            {tri.slice(1).map((a, i) => <line key={i} x1={tri[0]!.x} y1={tri[0]!.y} x2={a.x} y2={a.y} className="tv-tri" />)}
             <line x1={tri[0]!.x} y1={tri[0]!.y} x2={opp.x} y2={opp.y} className="tv-opp" />
           </svg>
           <div className="tv-info">

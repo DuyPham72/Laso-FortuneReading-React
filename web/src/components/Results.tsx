@@ -9,7 +9,7 @@ import { Wheel, PLANET_SHORT, ELEMENT_FILL, ELEMENT_NAME } from '../charts/Wheel
 import { Pillars, ElementRing, ElementLegend, LuckBand } from '../charts/BaziChart';
 import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
-import { TraitMatrix } from '../charts/TraitMatrix';
+import { TraitMatrix, TraitAxes } from '../charts/TraitMatrix';
 
 export interface ChartOptions {
   houseSystem: 'placidus' | 'wholeSign' | 'equal';
@@ -73,9 +73,19 @@ function Synthesis({ result }: { result: ComputeResult }) {
     <section className="traits-panel" aria-labelledby="traits-h">
       <header className="panel-head">
         <h2 id="traits-h">Nét nổi bật của bạn</h2>
-        <p className="lead">Những nét tính cách được ít nhất hai hệ thống cùng nhắc tới, xếp theo số hệ thống đồng ý. Mỗi chấm màu là một hệ thống nói như vậy.</p>
+        <p className="lead">Gộp lại từ cả năm hệ thống. Mỗi chấm màu là một hệ thống.</p>
       </header>
-      <TraitMatrix readings={result.readings} />
+      <div className="ov-cards">
+        <div className="ov-card">
+          <h3>Được nhiều hệ thống nhắc tới</h3>
+          <TraitMatrix readings={result.readings} />
+        </div>
+        <div className="ov-card">
+          <h3>4 trục tính cách</h3>
+          <p className="ov-note">Chia theo 4 cặp đối lập của MBTI, để thấy mô tả của các hệ thống nghiêng về phía nào. Đây không phải kết quả trắc nghiệm MBTI.</p>
+          <TraitAxes readings={result.readings} />
+        </div>
+      </div>
     </section>
     <h2 className="section-title synth-title">Theo từng chủ đề</h2>
     <div className="split">
@@ -83,23 +93,21 @@ function Synthesis({ result }: { result: ComputeResult }) {
         <DrumFace themes={result.synthesis} selected={sel} onSelect={setSel} centre={`${l.day}/${l.month}${l.leap ? 'N' : ''}`} centreSub={`âm lịch ${l.year}`} showLabels={false} />
         <div className="chart-tools"><div className="legend legend-pills">{RING_ORDER.map((s) => <span key={s} style={{ '--c': SYSTEM_META[s].color } as CSSProperties}><i className="dot" />{SYSTEM_META[s].label}</span>)}</div></div>
         <div className="legend drum-key" aria-label="Cách đọc mặt trống">
-          <span><i className="key-cell" style={{ opacity: 0.92 }} />3+ hệ thống nói giống nhau</span>
-          <span><i className="key-cell" style={{ opacity: 0.58 }} />2 hệ thống</span>
-          <span><i className="key-cell" style={{ opacity: 0.22 }} />chỉ hệ thống đó nói</span>
+          <span><i className="key-cell" style={{ opacity: 0.22 }} /><i className="key-cell" style={{ opacity: 0.58 }} /><i className="key-cell" style={{ opacity: 0.92 }} />ô càng đậm, càng nhiều hệ thống nói giống nhau</span>
           <span><i className="key-agree" />cùng hướng</span>
           <span><i className="key-diff" />trái ngược</span>
-          <span><b className="key-count">· 2</b>số điểm cùng hướng</span>
+          <span><b className="key-count">· 1</b>số điểm cùng hướng</span>
         </div>
         <ul className="theme-list" aria-label="Chủ đề">{result.synthesis.map((x) => <li key={x.theme}><button type="button" aria-pressed={x.theme === sel} onClick={() => setSel(x.theme)}>{THEME_SHORT[x.theme]}</button></li>)}</ul>
       </div>
       <section className="panel" aria-live="polite">
         <header className="panel-head">
           <h2>{THEMES[sel]}</h2>
-          <p className="lead">Mỗi lát trên mặt trống là một chủ đề, mỗi vòng là một hệ thống (ngoài cùng là Tử Vi, trong cùng là Bát Tự). Ô càng đậm, càng nhiều hệ thống khác nói giống hệ thống đó.</p>
+          <p className="lead">Mỗi lát trên mặt trống là một chủ đề, mỗi vòng là một hệ thống (ngoài cùng là Tử Vi). Bấm một lát để xem các hệ thống nói gì.</p>
         </header>
         {t.convergent.map((c) => <p key={c.label} className="callout"><b>Cùng hướng: {c.text}</b> — {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}.</p>)}
         {t.divergent.map((d) => <p key={d.a.label + d.b.label} className="callout diff"><b>Khác nhau:</b> {d.a.text} ({d.a.systems.map((s) => SYSTEM_META[s].label).join(', ')}) và {d.b.text} ({d.b.systems.map((s) => SYSTEM_META[s].label).join(', ')}).</p>)}
-        {items.length > 0 && !t.convergent.length && <p className="callout">Ở chủ đề này chưa có ba hệ thống nào cùng hướng{t.divergent.length ? '' : ', và cũng không có nhận định trái ngược'}.</p>}
+        {items.length > 0 && !t.convergent.length && <p className="callout">Chủ đề này chưa có điểm cùng hướng.</p>}
         {!items.length && <p className="hint">Chưa hệ thống nào có luận giải cho chủ đề này.</p>}
         <Readings items={items} showSystem />
         <p className="hint" style={{ marginTop: 16 }}>{SYNTHESIS_NOTE}</p>

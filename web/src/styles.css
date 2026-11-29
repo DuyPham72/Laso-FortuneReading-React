@@ -289,13 +289,13 @@ details.advanced[open] { padding-bottom: 6px; }
 .tv-centre { position: relative; background: var(--surface); display: grid; place-items: center; overflow: hidden; }
 .tv-sun { width: 36px; height: 36px; display: block; margin: 0 auto 8px; color: var(--sun); }
 .tv-info { position: relative; text-align: center; padding: 16px; max-width: 280px; }
-/* Tam hợp triangle and xung chiếu line of the selected palace, drawn under the centre text. */
+/* Tam hợp and xung chiếu lines out of the selected palace (dashed), drawn under the centre text. */
 .tv-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
-.tv-tri { fill: none; stroke: color-mix(in oklab, var(--sys-tuvi) 80%, transparent); stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.tv-tri { stroke: color-mix(in oklab, var(--sys-tuvi) 85%, transparent); stroke-width: 2; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
 .tv-opp { stroke: color-mix(in oklab, var(--bronze) 75%, transparent); stroke-width: 2; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
 .tv-cell.tam-hop { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--sys-tuvi) 70%, transparent); }
 .tv-cell.xung { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--bronze) 45%, transparent); }
-.tv-key-tri, .tv-key-opp { display: inline-block; width: 18px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 2px solid var(--sys-tuvi); }
+.tv-key-tri, .tv-key-opp { display: inline-block; width: 18px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 2px dashed var(--sys-tuvi); }
 .tv-key-opp { border-top: 2px dashed var(--bronze); }
 .tv-cuc { font-size: 26px; font-weight: 700; color: var(--sys-tuvi); line-height: 1.1; }
 .tv-sub { font-size: 12px; color: var(--muted); margin-top: 6px; }
@@ -395,44 +395,58 @@ details.guide[open] { padding-bottom: 12px; }
 .page[aria-busy='true'] { min-height: 100vh; }
 table.data.age-cycle th, table.data.age-cycle td { padding: 6px 4px; }
 
-/* --- Tổng hợp: "Nét nổi bật" trait matrix ----------------------------------------------------------- */
-.traits-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); grid-template-areas: 'head table' 'sides table'; gap: 0 32px; align-items: start; margin-bottom: 8px; }
-.traits-panel > .panel-head { grid-area: head; }
-.traits-panel h2 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
-.traits-panel .panel-head .lead { color: var(--shell-muted); margin: 0; max-width: 62ch; }
-.traits { display: contents; }
-.trait-table { grid-area: table; width: 100%; border-collapse: collapse; font-size: 15px; }
-.trait-table th, .trait-table td { padding: 7px 4px; border-bottom: 1px solid var(--line); text-align: center; }
-.trait-table thead th { font-size: 12px; font-weight: 600; color: var(--muted); border-bottom-color: var(--line-strong); vertical-align: bottom; }
+/* --- Tổng hợp: "Nét nổi bật" — trait table and four axes, side by side ------------------------------- */
+.traits-panel { margin-bottom: 8px; }
+.traits-panel h2 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
+.traits-panel .panel-head .lead { color: var(--shell-muted); margin: 0; }
+.ov-cards { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.ov-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px 12px; }
+.ov-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 6px; }
+.ov-note { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+.trait-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.trait-table th, .trait-table td { padding: 7px 2px; border-bottom: 1px solid var(--line); text-align: center; }
+.trait-table tbody tr:last-child > * { border-bottom: 0; }
+.trait-table thead th { font-size: 12px; font-weight: 600; color: var(--muted); border-bottom-color: var(--line-strong); vertical-align: bottom; padding-top: 0; white-space: nowrap; }
 .trait-table thead th .dot { display: block; margin: 0 auto 4px; background: var(--c); }
 .trait-table .trait-name { text-align: left; font-weight: 500; padding-left: 0; }
-.trait-table thead .trait-name { font-weight: 600; }
 .trait-table tr.strong .trait-name { font-weight: 700; }
-.trait-dot { display: inline-block; width: 16px; height: 16px; border-radius: 50%; background: var(--c); vertical-align: middle; }
+.trait-dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--c); vertical-align: middle; }
 .trait-none { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--line-strong); vertical-align: middle; }
-.trait-n { width: 44px; text-align: right !important; font-size: 13px; font-weight: 600; color: var(--muted); padding-right: 0 !important; }
+.trait-n { width: 40px; text-align: right !important; font-size: 13px; font-weight: 600; color: var(--muted); padding-right: 0 !important; }
 .trait-table tr.strong .trait-n { color: var(--bronze); }
-.two-sides { grid-area: sides; margin-top: 4px; }
-.two-sides h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
-.two-sides ul { list-style: none; padding: 0; display: grid; gap: 6px; font-size: 14px; }
-.two-sides li { border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 12px; background: var(--surface); }
-.two-sides .muted { color: var(--muted); font-size: 13px; }
-.two-sides .vs { margin: 0 8px; color: var(--bronze); font-weight: 700; }
+/* Axes: pole · three-zone track · pole. */
+.axes { list-style: none; padding: 0; margin: 0; display: grid; }
+.axis { display: grid; grid-template-columns: 104px minmax(0, 1fr) 104px; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.axis:last-child { border-bottom: 0; }
+.axis-pole { font-size: 14px; color: var(--muted); display: inline-flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+.axis-pole.end { justify-content: flex-end; }
+.axis-pole small { font-size: 11px; font-weight: 700; color: var(--muted); }
+.axis-pole.win { color: var(--ink); font-weight: 700; }
+.axis-pole.win small { color: var(--bronze); }
+.axis-track { position: relative; display: grid; grid-template-columns: 1fr 1fr 1fr; min-height: 26px; align-items: center; }
+.axis-track::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 2px solid var(--line); }
+.axis-track::after { content: ''; position: absolute; left: 50%; top: 50%; width: 2px; height: 12px; background: var(--line-strong); transform: translate(-50%, -50%); }
+.axis-zone { position: relative; z-index: 1; display: flex; justify-content: flex-start; }
+.axis-dot + .axis-dot { margin-left: -4px; }
+.axis-zone.mid { justify-content: center; }
+.axis-zone:last-child { justify-content: flex-end; }
+.axis-dot { width: 16px; height: 16px; border-radius: 50%; background: var(--c); border: 2px solid var(--surface); }
 .synth-title { margin: 28px 0 14px; font-size: 22px; font-weight: 800; }
-@media (max-width: 980px) {
-  .traits-panel { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'head' 'table' 'sides'; }
-  .two-sides { margin-top: 16px; }
-}
+@media (max-width: 980px) { .ov-cards { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) {
   .traits-panel h2 { font-size: 26px; }
+  .ov-card { padding: 14px 12px 8px; }
   .trait-table { font-size: 14px; }
   .trait-table thead th { font-size: 11px; }
-  .trait-n { width: 34px; }
+  .trait-n { width: 32px; }
+  .axis { grid-template-columns: 94px minmax(0, 1fr) 94px; gap: 4px; }
+  .axis-pole { font-size: 13px; gap: 3px; }
+  .trait-table thead th { font-size: 10.5px; letter-spacing: -0.01em; }
 }
 /* Drum key: how to read shading and marks. */
 .drum-key { justify-content: center; gap: 6px 16px; margin-top: 10px; font-size: 13px; color: var(--muted); }
 .drum-key > span { display: inline-flex; align-items: center; gap: 6px; }
-.key-cell { width: 14px; height: 14px; border-radius: 3px; background: var(--sys-tuvi); display: inline-block; }
+.key-cell { width: 12px; height: 12px; border-radius: 2px; background: var(--sys-tuvi); display: inline-block; margin-right: -4px; }
 .key-agree, .key-diff { position: relative; width: 18px; height: 12px; display: inline-block; }
 .key-agree::before, .key-diff::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 2.5px solid var(--bronze); transform: translateY(-50%); }
 .key-agree::after, .key-diff::after { content: ''; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; border-radius: 50%; background: var(--bronze); transform: translate(-50%, -50%); }
