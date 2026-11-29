@@ -1,5 +1,6 @@
 // Summary card (1080×1350 PNG) drawn on a canvas in the browser; nothing is uploaded.
 import type { ComputeResult } from './compute.worker';
+import { echo, echoOpacity } from './synthesis';
 import { drumMark, sunPath } from '../charts/drum';
 import { RING_ORDER, SYSTEM_META } from './systems';
 
@@ -45,10 +46,9 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
   r.synthesis.forEach((t, i) => {
     const a0 = i * step - Math.PI / 2, a1 = a0 + step;
     SYS.forEach(([s, color], k) => {
-      const rs = t.bySystem[s] ?? [], real = rs.some((x) => !x.fallback);
       const r1 = rOut - k * ring, r0 = r1 - ring;
       ctx.beginPath(); ctx.arc(cx, cy, r1, a0, a1); ctx.arc(cx, cy, r0, a1, a0, true); ctx.closePath();
-      ctx.globalAlpha = real ? 0.85 : rs.length ? 0.32 : 0.07; ctx.fillStyle = color; ctx.fill(); ctx.globalAlpha = 1;
+      ctx.globalAlpha = echoOpacity(echo(t, s)); ctx.fillStyle = color; ctx.fill(); ctx.globalAlpha = 1;
     });
     t.convergent.forEach((_, k) => {
       const a = a0 + (step * (k + 1)) / (t.convergent.length + 1);

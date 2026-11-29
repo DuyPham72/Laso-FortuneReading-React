@@ -9,6 +9,7 @@ import { Wheel, PLANET_SHORT, ELEMENT_FILL, ELEMENT_NAME } from '../charts/Wheel
 import { Pillars, ElementRing, ElementLegend, LuckBand } from '../charts/BaziChart';
 import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
+import { TraitMatrix } from '../charts/TraitMatrix';
 
 export interface ChartOptions {
   houseSystem: 'placidus' | 'wholeSign' | 'equal';
@@ -68,16 +69,33 @@ function Synthesis({ result }: { result: ComputeResult }) {
   const items = RING_ORDER.flatMap((s) => t.bySystem[s] ?? []);
   const l = result.moment.lunar;
   return (
+    <>
+    <section className="traits-panel" aria-labelledby="traits-h">
+      <header className="panel-head">
+        <h2 id="traits-h">Nét nổi bật của bạn</h2>
+        <p className="lead">Những nét tính cách được ít nhất hai hệ thống cùng nhắc tới, xếp theo số hệ thống đồng ý. Mỗi chấm màu là một hệ thống nói như vậy.</p>
+      </header>
+      <TraitMatrix readings={result.readings} />
+    </section>
+    <h2 className="section-title synth-title">Theo từng chủ đề</h2>
     <div className="split">
       <div className="chart-col">
         <DrumFace themes={result.synthesis} selected={sel} onSelect={setSel} centre={`${l.day}/${l.month}${l.leap ? 'N' : ''}`} centreSub={`âm lịch ${l.year}`} showLabels={false} />
         <div className="chart-tools"><div className="legend legend-pills">{RING_ORDER.map((s) => <span key={s} style={{ '--c': SYSTEM_META[s].color } as CSSProperties}><i className="dot" />{SYSTEM_META[s].label}</span>)}</div></div>
+        <div className="legend drum-key" aria-label="Cách đọc mặt trống">
+          <span><i className="key-cell" style={{ opacity: 0.92 }} />3+ hệ thống nói giống nhau</span>
+          <span><i className="key-cell" style={{ opacity: 0.58 }} />2 hệ thống</span>
+          <span><i className="key-cell" style={{ opacity: 0.22 }} />chỉ hệ thống đó nói</span>
+          <span><i className="key-agree" />cùng hướng</span>
+          <span><i className="key-diff" />trái ngược</span>
+          <span><b className="key-count">· 2</b>số điểm cùng hướng</span>
+        </div>
         <ul className="theme-list" aria-label="Chủ đề">{result.synthesis.map((x) => <li key={x.theme}><button type="button" aria-pressed={x.theme === sel} onClick={() => setSel(x.theme)}>{THEME_SHORT[x.theme]}</button></li>)}</ul>
       </div>
       <section className="panel" aria-live="polite">
         <header className="panel-head">
           <h2>{THEMES[sel]}</h2>
-          <p className="lead">Các hệ thống nói gì về cùng một chủ đề. Các vòng xếp theo thứ tự tab: ngoài cùng là Tử Vi, trong cùng là Bát Tự.{t.convergent.length ? ' Vạch đồng trên mặt trống nối các hệ thống cùng hướng.' : ''}</p>
+          <p className="lead">Mỗi lát trên mặt trống là một chủ đề, mỗi vòng là một hệ thống (ngoài cùng là Tử Vi, trong cùng là Bát Tự). Ô càng đậm, càng nhiều hệ thống khác nói giống hệ thống đó.</p>
         </header>
         {t.convergent.map((c) => <p key={c.label} className="callout"><b>Cùng hướng: {c.text}</b> — {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}.</p>)}
         {t.divergent.map((d) => <p key={d.a.label + d.b.label} className="callout diff"><b>Khác nhau:</b> {d.a.text} ({d.a.systems.map((s) => SYSTEM_META[s].label).join(', ')}) và {d.b.text} ({d.b.systems.map((s) => SYSTEM_META[s].label).join(', ')}).</p>)}
@@ -87,6 +105,7 @@ function Synthesis({ result }: { result: ComputeResult }) {
         <p className="hint" style={{ marginTop: 16 }}>{SYNTHESIS_NOTE}</p>
       </section>
     </div>
+    </>
   );
 }
 

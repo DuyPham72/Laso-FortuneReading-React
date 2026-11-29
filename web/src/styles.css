@@ -394,3 +394,48 @@ details.guide[open] { padding-bottom: 12px; }
 /* keep the footer below the fold while results compute (avoids a layout shift when they land) */
 .page[aria-busy='true'] { min-height: 100vh; }
 table.data.age-cycle th, table.data.age-cycle td { padding: 6px 4px; }
+
+/* --- Tổng hợp: "Nét nổi bật" trait matrix ----------------------------------------------------------- */
+.traits-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); grid-template-areas: 'head table' 'sides table'; gap: 0 32px; align-items: start; margin-bottom: 8px; }
+.traits-panel > .panel-head { grid-area: head; }
+.traits-panel h2 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+.traits-panel .panel-head .lead { color: var(--shell-muted); margin: 0; max-width: 62ch; }
+.traits { display: contents; }
+.trait-table { grid-area: table; width: 100%; border-collapse: collapse; font-size: 15px; }
+.trait-table th, .trait-table td { padding: 7px 4px; border-bottom: 1px solid var(--line); text-align: center; }
+.trait-table thead th { font-size: 12px; font-weight: 600; color: var(--muted); border-bottom-color: var(--line-strong); vertical-align: bottom; }
+.trait-table thead th .dot { display: block; margin: 0 auto 4px; background: var(--c); }
+.trait-table .trait-name { text-align: left; font-weight: 500; padding-left: 0; }
+.trait-table thead .trait-name { font-weight: 600; }
+.trait-table tr.strong .trait-name { font-weight: 700; }
+.trait-dot { display: inline-block; width: 16px; height: 16px; border-radius: 50%; background: var(--c); vertical-align: middle; }
+.trait-none { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--line-strong); vertical-align: middle; }
+.trait-n { width: 44px; text-align: right !important; font-size: 13px; font-weight: 600; color: var(--muted); padding-right: 0 !important; }
+.trait-table tr.strong .trait-n { color: var(--bronze); }
+.two-sides { grid-area: sides; margin-top: 4px; }
+.two-sides h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+.two-sides ul { list-style: none; padding: 0; display: grid; gap: 6px; font-size: 14px; }
+.two-sides li { border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 12px; background: var(--surface); }
+.two-sides .muted { color: var(--muted); font-size: 13px; }
+.two-sides .vs { margin: 0 8px; color: var(--bronze); font-weight: 700; }
+.synth-title { margin: 28px 0 14px; font-size: 22px; font-weight: 800; }
+@media (max-width: 980px) {
+  .traits-panel { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'head' 'table' 'sides'; }
+  .two-sides { margin-top: 16px; }
+}
+@media (max-width: 640px) {
+  .traits-panel h2 { font-size: 26px; }
+  .trait-table { font-size: 14px; }
+  .trait-table thead th { font-size: 11px; }
+  .trait-n { width: 34px; }
+}
+/* Drum key: how to read shading and marks. */
+.drum-key { justify-content: center; gap: 6px 16px; margin-top: 10px; font-size: 13px; color: var(--muted); }
+.drum-key > span { display: inline-flex; align-items: center; gap: 6px; }
+.key-cell { width: 14px; height: 14px; border-radius: 3px; background: var(--sys-tuvi); display: inline-block; }
+.key-agree, .key-diff { position: relative; width: 18px; height: 12px; display: inline-block; }
+.key-agree::before, .key-diff::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 2.5px solid var(--bronze); transform: translateY(-50%); }
+.key-agree::after, .key-diff::after { content: ''; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; border-radius: 50%; background: var(--bronze); transform: translate(-50%, -50%); }
+.key-diff::before { border-top: 1.5px solid var(--ink); }
+.key-diff::after { background: var(--surface); border: 2px solid var(--ink); box-sizing: border-box; }
+.key-count { color: var(--bronze); font-weight: 700; }

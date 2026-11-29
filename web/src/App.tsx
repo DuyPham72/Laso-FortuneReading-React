@@ -31,7 +31,7 @@ export function App() {
   } : null), [input, editing, opts]);
   const state = useCompute(req);
 
-  const submit = (i: BirthInput) => { saveLast(i); setInput(i); setEditing(false); setShare(null); if (location.hash) history.replaceState(null, '', location.pathname); };
+  const submit = (i: BirthInput) => { saveLast(i); setInput(i); setEditing(false); setShare(null); if (location.hash) history.replaceState(null, '', location.pathname); scrollTo(0, 0); };
   const clear = () => { clearAll(); setInput(null); setEditing(true); setShare(null); history.replaceState(null, '', location.pathname); };
 
   const r = state.status === 'done' ? state.result : null;
