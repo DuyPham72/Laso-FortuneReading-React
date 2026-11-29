@@ -29,7 +29,8 @@ for (const n of pages) {
     const r = raw[i] / 255, g = raw[i + 1] / 255, bl = raw[i + 2] / 255;
     const mx = Math.max(r, g, bl), mn = Math.min(r, g, bl), l = (mx + mn) / 2, c = mx - mn;
     // Light: 60 = pale bronze tints (ground, cards), 30 = the deep bronze shell and text, 10 = bright accent pixels.
-    if (!dark(n)) { if (l < 0.36 && c < 0.3) sec++; else if (c >= 0.12) acc++; else if (l > 0.88) neu++; else sec++; }
+    // (the light bronze view-bar band, l > 0.78 with a soft tint, is a supporting surface: counted in the 30)
+    if (!dark(n)) { if (l < 0.36 && c < 0.3) sec++; else if (l > 0.78 && c >= 0.12 && c < 0.22) sec++; else if (c >= 0.12) acc++; else if (l > 0.88) neu++; else sec++; }
     // Dark: 60 = the dark surfaces (ground and cards), 30 = the lifted shell, lines and light text, 10 = coloured pixels.
     else { if (l < 0.115) neu++; else if (l < 0.36 && c < 0.3) sec++; else if (c >= 0.12) acc++; else sec++; }
   }

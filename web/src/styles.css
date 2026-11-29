@@ -45,6 +45,8 @@
   --sel-bg: var(--shell);
   --sel-ink: var(--shell-ink);
   --head-bg: var(--shell);
+  --bar-bg: #ecd9bd;
+  --bar-line: #d6bd99;
   --radius: 6px;
   --font: 'Be Vietnam Pro', system-ui, sans-serif;
   --han: 'Noto Serif TC', 'Songti TC', serif;
@@ -55,13 +57,13 @@
     --shell: #3f2a18; --shell-2: #523822; --shell-ink: #f7ecdd; --shell-muted: #dcc7ab; --shell-line: #6e5136; --bronze: #eaa652; --bronze-ink: #1b1309; --bronze-soft: #3d2b18; --sun: #eaa652;
     --ok: #4fd1a5; --bad: #ff8a5c; --danger: #ff8a73; --warn-bg: #3d2c12; --warn-ink: #f6dcae;
     --wx-fire: #ff8a5c; --wx-earth: #f5c34e; --wx-air: #45d1a8; --wx-water: #7ea2ff; --wx-metal: #8a7660;
-    --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: var(--shell-2); --sel-ink: var(--shell-ink); --head-bg: var(--shell); }
+    --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: var(--shell-2); --sel-ink: var(--shell-ink); --head-bg: var(--shell); --bar-bg: #2e2117; --bar-line: #4a3624; }
 }
 :root[data-theme='dark'] { --ground: #15100b; --surface: #1e1710; --surface-2: #2a2016; --ink: #f7ecdd; --muted: #c9b399; --line: #3a2c1f; --line-strong: #6a5440;
     --shell: #3f2a18; --shell-2: #523822; --shell-ink: #f7ecdd; --shell-muted: #dcc7ab; --shell-line: #6e5136; --bronze: #eaa652; --bronze-ink: #1b1309; --bronze-soft: #3d2b18; --sun: #eaa652;
     --ok: #4fd1a5; --bad: #ff8a5c; --danger: #ff8a73; --warn-bg: #3d2c12; --warn-ink: #f6dcae;
     --wx-fire: #ff8a5c; --wx-earth: #f5c34e; --wx-air: #45d1a8; --wx-water: #7ea2ff; --wx-metal: #8a7660;
-    --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: var(--shell-2); --sel-ink: var(--shell-ink); --head-bg: var(--shell); }
+    --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: var(--shell-2); --sel-ink: var(--shell-ink); --head-bg: var(--shell); --bar-bg: #2e2117; --bar-line: #4a3624; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -594,17 +596,17 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 .ring-order { margin: 10px 0 0; font-size: 13px; color: var(--muted); text-align: center; }
 .ring-order b { color: var(--ink); font-weight: 600; }
 
-/* The view bar joins the dark header (top bar, tabs): one shell band, the 30% layer. */
-.viewbar { background: var(--head-bg); color: var(--shell-ink); border-bottom: 0; margin: -24px 0 24px; padding: 14px 0; box-shadow: 0 0 0 100vmax var(--head-bg); clip-path: inset(0 -100vmax); }
-.viewbar .sys-about { color: var(--shell-muted); }
-.viewbar .sys-about b { color: var(--shell-ink); }
-.viewbar .seg { border-color: var(--shell-line); }
-.viewbar .seg label { color: var(--shell-ink); }
-.viewbar .seg label:has(input:checked) { background: var(--shell-ink); color: var(--shell); }
-.viewbar .btn { background: transparent; color: var(--shell-ink); border-color: var(--shell-line); }
-.viewbar .btn:hover { border-color: var(--shell-ink); }
-.viewbar .year-pick { color: var(--shell-ink); }
-.viewbar .linklike { color: var(--sun); }
+/* The view bar (system intro, year, Cơ bản / Chuyên sâu): its own light bronze band under the dark header. */
+.viewbar { background: var(--bar-bg); color: var(--ink); border-bottom: 1px solid var(--bar-line); margin: -24px 0 24px; padding: 14px 0; box-shadow: 0 0 0 100vmax var(--bar-bg); clip-path: inset(0 -100vmax); }
+.viewbar .sys-about { color: var(--muted); }
+.viewbar .sys-about b { color: var(--ink); }
+.viewbar .seg { border-color: var(--bar-line); background: var(--surface); }
+.viewbar .seg label { color: var(--ink); }
+.viewbar .seg label:has(input:checked) { background: var(--bronze); color: var(--bronze-ink); }
+.viewbar .btn { background: var(--surface); color: var(--ink); border-color: var(--bar-line); }
+.viewbar .btn:hover { border-color: var(--bronze); }
+.viewbar .year-pick { color: var(--ink); }
+.viewbar .linklike { color: var(--bronze); }
 @media (max-width: 640px) { .viewbar { margin-top: -16px; } }
-/* the open tab opens into the dark view bar below it */
-@media (min-width: 641px) { .tab[aria-selected='true'] { background: var(--head-bg); color: var(--shell-ink); } }
+/* the open tab opens into the view bar below it */
+@media (min-width: 641px) { .tab[aria-selected='true'] { background: var(--bar-bg); color: var(--ink); } }
