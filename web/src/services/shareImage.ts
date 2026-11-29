@@ -5,7 +5,7 @@ import { drumMark } from '../charts/drum';
 import { RING_ORDER, SYSTEM_META } from './systems';
 
 const W = 1080, H = 1350;
-const C = { ground: '#f4f4f5', surface: '#ffffff', ink: '#18181b', muted: '#5c5c66', shell: '#27272a', shellInk: '#f4f4f5', sun: '#c8862e', bronze: '#9a5410' };
+const C = { ground: '#f7f1e8', surface: '#fffcf7', ink: '#2b1d10', muted: '#6b5640', shell: '#4a3220', shellInk: '#fbf3e7', sun: '#c8862e', bronze: '#9a5410' };
 // Light-theme system hues (the canvas has no CSS variables). Rings and lines follow RING_ORDER, the tab order.
 // Every ring in the accent; the agreement level is the opacity, as on the drum.
 const HUE: Record<string, string> = { western: '#c8862e', tuvi: '#c8862e', bazi: '#c8862e', numerology: '#c8862e', matrix: '#c8862e' };

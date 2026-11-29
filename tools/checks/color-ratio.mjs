@@ -1,4 +1,4 @@
-// Dev-only: measures the 60/30/10 colour split (light neutrals / dark shell, text, mid greys / accent) of the main
+// Dev-only: measures the 60/30/10 colour split (pale bronze / deep bronze shell and text / bright accent) of the main
 // screens in the first viewport. Usage: npm run build && npm run preview, then node tools/checks/color-ratio.mjs
 import { chromium } from '@playwright/test';
 import { execFileSync } from 'node:child_process';
@@ -28,10 +28,10 @@ for (const n of pages) {
   for (let i = 0; i < raw.length; i += 3) {
     const r = raw[i] / 255, g = raw[i + 1] / 255, bl = raw[i + 2] / 255;
     const mx = Math.max(r, g, bl), mn = Math.min(r, g, bl), l = (mx + mn) / 2, c = mx - mn;
-    // Light: 60 = the light neutrals (grey ground, white cards), 30 = the dark shell, text and mid greys, 10 = coloured pixels.
-    if (!dark(n)) { if (c >= 0.12) acc++; else if (l > 0.9) neu++; else sec++; }
+    // Light: 60 = pale bronze tints (ground, cards), 30 = the deep bronze shell and text, 10 = bright accent pixels.
+    if (!dark(n)) { if (l < 0.36 && c < 0.3) sec++; else if (c >= 0.12) acc++; else if (l > 0.88) neu++; else sec++; }
     // Dark: 60 = the dark surfaces (ground and cards), 30 = the lifted shell, lines and light text, 10 = coloured pixels.
-    else { if (c >= 0.12) acc++; else if (l < 0.115) neu++; else sec++; }
+    else { if (l < 0.115) neu++; else if (l < 0.36 && c < 0.3) sec++; else if (c >= 0.12) acc++; else sec++; }
   }
   const tot = neu + sec + acc, pc = (x) => Math.round((x / tot) * 100);
   console.log(`${n.padEnd(24)} dominant ${pc(neu)}%  secondary ${pc(sec)}%  accent ${pc(acc)}%`);

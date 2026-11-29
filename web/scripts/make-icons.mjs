@@ -7,7 +7,7 @@ import { dirname, join } from 'node:path';
 import { drumMarkSvg } from '../src/charts/drum.ts';
 
 const out = join(dirname(fileURLToPath(import.meta.url)), '../public');
-const SHELL = '#27272a', BRONZE = '#c8862e';
+const SHELL = '#4a3220', BRONZE = '#c8862e';
 
 // favicon: the small mark on a round shell disc
 writeFileSync(join(out, 'favicon.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><circle cx="100" cy="100" r="100" fill="${SHELL}"/><g transform="translate(14 14) scale(.86)">${drumMarkSvg('small', BRONZE)}</g></svg>\n`);

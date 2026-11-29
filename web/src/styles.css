@@ -8,21 +8,21 @@
    headers, footer, selected states), 10% bright bronze for action and agreement. Semantic colours for
    state only. Element / ngũ hành and chakra colours appear only inside the charts that encode them. */
 :root {
-  --ground: #15100b;
-  --surface: #1e1710;
-  --surface-2: #2a2016;
-  --ink: #f7ecdd;
-  --muted: #c9b399;
-  --line: #3a2c1f;
-  --line-strong: #6a5440;
-  --shell: #3f2a18;
-  --shell-2: #523822;
-  --shell-ink: #f7ecdd;
-  --shell-muted: #dcc7ab;
-  --shell-line: #6e5136;
+  --ground: #f7f1e8;
+  --surface: #fffcf7;
+  --surface-2: #f1e7d8;
+  --ink: #2b1d10;
+  --muted: #6b5640;
+  --line: #e8dccb;
+  --line-strong: #b9a286;
+  --shell: #4a3220;
+  --shell-2: #5c4029;
+  --shell-ink: #fbf3e7;
+  --shell-muted: #e3cfb4;
+  --shell-line: #7d5f42;
   --bronze: #9a5410;
   --bronze-ink: #ffffff;
-  --bronze-soft: #3d2b18;
+  --bronze-soft: #f3e0c4;
   --sun: #c8862e;
   /* semantic */
   --ok: #11694f;
@@ -33,7 +33,7 @@
   /* the five systems no longer carry their own hue: every system mark is the accent */
   --sys-western: var(--bronze); --sys-tuvi: var(--bronze); --sys-bazi: var(--bronze); --sys-numerology: var(--bronze); --sys-matrix: var(--bronze);
   /* element colours, only in charts that encode elements (Western signs, Bát Tự five-element ring, Tử Vi marks) */
-  --wx-fire: #c4552a; --wx-earth: #d79a12; --wx-air: #1f9a7a; --wx-water: #3d6fd1; --wx-metal: #8a7660;
+  --wx-fire: #c4552a; --wx-earth: #d79a12; --wx-air: #1f9a7a; --wx-water: #3d6fd1; --wx-metal: #b9a286;
   /* Ngũ hành text colours (star and palace elements). Text-safe (AA) on surfaces. */
   --el-kim: #4a4d54;
   --el-moc: #166a4f;
@@ -128,7 +128,7 @@ button, input, select { font: inherit; color: inherit; }
 .panel-head h2 { color: var(--shell-ink); }
 .panel .panel-head .lead, .panel-head .lead { color: var(--shell-muted); margin-bottom: 0; }
 .panel .panel-head .h-sub { color: var(--shell-muted); }
-.panel-head .big-chip { background: var(--sun); color: var(--shell); }
+.panel-head .big-chip { background: var(--sun); color: #1f1408; }
 .panel h2 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
 .panel .lead { color: var(--muted); max-width: 62ch; margin-bottom: 16px; }
 .big { font-size: 44px; font-weight: 700; line-height: 1.05; letter-spacing: -.01em; }
