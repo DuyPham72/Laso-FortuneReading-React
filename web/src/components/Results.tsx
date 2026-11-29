@@ -11,6 +11,7 @@ import { Pillars, ElementRing, ElementLegend, LuckBand, Relations, PillarCard, t
 import { NumberDrum, BirthGrid, MatrixStar, CHAKRA } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
 import { GUIDES } from '../services/guides';
+import { MATRIX_ZONES } from '@laso/readings/rules';
 
 /** True on phone-width screens; follows rotation and resizing. */
 function usePhone() {
@@ -597,6 +598,11 @@ function MatrixTab({ result }: { result: ComputeResult }) {
   const m = result.matrix;
   const [ages, setAges] = useState(true);
   const expert = useExpert();
+  // A zone or line chosen on the chart (or the strip) lights up there and narrows the readings to it.
+  const [zone, setZone] = useState<string | null>(null);
+  const { phone, readRef, barRef, reveal } = usePinnedStrip(zone);
+  const pickZone = (z: string | null, fromChart = true) => { setZone(z); reveal(fromChart); };
+  const shown = zone ? MATRIX_ZONES.filter((z) => z.id === zone) : MATRIX_ZONES;
   const tail = m.karmicTail;
   const rows: [string, { value: number | string; steps: string }][] = [['A · ngày', m.A], ['B · tháng', m.B], ['C · năm', m.C], ['D · đáy', m.D], ['E · trung tâm', m.E],
     ['Đuôi nghiệp (D · D+(D+E) · D+E)', { value: tail.map((x) => x.value).join(' · '), steps: `${tail[1].steps}; ${tail[2].steps}` }],
@@ -606,7 +612,8 @@ function MatrixTab({ result }: { result: ComputeResult }) {
       <div className="chart-col">
         <section className="card" aria-labelledby="matrix-h">
         <h3 className="card-title" id="matrix-h">Ma trận <span className="card-sub">các con số từ ngày sinh</span></h3>
-        <MatrixStar r={m} showAges={ages} />
+        <MatrixStar r={m} showAges={ages} zone={zone} onZone={pickZone} />
+        <p className="chart-cap">Bấm vào một vùng hoặc một đường để xem chi tiết</p>
         <div className="chart-tools card-tools"><label className="switch"><input type="checkbox" checked={ages} onChange={(e) => setAges(e.target.checked)} />Hiện chu kỳ tuổi quanh hình</label></div>
         </section>
         <section className="card" aria-labelledby="chakra-h">
@@ -619,9 +626,27 @@ function MatrixTab({ result }: { result: ComputeResult }) {
         </section>
         <GuideBox id="matrix" {...GUIDES.matrix} />
       </div>
+      <div className="synth-read" ref={readRef}>
+      {phone && (
+        <nav className="theme-sticky" aria-label="Chọn vùng">
+          <ul className="theme-list" ref={barRef}>
+            <li><button type="button" aria-pressed={zone === null} onClick={() => pickZone(null, false)}>Tất cả</button></li>
+            {MATRIX_ZONES.map((z) => <li key={z.id}><button type="button" aria-pressed={zone === z.id} onClick={() => pickZone(z.id, false)}>{z.title}</button></li>)}
+          </ul>
+        </nav>
+      )}
       <section className="panel">
-        <h3 className="section-title">Luận giải</h3>
-        <Readings items={result.readings.filter((r) => r.system === 'matrix')} />
+        {shown.map((z) => (
+          <section key={z.id} className="mx-zone-read" aria-labelledby={`mz-${z.id}`}>
+            <header className="panel-head">
+              <h2 id={`mz-${z.id}`}>{z.title}</h2>
+              <p className="lead">{z.about}</p>
+            </header>
+            <Readings items={result.matrixZones[z.id] ?? []} />
+          </section>
+        ))}
+        {zone ? <p><button type="button" className="linklike" onClick={() => pickZone(null, false)}>Xem tất cả các vùng</button></p>
+          : <><h3 className="section-title">Mục đích</h3><Readings items={result.readings.filter((r) => r.system === 'matrix' && r.requestedKey.endsWith('.purpose'))} /></>}
         {expert && <>
         <h3 className="section-title">Dữ liệu chuyên sâu</h3>
         <section className="card"><h3 className="card-title">Các điểm trên ma trận</h3>
@@ -640,6 +665,7 @@ function MatrixTab({ result }: { result: ComputeResult }) {
         {!expert && <p className="hint" style={{ marginTop: 16 }}>Bảng các điểm, đường tình cảm và tài chính, và chu kỳ tuổi có ở chế độ Chuyên sâu.</p>}
         <HowBox lines={['Đường tình cảm, tài chính, bảng luân xa và chu kỳ tuổi: công thức đối chiếu với 13 lá số của bandosao.me.']} />
       </section>
+      </div>
     </div>
   );
 }

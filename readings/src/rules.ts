@@ -205,3 +205,53 @@ export function allPossibleKeys(): Record<SystemId, string[]> {
   k.tuvi.push('tuvi.amduong.thuan', 'tuvi.amduong.nghich');
   return k;
 }
+
+// --- Destiny Matrix zones and lines ------------------------------------------------------------------
+/** A point of the chart, by id (shared with the chart so a zone lights its own points). */
+export type MatrixPointId = 'A' | 'a2' | 'a1' | 'B' | 'b2' | 'b1' | 'E' | 'C' | 'c2' | 'c1' | 'D' | 'd2' | 'd1' | 'growth' | 'heart' | 'loveNow';
+export const MATRIX_POINT_VALUE: Record<MatrixPointId, (r: MatrixResult) => number> = {
+  A: (r) => r.A.value, a2: (r) => r.arms.a2.value, a1: (r) => r.arms.a1.value,
+  B: (r) => r.B.value, b2: (r) => r.arms.b2.value, b1: (r) => r.arms.b1.value,
+  E: (r) => r.E.value,
+  C: (r) => r.C.value, c2: (r) => r.arms.c2.value, c1: (r) => r.arms.c1.value,
+  D: (r) => r.D.value, d2: (r) => r.arms.d2.value, d1: (r) => r.arms.d1.value,
+  growth: (r) => r.money.growth.value, heart: (r) => r.money.block.value, loveNow: (r) => r.love.present.value,
+};
+export interface MatrixZone { id: string; title: string; about: string; theme: Theme; points: [MatrixPointId, string, string?][] }
+/** The seven zones and lines, each point with the colour name shown on the chart and what it speaks to. The optional
+ *  third field picks the position-specific text where one exists (A self, B others, E center, D lesson). */
+export const MATRIX_ZONES: MatrixZone[] = [
+  { id: 'chan-dung', title: 'Vùng chân dung', about: 'Tiềm thức và những hành vi nhất định của bạn.', theme: 'core', points: [
+    ['A', 'Số màu tím: tính khí, ngoại hình, góc nhìn mà xã hội nhìn nhận bạn', 'self'],
+    ['a2', 'Số màu xanh đậm: mối quan hệ với gia đình, cha mẹ thời thơ ấu'],
+    ['a1', 'Số màu xanh nhạt: việc nuôi dưỡng con cái, bài học con cái mang lại cho bạn']] },
+  { id: 'tai-nang', title: 'Vùng tài năng', about: 'Trực giác, năng lượng và cảm hứng sống.', theme: 'mind', points: [
+    ['B', 'Số màu tím: tài năng tâm linh, sự giác ngộ', 'others'],
+    ['b2', 'Số màu xanh đậm: tài năng kết nối trí tuệ và trực giác; cách bạn suy nghĩ và nhìn thế giới'],
+    ['b1', 'Số màu xanh nhạt: tài năng thể hiện bản thân, nguồn lực của chính bạn']] },
+  { id: 'an-toan', title: 'Vùng an toàn', about: 'Bạn là ai? Năng lượng chính của bạn.', theme: 'core', points: [
+    ['E', 'Số màu vàng: tiềm năng cá nhân, đặc điểm cá tính', 'center']] },
+  { id: 'vat-chat', title: 'Vùng bài học vật chất', about: 'Xoay quanh tiền bạc và tài sản.', theme: 'money', points: [
+    ['C', 'Số màu đỏ: bài học chính về vật chất, thái độ với tài sản bạn đang có'],
+    ['c2', 'Số ở giữa: thói quen chi tiêu, đầu tư'],
+    ['c1', 'Số màu cam: lối vào đường tài chính; cách kiếm tiền, bài học quản lý tiền bạc']] },
+  { id: 'duoi-nghiep', title: 'Đuôi nghiệp', about: 'Những bài học linh hồn mang theo.', theme: 'growth', points: [
+    ['D', 'Số màu đỏ: bài học, nhận thức của linh hồn từ trước', 'lesson'],
+    ['d2', 'Số ở giữa: sự kiện chính mà bạn phải trải qua'],
+    ['d1', 'Số màu cam: lối vào đường tình duyên; cách bạn thể hiện tình cảm, tìm người phù hợp, thử thách trong tình yêu']] },
+  { id: 'tai-chinh', title: 'Đường tài chính', about: 'Dòng tiền của bạn vận hành ra sao.', theme: 'money', points: [
+    ['c1', 'Số màu cam: phong cách và khả năng kiếm tiền, cách mở khoá dòng tiền, bài học tài chính'],
+    ['growth', 'Số ở giữa (dưới dấu $): túi tiền, quan điểm và lối sống tài chính, nghề nghiệp chính'],
+    ['heart', 'Số cuối (cũng là số đầu đường tình duyên): bản năng chi tiêu, cân bằng giữa tiền bạc và tình yêu']] },
+  { id: 'tinh-duyen', title: 'Đường tình duyên', about: 'Gu người bạn đời, môi trường để nên duyên, và điều còn hạn chế.', theme: 'relationships', points: [
+    ['heart', 'Số đầu (nối đường tài chính và đường tình duyên): cân bằng giữa tiền bạc và tình yêu'],
+    ['loveNow', 'Số ở giữa (dưới trái tim): người bạn đời tương lai, phẩm chất của người hợp với bạn'],
+    ['d1', 'Số màu cam: bước vào mối quan hệ, cách thoát khỏi những mối quan hệ lặp lại một kiểu']] },
+];
+/** Requests for one zone: the energy of each point, its role as the context line. */
+export function matrixZoneRequests(r: MatrixResult, z: MatrixZone): Request[] {
+  return z.points.map(([id, role, pos]) => {
+    const v = MATRIX_POINT_VALUE[id](r);
+    return { system: 'matrix', key: pos ? `matrix.energy.${v}.${pos}` : `matrix.energy.${v}`, themes: [z.theme], context: role, vars: { value: v, label: z.title } };
+  });
+}

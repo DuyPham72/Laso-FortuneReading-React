@@ -610,3 +610,12 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 @media (max-width: 640px) { .viewbar { margin-top: -16px; } }
 /* the open tab opens into the view bar below it */
 @media (min-width: 641px) { .tab[aria-selected='true'] { background: var(--bar-bg); color: var(--ink); } }
+
+/* Destiny Matrix: zones and lines are buttons; the figure fades around the chosen one. */
+.mx-zone { cursor: pointer; outline: none; }
+.mx-hit { fill: transparent; stroke: transparent; stroke-width: 2; transition: fill 150ms ease-out, stroke 150ms ease-out; }
+.mx-zone:hover .mx-hit, .mx-zone:focus-visible .mx-hit { stroke: var(--bronze); stroke-dasharray: 4 4; }
+.mx-zone.on .mx-hit { stroke: var(--bronze); stroke-dasharray: none; }
+.chart-svg g[opacity] { transition: opacity 200ms ease-out; }
+.mx-zone-read + .mx-zone-read { margin-top: 28px; }
+.mx-zone-read .panel-head { margin-bottom: 12px; }

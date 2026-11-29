@@ -225,3 +225,15 @@ test('Bát Tự: a pillar is a button; its card explains it', async ({ page }) =
   await expect(page.getByText(/Gốc gác, gia đình lớn/)).toBeVisible();
   expect(problems).toEqual([]);
 });
+
+test('Ma Trận: a zone on the chart lights up and narrows the readings to it', async ({ page }) => {
+  const problems = guard(page);
+  await page.goto(`/?tab=matrix${shareHash(SAMPLE)}`);
+  await expect(page.locator('.mx-zone-read')).toHaveCount(7);
+  await page.locator('.mx-zone').filter({ hasText: 'Đường tình duyên' }).click();
+  await expect(page.locator('.mx-zone-read')).toHaveCount(1);
+  await expect(page.getByRole('heading', { name: 'Đường tình duyên', level: 2 })).toBeInViewport();
+  await page.locator('.mx-zone').filter({ hasText: 'Đường tình duyên' }).click(); // tap again: back to all
+  await expect(page.locator('.mx-zone-read')).toHaveCount(7);
+  expect(problems).toEqual([]);
+});

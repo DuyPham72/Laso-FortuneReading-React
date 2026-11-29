@@ -5,7 +5,7 @@ import { destinyMatrix, type MatrixResult } from '@laso/engines/matrix';
 import { bazi, type BaziResult } from '@laso/engines/bazi';
 import { westernChart, type WesternResult, type WesternOptions } from '@laso/engines/western';
 import { tuvi, type TuviResult, type TuviOptions } from '@laso/engines/tuvi';
-import { read, synthesize, numerologyRequests, matrixRequests, baziRequests, westernRequests, tuviRequests, type Reading, type ThemeSynthesis } from '@laso/readings';
+import { read, synthesize, numerologyRequests, matrixRequests, matrixZoneRequests, MATRIX_ZONES, baziRequests, westernRequests, tuviRequests, type Reading, type ThemeSynthesis } from '@laso/readings';
 
 export interface ComputeRequest {
   input: BirthInput;
@@ -24,6 +24,8 @@ export interface ComputeResult {
   western: WesternResult;
   tuvi: TuviResult | null;
   readings: Reading[];
+  /** Destiny Matrix readings grouped by zone / line (id → readings, one per point). */
+  matrixZones: Record<string, Reading[]>;
   synthesis: ThemeSynthesis[];
 }
 export type WorkerReply = { ok: true; result: ComputeResult } | { ok: false; error: string };
@@ -46,7 +48,8 @@ function compute(req: ComputeRequest): ComputeResult {
     ...(num ? numerologyRequests(num) : []), ...matrixRequests(mat), ...baziRequests(bz), ...westernRequests(we), ...(tv ? tuviRequests(tv) : []),
   ];
   const readings = read(requests);
-  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, synthesis: synthesize(readings) };
+  const matrixZones = Object.fromEntries(MATRIX_ZONES.map((z) => [z.id, read(matrixZoneRequests(mat, z))]));
+  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, matrixZones, synthesis: synthesize(readings) };
 }
 
 self.onmessage = (e: MessageEvent<ComputeRequest>) => {

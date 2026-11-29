@@ -1,6 +1,7 @@
 import type { NumerologyResult } from '@laso/engines/numerology';
 import type { MatrixResult } from '@laso/engines/matrix';
 import { polar } from './drum';
+import { MATRIX_ZONES } from '@laso/readings/rules';
 
 /** Core numbers on a drum: Đường đời at the sun, the others around it. */
 export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; selected: string; onSelect: (k: string) => void }) {
@@ -56,13 +57,31 @@ export function BirthGrid({ chart, label, source }: { chart: Record<string, numb
   );
 }
 
+type Pt = { x: number; y: number };
+/** A rectangle of half-width `h` around the segment u–w (a hit area along an arm or a line). */
+const band = (u: Pt, w: Pt, h: number): Pt[] => {
+  const dx = w.x - u.x, dy = w.y - u.y, l = Math.hypot(dx, dy) || 1, nx = (-dy / l) * h, ny = (dx / l) * h;
+  return [{ x: u.x + nx, y: u.y + ny }, { x: w.x + nx, y: w.y + ny }, { x: w.x - nx, y: w.y - ny }, { x: u.x - nx, y: u.y - ny }];
+};
+/** The segment each zone or line covers: the four arms from their inner point to the corner, the two halves of the
+ *  diagonal. `hit` trims the line segments so their hit bands leave the arm points to the arms. */
+const ZONE_SEG: Record<string, (at: (d: number, f?: number) => Pt, along: (t: number, off?: number) => Pt, hit?: boolean) => [Pt, Pt]> = {
+  'chan-dung': (at) => [at(270, 0.6), at(270, 1.04)], 'tai-nang': (at) => [at(0, 0.6), at(0, 1.04)],
+  'vat-chat': (at) => [at(90, 0.6), at(90, 1.04)], 'duoi-nghiep': (at) => [at(180, 0.6), at(180, 1.04)],
+  'tai-chinh': (_, along, hit) => [along(hit ? 0.54 : 0.5), along(hit ? 0.88 : 1)],
+  'tinh-duyen': (_, along, hit) => [along(hit ? 0.12 : 0), along(hit ? 0.46 : 0.5)],
+};
+
 /** Chakra colours, crown to root (Sahasrara … Muladhara), as CSS tokens. */
 export const CHAKRA = ['var(--ch-1)', 'var(--ch-2)', 'var(--ch-3)', 'var(--ch-4)', 'var(--ch-5)', 'var(--ch-6)', 'var(--ch-7)'];
 
 /** Ma Trận Định Mệnh, laid out like the standard chart: the octagon of the main square (A B C D) and the
  *  ancestral square (F G H I), the points on each arm, the ancestral lines, the love/money diagonal, and
  *  the age cycle around the edge (0 years at A, counting clockwise in 10-year sides). */
-export function MatrixStar({ r, showAges }: { r: MatrixResult; showAges: boolean }) {
+/** With `onZone`, the seven zones and lines are buttons: the chosen one stays bright and the rest of the figure fades. */
+export function MatrixStar({ r, showAges, zone = null, onZone }: { r: MatrixResult; showAges: boolean; zone?: string | null; onZone?: (z: string | null) => void }) {
+  const lit = new Set<string>(zone ? MATRIX_ZONES.find((z) => z.id === zone)?.points.map(([id]) => id) ?? [] : []);
+  const op = (id?: string) => (!zone ? 1 : id && lit.has(id) ? 1 : 0.16);
   // R sized so the age ring sits just inside the outer disc (r 352): no empty band around the figure.
   const C = 360, R = 275;
   const at = (deg: number, f = 1) => polar(C, C, R * f, deg);
@@ -70,19 +89,20 @@ export function MatrixStar({ r, showAges }: { r: MatrixResult; showAges: boolean
   const OCT: [number, number][] = [[270, r.A.value], [315, r.F.value], [0, r.B.value], [45, r.G.value], [90, r.C.value], [135, r.H.value], [180, r.D.value], [225, r.I.value]];
   const a = r.arms, g = r.ancestors;
   // `fill`: a chakra colour fills the disc and the number turns white (dark on the yellow Manipura).
-  const dot = (p: { x: number; y: number }, v: number, rad: number, stroke: string, size = 14, key?: string, fill?: string) => (
-    <g key={key}>
+  const dot = (p: { x: number; y: number }, v: number, rad: number, stroke: string, size = 14, key?: string, fill?: string, id?: string) => (
+    <g key={key} opacity={op(id)} className="mx-pt">
       <circle cx={p.x} cy={p.y} r={rad} fill={fill ?? 'var(--surface)'} stroke={fill ?? stroke} strokeWidth={1.4} />
       <text x={p.x} y={p.y + size * 0.36} textAnchor="middle" fontSize={size} fontWeight={650} className="svg-text" style={fill ? { fill: fill === CHAKRA[4] ? '#1d1a00' : '#ffffff' } : undefined}>{v}</text>
     </g>
   );
   // arms: [angle, fraction of R, point, chakra colour]. The chakra points follow the health table: A/B Sahasrara,
   // A+(A+E)/B+(B+E) Ajna, A+E/B+E Vishuddha, the inner A/B points Anahata, E Manipura, C+E/D+E Svadhisthana, C/D Muladhara.
-  const arm: [number, number, { value: number }, string | undefined][] = [
-    [270, 0.8, a.a2, CHAKRA[1]], [270, 0.66, a.a1, CHAKRA[2]], [270, 0.38, a.a3, CHAKRA[3]],
-    [0, 0.8, a.b2, CHAKRA[1]], [0, 0.66, a.b1, CHAKRA[2]], [0, 0.38, a.b3, CHAKRA[3]],
-    [90, 0.8, a.c2, undefined], [90, 0.66, a.c1, CHAKRA[5]], [180, 0.8, a.d2, undefined], [180, 0.66, a.d1, CHAKRA[5]],
+  const arm: [number, number, { value: number }, string | undefined, string][] = [
+    [270, 0.8, a.a2, CHAKRA[1], 'a2'], [270, 0.66, a.a1, CHAKRA[2], 'a1'], [270, 0.38, a.a3, CHAKRA[3], 'a3'],
+    [0, 0.8, a.b2, CHAKRA[1], 'b2'], [0, 0.66, a.b1, CHAKRA[2], 'b1'], [0, 0.38, a.b3, CHAKRA[3], 'b3'],
+    [90, 0.8, a.c2, undefined, 'c2'], [90, 0.66, a.c1, CHAKRA[5], 'c1'], [180, 0.8, a.d2, undefined, 'd2'], [180, 0.66, a.d1, CHAKRA[5], 'd1'],
   ];
+  const MAIN_ID: Record<number, string> = { 270: 'A', 0: 'B', 90: 'C', 180: 'D' };
   const anc: [number, { value: number }, { value: number }][] = [[315, g.F1, g.F2], [45, g.G1, g.G2], [135, g.H1, g.H2], [225, g.I1, g.I2]];
   const d1 = at(180, 0.66), c1 = at(90, 0.66);
   // a point on the love/money diagonal; `off` moves it toward the centre side
@@ -92,6 +112,7 @@ export function MatrixStar({ r, showAges }: { r: MatrixResult; showAges: boolean
     <svg className="chart-svg" viewBox="0 0 720 720" role="img" style={{ maxWidth: 760 }}
       aria-label={`Ma Trận Định Mệnh: trung tâm ${r.E.value}, A ${r.A.value}, B ${r.B.value}, C ${r.C.value}, D ${r.D.value}`}>
       <circle cx={C} cy={C} r={352} fill="var(--surface)" stroke="var(--line)" className="hair" />
+      <g opacity={zone ? 0.22 : 1} className="mx-frame">
       {/* frame: octagon (age ring), main square, ancestral square, axes */}
       <polygon points={OCT.map(([d]) => xy(at(d))).join(' ')} fill="none" stroke="var(--line-strong)" />
       <polygon points={[270, 0, 90, 180].map((d) => xy(at(d))).join(' ')} fill="none" stroke="var(--muted)" strokeWidth={1.6} />
@@ -112,11 +133,19 @@ export function MatrixStar({ r, showAges }: { r: MatrixResult; showAges: boolean
       {(() => { const m = at(180, 0.53); return <text x={m.x - 10} y={m.y + 5} textAnchor="end" fontSize={13} fontWeight={700} className="svg-text" style={{ fill: 'var(--muted)' }}>đuôi nghiệp ↓</text>; })()}
       {/* love / money diagonal from D+E to C+E */}
       <line x1={d1.x} y1={d1.y} x2={c1.x} y2={c1.y} stroke="var(--bronze)" strokeDasharray="5 4" />
-      {dot(along(0.25), r.love.present.value, 17, 'var(--bronze)', 15)}
-      {dot(along(0.5), r.money.block.value, 17, 'var(--bronze)', 15)}
-      {dot(along(0.75), r.money.growth.value, 17, 'var(--bronze)', 15)}
-      <text {...along(0.36, 33)} textAnchor="middle" fontSize={22} style={{ fill: 'var(--bronze)' }} aria-hidden="true">♥</text>
-      <text {...along(0.66, 33)} textAnchor="middle" fontSize={22} fontWeight={700} style={{ fill: 'var(--bronze)' }} aria-hidden="true">$</text>
+      </g>
+      {/* the chosen zone or line, traced in the accent under its points */}
+      {zone && (() => {
+        const seg = ZONE_SEG[zone]; if (!seg) return null;
+        const [u, w] = seg(at, along);
+        return <line x1={u.x} y1={u.y} x2={w.x} y2={w.y} stroke="var(--bronze)" strokeWidth={7} strokeLinecap="round" opacity={0.55} />;
+      })()}
+      {dot(along(0.25), r.love.present.value, 17, 'var(--bronze)', 15, undefined, undefined, 'loveNow')}
+      {dot(along(0.5), r.money.block.value, 17, 'var(--bronze)', 15, undefined, undefined, 'heart')}
+      {dot(along(0.75), r.money.growth.value, 17, 'var(--bronze)', 15, undefined, undefined, 'growth')}
+      <text {...along(0.36, 33)} textAnchor="middle" fontSize={22} style={{ fill: 'var(--bronze)' }} opacity={op(zone === 'tinh-duyen' ? 'loveNow' : undefined)} aria-hidden="true">♥</text>
+      <text {...along(0.66, 33)} textAnchor="middle" fontSize={22} fontWeight={700} style={{ fill: 'var(--bronze)' }} opacity={op(zone === 'tai-chinh' ? 'growth' : undefined)} aria-hidden="true">$</text>
+      <g opacity={zone ? 0.22 : 1}>
       {/* age cycle on the octagon */}
       {showAges && OCT.map(([deg], i) => {
         const v0 = at(deg), v1 = at(OCT[(i + 1) % 8]![0]), mx = (v0.x + v1.x) / 2, my = (v0.y + v1.y) / 2;
@@ -139,8 +168,9 @@ export function MatrixStar({ r, showAges }: { r: MatrixResult; showAges: boolean
           </g>
         );
       })}
+      </g>
       {/* points on the arms, ancestral points, the two points beside the centre */}
-      {arm.map(([d, f, p, ch], i) => dot(at(d, f), p.value, f === 0.38 ? 17 : 19, 'var(--line-strong)', 16, `arm${i}`, ch))}
+      {arm.map(([d, f, p, ch, id], i) => dot(at(d, f), p.value, f === 0.38 ? 17 : 19, 'var(--line-strong)', 16, `arm${i}`, ch, id))}
       {anc.map(([d, x1, x2]) => <g key={d}>{dot(at(d, 0.7), x1.value, 17, 'var(--line-strong)', 15)}{dot(at(d, 0.83), x2.value, 18, 'var(--line-strong)', 15)}</g>)}
       {dot(at(90, 0.27), r.nearCentre[0].value, 17, 'var(--line-strong)', 15)}
       {dot(at(90, 0.39), r.nearCentre[1].value, 17, 'var(--line-strong)', 15)}
@@ -148,7 +178,7 @@ export function MatrixStar({ r, showAges }: { r: MatrixResult; showAges: boolean
       {OCT.map(([d, v], i) => {
         const p = at(d), main = i % 2 === 0;
         return (
-          <g key={d}>
+          <g key={d} opacity={op(MAIN_ID[d])}>
             {/* A and B are Sahasrara (violet), C and D Muladhara (red); the corners F G H I stay plain */}
             <circle cx={p.x} cy={p.y} r={main ? 29 : 25} fill={main ? (d === 270 || d === 0 ? CHAKRA[0] : CHAKRA[6]) : 'var(--surface)'} stroke={main ? 'none' : 'var(--line-strong)'} strokeWidth={1.5} />
             <text x={p.x} y={p.y + (main ? 8 : 6.5)} textAnchor="middle" fontSize={main ? 24 : 19} fontWeight={700} className="svg-text" style={main ? { fill: '#ffffff' } : undefined}>{v}</text>
@@ -156,8 +186,24 @@ export function MatrixStar({ r, showAges }: { r: MatrixResult; showAges: boolean
         );
       })}
       {/* centre point E: a main point, drawn a little heavier than the corners */}
+      <g opacity={op('E')}>
       <circle cx={C} cy={C} r={34} fill={CHAKRA[4]} />
       <text x={C} y={C + 10} textAnchor="middle" fontSize={28} fontWeight={700} className="svg-text" style={{ fill: '#1d1a00' }}>{r.E.value}</text>
+      </g>
+      {/* hit areas on top: one band per zone or line, one disc for the centre */}
+      {onZone && MATRIX_ZONES.map((z) => {
+        const seg = ZONE_SEG[z.id];
+        const on = zone === z.id, pick = () => onZone(on ? null : z.id);
+        const shape = seg ? (() => { const [u, w] = seg(at, along, true); return <polygon points={band(u, w, 30).map(xy).join(' ')} className="mx-hit" />; })()
+          : <circle cx={C} cy={C} r={42} className="mx-hit" />;
+        return (
+          <g key={z.id} role="button" tabIndex={0} aria-pressed={on} aria-label={`${z.title}: ${on ? 'bỏ chọn' : 'xem luận giải'}`} className={`mx-zone${on ? ' on' : ''}`}
+            onClick={pick} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } }}>
+            <title>{`${z.title}: bấm để xem chi tiết`}</title>
+            {shape}
+          </g>
+        );
+      })}
     </svg>
   );
 }
