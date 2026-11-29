@@ -11,7 +11,8 @@ async function fill(p) {
   await p.getByRole('combobox', { name: 'Nơi sinh' }).fill('ha noi'); await p.getByRole('listbox', { name: 'Gợi ý nơi sinh' }).getByRole('option').first().click();
 }
 const desk = await b.newPage({ viewport: { width: 1280, height: 860 }, deviceScaleFactor: 1.5, colorScheme: 'light' });
-await fill(desk); await desk.screenshot({ path: 'demo/form.png' });
+await fill(desk); await desk.evaluate(() => { document.activeElement?.blur(); scrollTo(0, 0); }); await desk.waitForTimeout(200);
+await desk.screenshot({ path: 'demo/form.png' });
 await desk.getByRole('button', { name: 'Lập lá số' }).click(); await desk.locator('.drum, svg.chart-svg').first().waitFor(); await desk.waitForTimeout(600);
 await desk.screenshot({ path: 'demo/overview.png' });
 for (const [tab, file] of [['Tử Vi', 'tuvi'], ['Bản đồ sao', 'western'], ['Thần số học', 'numerology'], ['Ma Trận Định Mệnh', 'matrix'], ['Bát Tự', 'bazi']]) {

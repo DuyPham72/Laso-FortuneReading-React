@@ -47,15 +47,15 @@
   <rect x="456" y="190" width="262" height="306" rx="12" fill="#e6e1d6" stroke="#cfc8bb" stroke-width="1.5"/>
   <text class="t" x="587" y="220" text-anchor="middle">Web Worker · engines</text>
   <g>
-    <rect x="472" y="236" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="236" width="7" height="44" rx="3" fill="#3f7f6b"/>
+    <rect x="472" y="236" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="236" width="7" height="44" rx="3" fill="#1f9a7a"/>
     <text class="en" x="490" y="263">Tử Vi</text><text class="es" x="692" y="263" text-anchor="end">12 palaces, stars</text>
-    <rect x="472" y="288" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="288" width="7" height="44" rx="3" fill="#4f6787"/>
+    <rect x="472" y="288" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="288" width="7" height="44" rx="3" fill="#3d6fd1"/>
     <text class="en" x="490" y="315">Bản đồ sao</text><text class="es" x="692" y="315" text-anchor="end">natal chart</text>
-    <rect x="472" y="340" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="340" width="7" height="44" rx="3" fill="#8a6d20"/>
+    <rect x="472" y="340" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="340" width="7" height="44" rx="3" fill="#d79a12"/>
     <text class="en" x="490" y="367">Thần số học</text><text class="es" x="692" y="367" text-anchor="end">numerology</text>
-    <rect x="472" y="392" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="392" width="7" height="44" rx="3" fill="#9b5f63"/>
+    <rect x="472" y="392" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="392" width="7" height="44" rx="3" fill="#d1546a"/>
     <text class="en" x="490" y="419">Ma Trận Định Mệnh</text><text class="es" x="692" y="419" text-anchor="end">matrix</text>
-    <rect x="472" y="444" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="444" width="7" height="44" rx="3" fill="#8a4a2a"/>
+    <rect x="472" y="444" width="230" height="44" rx="8" fill="#fbfaf7" stroke="#cfc8bb"/><rect x="472" y="444" width="7" height="44" rx="3" fill="#c4552a"/>
     <text class="en" x="490" y="471">Bát Tự</text><text class="es" x="692" y="471" text-anchor="end">four pillars</text>
   </g>
 

@@ -39,7 +39,7 @@ export function DrumFace({ themes, selected, onSelect, centre, centreSub, showLa
               const { r0, r1 } = ringOf(s);
               const rs = t.bySystem[s] ?? [];
               const real = rs.some((r) => !r.fallback);
-              return <path key={s} d={bandPath(C, C, r0, r1, a0, a1)} fill={SYSTEM_META[s].color} fillOpacity={real ? 0.82 : rs.length ? 0.3 : 0.06} />;
+              return <path key={s} d={bandPath(C, C, r0, r1, a0, a1)} fill={SYSTEM_META[s].color} fillOpacity={real ? 0.92 : rs.length ? 0.34 : 0.07} />;
             })}
             {t.convergent.map((c, k) => {
               const ang = a0 + (step * (k + 1)) / (t.convergent.length + 1);

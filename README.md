@@ -17,9 +17,10 @@ they disagree, with plain-language readings written for people who know nothing 
 4. **Written for Beginners** – Plain Vietnamese: every term explained, one takeaway per reading, 109 Tử Vi stars glossed.
 5. **Easy to Scan** – Readings in colour-coded cards: summary first, a highlighted tip, the long explanation on tap.
 6. **Cross-System Synthesis** – A Đông Sơn drum chart shows where the five systems agree or disagree.
-7. **Vietnamese Numerology** – Vowels follow Vietnamese (Y is always a vowel), with every addition step shown.
-8. **Private and Offline** – Runs fully in the browser: no server, no login, installable as an app.
-9. **Transparent and Safe** – Method and reliability pages; no accuracy scores, no health, money or death predictions.
+7. **Đông Sơn Look** – Warm bronze palette, one bright colour per system, light and dark themes, AA contrast throughout.
+8. **Vietnamese Numerology** – Vowels follow Vietnamese (Y is always a vowel), with every addition step shown.
+9. **Private and Offline** – Runs fully in the browser: no server, no login, installable as an app.
+10. **Transparent and Safe** – Method and reliability pages; no accuracy scores, no health, money or death predictions.
 
 ---
 
@@ -38,7 +39,7 @@ laso/
 │   └── src/
 │       ├── App.tsx              # Routing, header, share panel
 │       ├── main.tsx             # Entry point, service worker registration
-│       ├── styles.css           # Design tokens, light and dark theme
+│       ├── styles.css           # Design tokens (bronze palette, system colours), light and dark theme
 │       ├── components/          # Birth form, result tabs, colour-coded reading cards
 │       ├── charts/              # SVG charts: drum face, Tử Vi board, natal wheel, numerology drum, Ma Trận, Bát Tự
 │       ├── pages/               # Phương pháp, Về độ tin cậy
@@ -163,13 +164,13 @@ npm run dev          # http://localhost:5173
   <img src="demo/form.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>One birth form for all five systems</i></p>
+<p align="center"><i>One birth form for all five systems, under the Ngọc Lũ drum mark</i></p>
 
 <p align="center">
   <img src="demo/overview.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Tổng hợp: the drum face shows each theme across the five systems; readings in colour-coded cards</i></p>
+<p align="center"><i>Tổng hợp: five rings in tab order, nine themes; readings in colour-coded cards with a highlighted tip</i></p>
 
 <p align="center">
   <img src="demo/tuvi.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
@@ -199,7 +200,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/phone-tuvi.png" height="600" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Phone, dark theme</i></p>
+<p align="center"><i>Phone, dark theme: the system colours brighten on the dark ground</i></p>
 
 ---
 

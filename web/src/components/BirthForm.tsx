@@ -1,6 +1,7 @@
-import { useEffect, useId, useState } from 'react';
+import { useEffect, useId, useState, type CSSProperties } from 'react';
 import { searchPlaces, type Place } from '@laso/engines/time/places';
 import { DrumMark } from '../charts/DrumMark';
+import { RING_ORDER, SYSTEM_META } from '../services/systems';
 import type { BirthInput } from '@laso/engines/time';
 
 interface Props { initial: BirthInput | null; onSubmit: (input: BirthInput) => void; onClear: () => void }
@@ -71,11 +72,16 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
   const listId = `${ids}-places`;
   return (
     <form className="form-wrap" onSubmit={submit} noValidate>
-      <h1>
-        <DrumMark detail="medium" className="form-drum" />
-        Lập lá số
-      </h1>
-      <p className="intro">Một lần nhập cho cả năm hệ thống: bản đồ sao, Tử Vi, Bát Tự, thần số học và Ma Trận Định Mệnh. Mọi phép tính chạy ngay trên trình duyệt của bạn.</p>
+      <header className="form-hero">
+        <div className="hero-text">
+          <h1>Lập lá số</h1>
+          <p className="intro">Một lần nhập cho cả năm hệ thống. Mọi phép tính chạy ngay trên trình duyệt của bạn.</p>
+        </div>
+        <ul className="sys-pills" aria-label="Năm hệ thống">
+          {RING_ORDER.map((s) => <li key={s} style={{ '--c': SYSTEM_META[s].color } as CSSProperties}><span className="dot" aria-hidden="true" />{SYSTEM_META[s].label}</li>)}
+        </ul>
+        <div className="hero-drum" aria-hidden="true"><DrumMark detail="full" /></div>
+      </header>
 
       <div className="field">
         <label htmlFor={`${ids}-name`}>Họ tên khai sinh <span className="hint">(không bắt buộc)</span></label>

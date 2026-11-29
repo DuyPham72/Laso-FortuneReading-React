@@ -4,9 +4,9 @@ import { drumMark, sunPath } from '../charts/drum';
 import { RING_ORDER, SYSTEM_META } from './systems';
 
 const W = 1080, H = 1350;
-const C = { ground: '#e7e4dd', surface: '#f3f1ec', ink: '#1f1b17', muted: '#5f564d', shell: '#2f2a24', shellInk: '#efe9df', sun: '#b07a3c', bronze: '#9c5f24' };
+const C = { ground: '#f6efe3', surface: '#fffaf2', ink: '#1d150e', muted: '#63513d', shell: '#3a2a1c', shellInk: '#f7ecdc', sun: '#c8862e', bronze: '#9a5410' };
 // Light-theme system hues (the canvas has no CSS variables). Rings and lines follow RING_ORDER, the tab order.
-const HUE: Record<string, string> = { western: '#4f6787', tuvi: '#3f7f6b', bazi: '#8a4a2a', numerology: '#8a6d20', matrix: '#9b5f63' };
+const HUE: Record<string, string> = { western: '#3d6fd1', tuvi: '#1f9a7a', bazi: '#c4552a', numerology: '#d79a12', matrix: '#d1546a' };
 const SYS = RING_ORDER.map((s) => [s, HUE[s]!, SYSTEM_META[s].label] as const);
 const FONT = "'Be Vietnam Pro', system-ui, sans-serif";
 
@@ -35,7 +35,7 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
   const m = r.moment;
   ctx.font = `500 26px ${FONT}`; ctx.textAlign = 'right';
   ctx.fillText(m.input.name ?? '', W - 60, 68);
-  ctx.fillStyle = '#cfc5b7';
+  ctx.fillStyle = '#dccab1';
   ctx.fillText(`${m.civil.d}/${m.civil.m}/${m.civil.y}${m.timeKnown ? ` · ${String(m.civil.h).padStart(2, '0')}:${String(m.civil.mi).padStart(2, '0')}` : ''} · âm lịch ${m.lunar.day}/${m.lunar.month}/${m.lunar.year}`, W - 60, 108);
   ctx.textAlign = 'left';
 
