@@ -4,7 +4,7 @@ import { DrumSun } from './DrumMark';
 
 const C = 360;
 const SIGN_SHORT = ['Bạch Dương', 'Kim Ngưu', 'Song Tử', 'Cự Giải', 'Sư Tử', 'Xử Nữ', 'Thiên Bình', 'Bọ Cạp', 'Nhân Mã', 'Ma Kết', 'Bảo Bình', 'Song Ngư'];
-export const ELEMENT_FILL = ['var(--sys-bazi)', 'var(--sys-numerology)', 'var(--sys-western)', 'var(--sys-tuvi)']; // lửa, đất, khí, nước
+export const ELEMENT_FILL = ['var(--sys-bazi)', 'var(--sys-numerology)', 'var(--sys-tuvi)', 'var(--sys-western)']; // lửa, đất, khí (xanh lá), nước (xanh dương)
 export const ELEMENT_NAME = ['Lửa', 'Đất', 'Khí', 'Nước'];
 export const PLANET_SHORT: Record<string, string> = {
   Sun: 'Mặt Trời', Moon: 'Mặt Trăng', Mercury: 'Thủy', Venus: 'Kim', Mars: 'Hỏa', Jupiter: 'Mộc', Saturn: 'Thổ',
