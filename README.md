@@ -11,16 +11,16 @@ they disagree, with plain-language readings written for people who know nothing 
 
 ## Project Features
 
-1. **Five Systems, One Form** – Tử Vi, Bản đồ sao, Thần số học, Ma Trận Định Mệnh and Bát Tự from one birth date.
-2. **Accurate Lunar Calendar** – Computed from astronomy, with Vietnam's historical time zones.
-3. **A Reading for Every Case** – Over 1,300 possible results, each with its own text; no "coming soon" placeholders.
-4. **Written for Beginners** – Plain Vietnamese: every term explained, one takeaway per reading, 109 Tử Vi stars glossed.
-5. **Easy to Scan** – Readings in colour-coded cards: summary first, a highlighted tip, the long explanation on tap.
-6. **Readable Charts** – A drum chart shows where the systems agree; tam hợp lines on Tử Vi; bold aspects on the wheel.
-7. **Đông Sơn Look** – Bronze palette balanced 70/20/10 in both light and dark themes, one bright colour per system, AA contrast.
-8. **Vietnamese Numerology** – Vowels follow Vietnamese (Y is always a vowel), with every addition step shown.
-9. **Private and Offline** – Runs fully in the browser: no server, no login, installable as an app.
-10. **Transparent and Safe** – Method and reliability pages; no accuracy scores, no health, money or death predictions.
+1. **Five Systems, One Form** – Tử Vi, Western, Numerology, Destiny Matrix and Bát Tự.
+2. **Accurate Lunar Calendar** – Astronomical, with Vietnam's historical time zones.
+3. **A Reading for Every Case** – Over 1,300 results, each with its own text.
+4. **Written for Beginners** – Plain Vietnamese, every term explained, 109 stars glossed.
+5. **Easy to Scan** – Colour-coded cards: summary first, a highlighted tip, details on tap.
+6. **Readable Charts** – Agreement drum, Tử Vi tam hợp lines, bold aspect lines.
+7. **Đông Sơn Look** – Bronze palette balanced 70/20/10 in light and dark, AA contrast.
+8. **Vietnamese Numerology** – Vietnamese vowels (Y included), every step shown.
+9. **Private and Offline** – Runs in the browser: no server, no login, installable.
+10. **Transparent and Safe** – Method pages; no health, money or death predictions.
 
 ---
 
@@ -72,7 +72,7 @@ laso/
 ├── tools/                       # DEV-ONLY SCRIPTS, not part of the app (see tools/README.md)
 │   ├── reference-charts/        # Fetch reference charts used by the golden tests
 │   ├── fixtures/                # Generate test fixtures (lasotuvi, Swiss Ephemeris)
-│   ├── checks/                  # One-off cross-checks (lunar calendar, Bát Tự, iztro) and the 70/20/10 colour check
+│   ├── checks/                  # Cross-checks (lunar, Bát Tự, iztro), 70/20/10 colour check, UI scan (contrast, overflow)
 │   └── data/                    # Build the place list (GeoNames), extract lasotuvi tables
 │
 └── demo/                        # Screenshots used in this README

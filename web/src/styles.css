@@ -138,7 +138,7 @@ button, input, select { font: inherit; color: inherit; }
    surface in dark mode. Text keeps the darker --sys-ink for contrast. */
 .reading { --sys: var(--bronze); --vivid: var(--sys); --vivid: oklch(from var(--sys) l calc(c * 1.15) h); --tint-base: #fff;
   --tint: color-mix(in oklab, var(--vivid) 14%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 26%, var(--tint-base));
-  --sys-ink: color-mix(in oklab, var(--sys) 78%, var(--ink));
+  --sys-ink: color-mix(in oklab, var(--sys) 55%, var(--ink));
   background: var(--tint); border-radius: var(--radius-md, 6px); padding: 16px 18px 14px; max-width: 72ch; }
 .reading h3 { display: flex; align-items: baseline; gap: 10px; font-size: 17px; font-weight: 650; line-height: 1.35; text-wrap: balance; }
 .reading h3 .dot { background: var(--vivid); transform: translateY(-2px); }
