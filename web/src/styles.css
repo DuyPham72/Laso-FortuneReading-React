@@ -519,10 +519,7 @@ td.dig { font-weight: 600; color: var(--ink); }
 .theme-sticky .theme-list li { flex: none; }
 .synth-read { scroll-margin-top: 0; min-width: 0; }
 
-/* Clickable charts: a one-line lead with a tap icon, and a bronze ring on hover/focus. */
-.chart-hint { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; color: var(--muted); margin: 0 0 10px; }
-.chart-hint b { color: var(--ink); }
-.hint-icon { flex: none; width: 18px; height: 18px; margin-top: 1px; color: var(--bronze); }
+/* Clickable charts: a bronze ring on hover/focus. */
 .num-node, .num-centre { cursor: pointer; outline: none; }
 .num-disc { fill: var(--surface); stroke: var(--sys-numerology); stroke-width: 1.2; transition: fill 150ms ease-out, stroke 150ms ease-out, stroke-width 150ms ease-out; }
 .num-node:hover .num-disc, .num-node:focus-visible .num-disc { fill: color-mix(in oklab, var(--bronze-soft) 55%, var(--surface)); stroke: var(--bronze); stroke-width: 2.5; }
@@ -558,3 +555,5 @@ table.pillars td[data-dm] .pl-big { color: var(--sys-bazi); }
 @media (max-width: 640px) { .bz-top { grid-template-columns: minmax(0, 1fr); gap: 12px; } .bz-top .chart-svg { max-width: 240px !important; } }
 .num-disc-main { stroke-width: 2; }
 .num-centre.on .num-disc-main { stroke-width: 3.5; }
+/* A short caption under a clickable chart: small, muted, centred; no icon. */
+.chart-cap { margin: 8px 0 0; text-align: center; font-size: 13px; color: var(--muted); }

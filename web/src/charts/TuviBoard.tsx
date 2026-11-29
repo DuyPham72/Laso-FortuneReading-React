@@ -10,7 +10,7 @@ export const BRIGHT: Record<string, string> = { M: 'miếu', V: 'vượng', 'Đ'
 export const EL_VAR: Record<string, string> = { Kim: 'var(--el-kim)', Mộc: 'var(--el-moc)', Thủy: 'var(--el-thuy)', Hỏa: 'var(--el-hoa)', Thổ: 'var(--el-tho)' };
 export const isHoa = (key: string) => /^Hoa(Loc|Quyen|Khoa|Ky)$/.test(key);
 
-interface Props { chart: TuviResult; selected: number; onSelect: (branch: number) => void; showAnnual?: boolean }
+interface Props { chart: TuviResult; selected: number; onSelect: (branch: number) => void; showAnnual?: boolean; hint?: string }
 
 /** Where a palace's line meets the centre square (0–100 on each axis): the cell centre clamped to the square. */
 function anchor(branch: number) {
@@ -31,7 +31,7 @@ function annualTags(chart: TuviResult, branch: number): string[] {
   ];
 }
 
-export function TuviBoard({ chart, selected, onSelect, showAnnual = false }: Props) {
+export function TuviBoard({ chart, selected, onSelect, showAnnual = false, hint }: Props) {
   const starStyle = (key: string, element: string) => (isHoa(key) ? undefined : { color: EL_VAR[element] });
   // Tam hợp: the selected palace and the two four branches away; xung chiếu: the one opposite.
   const tamHop = [selected, (selected + 4) % 12, (selected + 8) % 12];
@@ -89,6 +89,7 @@ export function TuviBoard({ chart, selected, onSelect, showAnnual = false }: Pro
           </div>
         </div>
       </div>
+      {hint && <p className="chart-cap">{hint}</p>}
       <div className="legend tv-legend" aria-label="Chú thích">
         <span>Màu chữ của sao là ngũ hành:</span>
         {Object.entries(EL_VAR).map(([el, v]) => <span key={el}><i className="dot" style={{ background: v }} />{el}</span>)}

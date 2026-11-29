@@ -25,11 +25,6 @@ function usePhone() {
   return phone;
 }
 
-/** A drawn finger tap, leading the one-line hints above the clickable charts. */
-const TapIcon = () => (
-  <svg className="hint-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3v8.5l-1.6-1.5a1.4 1.4 0 0 0-2 2l3.9 4.2c.8.9 2 1.3 3.2 1.3H12a4 4 0 0 0 4-4V9.4a1.3 1.3 0 0 0-2.6 0V8.6a1.3 1.3 0 0 0-2.6 0V8a1.3 1.3 0 0 0-2.6 0V3a1.3 1.3 0 0 0-2.6 0Z" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" /></svg>
-);
-
 /** Phones: a one-line strip of choices pinned at the top of the reading column (Tổng hợp, Tử Vi, Thần số học).
  *  `reveal(fromChart)`: after a pick on the chart above, scroll down to the readings; after a pick on the strip,
  *  return to their start only when the reader has scrolled past it. The chosen chip is kept centred in the strip. */
@@ -94,11 +89,12 @@ const HOUSE_LABEL = { placidus: 'Placidus', wholeSign: 'Whole Sign', equal: 'Equ
 /** "Cách đọc …": a plain key to the chart beside it. The viewer's open/closed choice is remembered (per-viewer convenience). */
 function GuideBox({ id, title, intro, terms }: { id: string; title: string; intro: string; terms: { term: string; plain: string }[] }) {
   const key = id === 'tuvi' ? 'laso:tuvi-guide' : `laso:guide-${id}`;
-  // Default: open beside the chart on wide screens; closed on phones, where it would sit above the readings.
+  // Folded by default so the chart column stays short; a desktop reader who opened it once finds it open again.
+  // Phones and tablets always start folded (the readings come first there).
   const [open] = useState(() => {
     const wide = typeof matchMedia === 'function' && matchMedia('(min-width: 981px)').matches;
-    if (!wide) return false; // phones and tablets: always start folded, the readings come first
-    try { const v = localStorage.getItem(key); return v ? v === 'open' : true; } catch { return true; }
+    if (!wide) return false;
+    try { return localStorage.getItem(key) === 'open'; } catch { return false; }
   });
   const remember = (o: boolean) => { try { localStorage.setItem(key, o ? 'open' : 'closed'); } catch { /* storage unavailable */ } };
   return (
@@ -197,15 +193,14 @@ function Synthesis({ result }: { result: ComputeResult }) {
     <>
     <div className="split">
       <div className="chart-col">
-        <p className="chart-hint"><TapIcon /><span><b>Bấm vào một lát</b> trên mặt trống (một chủ đề) để xem năm hệ thống nói gì về chủ đề đó.</span></p>
         <DrumFace themes={result.synthesis} selected={sel} onSelect={choose} centre={`${l.day}/${l.month}${l.leap ? 'N' : ''}`} centreSub={`âm lịch ${l.year}`} showLabels={false} />
+        <p className="chart-cap">Bấm vào một chủ đề để xem chi tiết</p>
         <div className="chart-tools"><div className="legend legend-pills">{RING_ORDER.map((s) => <span key={s} style={{ '--c': SYSTEM_META[s].color } as CSSProperties}><i className="dot" />{SYSTEM_META[s].label}</span>)}</div></div>
         <div className="legend drum-key" aria-label="Cách đọc mặt trống">
           <span><i className="key-cell" style={{ opacity: 0.22 }} /><i className="key-cell" style={{ opacity: 0.58 }} /><i className="key-cell" style={{ opacity: 0.92 }} />ô càng đậm, càng nhiều hệ thống nói giống nhau</span>
           <span><i className="key-agree" />cùng hướng</span>
           <span><b className="key-count">· 1</b>số điểm cùng hướng</span>
         </div>
-        {!phone && chips()}
       </div>
       <div className="synth-read" ref={readRef}>
       {phone && <nav className="theme-sticky" aria-label="Chọn chủ đề">{chips(barRef)}</nav>}
@@ -357,8 +352,7 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
   return (
     <div className="split">
       <div className="chart-col">
-        <p className="chart-hint"><TapIcon /><span><b>Bấm vào một ô</b> để xem cung đó nói về điều gì. Nên bắt đầu từ ô Mệnh (chữ trên nền đồng): cung nói về chính bạn.</span></p>
-        <TuviBoard chart={t} selected={pal.branch} onSelect={pick} showAnnual={annual} />
+        <TuviBoard chart={t} selected={pal.branch} onSelect={pick} showAnnual={annual} hint="Bấm vào một cung để xem chi tiết" />
         {expert && t.annual && <div className="chart-tools"><label className="switch"><input type="checkbox" checked={annualOn} onChange={(e) => setAnnual(e.target.checked)} />Hiện lưu niên năm {t.annual.year} ({t.annual.canChi}): đại hạn, tiểu hạn, lưu sao, Lưu Tứ Hóa</label></div>}
         {!result.moment.timeKnown && <><p className="hint" style={{ marginTop: 12 }}>Không rõ giờ sinh: đang xem giờ {t.hour}. Chọn giờ khác:</p>{hourPicker}</>}
         <ExpertOptions current={`Tứ Hóa ${TUHOA_LABEL[opts.tuHoa]} · Khôi Việt ${KHOIVIET_LABEL[opts.khoiViet]}${t.lunar.leap ? ` · tháng nhuận ${opts.leapMonth === 'same' ? 'như tháng thường' : 'chia ở ngày 16'}` : ''}`}>
@@ -441,8 +435,8 @@ function BaziTab({ result }: { result: ComputeResult }) {
   return (
     <div className="split">
       <div className="chart-col">
-        <p className="chart-hint"><TapIcon /><span><b>Bấm vào một trụ</b> (một cột) để xem trụ đó nói về mảng nào của cuộc sống.</span></p>
         <Pillars chart={b} showHan={han} detail={expert} selected={pil} onSelect={pickPillar} />
+        <p className="chart-cap">Bấm vào một trụ để xem chi tiết</p>
         {expert && <div className="chart-tools"><label className="switch"><input type="checkbox" checked={hanOn} onChange={(e) => setHan(e.target.checked)} />Hiện chữ Hán</label></div>}
         <h3 className="section-title">Đại vận {b.luck.forward ? '(thuận)' : '(nghịch)'} · khởi vận {b.luck.start.years} năm {b.luck.start.months} tháng</h3>
         <LuckBand chart={b} age={age} />
@@ -496,8 +490,8 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
   return (
     <div className="split">
       <div className="chart-col">
-        <p className="chart-hint"><TapIcon /><span><b>Bấm vào một con số</b> để xem luận giải của chỉ số đó; số ở giữa là Đường đời.</span></p>
         <NumberDrum r={n} selected={sel} onSelect={pick} />
+        <p className="chart-cap">Bấm vào một con số để xem chi tiết</p>
         <h3 className="section-title bgrid-title">{GRID_LABEL[grid]}</h3>
         <div className="seg bgrid-seg" role="radiogroup" aria-label="Chọn biểu đồ">
           {(['birth', 'name', 'combined'] as const).map((g) => <label key={g}><input type="radio" name="bgrid" checked={grid === g} onChange={() => setGrid(g)} />{GRID_SHORT[g]}</label>)}
