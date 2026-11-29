@@ -49,8 +49,8 @@ test('tabs, keyboard and the Tử Vi board', async ({ page }) => {
   await page.getByRole('button', { name: /^Quan lộc/ }).click();
   await expect(page.getByText('Công việc và sự nghiệp: bạn làm gì, làm theo cách nào.')).toBeVisible();
   await page.getByRole('tab', { name: 'Tử Vi' }).press('ArrowRight');
-  await expect(page.getByRole('tab', { name: 'Bát Tự' })).toHaveAttribute('aria-selected', 'true');
-  await expect(page).toHaveURL(/tab=bazi/);
+  await expect(page.getByRole('tab', { name: 'Bản đồ sao' })).toHaveAttribute('aria-selected', 'true');
+  await expect(page).toHaveURL(/tab=western/);
   expect(problems).toEqual([]);
 });
 

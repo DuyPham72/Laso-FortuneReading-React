@@ -14,11 +14,11 @@ export const RING_ORDER: SystemId[] = ['western', 'tuvi', 'bazi', 'numerology', 
 export type TabId = 'tong-hop' | SystemId;
 export const TABS: { id: TabId; label: string }[] = [
   { id: 'tong-hop', label: 'Tổng hợp' },
-  { id: 'western', label: 'Bản đồ sao' },
   { id: 'tuvi', label: 'Tử Vi' },
-  { id: 'bazi', label: 'Bát Tự' },
+  { id: 'western', label: 'Bản đồ sao' },
   { id: 'numerology', label: 'Thần số học' },
   { id: 'matrix', label: 'Ma Trận Định Mệnh' },
+  { id: 'bazi', label: 'Bát Tự' },
 ];
 
 export const fmtDeg = (lon: number) => {
