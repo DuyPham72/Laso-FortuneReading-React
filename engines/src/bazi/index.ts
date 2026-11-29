@@ -8,6 +8,7 @@ import {
   STEMS, STEMS_HAN, BRANCHES, BRANCHES_HAN, ELEMENTS, HIDDEN_STEMS, NAYIN, NAYIN_HAN, NAYIN_ELEMENT, TEN_GODS,
   stemElement, isYang, cycleIndex, pillarFromIndex, nayinOf, tenGod,
 } from './ganzhi.js';
+import { LIFE_STAGES, lifeStage, voidBranches, relations } from './relations.js';
 
 export const BaziOptions = z.object({
   /** Weights for hidden stems by position (main, middle, residual) when counting elements. */
@@ -25,12 +26,20 @@ const Pillar = z.object({
   /** Thập thần of the stem relative to the day master (null for the day pillar itself). */
   tenGod: z.string().nullable(),
   hidden: z.array(z.object({ stem: z.string(), han: z.string(), tenGod: z.string() })),
+  /** Thập nhị trường sinh: the day master's life stage on this pillar's branch. */
+  lifeStage: z.string(),
+  /** The branch is one of the day pillar's two void branches (không vong). */
+  void: z.boolean(),
 });
 export type Pillar = z.infer<typeof Pillar>;
 
 export const BaziResult = z.object({
   pillars: z.object({ year: Pillar, month: Pillar, day: Pillar, hour: Pillar.nullable() }),
   dayMaster: z.object({ stem: z.string(), element: z.string(), yang: z.boolean() }),
+  /** Không vong of the day pillar (the two branches left over in its ten-day group). */
+  voidBranches: z.array(z.string()),
+  /** Hợp, xung, hình, hại, phá among the pillars' stems and branches. */
+  relations: z.array(z.object({ kind: z.string(), tone: z.enum(['hợp', 'xung']), pillars: z.array(z.enum(['year', 'month', 'day', 'hour'])), text: z.string() })),
   elements: z.record(z.string(), z.number()),
   strength: z.object({ score: z.number(), verdict: z.enum(['vượng', 'nhược']), method: z.string() }),
   /** Gợi ý dụng thần: element groups that balance the day master; a suggestion, not a ruling. */
@@ -78,6 +87,7 @@ export function bazi(m: BirthMoment, rawOpts: BaziOptions = {}): BaziResult {
   const day = dayPillar(m.chart.jdn);
   const hour = m.chart.hourBranch === null ? null : hourPillar(day.stem, m.chart.hourBranch);
   const dm = day.stem;
+  const voids = voidBranches(day.stem, day.branch);
 
   const pillar = (p: { stem: number; branch: number }, self = false): Pillar => {
     const n = nayinOf(p.stem, p.branch);
@@ -86,6 +96,7 @@ export function bazi(m: BirthMoment, rawOpts: BaziOptions = {}): BaziResult {
       nayin: NAYIN[n]!, nayinHan: NAYIN_HAN[n]!, nayinElement: ELEMENTS[NAYIN_ELEMENT[n]!]!,
       tenGod: self ? null : TEN_GODS[tenGod(dm, p.stem)]!,
       hidden: HIDDEN_STEMS[p.branch]!.map((s) => ({ stem: STEMS[s]!, han: STEMS_HAN[s]!, tenGod: TEN_GODS[tenGod(dm, s)]! })),
+      lifeStage: LIFE_STAGES[lifeStage(dm, p.branch)]!, void: !self && voids.includes(p.branch),
     };
   };
   const pillars = { year: pillar(ym.year), month: pillar(ym.month), day: pillar(day, true), hour: hour ? pillar(hour) : null };
@@ -146,6 +157,8 @@ export function bazi(m: BirthMoment, rawOpts: BaziOptions = {}): BaziResult {
   return BaziResult.parse({
     pillars,
     dayMaster: { stem: STEMS[dm], element: ELEMENTS[dmEl], yang: isYang(dm) },
+    voidBranches: voids.map((b) => BRANCHES[b]),
+    relations: relations({ year: ym.year, month: ym.month, day, ...(hour ? { hour } : {}) }),
     elements: Object.fromEntries(ELEMENTS.map((e, i) => [e, Math.round(count[i]! * 100) / 100])),
     strength: { score, verdict: strong ? 'vượng' : 'nhược', method: method[3] },
     usefulElements,

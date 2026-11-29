@@ -88,11 +88,11 @@ Every engine is checked by golden tests against an independent source.
 | Engines | Functions | Checked against |
 |---|---|---|
 | Lunar calendar | Vietnamese lunar date, leap months, Tết | Hồ Ngọc Đức's tables, lunar-javascript, @nghiavuive/lunar_date_vi |
-| Tử Vi | Every star's palace, brightness, palaces, hạn | 40 charts from [tuvi.cohoc.net](https://tuvi.cohoc.net), lasotuvi, iztro |
-| Western chart | Planets, nodes, Lilith, houses | Swiss Ephemeris (dev only, not shipped) |
+| Tử Vi | Every star's palace, brightness, palace stems, hạn, lưu niên | 40 charts from [tuvi.cohoc.net](https://tuvi.cohoc.net), lasotuvi, iztro |
+| Western chart | Planets, nodes, Lilith, houses, dignities, house rulers, aspect grid | Swiss Ephemeris (dev only, not shipped) |
 | Thần số học | 7 core numbers, karmic debt, birth grid | Hand-worked Vietnamese worksheets (3 people, every step) |
 | Ma Trận Định Mệnh | All points, love/money lines, chakra table, age cycle | 13 charts from [bandosao.me](https://bandosao.me/matrix-ca-nhan) |
-| Bát Tự | Pillars, solar terms, đại vận | lunar-javascript |
+| Bát Tự | Pillars, ten gods, đại vận, life stages, không vong, hợp/xung | lunar-javascript, tyme4py, cnlunar, PyEphem |
 
 Reference charts were fetched with made-up birth dates only (`tools/reference-charts/`).
 
@@ -117,12 +117,14 @@ Reference charts were fetched with made-up birth dates only (`tools/reference-ch
 
 | Check | Result |
 |---|---|
-| Unit, golden and property tests | 588 passing |
+| Unit, golden and property tests | 595 passing |
 | End-to-end tests (desktop + phone, real CSP, offline) | 18 passing |
 | Reading coverage | 1,324 / 1,324 possible results have their own text |
 | Tử Vi vs tuvi.cohoc.net | 40 / 40 charts match on every star position |
 | Thần số học vs hand-worked worksheets | 3 / 3 people match on all 7 numbers |
 | Ma Trận Định Mệnh vs bandosao.me | 13 / 13 charts match on every point |
+| Bát Tự vs lunar-javascript, tyme4py, PyEphem | 1,320 / 1,320 charts match (pillars, đại vận, life stages, relations) |
+| Tử Vi palace stems and lưu niên vs iztro | 399 / 399 charts match |
 | Lighthouse (mobile) | Performance 90–95, Accessibility 100, Best Practices 100, SEO 100 |
 
 ---

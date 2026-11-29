@@ -18,11 +18,31 @@ export function Pillars({ chart, showHan }: { chart: BaziResult; showHan: boolea
       <tbody>
         <tr><th scope="row">Thập thần</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? (p.tenGod ?? 'Nhật chủ') : '—'}</td>; })}</tr>
         <tr className="pl-row"><th scope="row">Thiên can</th>{COLS.map(([k]) => <td key={k} className={k === 'day' ? 'dm' : ''}>{cell(chart.pillars[k], 'stem')}</td>)}</tr>
-        <tr className="pl-row"><th scope="row">Địa chi</th>{COLS.map(([k]) => <td key={k}>{cell(chart.pillars[k], 'branch')}</td>)}</tr>
+        <tr className="pl-row"><th scope="row">Địa chi</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{cell(p, 'branch')}{p?.void && <span className="pl-void">không vong</span>}</td>; })}</tr>
         <tr><th scope="row">Tàng can</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.hidden.map((h) => <div key={h.stem}>{h.stem} <span className="hint">{h.tenGod}</span></div>) : '—'}</td>; })}</tr>
         <tr><th scope="row">Nạp âm</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.nayin : '—'}</td>; })}</tr>
+        <tr><th scope="row">Trường sinh</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.lifeStage : '—'}</td>; })}</tr>
       </tbody>
+      <caption className="pl-caption">Trường sinh: trạng thái của Nhật chủ trên chi của từng trụ. Không vong (theo trụ ngày): {chart.voidBranches.join(', ')}.</caption>
     </table>
+  );
+}
+
+const PILLAR_VI = { year: 'năm', month: 'tháng', day: 'ngày', hour: 'giờ' } as const;
+/** Hợp and xung among the pillars, combinations first. */
+export function Relations({ chart }: { chart: BaziResult }) {
+  const list = [...chart.relations].sort((a, b) => (a.tone === b.tone ? 0 : a.tone === 'hợp' ? -1 : 1));
+  if (!list.length) return <p className="hint">Các trụ không có cặp hợp, xung, hình, hại hay phá nào.</p>;
+  return (
+    <ul className="bz-rel">
+      {list.map((r, i) => (
+        <li key={i} className={r.tone === 'hợp' ? 'hop' : 'xung'}>
+          <b>{r.kind}</b>
+          <span>{r.text}</span>
+          <span className="bz-rel-p">trụ {r.pillars.map((p) => PILLAR_VI[p]).join(', ')}</span>
+        </li>
+      ))}
+    </ul>
   );
 }
 

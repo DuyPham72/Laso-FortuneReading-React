@@ -106,8 +106,17 @@ describe('options and invariants', () => {
   it('annual view: age, Thái Tuế palace, lưu Tứ Hóa', () => {
     const r = tuvi(moment(1990, 5, 10, 5, 'male'), { forYear: 2026 });
     expect(r.annual).toMatchObject({ year: 2026, age: 37, thaiTuePalace: 6 }); // 2026 Bính Ngọ
-    expect(Object.keys(r.annual!.tuHoa)).toEqual(['Lộc', 'Quyền', 'Khoa', 'Kỵ']);
+    expect(r.annual!.canChi).toBe('Bính Ngọ');
+    // Bính: Thiên Đồng hóa Lộc, Thiên Cơ hóa Quyền, Văn Xương hóa Khoa, Liêm Trinh hóa Kỵ.
+    expect(r.annual!.tuHoa.map((h) => `${h.hoa} ${h.star}`)).toEqual(['Lộc Thiên đồng', 'Quyền Thiên cơ', 'Khoa Văn xương', 'Kỵ Liêm trinh']);
+    for (const h of r.annual!.tuHoa) expect(r.palaces[h.palace]!.majorStars.concat(r.palaces[h.palace]!.stars).some((x) => x.name === h.star)).toBe(true);
+    // Bính: Lộc Tồn Tỵ, Kình Dương Ngọ, Đà La Thìn; Ngọ year: Thiên Mã Thân; Thái Tuế Ngọ.
+    expect(Object.fromEntries(r.annual!.stars.map((x) => [x.key, x.palace]))).toEqual({ LuuThaiTue: 6, LuuLocTon: 5, LuuKinhDuong: 6, LuuDaLa: 4, LuuThienMa: 8 });
     expect(r.palaces[r.annual!.daiHanPalace]!.daiHan).toBeLessThanOrEqual(37);
+  });
+  it('palace stems by Ngũ Hổ Độn (Canh year: Mậu Dần … Mậu Tý, Kỷ Sửu)', () => {
+    const r = tuvi(moment(1990, 5, 10, 5, 'male')); // Canh Ngọ
+    expect(r.palaces.map((p) => p.stem)).toEqual(['Mậu', 'Kỷ', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý', 'Giáp', 'Ất', 'Bính', 'Đinh']);
   });
 });
 

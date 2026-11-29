@@ -8,6 +8,7 @@ import ephem, cnlunar
 from tyme4py.solar import SolarTime
 from tyme4py.eightchar import ChildLimit
 from tyme4py.enums import Gender
+from tyme4py.sixtycycle import HeavenStem, EarthBranch
 
 STEMS = '甲乙丙丁戊己庚辛壬癸'; BRANCHES = '子丑寅卯辰巳午未申酉戌亥'
 rows = json.load(open(sys.argv[1], encoding='utf-8'))
@@ -46,7 +47,7 @@ def luck_from(minutes):
     m = minutes // 360; minutes -= m * 360
     return y, m, minutes // 12
 
-cnClass = Counter(); cnYearClass = Counter(); bad = Counter(); notes = {k: [] for k in ['tyme', 'cnlunar', 'ephem', 'tymeLuck', 'ephemLuck', 'cnYear']}
+cnClass = Counter(); cnYearClass = Counter(); bad = Counter(); notes = {k: [] for k in ['tyme', 'cnlunar', 'ephem', 'tymeLuck', 'ephemLuck', 'cnYear', 'stage', 'pairs']}
 for r in rows:
     utc, bj, loc = walls(r)
     ours = [r['year'], r['month'], r['day'], r['hour']]
@@ -67,6 +68,22 @@ for r in rows:
         cnClass[('month only' if onlyMonth else 'day/hour') + (', on a jie day (Beijing date)' if bj.date() in (jl, jp) else ', NOT on a jie day')] += 1
     if cB.year8Char != r['year']: cnYearClass['Jan–Feb' if bj.month <= 2 else 'other months'] += 1
     if cB.year8Char != r['year']: bad['cnYear'] += 1; notes['cnYear'].append(f'{tag}: ours {r["year"]} | cnlunar {cB.year8Char}')
+    # Thập nhị trường sinh of the day master on each branch, and the pair relations tyme4py encodes
+    STAGE_VI = dict(zip(['长生', '沐浴', '冠带', '临官', '帝旺', '衰', '病', '死', '墓', '绝', '胎', '养'], ['Trường sinh', 'Mộc dục', 'Quan đới', 'Lâm quan', 'Đế vượng', 'Suy', 'Bệnh', 'Tử', 'Mộ', 'Tuyệt', 'Thai', 'Dưỡng']))
+    dm = HeavenStem.from_name(r['day'][0])
+    st = [STAGE_VI[dm.get_terrain(EarthBranch.from_name(x[1])).get_name()] for x in ours]
+    if st != r['stages']: bad['stage'] += 1; notes['stage'].append(f"{tag}: ours {r['stages']} | tyme {st}")
+    keys = ['year', 'month', 'day', 'hour']; want = set()
+    for i in range(4):
+        for j in range(i + 1, 4):
+            a, b = ours[i], ours[j]; pk = f'{keys[i]}+{keys[j]}'
+            if HeavenStem.from_name(a[0]).get_combine().get_name() == b[0]: want.add(f'Thiên can ngũ hợp|{pk}')
+            ea, eb = EarthBranch.from_name(a[1]), EarthBranch.from_name(b[1])
+            if ea.get_combine().get_name() == b[1]: want.add(f'Lục hợp|{pk}')
+            if ea.get_opposite().get_name() == b[1]: want.add(f'Lục xung|{pk}')
+            if ea.get_harm().get_name() == b[1]: want.add(f'Lục hại|{pk}')
+    got = {x for x in r['relations'] if x.split('|')[0] in ('Thiên can ngũ hợp', 'Lục hợp', 'Lục xung', 'Lục hại')}
+    if got != want: bad['pairs'] += 1; notes['pairs'].append(f'{tag}: only ours {sorted(got - want)} only tyme {sorted(want - got)}')
     # PyEphem: year/month from the Sun's longitude at the instant
     ey = list(ephem_year_month(utc))
     if ey != ours[:2]: bad['ephem'] += 1; notes['ephem'].append(f'{tag}: ours {" ".join(ours[:2])} | ephem {" ".join(ey)}')
@@ -83,9 +100,17 @@ for r in rows:
 
 n = len(rows)
 print(f'{n} cases (tags: {dict(Counter(r["tag"] for r in rows))})')
-for k, label in [('tyme', 'tyme4py: 4 pillars'), ('cnlunar', 'cnlunar: month/day/hour'), ('cnYear', 'cnlunar: year (cnlunar flips at Tết)'), ('ephem', 'PyEphem: year/month from Sun longitude'), ('tymeLuck', 'tyme4py: đại vận direction, start years+months, first period'), ('ephemLuck', 'PyEphem: đại vận start y/m/d')]:
+for k, label in [('tyme', 'tyme4py: 4 pillars'), ('cnlunar', 'cnlunar: month/day/hour'), ('cnYear', 'cnlunar: year (cnlunar flips at Tết)'), ('ephem', 'PyEphem: year/month from Sun longitude'), ('tymeLuck', 'tyme4py: đại vận direction, start years+months, first period'), ('ephemLuck', 'PyEphem: đại vận start y/m/d'), ('stage', 'tyme4py: thập nhị trường sinh (4 pillars)'), ('pairs', 'tyme4py: ngũ hợp, lục hợp, lục xung, lục hại')]:
     print(f'{label}: {n - bad[k]}/{n} match')
     for x in notes[k][:8]: print('   ', x)
 
 print('cnlunar month/day/hour mismatches by kind:', dict(cnClass))
 print('cnlunar year mismatches by month:', dict(cnYearClass))
+
+# Transformed elements of the combinations: Laso's tables vs tyme4py.
+EL_VI = {'木': 'Mộc', '火': 'Hỏa', '土': 'Thổ', '金': 'Kim', '水': 'Thủy'}
+laso_branch = {'子丑': 'Thổ', '寅亥': 'Mộc', '卯戌': 'Hỏa', '辰酉': 'Kim', '巳申': 'Thủy', '午未': 'Thổ'}
+laso_stem = {'甲己': 'Thổ', '乙庚': 'Kim', '丙辛': 'Thủy', '丁壬': 'Mộc', '戊癸': 'Hỏa'}
+el_bad = [k for k, v in laso_branch.items() if EL_VI[EarthBranch.from_name(k[0]).combine(EarthBranch.from_name(k[1])).get_name()] != v]
+el_bad += [k for k, v in laso_stem.items() if EL_VI[HeavenStem.from_name(k[0]).combine(HeavenStem.from_name(k[1])).get_name()] != v]
+print('tyme4py: transformed elements of lục hợp (6) and ngũ hợp (5):', 'all match' if not el_bad else f'differ {el_bad}')

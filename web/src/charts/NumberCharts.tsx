@@ -98,6 +98,8 @@ export function MatrixStar({ r, showAges }: { r: MatrixResult; showAges: boolean
           </g>
         );
       })}
+      {/* karmic tail: the three points of the D arm (D, D+(D+E), D+E), labelled beside the arm */}
+      {(() => { const m = at(180, 0.73); return <text x={m.x + 22} y={m.y + 4} textAnchor="start" fontSize={11} fontWeight={600} className="svg-text" style={{ fill: 'var(--sys-matrix)' }}>đuôi nghiệp</text>; })()}
       {/* love / money diagonal from D+E to C+E */}
       <line x1={d1.x} y1={d1.y} x2={c1.x} y2={c1.y} stroke="var(--bronze)" strokeDasharray="5 4" />
       {dot(along(0.25), r.love.present.value, 15, 'var(--bronze)', 13)}

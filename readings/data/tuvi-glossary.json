@@ -150,6 +150,16 @@
    "id": "vo_chinh_dieu",
    "term": "Cung không có sao chính",
    "plain": "Gọi là \"vô chính diệu\". Khi một cung không có sao chính, người xem Tử Vi mượn các sao chính ở cung đối diện để đọc."
+  },
+  {
+   "id": "can_cung",
+   "term": "Can của cung",
+   "plain": "Mỗi cung có một thiên can đi kèm địa chi, như \"Mậu Dần\", suy ra từ can của năm sinh. Người xem theo phái Tứ Hóa dùng can cung để xem sao nào của cung đó \"hóa\" sang cung khác."
+  },
+  {
+   "id": "luu_nien",
+   "term": "Lưu niên",
+   "plain": "Cách xem riêng cho từng năm. Bật \"Hiện lưu niên\" để thấy năm nay đại hạn, tiểu hạn rơi vào cung nào, các sao lưu (Lưu Thái Tuế, Lưu Lộc Tồn, Lưu Kình Dương, Lưu Đà La, Lưu Thiên Mã, ghi tắt là L.) và Lưu Tứ Hóa theo can của năm."
   }
  ],
  "brightness": {

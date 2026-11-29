@@ -10,7 +10,7 @@ export const BRIGHT: Record<string, string> = { M: 'miếu', V: 'vượng', 'Đ'
 export const EL_VAR: Record<string, string> = { Kim: 'var(--el-kim)', Mộc: 'var(--el-moc)', Thủy: 'var(--el-thuy)', Hỏa: 'var(--el-hoa)', Thổ: 'var(--el-tho)' };
 export const isHoa = (key: string) => /^Hoa(Loc|Quyen|Khoa|Ky)$/.test(key);
 
-interface Props { chart: TuviResult; selected: number; onSelect: (branch: number) => void }
+interface Props { chart: TuviResult; selected: number; onSelect: (branch: number) => void; showAnnual?: boolean }
 
 /** Where a palace's line meets the centre square (0–100 on each axis): the cell centre clamped to the square. */
 function anchor(branch: number) {
@@ -19,7 +19,19 @@ function anchor(branch: number) {
   return { x: k(col), y: k(row) };
 }
 
-export function TuviBoard({ chart, selected, onSelect }: Props) {
+/** Annual (lưu niên) tags for one palace: the year's đại hạn and tiểu hạn, lưu sao and Lưu Tứ Hóa landing there. */
+function annualTags(chart: TuviResult, branch: number): string[] {
+  const a = chart.annual;
+  if (!a) return [];
+  return [
+    ...(a.daiHanPalace === branch ? ['Đại hạn'] : []),
+    ...(a.tieuHanPalace === branch ? ['Tiểu hạn'] : []),
+    ...a.stars.filter((x) => x.palace === branch).map((x) => x.name.replace('Lưu ', 'L.')),
+    ...a.tuHoa.filter((x) => x.palace === branch).map((x) => `L.Hóa ${x.hoa}`),
+  ];
+}
+
+export function TuviBoard({ chart, selected, onSelect, showAnnual = false }: Props) {
   const starStyle = (key: string, element: string) => (isHoa(key) ? undefined : { color: EL_VAR[element] });
   // Tam hợp: the selected palace and the two four branches away; xung chiếu: the one opposite.
   const tamHop = [selected, (selected + 4) % 12, (selected + 8) % 12];
@@ -38,7 +50,7 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
               aria-pressed={on} onClick={() => onSelect(p.branch)}>
               <span className="tv-head">
                 <b className={`tv-chip${menh ? ' menh' : ''}`}>{p.name}{p.isBody ? ' · Thân' : ''}</b>
-                <span className="tv-branch">{p.branchName} <i className="dot" style={{ background: EL_VAR[p.element] }} aria-hidden="true" /><span className="visually-hidden">hành {p.element}</span></span>
+                <span className="tv-branch">{p.stem} {p.branchName} <i className="dot" style={{ background: EL_VAR[p.element] }} aria-hidden="true" /><span className="visually-hidden">hành {p.element}</span></span>
               </span>
               <span className="tv-major">
                 {p.majorStars.length ? p.majorStars.map((s) => (
@@ -49,6 +61,7 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
                 <span>{good.map((s) => <span key={s.key} className={isHoa(s.key) ? 'hoa' : ''} style={starStyle(s.key, s.element)}>{s.name}</span>)}</span>
                 <span className="bad">{bad.map((s) => <span key={s.key} className={isHoa(s.key) ? 'hoa' : ''} style={starStyle(s.key, s.element)}>{s.name}</span>)}</span>
               </span>
+              {showAnnual && (() => { const tags = annualTags(chart, p.branch); return tags.length ? <span className="tv-luu">{tags.map((x) => <b key={x}>{x}</b>)}</span> : null; })()}
               <span className="tv-foot"><span>{p.tuan ? 'Tuần ' : ''}{p.triet ? 'Triệt' : ''}</span><span aria-label={`Đại hạn ${p.daiHan} đến ${p.daiHan + 9} tuổi`}>{p.daiHan}–{p.daiHan + 9}</span></span>
             </button>
           );
@@ -81,6 +94,8 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
         {Object.entries(EL_VAR).map(([el, v]) => <span key={el}><i className="dot" style={{ background: v }} />{el}</span>)}
         <span><b className="tv-chip">Tên cung</b>lĩnh vực</span>
         <span><b className="tv-age">15–24</b>tuổi của đại hạn 10 năm</span>
+        <span><b className="tv-age">Mậu Dần</b>can chi của cung</span>
+        {showAnnual && chart.annual && <span><b className="tv-luu-key">L.</b>lưu niên năm {chart.annual.year} ({chart.annual.canChi})</span>}
         <span style={{ color: 'var(--bronze)', fontWeight: 600 }}>Tứ Hóa</span>
         <span><i className="tv-key-tri" aria-hidden="true" />tam hợp, xung chiếu</span>
       </div>

@@ -443,3 +443,46 @@ table.data.age-cycle th, table.data.age-cycle td { padding: 6px 4px; }
 .tv-start { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
 .tv-start b { color: var(--ink); }
 .tv-age { font-weight: 600; color: var(--ink); margin-right: 4px; }
+/* Lưu niên tags inside a Tử Vi cell (shown when the annual view is on). */
+.tv-luu { display: flex; flex-wrap: wrap; gap: 2px 3px; }
+.tv-luu b, .tv-luu-key { font-size: 10px; font-weight: 600; line-height: 1.3; padding: 0 4px; border-radius: 3px; border: 1px solid var(--bronze); color: var(--bronze); background: var(--surface); }
+.tv-cell.on .tv-luu b { background: transparent; }
+@media (max-width: 640px) { .tv-luu b { font-size: 9px; padding: 0 3px; } }
+/* Bát Tự: không vong tag, caption, and the hợp/xung list. */
+.pl-void { display: block; margin-top: 2px; font-size: 11px; font-weight: 600; color: var(--muted); }
+table.pillars caption.pl-caption { caption-side: bottom; text-align: left; font-size: 12.5px; color: var(--muted); padding-top: 8px; }
+.bz-rel { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.bz-rel li { display: grid; grid-template-columns: 150px minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline; padding: 8px 12px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); font-size: 14px; }
+.bz-rel li b { font-size: 13px; font-weight: 700; }
+.bz-rel li.hop b { color: color-mix(in oklab, var(--sys-tuvi) 70%, var(--ink)); }
+.bz-rel li.xung b { color: color-mix(in oklab, var(--sys-bazi) 75%, var(--ink)); }
+.bz-rel-p { font-size: 12.5px; color: var(--muted); }
+@media (max-width: 640px) { .bz-rel li { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
+
+/* Bản đồ sao: aspect grid, balance, glyphs, dignity column. */
+.glyph { display: inline-block; width: 1.4em; color: color-mix(in oklab, var(--sys-western) 72%, var(--ink)); font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
+td.dig { font-weight: 600; color: var(--ink); }
+.asp-wrap { overflow-x: auto; }
+.asp-grid { border-collapse: collapse; font-size: 13px; }
+.asp-grid th, .asp-grid td { width: 30px; height: 30px; padding: 0; text-align: center; }
+.asp-grid thead th { font-weight: 500; color: color-mix(in oklab, var(--sys-western) 72%, var(--ink)); font-size: 17px; font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
+.asp-grid tbody th { width: auto; text-align: left; padding-right: 8px; font-weight: 500; color: var(--ink); white-space: nowrap; font-size: 13px; }
+.asp-g { display: inline-block; width: 1.3em; font-size: 15px; color: color-mix(in oklab, var(--sys-western) 72%, var(--ink)); font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
+.asp-grid tbody td { border: 1px solid var(--line); line-height: 1; }
+.asp-grid tbody td.empty { border: 0; }
+.asp-s { display: block; font-size: 17px; font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
+.asp-o { display: block; font-size: 9.5px; color: var(--muted); margin-top: 1px; }
+.asp-grid td.h { background: color-mix(in oklab, var(--sys-tuvi) 14%, var(--surface)); color: color-mix(in oklab, var(--sys-tuvi) 70%, var(--ink)); }
+.asp-grid td.t { background: color-mix(in oklab, var(--sys-bazi) 14%, var(--surface)); color: color-mix(in oklab, var(--sys-bazi) 72%, var(--ink)); }
+.asp-grid td.n { background: var(--surface-2); color: var(--ink); }
+.asp-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; font-size: 13px; color: var(--muted); }
+.asp-key b { font-weight: 500; font-size: 15px; font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
+.asp-key b.h { color: color-mix(in oklab, var(--sys-tuvi) 70%, var(--ink)); }
+.asp-key b.t { color: color-mix(in oklab, var(--sys-bazi) 72%, var(--ink)); }
+.asp-key .hint { flex-basis: 100%; }
+.balance p { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; margin: 0 0 6px; font-size: 14px; }
+.balance-k { width: 84px; color: var(--muted); font-size: 13px; }
+.balance span:not(.balance-k) { padding: 3px 10px; border-radius: 20px; border: 1px solid var(--line); background: var(--surface); }
+.balance span.top { border-color: var(--sys-western); font-weight: 600; }
+.balance b { font-weight: 700; }
+@media (max-width: 640px) { .asp-grid th, .asp-grid td { width: 24px; height: 26px; } .asp-s { font-size: 13px; } .asp-o { font-size: 8.5px; } .asp-grid tbody th { font-size: 12px; } }

@@ -10,17 +10,24 @@ export const PLANET_SHORT: Record<string, string> = {
   Sun: 'Mặt Trời', Moon: 'Mặt Trăng', Mercury: 'Thủy', Venus: 'Kim', Mars: 'Hỏa', Jupiter: 'Mộc', Saturn: 'Thổ',
   Uranus: 'Th.Vương', Neptune: 'H.Vương', Pluto: 'D.Vương', TrueNode: 'Bắc GĐ', MeanNode: 'Bắc GĐ', MeanLilith: 'Lilith',
 };
-const HARMONY = new Set(['trine', 'sextile']), TENSION = new Set(['square', 'opposition', 'quincunx']);
+export const HARMONY = new Set(['trine', 'sextile']), TENSION = new Set(['square', 'opposition', 'quincunx']);
+/** Planet glyphs, forced to text presentation (U+FE0E) so phones do not draw ♀ ♂ as emoji. */
+export const GLYPH: Record<string, string> = {
+  Sun: '☉', Moon: '☽', Mercury: '☿', Venus: '♀︎', Mars: '♂︎', Jupiter: '♃', Saturn: '♄', Uranus: '♅', Neptune: '♆', Pluto: '♇',
+  TrueNode: '☊', MeanNode: '☊', MeanLilith: '⚸', ASC: 'ASC', MC: 'MC',
+};
+export const degMin = (lon: number) => { const d = lon % 30, deg = Math.floor(d), min = Math.floor((d - deg) * 60); return `${deg}°${String(min).padStart(2, '0')}′`; };
 
-interface Props { chart: WesternResult; selected: string | null; onSelect: (body: string | null) => void; showConstruction: boolean }
+interface Props { chart: WesternResult; selected: string | null; onSelect: (body: string | null) => void; showConstruction: boolean; glyphs?: boolean }
 
-export function Wheel({ chart, selected, onSelect, showConstruction }: Props) {
+export function Wheel({ chart, selected, onSelect, showConstruction, glyphs = false }: Props) {
   const asc = chart.angles?.asc ?? 0;
   const ang = (lon: number) => 270 - (lon - asc); // ASC at 9 o'clock, longitude counter-clockwise
   const shown = chart.positions.filter((p) => p.body !== 'MeanNode');
   // Labels: each tries spots near its planet (inner rings, small angle shifts) and takes the first whose
   // text box overlaps no label placed before it; a short leader line joins label and planet.
-  const labelText = (p: (typeof shown)[number]) => `${PLANET_SHORT[p.body]}${p.retrograde && !p.body.includes('Node') ? ' ℞' : ''}`;
+  // Plain names by default; practitioners can switch to glyph + degree in sign (☉ 0°16′).
+  const labelText = (p: (typeof shown)[number]) => `${glyphs ? `${GLYPH[p.body]} ${degMin(p.lon)}` : PLANET_SHORT[p.body]}${p.retrograde && !p.body.includes('Node') ? ' ℞' : ''}`;
   const labelPos = placeLabels(shown.map((p) => ({ id: p.body, deg: ang(p.lon), text: labelText(p) })));
   const aspectPt = (lon: number) => polar(C, C, 196, ang(lon));
   const lonOf = (id: string) => id === 'ASC' ? chart.angles!.asc : id === 'MC' ? chart.angles!.mc : chart.positions.find((p) => p.body === id)!.lon;

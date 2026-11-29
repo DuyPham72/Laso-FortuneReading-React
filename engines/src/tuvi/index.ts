@@ -58,6 +58,8 @@ const Palace = z.object({
   /** Relation between the Bản mệnh element and this palace's element. */
   menhRelation: z.enum(['hoa', 'menh_sinh_cung', 'cung_sinh_menh', 'menh_khac_cung', 'cung_khac_menh']),
   branch: z.number().int(), branchName: z.string(), name: z.string(), isBody: z.boolean(),
+  /** Heavenly stem of the palace (Ngũ Hổ Độn from the year stem), e.g. "Bính" for Dần in a Giáp year. */
+  stem: z.string(),
   majorStars: z.array(Star), stars: z.array(Star), tuan: z.boolean(), triet: z.boolean(),
   /** Starting age (tuổi mụ) of the 10-year đại hạn in this palace. */
   daiHan: z.number().int(),
@@ -75,7 +77,13 @@ export const TuviResult = z.object({
   yearYang: z.boolean(), amDuongMenh: z.enum(['thuận lý', 'nghịch lý']),
   menhChu: z.string(), thanChu: z.string(),
   palaces: z.array(Palace).length(12),
-  annual: z.object({ year: z.number().int(), age: z.number().int(), daiHanPalace: z.number().int(), tieuHanPalace: z.number().int(), thaiTuePalace: z.number().int(), tuHoa: z.record(z.string(), z.number().int()) }).optional(),
+  annual: z.object({
+    year: z.number().int(), age: z.number().int(), canChi: z.string(), daiHanPalace: z.number().int(), tieuHanPalace: z.number().int(), thaiTuePalace: z.number().int(),
+    /** Lưu Tứ Hóa of the year: which star takes each hóa, and its palace (branch index). */
+    tuHoa: z.array(z.object({ hoa: z.string(), star: z.string(), palace: z.number().int() })),
+    /** Lưu sao of the year (branch index of each). */
+    stars: z.array(z.object({ key: z.string(), name: z.string(), palace: z.number().int() })),
+  }).optional(),
   method: z.array(z.string()),
 });
 export type TuviResult = z.infer<typeof TuviResult>;
@@ -234,6 +242,7 @@ export function tuvi(m: BirthMoment, rawOpts: TuviOptions = {}): TuviResult {
     const here = [...pos].filter(([, c]) => c === cung).map(([k]) => starOut(k, cung)).sort((a, b) => a.id - b.id);
     return {
       branch: i, branchName: BRANCHES[i]!, name: PALACE_NAMES[(cung - cungMenh + 12) % 12]!, isBody: cung === cungThan,
+      stem: STEMS[(((cung - 3 + 12) % 12) + canThangGieng + 9) % 10]!,
       element: ELEMENTS[BRANCH_ELEMENT[i]!]!, yang: i % 2 === 0, menhRelation: elementRelation(menhEl, BRANCH_ELEMENT[i]!),
       majorStars: here.filter((s) => s.kind === 1), stars: here.filter((s) => s.kind !== 1),
       tuan: tuan.includes(cung), triet: triet.includes(cung),
@@ -250,10 +259,19 @@ export function tuvi(m: BirthMoment, rawOpts: TuviOptions = {}): TuviResult {
     const age = o.forYear - year + 1;
     const yb = (((o.forYear + 8) % 12) + 12) % 12, ys = (((o.forYear + 6) % 10) + 10) % 10 + 1;
     const dh = palaces.find((p) => age >= p.daiHan && age < p.daiHan + 10);
+    // Lưu sao: the same placement rules as the natal stars, driven by the year's stem and branch.
+    const luuLt = LOC_TON[ys - 1]!, luuMa = [6, 3, 12, 9][(yb + 1) % 4]!;
     annual = {
-      year: o.forYear, age, daiHanPalace: dh?.branch ?? -1,
+      year: o.forYear, age, canChi: `${STEMS[ys - 1]} ${BRANCHES[yb]}`, daiHanPalace: dh?.branch ?? -1,
       tieuHanPalace: palaces.find((p) => p.tieuHan === BRANCHES[yb])!.branch, thaiTuePalace: yb,
-      tuHoa: Object.fromEntries(hoaOf(ys).map((c, i) => [['Lộc', 'Quyền', 'Khoa', 'Kỵ'][i]!, c - 1])),
+      tuHoa: TU_HOA[o.tuHoa][ys - 1]!.map((st, i) => ({ hoa: ['Lộc', 'Quyền', 'Khoa', 'Kỵ'][i]!, star: STARS[`sao${st}` as StarKey].name, palace: pos.get(`sao${st}` as StarKey)! - 1 })),
+      stars: [
+        { key: 'LuuThaiTue', name: 'Lưu Thái Tuế', palace: yb },
+        { key: 'LuuLocTon', name: 'Lưu Lộc Tồn', palace: luuLt - 1 },
+        { key: 'LuuKinhDuong', name: 'Lưu Kình Dương', palace: dc(luuLt, 1) - 1 },
+        { key: 'LuuDaLa', name: 'Lưu Đà La', palace: dc(luuLt, -1) - 1 },
+        { key: 'LuuThienMa', name: 'Lưu Thiên Mã', palace: luuMa - 1 },
+      ],
     };
   }
 

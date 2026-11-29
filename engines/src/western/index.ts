@@ -16,6 +16,22 @@ const ELEMENTS = ['fire', 'earth', 'air', 'water'] as const;
 const MODALITIES = ['cardinal', 'fixed', 'mutable'] as const;
 const RULER_MODERN: BodyName[] = ['Mars', 'Venus', 'Mercury', 'Moon', 'Sun', 'Mercury', 'Venus', 'Pluto', 'Jupiter', 'Saturn', 'Uranus', 'Neptune'];
 const RULER_TRAD: BodyName[] = ['Mars', 'Venus', 'Mercury', 'Moon', 'Sun', 'Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn', 'Saturn', 'Jupiter'];
+/** Essential dignities by sign index (0 = Bạch Dương). Traditional for the seven classical planets; the outer
+ *  planets get their modern domicile and detriment only (their exaltations are disputed). */
+const DIGNITY: Partial<Record<BodyName, { dom: number[]; ex?: number; det: number[]; fall?: number }>> = {
+  Sun: { dom: [4], ex: 0, det: [10], fall: 6 }, Moon: { dom: [3], ex: 1, det: [9], fall: 7 },
+  Mercury: { dom: [2, 5], ex: 5, det: [8, 11], fall: 11 }, Venus: { dom: [1, 6], ex: 11, det: [7, 0], fall: 5 },
+  Mars: { dom: [0, 7], ex: 9, det: [6, 1], fall: 3 }, Jupiter: { dom: [8, 11], ex: 3, det: [2, 5], fall: 9 },
+  Saturn: { dom: [9, 10], ex: 6, det: [3, 4], fall: 0 },
+  Uranus: { dom: [10], det: [4] }, Neptune: { dom: [11], det: [5] }, Pluto: { dom: [7], det: [1] },
+};
+/** Miếu (domicile), Vượng (exaltation), Tù (detriment), Hãm (fall); several can apply (Sao Thủy ở Xử Nữ). */
+export function dignity(body: string, sign: number): string | null {
+  const d = DIGNITY[body as BodyName];
+  if (!d) return null;
+  const out = [d.dom.includes(sign) && 'Miếu', d.ex === sign && 'Vượng', d.det.includes(sign) && 'Tù', d.fall === sign && 'Hãm'].filter(Boolean);
+  return out.length ? out.join(', ') : null;
+}
 
 export const ASPECTS = { conjunction: 0, opposition: 180, trine: 120, square: 90, sextile: 60, quincunx: 150, semisextile: 30 } as const;
 type AspectName = keyof typeof ASPECTS;
@@ -32,14 +48,15 @@ export const WesternOptions = z.object({
 });
 export type WesternOptions = z.input<typeof WesternOptions>;
 
-const Position = z.object({ body: z.string(), name: z.string(), lon: z.number(), speed: z.number(), retrograde: z.boolean(), sign: z.number().int(), signName: z.string(), degree: z.number(), house: z.number().int().nullable() });
+const Position = z.object({ body: z.string(), name: z.string(), lon: z.number(), speed: z.number(), retrograde: z.boolean(), sign: z.number().int(), signName: z.string(), degree: z.number(), house: z.number().int().nullable(), dignity: z.string().nullable() });
 export const WesternResult = z.object({
   positions: z.array(Position),
   angles: z.object({ asc: z.number(), mc: z.number() }).nullable(),
   houses: z.object({ system: z.string(), cusps: z.array(z.number()) }).nullable(),
   aspects: z.array(z.object({ a: z.string(), b: z.string(), type: z.string(), orb: z.number(), applying: z.boolean() })),
   distribution: z.object({ element: z.record(z.string(), z.number()), modality: z.record(z.string(), z.number()) }),
-  houseRulers: z.array(z.object({ house: z.number().int(), sign: z.string(), modern: z.string(), traditional: z.string() })).nullable(),
+  /** Ruler of each house cusp's sign, and the house each ruler sits in. */
+  houseRulers: z.array(z.object({ house: z.number().int(), sign: z.string(), modern: z.string(), traditional: z.string(), modernIn: z.number().int().nullable(), traditionalIn: z.number().int().nullable() })).nullable(),
   warnings: z.array(z.object({ code: z.string(), message: z.string() })),
   method: z.array(z.string()),
 });
@@ -168,6 +185,7 @@ export function westernChart(m: BirthMoment, rawOpts: WesternOptions = {}): West
   const positions = raw.map((p) => ({
     body: p.body, name: BODY_VI[p.body], lon: p.lon, speed: p.speed, retrograde: p.speed < 0,
     sign: Math.floor(p.lon / 30), signName: SIGNS_VI[Math.floor(p.lon / 30)]!, degree: p.lon % 30, house: cusps ? houseOf(p.lon, cusps) : null,
+    dignity: dignity(p.body, Math.floor(p.lon / 30)),
   }));
 
   // Aspects between the ten planets (and the angles when the time is known).
@@ -191,7 +209,10 @@ export function westernChart(m: BirthMoment, rawOpts: WesternOptions = {}): West
   const element = Object.fromEntries(ELEMENTS.map((e, i) => [e, planets.filter((p) => p.sign % 4 === i).length]));
   const modality = Object.fromEntries(MODALITIES.map((e, i) => [e, planets.filter((p) => p.sign % 3 === i).length]));
   const houseRulers = cusps
-    ? cusps.map((c, i) => { const s = Math.floor(c / 30); return { house: i + 1, sign: SIGNS_VI[s]!, modern: BODY_VI[RULER_MODERN[s]!], traditional: BODY_VI[RULER_TRAD[s]!] }; })
+    ? cusps.map((c, i) => {
+      const s = Math.floor(c / 30), rulerHouse = (b: BodyName) => positions.find((p) => p.body === b)?.house ?? null;
+      return { house: i + 1, sign: SIGNS_VI[s]!, modern: BODY_VI[RULER_MODERN[s]!], traditional: BODY_VI[RULER_TRAD[s]!], modernIn: rulerHouse(RULER_MODERN[s]!), traditionalIn: rulerHouse(RULER_TRAD[s]!) };
+    })
     : null;
   method.push(`Orb: ${kinds.map((k) => `${k} ${o.orbs[k]}°`).join(', ')}. Áp sát/rời xa theo vận tốc tức thời.`);
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { angles, placidus, westernChart } from './index.js';
+import { angles, placidus, westernChart, dignity } from './index.js';
 import golden from './golden.json' with { type: 'json' };
 import { normalizeBirth } from '../time/index.js';
 
@@ -70,6 +70,27 @@ describe('chart features', () => {
     expect(r.aspects.some((a) => a.type === 'quincunx' || a.type === 'semisextile')).toBe(false);
     const wide = westernChart(momentAt(c), { minorAspects: true, orbs: { quincunx: 5, semisextile: 5 } });
     expect(wide.aspects.length).toBeGreaterThanOrEqual(r.aspects.length);
+  });
+  it('essential dignities (traditional; outer planets modern domicile/detriment only)', () => {
+    expect(dignity('Sun', 4)).toBe('Miếu'); // Leo
+    expect(dignity('Sun', 0)).toBe('Vượng'); // Aries
+    expect(dignity('Sun', 10)).toBe('Tù'); // Aquarius
+    expect(dignity('Sun', 6)).toBe('Hãm'); // Libra
+    expect(dignity('Mercury', 5)).toBe('Miếu, Vượng'); // Virgo
+    expect(dignity('Mercury', 11)).toBe('Tù, Hãm'); // Pisces
+    expect(dignity('Venus', 11)).toBe('Vượng'); // Pisces
+    expect(dignity('Saturn', 6)).toBe('Vượng'); // Libra
+    expect(dignity('Pluto', 7)).toBe('Miếu'); // Scorpio
+    expect(dignity('Uranus', 6)).toBeNull();
+    expect(dignity('TrueNode', 0)).toBeNull();
+  });
+  it('house rulers: sign on the cusp, its ruler and the house the ruler is in', () => {
+    const r = westernChart(momentAt(c));
+    expect(r.houseRulers).toHaveLength(12);
+    for (const h of r.houseRulers!) {
+      const trad = r.positions.find((p) => p.name === h.traditional)!;
+      expect(h.traditionalIn).toBe(trad.house);
+    }
   });
   it('distribution counts ten planets', () => {
     const r = westernChart(momentAt(c));
