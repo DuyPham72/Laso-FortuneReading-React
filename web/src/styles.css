@@ -291,12 +291,11 @@ details.advanced[open] { padding-bottom: 6px; }
 .tv-info { position: relative; text-align: center; padding: 16px; max-width: 280px; }
 /* Tam hợp and xung chiếu lines out of the selected palace (dashed), drawn under the centre text. */
 .tv-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
-.tv-tri { stroke: color-mix(in oklab, var(--sys-tuvi) 85%, transparent); stroke-width: 2; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
+.tv-tri { stroke: color-mix(in oklab, var(--bronze) 75%, transparent); stroke-width: 2; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
 .tv-opp { stroke: color-mix(in oklab, var(--bronze) 75%, transparent); stroke-width: 2; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
 .tv-cell.tam-hop { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--sys-tuvi) 70%, transparent); }
 .tv-cell.xung { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--bronze) 45%, transparent); }
-.tv-key-tri, .tv-key-opp { display: inline-block; width: 18px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 2px dashed var(--sys-tuvi); }
-.tv-key-opp { border-top: 2px dashed var(--bronze); }
+.tv-key-tri { display: inline-block; width: 18px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 2px dashed var(--bronze); }
 .tv-cuc { font-size: 26px; font-weight: 700; color: var(--sys-tuvi); line-height: 1.1; }
 .tv-sub { font-size: 12px; color: var(--muted); margin-top: 6px; }
 .tv-facts { display: grid; grid-template-columns: auto auto; justify-content: center; gap: 2px 12px; font-size: 13px; margin-top: 10px; }

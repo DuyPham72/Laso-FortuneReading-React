@@ -81,8 +81,7 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
         {Object.entries(EL_VAR).map(([el, v]) => <span key={el}><i className="dot" style={{ background: v }} />{el}</span>)}
         <span><b className="tv-chip">Tên cung</b>lĩnh vực</span>
         <span style={{ color: 'var(--bronze)', fontWeight: 600 }}>Tứ Hóa</span>
-        <span><i className="tv-key-tri" aria-hidden="true" />tam hợp</span>
-        <span><i className="tv-key-opp" aria-hidden="true" />xung chiếu</span>
+        <span><i className="tv-key-tri" aria-hidden="true" />tam hợp, xung chiếu</span>
       </div>
     </>
   );
