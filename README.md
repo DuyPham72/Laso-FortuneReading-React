@@ -15,7 +15,7 @@ they disagree, with plain-language readings written for people who know nothing 
 2. **Accurate Lunar Calendar** – Astronomical, with Vietnam's historical time zones.
 3. **A Reading for Every Case** – Over 1,300 results, each with its own text.
 4. **Written for Beginners** – Plain Vietnamese, a “how to read” guide beside every chart.
-5. **Easy to Scan** – Colour-coded cards: summary first, a highlighted tip, details on tap.
+5. **Easy to Scan** – Plain-language headings, the technical name below, a tip, details on tap.
 6. **Where Systems Agree** – A drum shaded by agreement, every shared trait listed by theme.
 7. **Đông Sơn Look** – Bronze palette balanced 70/20/10 in light and dark, AA contrast.
 8. **Vietnamese Numerology** – Vietnamese vowels (Y included), every step shown.

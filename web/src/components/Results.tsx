@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type CSSProperties } from 'react';
+import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react';
 import { SYNTHESIS_NOTE, THEMES, type Theme } from '@laso/readings/vocab';
 import type { ComputeResult } from '../services/compute.worker';
 import { SYSTEM_META, TABS, RING_ORDER, fmtDeg, type TabId } from '../services/systems';
@@ -11,10 +11,27 @@ import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
 import { GUIDES } from '../services/guides';
 
-/** "Cách đọc …": a plain key to the chart beside it. Open until the viewer closes it once (per-viewer convenience). */
+/** School-dependent settings, folded away for beginners; the closed line still says which choices are in use. */
+function ExpertOptions({ current, children }: { current: string; children: ReactNode }) {
+  return (
+    <details className="expert-opts">
+      <summary><span>Tuỳ chọn cho người đã biết</span><span className="expert-now">{current}</span></summary>
+      <div className="expert-body">{children}</div>
+    </details>
+  );
+}
+const TUHOA_LABEL = { vietnam: 'phổ biến ở Việt Nam', thienLuong: 'theo cụ Thiên Lương' } as const;
+const KHOIVIET_LABEL = { verse: '“Giáp Mậu Canh…”', canhTan: '“Canh Tân phùng Mã Hổ”', thienLuong: 'theo Thiên Lương' } as const;
+const HOUSE_LABEL = { placidus: 'Placidus', wholeSign: 'Whole Sign', equal: 'Equal' } as const;
+
+/** "Cách đọc …": a plain key to the chart beside it. The viewer's open/closed choice is remembered (per-viewer convenience). */
 function GuideBox({ id, title, intro, terms }: { id: string; title: string; intro: string; terms: { term: string; plain: string }[] }) {
   const key = id === 'tuvi' ? 'laso:tuvi-guide' : `laso:guide-${id}`;
-  const [open] = useState(() => { try { return localStorage.getItem(key) !== 'closed'; } catch { return true; } });
+  // Default: open beside the chart on wide screens; closed on phones, where it would sit above the readings.
+  const [open] = useState(() => {
+    const wide = typeof matchMedia === 'function' && matchMedia('(min-width: 981px)').matches;
+    try { const v = localStorage.getItem(key); return v ? v === 'open' : wide; } catch { return wide; }
+  });
   const remember = (o: boolean) => { try { localStorage.setItem(key, o ? 'open' : 'closed'); } catch { /* storage unavailable */ } };
   return (
     <details className="guide" open={open} onToggle={(e) => remember((e.target as HTMLDetailsElement).open)}>
@@ -148,9 +165,12 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
         <div className="legend legend-pills" style={{ justifyContent: 'center', marginTop: 8 }} aria-label="Màu các cung theo nguyên tố"><span className="legend-title">Màu cung theo nguyên tố:</span>{ELEMENT_NAME.map((n, i) => <span key={n} style={{ '--c': ELEMENT_FILL[i] } as CSSProperties}><i className="dot" />{n}</span>)}</div>
         <div className="chart-tools">
           <label className="switch"><input type="checkbox" checked={build} onChange={(e) => setBuild(e.target.checked)} disabled={!w.angles} />Hiện đường dựng (ASC, MC, vạch 10°)</label>
+        </div>
+        <ExpertOptions current={`Hệ nhà ${HOUSE_LABEL[opts.houseSystem]}`}>
           <label>Hệ nhà{' '}<select value={opts.houseSystem} onChange={(e) => onOpts({ ...opts, houseSystem: e.target.value as ChartOptions['houseSystem'] })} style={{ width: 'auto', minHeight: 34 }}>
             <option value="placidus">Placidus</option><option value="wholeSign">Whole Sign</option><option value="equal">Equal</option></select></label>
-        </div>
+          <p className="hint">Ba cách chia 12 nhà khác nhau. Đổi hệ nhà chỉ làm các nhà xê dịch, vị trí hành tinh giữ nguyên.</p>
+        </ExpertOptions>
         <GuideBox id="western" {...GUIDES.western} />
       </div>
       <section className="panel">
@@ -235,13 +255,15 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
   return (
     <div className="split">
       <div className="chart-col">
+        <p className="tv-start"><b>Bắt đầu từ ô Mệnh</b> (chữ trên nền đồng): cung nói về chính bạn. Bấm vào ô bất kỳ để xem cung đó nói về điều gì.</p>
         <TuviBoard chart={t} selected={pal.branch} onSelect={setSel} />
         {!result.moment.timeKnown && <><p className="hint" style={{ marginTop: 12 }}>Không rõ giờ sinh: đang xem giờ {t.hour}. Chọn giờ khác:</p>{hourPicker}</>}
-        <div className="chart-tools">
+        <ExpertOptions current={`Tứ Hóa ${TUHOA_LABEL[opts.tuHoa]} · Khôi Việt ${KHOIVIET_LABEL[opts.khoiViet]}${t.lunar.leap ? ` · tháng nhuận ${opts.leapMonth === 'same' ? 'như tháng thường' : 'chia ở ngày 16'}` : ''}`}>
           <label>Tứ Hóa{' '}<select value={opts.tuHoa} onChange={(e) => set('tuHoa', e.target.value as ChartOptions['tuHoa'])} style={{ width: 'auto', minHeight: 34 }}><option value="vietnam">Phổ biến ở Việt Nam</option><option value="thienLuong">Theo cụ Thiên Lương</option></select></label>
           <label>Khôi Việt{' '}<select value={opts.khoiViet} onChange={(e) => set('khoiViet', e.target.value as ChartOptions['khoiViet'])} style={{ width: 'auto', minHeight: 34 }}><option value="verse">Theo câu “Giáp Mậu Canh…”</option><option value="canhTan">Theo câu “Canh Tân phùng Mã Hổ”</option><option value="thienLuong">Theo Thiên Lương</option></select></label>
           {t.lunar.leap && <label>Tháng nhuận{' '}<select value={opts.leapMonth} onChange={(e) => set('leapMonth', e.target.value as ChartOptions['leapMonth'])} style={{ width: 'auto', minHeight: 34 }}><option value="same">Tính như tháng thường</option><option value="split15">Từ ngày 16 tính tháng sau</option></select></label>}
-        </div>
+          <p className="hint">Các trường phái Tử Vi khác nhau ở vài điểm này. Mặc định là cách phổ biến nhất ở Việt Nam.</p>
+        </ExpertOptions>
         <GuideBox id="tuvi" title="Cách đọc lá số Tử Vi" intro="Chọn một cung trên bảng để xem cung đó nói về điều gì, các sao trong cung có ý nghĩa ra sao, và quan hệ ngũ hành với Bản mệnh của bạn." terms={TUVI_GLOSSARY.terms} />
       </div>
       <section className="panel">

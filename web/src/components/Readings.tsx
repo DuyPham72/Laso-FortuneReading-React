@@ -13,6 +13,19 @@ function splitDetail(detail: string) {
   return { explain, takeaway };
 }
 
+// The technical label under the plain heading: the reading's title and its context, without repeating
+// one inside the other ("Số Sứ mệnh 3" inside "Số Sứ mệnh 3: Người truyền cảm hứng" shows once; the more
+// specific "Thất sát (hãm) tại cung Mệnh" replaces "Thất Sát tại cung Mệnh").
+const words = (s: string) => new Set(s.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean));
+const within = (a: Set<string>, b: Set<string>) => [...a].every((w) => b.has(w));
+export function termLine(title: string, context: string) {
+  if (!context || context === title) return title;
+  const t = words(title), c = words(context);
+  if (within(c, t)) return title;
+  if (within(t, c)) return context;
+  return `${title} · ${context}`;
+}
+
 /** A small sprout: "something to grow". Drawn, one stroke weight. */
 const Sprout = () => (
   <svg className="takeaway-icon" viewBox="0 0 20 20" aria-hidden="true">
@@ -20,20 +33,20 @@ const Sprout = () => (
   </svg>
 );
 
-/** Reading list: each reading is a band tinted with its system's hue; the summary leads, the takeaway stands
- *  out, and the longer explanation opens on demand. */
+/** Reading list: each reading is a band tinted with its system's hue. The plain-language summary is the heading;
+ *  the technical name (star, number, energy…) sits on the line under it for those who know the terms; the
+ *  takeaway stands out, and the longer explanation opens on demand. */
 export function Readings({ items, showSystem = false }: { items: Reading[]; showSystem?: boolean }) {
   if (!items.length) return <p className="hint">Chưa có luận giải cho phần này.</p>;
   return (
     <ul className="readings">
       {items.map((r, i) => {
         const { explain, takeaway } = splitDetail(r.detail);
-        const meta = [showSystem ? SYSTEM_META[r.system].label : '', r.context !== r.title ? r.context : ''].filter(Boolean);
+        const term = termLine(r.title, r.context);
         return (
           <li className="reading" key={`${r.requestedKey}-${i}`} style={{ '--sys': SYSTEM_META[r.system].color } as CSSProperties}>
-            <h3><span className="dot" aria-hidden="true" />{r.title}</h3>
-            {meta.length > 0 && <div className="ctx">{meta.map((m, k) => <span key={k} className={k === 0 && showSystem ? 'ctx-sys' : ''}>{m}</span>)}</div>}
-            <p className="reading-summary">{r.summary}</p>
+            <h3><span className="dot" aria-hidden="true" />{r.summary}</h3>
+            <div className="ctx">{showSystem && <span className="ctx-sys">{SYSTEM_META[r.system].label}</span>}<span className="ctx-term">{term}</span></div>
             {r.fallback ? <p className="pending">Phần luận giải chi tiết đang được soạn.</p> : (
               <>
                 {takeaway && <p className="takeaway"><Sprout /><span><b>Gợi ý cho bạn</b>{takeaway}</span></p>}

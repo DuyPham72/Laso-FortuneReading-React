@@ -49,7 +49,7 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
                 <span>{good.map((s) => <span key={s.key} className={isHoa(s.key) ? 'hoa' : ''} style={starStyle(s.key, s.element)}>{s.name}</span>)}</span>
                 <span className="bad">{bad.map((s) => <span key={s.key} className={isHoa(s.key) ? 'hoa' : ''} style={starStyle(s.key, s.element)}>{s.name}</span>)}</span>
               </span>
-              <span className="tv-foot"><span>{p.tuan ? 'Tuần ' : ''}{p.triet ? 'Triệt' : ''}</span><span>{p.daiHan}</span></span>
+              <span className="tv-foot"><span>{p.tuan ? 'Tuần ' : ''}{p.triet ? 'Triệt' : ''}</span><span aria-label={`Đại hạn ${p.daiHan} đến ${p.daiHan + 9} tuổi`}>{p.daiHan}–{p.daiHan + 9}</span></span>
             </button>
           );
         })}
@@ -80,6 +80,7 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
         <span>Màu chữ của sao là ngũ hành:</span>
         {Object.entries(EL_VAR).map(([el, v]) => <span key={el}><i className="dot" style={{ background: v }} />{el}</span>)}
         <span><b className="tv-chip">Tên cung</b>lĩnh vực</span>
+        <span><b className="tv-age">15–24</b>tuổi của đại hạn 10 năm</span>
         <span style={{ color: 'var(--bronze)', fontWeight: 600 }}>Tứ Hóa</span>
         <span><i className="tv-key-tri" aria-hidden="true" />tam hợp, xung chiếu</span>
       </div>
