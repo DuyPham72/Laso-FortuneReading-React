@@ -218,7 +218,7 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
         <GuideBox id="western" {...GUIDES.western} />
       </div>
       <section className="panel">
-        <header className="panel-head"><h2>{selName ?? 'Bản đồ sao'}</h2></header>
+        {selName && <header className="panel-head"><h2>{selName}</h2></header>}
         {w.warnings.map((x) => <p key={x.code} className="callout warn">{x.message}</p>)}
         <table className="data">
           <thead><tr><th>Điểm</th><th>Cung</th><th className="num">Độ</th><th className="num">Nhà</th>{expert && <th>Vị thế</th>}</tr></thead>
@@ -479,7 +479,6 @@ function MatrixTab({ result }: { result: ComputeResult }) {
         <GuideBox id="matrix" {...GUIDES.matrix} />
       </div>
       <section className="panel">
-        <header className="panel-head"><h2>Ma Trận Định Mệnh</h2></header>
         <h3 className="section-title">Luận giải</h3>
         <Readings items={result.readings.filter((r) => r.system === 'matrix')} />
         {expert && <>

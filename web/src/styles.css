@@ -493,7 +493,7 @@ td.dig { font-weight: 600; color: var(--ink); }
 
 /* View bar at the head of each result tab: what the system is, the year viewed, Cơ bản / Chuyên sâu. */
 .viewbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin: -4px 0 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
-.sys-about { flex: 1 1 360px; margin: 0; font-size: 14px; color: var(--muted); max-width: 80ch; }
+.sys-about { flex: 1 1 360px; margin: 0; font-size: 14px; color: var(--muted); }
 .sys-about b { color: var(--ink); font-weight: 650; }
 .viewbar-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
 .year-pick { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; }
