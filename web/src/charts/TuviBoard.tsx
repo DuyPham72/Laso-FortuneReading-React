@@ -46,7 +46,7 @@ export function TuviBoard({ chart, selected, onSelect, showAnnual = false }: Pro
           const on = p.branch === selected, menh = p.branch === chart.menhPalace;
           const rel = on ? ' on' : tamHop.includes(p.branch) ? ' tam-hop' : p.branch === xung ? ' xung' : '';
           return (
-            <button key={p.branch} type="button" className={`tv-cell${rel}`} style={{ gridRow: row, gridColumn: col }}
+            <button key={p.branch} type="button" title={`Cung ${p.name}: bấm để xem cung này nói về điều gì`} className={`tv-cell${rel}`} style={{ gridRow: row, gridColumn: col }}
               aria-pressed={on} onClick={() => onSelect(p.branch)}>
               <span className="tv-head">
                 <b className={`tv-chip${menh ? ' menh' : ''}`}>{p.name}{p.isBody ? ' · Thân' : ''}</b>

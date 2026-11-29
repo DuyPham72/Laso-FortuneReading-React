@@ -25,6 +25,11 @@ function usePhone() {
   return phone;
 }
 
+/** A drawn finger tap, leading the one-line hints above the clickable charts. */
+const TapIcon = () => (
+  <svg className="hint-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3v8.5l-1.6-1.5a1.4 1.4 0 0 0-2 2l3.9 4.2c.8.9 2 1.3 3.2 1.3H12a4 4 0 0 0 4-4V9.4a1.3 1.3 0 0 0-2.6 0V8.6a1.3 1.3 0 0 0-2.6 0V8a1.3 1.3 0 0 0-2.6 0V3a1.3 1.3 0 0 0-2.6 0Z" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" /></svg>
+);
+
 /** Phones: a one-line strip of choices pinned at the top of the reading column (Tổng hợp, Tử Vi, Thần số học).
  *  `reveal(fromChart)`: after a pick on the chart above, scroll down to the readings; after a pick on the strip,
  *  return to their start only when the reader has scrolled past it. The chosen chip is kept centred in the strip. */
@@ -192,6 +197,7 @@ function Synthesis({ result }: { result: ComputeResult }) {
     <>
     <div className="split">
       <div className="chart-col">
+        <p className="chart-hint"><TapIcon /><span><b>Bấm vào một lát</b> trên mặt trống (một chủ đề) để xem năm hệ thống nói gì về chủ đề đó.</span></p>
         <DrumFace themes={result.synthesis} selected={sel} onSelect={choose} centre={`${l.day}/${l.month}${l.leap ? 'N' : ''}`} centreSub={`âm lịch ${l.year}`} showLabels={false} />
         <div className="chart-tools"><div className="legend legend-pills">{RING_ORDER.map((s) => <span key={s} style={{ '--c': SYSTEM_META[s].color } as CSSProperties}><i className="dot" />{SYSTEM_META[s].label}</span>)}</div></div>
         <div className="legend drum-key" aria-label="Cách đọc mặt trống">
@@ -221,7 +227,7 @@ function Synthesis({ result }: { result: ComputeResult }) {
         </div>
         <header className="panel-head">
           <h2>{THEMES[sel]}</h2>
-          <p className="lead">Mỗi lát trên mặt trống là một chủ đề, mỗi vòng là một hệ thống (ngoài cùng là Tử Vi). Bấm một lát để xem các hệ thống nói gì.</p>
+          <p className="lead">Năm hệ thống nói gì về chủ đề này. Trên mặt trống, mỗi vòng là một hệ thống (ngoài cùng là Tử Vi).</p>
         </header>
         {!items.length && <p className="hint">Chưa hệ thống nào có luận giải cho chủ đề này.</p>}
         <Readings items={items} showSystem />
@@ -246,7 +252,7 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
     <div className="split">
       <div className="chart-col">
         <Wheel chart={w} selected={sel} onSelect={setSel} showConstruction={expert && build} glyphs={glyphs} />
-        <div className="legend legend-pills" style={{ justifyContent: 'center', marginTop: 8 }} aria-label="Màu các cung theo nguyên tố"><span className="legend-title">Màu cung theo nguyên tố:</span>{ELEMENT_NAME.map((n, i) => <span key={n} style={{ '--c': ELEMENT_FILL[i] } as CSSProperties}><i className="dot" />{n}</span>)}</div>
+        <div className="legend legend-pills wheel-legend" style={{ justifyContent: 'center', marginTop: 8 }} aria-label="Màu các cung theo nguyên tố"><span className="legend-title"><span className="long">Màu cung theo nguyên tố:</span><span className="short">Nguyên tố:</span></span>{ELEMENT_NAME.map((n, i) => <span key={n} style={{ '--c': ELEMENT_FILL[i] } as CSSProperties}><i className="dot" />{n}</span>)}</div>
         {expert && <div className="chart-tools">
           <label className="switch"><input type="checkbox" checked={glyphsOn} onChange={(e) => setGlyphs(e.target.checked)} />Ký hiệu và độ trên vòng (☉ 0°16′)</label>
           <label className="switch"><input type="checkbox" checked={build} onChange={(e) => setBuild(e.target.checked)} disabled={!w.angles} />Hiện đường dựng (ASC, MC, vạch 10°)</label>
@@ -351,7 +357,7 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
   return (
     <div className="split">
       <div className="chart-col">
-        <p className="tv-start"><b>Bắt đầu từ ô Mệnh</b> (chữ trên nền đồng): cung nói về chính bạn. Bấm vào ô bất kỳ để xem cung đó nói về điều gì.</p>
+        <p className="chart-hint"><TapIcon /><span><b>Bấm vào một ô</b> để xem cung đó nói về điều gì. Nên bắt đầu từ ô Mệnh (chữ trên nền đồng): cung nói về chính bạn.</span></p>
         <TuviBoard chart={t} selected={pal.branch} onSelect={pick} showAnnual={annual} />
         {expert && t.annual && <div className="chart-tools"><label className="switch"><input type="checkbox" checked={annualOn} onChange={(e) => setAnnual(e.target.checked)} />Hiện lưu niên năm {t.annual.year} ({t.annual.canChi}): đại hạn, tiểu hạn, lưu sao, Lưu Tứ Hóa</label></div>}
         {!result.moment.timeKnown && <><p className="hint" style={{ marginTop: 12 }}>Không rõ giờ sinh: đang xem giờ {t.hour}. Chọn giờ khác:</p>{hourPicker}</>}
@@ -475,6 +481,7 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
   return (
     <div className="split">
       <div className="chart-col">
+        <p className="chart-hint"><TapIcon /><span><b>Bấm vào một con số</b> để xem luận giải của chỉ số đó; số ở giữa là Đường đời.</span></p>
         <NumberDrum r={n} selected={sel} onSelect={pick} />
         <h3 className="section-title bgrid-title">{GRID_LABEL[grid]}</h3>
         <div className="seg bgrid-seg" role="radiogroup" aria-label="Chọn biểu đồ">
@@ -502,8 +509,6 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
           <p className="lead">{num.steps}</p>
         </header>
         <Readings items={items.length ? items : result.readings.filter((r) => r.context.startsWith(label[sel]!))} />
-        <h3 className="section-title">Các chỉ số khác</h3>
-        <Readings items={result.readings.filter((r) => r.system === 'numerology' && Object.entries(label).some(([k, l]) => k !== sel && r.context.startsWith(`${l} `)))} />
         <h3 className="section-title">Đỉnh cao và thử thách</h3>
         <p className="hint" style={{ marginTop: -6, marginBottom: 10 }}>Đời người chia thành bốn giai đoạn; mỗi giai đoạn có một đỉnh cao (chủ đề nổi bật) và một thử thách (điều cần rèn). Năm nay bạn {n.age} tuổi{n.personalMonth ? `, đang ở tháng cá nhân ${n.personalMonth.value}` : ''}.</p>
         <table className="data pin-table">

@@ -268,7 +268,7 @@ details.advanced[open] { padding-bottom: 6px; }
 /* --- Tử Vi board ------------------------------------------------------------- */
 .tuvi-board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(150px, auto)); border: 1px solid var(--line-strong); background: var(--line); gap: 1px; }
 .tv-cell { display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 7px 8px 6px; border: 0; background: var(--surface); cursor: pointer; font-size: 12px; line-height: 1.35; min-width: 0; transition: background-color 150ms ease-out; }
-.tv-cell:hover { background: var(--surface-2); }
+.tv-cell:hover { background: var(--surface-2); box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--bronze) 60%, transparent); }
 .tv-cell.on { background: var(--bronze-soft); box-shadow: inset 0 0 0 2px var(--bronze); }
 .tv-head { display: flex; justify-content: space-between; gap: 6px; color: var(--muted); font-size: 11px; }
 .tv-head { align-items: flex-start; }
@@ -342,7 +342,7 @@ td.dm .pl-big { color: var(--sys-bazi); }
 .bgrid-key .k-none { border: 1px dashed var(--line-strong); }
 .chart-col > .section-title.bgrid-title { text-align: center; margin-top: 28px; }
 .section-title { font-size: 18px; font-weight: 700; margin: 24px 0 8px; }
-/* Section names inside a result panel (Luận giải, Các chỉ số khác, Số nợ nghiệp, Mũi tên…): large, with a hairline
+/* Section names inside a result panel (Luận giải, Đỉnh cao và thử thách, Số nợ nghiệp, Mũi tên…): large, with a hairline
    rule and a short bronze bar under the start, so the long reading column has clear stops. */
 .panel .section-title { position: relative; font-size: 24px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.2; margin: 40px 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line-strong); }
 .panel .section-title::after { content: ''; position: absolute; left: 0; bottom: -2px; width: 44px; height: 3px; border-radius: 2px; background: var(--bronze); }
@@ -440,8 +440,6 @@ table.data.age-cycle th, table.data.age-cycle td { padding: 6px 4px; }
 .expert-now { font-size: 13px; color: var(--muted); }
 .expert-body { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; padding: 4px 12px 12px; border-top: 1px solid var(--line); padding-top: 10px; }
 .expert-body .hint { flex-basis: 100%; margin: 0; }
-.tv-start { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
-.tv-start b { color: var(--ink); }
 .tv-age { font-weight: 600; color: var(--ink); margin-right: 4px; }
 /* Lưu niên tags inside a Tử Vi cell (shown when the annual view is on). */
 .tv-luu { display: flex; flex-wrap: wrap; gap: 2px 3px; }
@@ -520,3 +518,30 @@ td.dig { font-weight: 600; color: var(--ink); }
 .theme-sticky .theme-list::-webkit-scrollbar { display: none; }
 .theme-sticky .theme-list li { flex: none; }
 .synth-read { scroll-margin-top: 0; min-width: 0; }
+
+/* Clickable charts: a one-line lead with a tap icon, and a bronze ring on hover/focus. */
+.chart-hint { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; color: var(--muted); margin: 0 0 10px; }
+.chart-hint b { color: var(--ink); }
+.hint-icon { flex: none; width: 18px; height: 18px; margin-top: 1px; color: var(--bronze); }
+.num-node, .num-centre { cursor: pointer; outline: none; }
+.num-disc { fill: var(--surface); stroke: var(--sys-numerology); stroke-width: 1.2; transition: fill 150ms ease-out, stroke 150ms ease-out, stroke-width 150ms ease-out; }
+.num-node:hover .num-disc, .num-node:focus-visible .num-disc { fill: color-mix(in oklab, var(--bronze-soft) 55%, var(--surface)); stroke: var(--bronze); stroke-width: 2.5; }
+.num-node.on .num-disc { fill: var(--bronze-soft); stroke: var(--bronze); stroke-width: 3; }
+.num-ring { fill: none; stroke: transparent; stroke-width: 3; transition: stroke 150ms ease-out; }
+.num-centre:hover .num-ring, .num-centre:focus-visible .num-ring, .num-centre.on .num-ring { stroke: var(--bronze); }
+
+/* Tổng hợp drum: the rim band of a theme lights up on hover/focus, as the numerology discs and Tử Vi cells do. */
+.drum-sector { cursor: pointer; outline: none; }
+.drum-rim { fill: transparent; transition: fill 150ms ease-out; }
+.drum-sector:hover .drum-rim { fill: color-mix(in oklab, var(--bronze-soft) 70%, transparent); }
+.drum-sector.on .drum-rim { fill: var(--bronze-soft); }
+.drum-sector:hover > .focus-ring { stroke: var(--bronze); stroke-width: 2; }
+/* Bản đồ sao legend: one line on phones (short title, tighter pills). */
+.legend-title .short { display: none; }
+@media (max-width: 640px) {
+  .legend-title .long { display: none; }
+  .legend-title .short { display: inline; }
+  .legend-pills.wheel-legend { flex-wrap: nowrap; gap: 4px; font-size: 12.5px; }
+  .legend-pills.wheel-legend > span:not(.legend-title) { padding: 3px 8px 3px 7px; gap: 5px; }
+}
+@media (max-width: 360px) { .legend-pills.wheel-legend { font-size: 11.5px; gap: 3px; } .legend-pills.wheel-legend > span:not(.legend-title) { padding: 2px 6px; gap: 4px; } .legend-pills.wheel-legend .dot { width: 7px; height: 7px; } }

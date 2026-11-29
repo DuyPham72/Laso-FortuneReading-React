@@ -18,16 +18,19 @@ export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; sel
       {ring.map(([k, label, v], i) => {
         const p = polar(C, C, 210, (i * 360) / ring.length), on = selected === k;
         return (
-          <g key={k} role="button" tabIndex={0} aria-pressed={on} style={{ cursor: 'pointer' }} className={selected !== 'lifePath' && !on ? 'dim' : ''}
+          <g key={k} role="button" tabIndex={0} aria-pressed={on} className={`num-node${on ? ' on' : ''}`}
             onClick={() => onSelect(k)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(k); } }}>
-            <circle cx={p.x} cy={p.y} r={54} fill={on ? 'var(--bronze-soft)' : 'var(--surface)'} stroke={on ? 'var(--bronze)' : 'var(--sys-numerology)'} strokeWidth={on ? 2 : 1} />
+            <title>{`${label} ${v}: bấm để xem luận giải`}</title>
+            <circle cx={p.x} cy={p.y} r={54} className="num-disc" />
             <text x={p.x} y={p.y + 4} textAnchor="middle" fontSize={v.length > 2 ? 25 : 32} fontWeight={700} className="svg-text">{v}</text>
             <text x={p.x} y={p.y + 26} textAnchor="middle" fontSize={11.5} className="svg-text" style={{ fill: 'var(--muted)' }}>{label}</text>
           </g>
         );
       })}
-      <g role="button" tabIndex={0} aria-pressed={selected === 'lifePath'} style={{ cursor: 'pointer' }}
+      <g role="button" tabIndex={0} aria-pressed={selected === 'lifePath'} className={`num-centre${selected === 'lifePath' ? ' on' : ''}`}
         onClick={() => onSelect('lifePath')} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect('lifePath'); } }}>
+        <title>{`Đường đời ${r.lifePath.display}: bấm để xem luận giải`}</title>
+        <circle cx={C} cy={C} r={112} className="num-ring" />
         <circle cx={C} cy={C} r={104} fill="var(--shell)" />
         <DrumSun cx={C} cy={C} rOut={100} rIn={68} />
         <circle cx={C} cy={C} r={66} fill="var(--shell)" />

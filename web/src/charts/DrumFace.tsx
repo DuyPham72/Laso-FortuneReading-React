@@ -31,10 +31,11 @@ export function DrumFace({ themes, selected, onSelect, centre, centreSub, showLa
         const on = t.theme === selected;
         const lp = polar(C, C, R_LABEL, mid);
         return (
-          <g key={t.theme} role="button" tabIndex={0} aria-pressed={on} style={{ cursor: 'pointer' }}
+          <g key={t.theme} role="button" tabIndex={0} aria-pressed={on} className={`drum-sector${on ? ' on' : ''}`}
             aria-label={`${t.title}: ${Object.keys(t.bySystem).length} hệ thống${t.convergent.length ? `, ${t.convergent.length} điểm cùng hướng` : ''}`}
             onClick={() => onSelect(t.theme)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(t.theme); } }}>
-            <path d={bandPath(C, C, R_OUT, 352, a0, a1)} fill={on ? 'var(--bronze-soft)' : 'transparent'} />
+            <title>{`${t.title}: bấm để xem các hệ thống nói gì`}</title>
+            <path d={bandPath(C, C, R_OUT, 352, a0, a1)} className="drum-rim" />
             <g>
             {RING_ORDER.map((s) => {
               const { r0, r1 } = ringOf(s);
