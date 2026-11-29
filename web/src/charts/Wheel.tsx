@@ -61,7 +61,7 @@ export function Wheel({ chart, selected, onSelect, showConstruction }: Props) {
         const involved = !selected || a.a === selected || a.b === selected;
         const color = HARMONY.has(a.type) ? 'var(--sys-tuvi)' : TENSION.has(a.type) ? 'var(--sys-bazi)' : 'var(--line-strong)';
         // Drawn thick (the chart is shown at about half size on phones) and solid enough to follow by eye.
-        return <line key={i} x1={p.x} y1={p.y} x2={q.x} y2={q.y} stroke={color} strokeWidth={involved && selected ? 4.5 : 3} strokeLinecap="round" opacity={selected ? (involved ? 0.95 : 0.1) : 0.7} />;
+        return <line key={i} x1={p.x} y1={p.y} x2={q.x} y2={q.y} stroke={color} strokeWidth={involved && selected ? 3.5 : 2.2} strokeLinecap="round" opacity={selected ? (involved ? 0.95 : 0.1) : 0.7} />;
       })}
       {/* planets */}
       {shown.map((p) => {
