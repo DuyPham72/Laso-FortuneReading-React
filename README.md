@@ -17,7 +17,7 @@ they disagree, with plain-language readings written for people who know nothing 
 4. **Written for Beginners** – Plain Vietnamese: every term explained, one takeaway per reading, 109 Tử Vi stars glossed.
 5. **Easy to Scan** – Readings in colour-coded cards: summary first, a highlighted tip, the long explanation on tap.
 6. **Cross-System Synthesis** – A Đông Sơn drum chart shows where the five systems agree or disagree.
-7. **Đông Sơn Look** – Warm bronze palette, one bright colour per system, light and dark themes, AA contrast throughout.
+7. **Đông Sơn Look** – Bronze palette balanced 70/20/10, one bright colour per system, light and dark themes, AA contrast.
 8. **Vietnamese Numerology** – Vowels follow Vietnamese (Y is always a vowel), with every addition step shown.
 9. **Private and Offline** – Runs fully in the browser: no server, no login, installable as an app.
 10. **Transparent and Safe** – Method and reliability pages; no accuracy scores, no health, money or death predictions.
@@ -72,7 +72,7 @@ laso/
 ├── tools/                       # DEV-ONLY SCRIPTS, not part of the app (see tools/README.md)
 │   ├── reference-charts/        # Fetch reference charts used by the golden tests
 │   ├── fixtures/                # Generate test fixtures (lasotuvi, Swiss Ephemeris)
-│   ├── checks/                  # One-off cross-checks (lunar calendar, Bát Tự, iztro)
+│   ├── checks/                  # One-off cross-checks (lunar calendar, Bát Tự, iztro) and the 70/20/10 colour check
 │   └── data/                    # Build the place list (GeoNames), extract lasotuvi tables
 │
 └── demo/                        # Screenshots used in this README

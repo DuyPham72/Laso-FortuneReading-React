@@ -37,6 +37,9 @@
   --el-thuy: #1a467f;
   --el-hoa: #a12f16;
   --el-tho: #6f500a;
+  --sel-bg: var(--shell);
+  --sel-ink: var(--shell-ink);
+  --head-bg: var(--shell);
   --radius: 6px;
   --font: 'Be Vietnam Pro', system-ui, sans-serif;
   --han: 'Noto Serif TC', 'Songti TC', serif;
@@ -46,12 +49,12 @@
   :root:not([data-theme='light']) { --ground: #15100b; --surface: #211811; --surface-2: #2b2017; --ink: #f6ecdf; --muted: #c2ad94; --line: #3d2f22; --line-strong: #6a5641;
     --shell: #0e0a07; --shell-2: #1d150e; --shell-ink: #f6ecdf; --shell-muted: #c2ad94; --shell-line: #55422f; --bronze: #e8a24c; --bronze-ink: #1b1309; --bronze-soft: #45301a; --sun: #e8a24c;
     --danger: #ff8a73; --warn-bg: #3d2c12; --warn-ink: #f6dcae;
-    --sys-western: #7ea2ff; --sys-tuvi: #45d1a8; --sys-bazi: #ff8a5c; --sys-numerology: #f5c34e; --sys-matrix: #ff8aa0; --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; }
+    --sys-western: #7ea2ff; --sys-tuvi: #45d1a8; --sys-bazi: #ff8a5c; --sys-numerology: #f5c34e; --sys-matrix: #ff8aa0; --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: #f6ecdf; --sel-ink: #1d150e; --head-bg: #2b2017; }
 }
 :root[data-theme='dark'] { --ground: #15100b; --surface: #211811; --surface-2: #2b2017; --ink: #f6ecdf; --muted: #c2ad94; --line: #3d2f22; --line-strong: #6a5641;
   --shell: #0e0a07; --shell-2: #1d150e; --shell-ink: #f6ecdf; --shell-muted: #c2ad94; --shell-line: #55422f; --bronze: #e8a24c; --bronze-ink: #1b1309; --bronze-soft: #45301a; --sun: #e8a24c;
   --danger: #ff8a73; --warn-bg: #3d2c12; --warn-ink: #f6dcae;
-  --sys-western: #7ea2ff; --sys-tuvi: #45d1a8; --sys-bazi: #ff8a5c; --sys-numerology: #f5c34e; --sys-matrix: #ff8aa0; --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; }
+  --sys-western: #7ea2ff; --sys-tuvi: #45d1a8; --sys-bazi: #ff8a5c; --sys-numerology: #f5c34e; --sys-matrix: #ff8aa0; --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: #f6ecdf; --sel-ink: #1d150e; --head-bg: #2b2017; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -100,7 +103,8 @@ button, input, select { font: inherit; color: inherit; }
 .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
 
 .page { max-width: 1440px; margin: 0 auto; padding: 24px; }
-.footer { max-width: 1440px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
+.footer { margin-top: 24px; padding: 28px max(24px, calc((100% - 1440px) / 2 + 24px)); display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--shell-muted); font-size: 13px; background: var(--shell); }
+.footer a, .footer button { color: var(--shell-ink); }
 .footer button { background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; color: inherit; }
 
 /* --- result layout ---------------------------------------------------------- */
@@ -112,6 +116,12 @@ button, input, select { font: inherit; color: inherit; }
 .switch { display: inline-flex; gap: 8px; align-items: center; cursor: pointer; }
 .switch input { accent-color: var(--bronze); width: 16px; height: 16px; }
 
+/* Each result tab opens on a shell block (the 20% layer): title and its one-line explanation. */
+.panel-head { background: var(--head-bg); color: var(--shell-ink); border-radius: 12px; padding: 20px 22px 18px; margin-bottom: 16px; }
+.panel-head h2 { color: var(--shell-ink); }
+.panel .panel-head .lead, .panel-head .lead { color: var(--shell-muted); margin-bottom: 0; }
+.panel .panel-head .h-sub { color: var(--shell-muted); }
+.panel-head .big-chip { background: var(--sun); color: var(--shell); }
 .panel h2 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
 .panel .lead { color: var(--muted); max-width: 62ch; margin-bottom: 16px; }
 .big { font-size: 44px; font-weight: 700; line-height: 1.05; letter-spacing: -.01em; }
@@ -149,8 +159,8 @@ button, input, select { font: inherit; color: inherit; }
 .reading .pending { margin-top: 8px; font-size: 13px; color: var(--muted); font-style: italic; }
 .reading-labels { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .reading .label { font-size: 12px; border-radius: 20px; padding: 2px 10px; color: var(--sys-ink); background: var(--tint-strong); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .reading { --tint-base: var(--surface); --tint: color-mix(in oklab, var(--vivid) 16%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 28%, var(--tint-base)); --sys-ink: color-mix(in oklab, var(--vivid) 75%, var(--ink)); } }
-:root[data-theme='dark'] .reading { --tint-base: var(--surface); --tint: color-mix(in oklab, var(--vivid) 16%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 28%, var(--tint-base)); --sys-ink: color-mix(in oklab, var(--vivid) 75%, var(--ink)); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .reading { --tint-base: var(--surface); --tint: color-mix(in oklab, var(--vivid) 9%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 18%, var(--tint-base)); --sys-ink: color-mix(in oklab, var(--vivid) 75%, var(--ink)); } }
+:root[data-theme='dark'] .reading { --tint-base: var(--surface); --tint: color-mix(in oklab, var(--vivid) 9%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 18%, var(--tint-base)); --sys-ink: color-mix(in oklab, var(--vivid) 75%, var(--ink)); }
 @media (max-width: 640px) {
   .reading { padding: 14px 14px 12px; }
   .reading h3 { font-size: 16px; }
@@ -177,22 +187,24 @@ table.data td.num, table.data th.num { text-align: right; }
 /* --- form ------------------------------------------------------------------- */
 .form-wrap { max-width: 760px; margin: 0 auto; }
 /* Form hero: big title, the five systems as colour pills, the drum face in gold on the shell disc. */
-.form-hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'text drum' 'pills drum'; gap: 0 24px; align-items: center; margin: 8px 0 28px; }
+.form-hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'text drum' 'pills drum'; gap: 0 24px; align-items: center; margin: 8px 0 28px; padding: 28px 28px 26px 32px; border-radius: 14px; background: var(--head-bg); color: var(--shell-ink); }
 .hero-text { grid-area: text; align-self: end; }
 .hero-drum { grid-area: drum; }
 .sys-pills { grid-area: pills; align-self: start; }
 .form-hero h1 { font-size: 46px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
-.form-hero .intro { margin: 12px 0 0; font-size: 16px; }
-.hero-drum { width: 188px; height: 188px; border-radius: 50%; background: var(--shell); display: grid; place-items: center; }
-.hero-drum svg { width: 168px; height: 168px; color: var(--sun); }
+.form-wrap .form-hero .intro { margin: 12px 0 0; font-size: 16px; color: var(--shell-muted); }
+.hero-drum { width: 188px; height: 188px; display: grid; place-items: center; }
+.hero-drum svg { width: 184px; height: 184px; color: var(--sun); }
 .sys-pills { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 16px 0 0; padding: 0; list-style: none; font-size: 13px; font-weight: 600; }
-.sys-pills li { display: inline-flex; align-items: center; gap: 7px; padding: 4px 12px 4px 10px; border-radius: 20px; color: var(--ink); background: color-mix(in oklab, var(--c) 16%, var(--surface)); }
+.sys-pills li { display: inline-flex; align-items: center; gap: 7px; padding: 4px 12px 4px 10px; border-radius: 20px; color: var(--shell-ink); background: color-mix(in oklab, var(--c) 26%, var(--head-bg)); }
 .sys-pills .dot { width: 10px; height: 10px; background: var(--c); }
 @media (max-width: 640px) {
-  .form-hero { grid-template-columns: minmax(0, 1fr) 96px; grid-template-areas: 'text drum' 'pills pills'; gap: 0 14px; margin-bottom: 20px; }
+  .form-hero { grid-template-columns: minmax(0, 1fr) 92px; grid-template-areas: 'text drum' 'pills pills'; gap: 0 14px; margin-bottom: 20px; padding: 20px 18px; }
   .hero-drum { align-self: start; }
-  .form-hero h1 { font-size: 34px; }
-  .hero-drum { width: 96px; height: 96px; } .hero-drum svg { width: 86px; height: 86px; }
+  .form-hero h1 { font-size: 32px; }
+  .form-wrap .form-hero .intro { font-size: 14.5px; margin-top: 8px; }
+  .sys-pills { margin-top: 12px; font-size: 12.5px; }
+  .hero-drum { width: 92px; height: 92px; } .hero-drum svg { width: 92px; height: 92px; }
 }
 .form-wrap .intro { color: var(--muted); margin-bottom: 24px; max-width: 60ch; }
 .field { display: grid; gap: 6px; margin-bottom: 18px; }
@@ -213,7 +225,7 @@ fieldset { border: 0; padding: 0; margin: 0 0 18px; }
 .seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: var(--radius); overflow: hidden; }
 .seg label { padding: 8px 14px; cursor: pointer; font-size: 14px; }
 .seg input { position: absolute; opacity: 0; pointer-events: none; }
-.seg label:has(input:checked) { background: var(--bronze); color: var(--bronze-ink); font-weight: 600; }
+.seg label:has(input:checked) { background: var(--sel-bg); color: var(--sel-ink); font-weight: 600; }
 .seg label:has(input:focus-visible) { outline: 2px solid var(--bronze); outline-offset: -2px; }
 .check { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; cursor: pointer; }
 .check input { accent-color: var(--bronze); width: 16px; height: 16px; }
@@ -290,7 +302,7 @@ details.advanced[open] { padding-bottom: 6px; }
   .tv-facts { font-size: 11px; }
 }
 .hours { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; margin: 12px 0; }
-.hours button[aria-pressed='true'] { background: var(--bronze); color: var(--bronze-ink); border-color: var(--bronze); font-weight: 600; }
+.hours button[aria-pressed='true'] { background: var(--sel-bg); color: var(--sel-ink); border-color: var(--sel-bg); font-weight: 600; }
 
 /* --- Bát Tự, numbers --------------------------------------------------------- */
 table.pillars { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 14px; }
@@ -312,7 +324,7 @@ td.dm .pl-big { color: var(--sys-bazi); }
 .section-title { font-size: 18px; font-weight: 700; margin: 24px 0 8px; }
 .theme-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
 .theme-list button { border: 1px solid var(--line-strong); background: var(--surface); border-radius: 20px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
-.theme-list button[aria-pressed='true'] { background: var(--bronze); color: var(--bronze-ink); border-color: var(--bronze); font-weight: 600; }
+.theme-list button[aria-pressed='true'] { background: var(--sel-bg); color: var(--sel-ink); border-color: var(--sel-bg); font-weight: 600; }
 /* Legend: one pill per system, tinted with its hue (as the readings), ink text so it reads at a glance. */
 .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--muted); }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }

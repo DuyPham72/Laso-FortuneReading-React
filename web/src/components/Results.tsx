@@ -75,8 +75,10 @@ function Synthesis({ result }: { result: ComputeResult }) {
         <ul className="theme-list" aria-label="Chủ đề">{result.synthesis.map((x) => <li key={x.theme}><button type="button" aria-pressed={x.theme === sel} onClick={() => setSel(x.theme)}>{THEME_SHORT[x.theme]}</button></li>)}</ul>
       </div>
       <section className="panel" aria-live="polite">
-        <h2>{THEMES[sel]}</h2>
-        <p className="lead">Các hệ thống nói gì về cùng một chủ đề. Các vòng xếp theo thứ tự tab: ngoài cùng là Tử Vi, trong cùng là Bát Tự.{t.convergent.length ? ' Vạch đồng trên mặt trống nối các hệ thống cùng hướng.' : ''}</p>
+        <header className="panel-head">
+          <h2>{THEMES[sel]}</h2>
+          <p className="lead">Các hệ thống nói gì về cùng một chủ đề. Các vòng xếp theo thứ tự tab: ngoài cùng là Tử Vi, trong cùng là Bát Tự.{t.convergent.length ? ' Vạch đồng trên mặt trống nối các hệ thống cùng hướng.' : ''}</p>
+        </header>
         {t.convergent.map((c) => <p key={c.label} className="callout"><b>Cùng hướng: {c.text}</b> — {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}.</p>)}
         {t.divergent.map((d) => <p key={d.a.label + d.b.label} className="callout diff"><b>Khác nhau:</b> {d.a.text} ({d.a.systems.map((s) => SYSTEM_META[s].label).join(', ')}) và {d.b.text} ({d.b.systems.map((s) => SYSTEM_META[s].label).join(', ')}).</p>)}
         {items.length > 0 && !t.convergent.length && <p className="callout">Ở chủ đề này chưa có ba hệ thống nào cùng hướng{t.divergent.length ? '' : ', và cũng không có nhận định trái ngược'}.</p>}
@@ -106,7 +108,7 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
         </div>
       </div>
       <section className="panel">
-        <h2>{selName ?? 'Bản đồ sao'}</h2>
+        <header className="panel-head"><h2>{selName ?? 'Bản đồ sao'}</h2></header>
         {w.warnings.map((x) => <p key={x.code} className="callout warn">{x.message}</p>)}
         <table className="data">
           <thead><tr><th>Điểm</th><th>Cung</th><th className="num">Độ</th><th className="num">Nhà</th></tr></thead>
@@ -204,8 +206,10 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
         </details>
       </div>
       <section className="panel">
-        <h2><span className="tv-chip big-chip">{pal.name}</span> <span className="h-sub">cung {pal.branchName}</span></h2>
-        <p className="lead">{info.plain}</p>
+        <header className="panel-head">
+          <h2><span className="tv-chip big-chip">{pal.name}</span> <span className="h-sub">cung {pal.branchName}</span></h2>
+          <p className="lead">{info.plain}</p>
+        </header>
         <p className="hint" style={{ marginTop: -8, marginBottom: 16, maxWidth: '62ch' }}>{info.detail}</p>
         <dl className="facts">
           <dt>Ngũ hành của cung</dt><dd><i className="dot" style={{ background: EL_VAR[pal.element] }} aria-hidden="true" /> {pal.element} · {pal.yang ? 'dương' : 'âm'}</dd>
@@ -251,7 +255,7 @@ function BaziTab({ result }: { result: ComputeResult }) {
       <section className="panel">
         <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 220px) 1fr', gap: 20, alignItems: 'center' }}>
           <div><ElementRing chart={b} /><ElementLegend chart={b} /></div>
-          <div><h2>Nhật chủ {b.dayMaster.stem} {b.dayMaster.element}</h2><p className="lead">Nhật chủ {b.strength.verdict}. Hành gợi ý để cân bằng: {b.usefulElements.elements.join(', ')}.</p></div>
+          <div className="panel-head"><h2>Nhật chủ {b.dayMaster.stem} {b.dayMaster.element}</h2><p className="lead">Nhật chủ {b.strength.verdict}. Hành gợi ý để cân bằng: {b.usefulElements.elements.join(', ')}.</p></div>
         </div>
         <h3 className="section-title">Luận giải</h3>
         <Readings items={result.readings.filter((r) => r.system === 'bazi')} />
@@ -282,8 +286,10 @@ function NumerologyTab({ result, onEdit }: { result: ComputeResult; onEdit: () =
         <BirthGrid r={n} />
       </div>
       <section className="panel">
-        <h2>{label[sel]} {num.display}</h2>
-        <p className="lead">{num.steps}</p>
+        <header className="panel-head">
+          <h2>{label[sel]} {num.display}</h2>
+          <p className="lead">{num.steps}</p>
+        </header>
         <Readings items={items.length ? items : result.readings.filter((r) => r.context.startsWith(label[sel]!))} />
         <h3 className="section-title">Các chỉ số khác</h3>
         <Readings items={result.readings.filter((r) => r.system === 'numerology' && Object.entries(label).some(([k, l]) => k !== sel && r.context.startsWith(`${l} `)))} />
@@ -309,7 +315,7 @@ function MatrixTab({ result }: { result: ComputeResult }) {
         <div className="chart-tools"><label className="switch"><input type="checkbox" checked={ages} onChange={(e) => setAges(e.target.checked)} />Hiện chu kỳ tuổi quanh hình</label></div>
       </div>
       <section className="panel">
-        <h2>Ma Trận Định Mệnh</h2>
+        <header className="panel-head"><h2>Ma Trận Định Mệnh</h2></header>
         <table className="data"><thead><tr><th scope="col">Điểm</th><th scope="col" className="num">Năng lượng</th><th scope="col">Cách cộng</th></tr></thead><tbody>{rows.map(([k, p]) => <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint">{p.steps}</td></tr>)}</tbody></table>
         <h3 className="section-title">Luận giải</h3>
         <Readings items={result.readings.filter((r) => r.system === 'matrix')} />
