@@ -207,8 +207,18 @@ npm run dev          # http://localhost:5173
 ---
 
 ## License
-The code and the interpretation texts in `readings/data` are under the [MIT license](LICENSE). The texts were written
-new for Laso; none is copied from copyrighted books. Third-party code and data keep their own licenses.
+Laso is source-available for **non-commercial use only**.
+
+- **Code:** [PolyForm Noncommercial 1.0.0](LICENSE). You may read, study, change and run it for personal,
+  educational, research or non-profit purposes. Any commercial use is not allowed, including deploying it as
+  your own website with ads, paid features or any other way of making money.
+- **Interpretation texts and glossary** (`readings/data`): [CC BY-NC 4.0](LICENSE-CONTENT). Share and adapt
+  them with credit, never for commercial purposes. The texts were written new for Laso; none is copied from
+  copyrighted books.
+- **Third-party code, fonts and data** keep their own licenses: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- Versions released earlier under the MIT license remain under MIT.
+
+For commercial use, contact the author for a separate license.
 
 ---
 

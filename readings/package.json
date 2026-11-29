@@ -1,5 +1,6 @@
 {
   "name": "@laso/readings",
+  "license": "(PolyForm-Noncommercial-1.0.0 AND CC-BY-NC-4.0)",
   "version": "0.0.0",
   "private": true,
   "type": "module",
