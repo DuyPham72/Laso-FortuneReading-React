@@ -280,14 +280,16 @@ td.dm .pl-big { color: var(--sys-bazi); }
 .drum-centre { font-size: 16px; }
 .drum-centre-sub { font-size: 11px; }
 .chart-label { paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
-.wheel-label { font-size: 12px; }
-.sign-label { font-size: 12px; }
+.wheel-label { font-size: 14px; }
+.sign-label { font-size: 13px; }
+.house-num { font-size: 12px; }
 @media (max-width: 640px) {
   .drum-label { font-size: 22px; }
   .drum-centre { font-size: 26px; transform: translateY(8px); }
   .drum-centre-sub { display: none; }
-  .wheel-label { font-size: 16px; }
-  .sign-label { font-size: 15px; }
+  .wheel-label { font-size: 21px; }
+  .sign-label { font-size: 19px; }
+  .house-num { font-size: 18px; }
   .topbar-in { gap: 8px 12px; padding: 8px 16px; }
   .summary { order: 3; width: 100%; font-size: 12px; gap: 2px 12px; }
   .top-actions .btn { min-height: 34px; padding: 0 10px; font-size: 13px; }

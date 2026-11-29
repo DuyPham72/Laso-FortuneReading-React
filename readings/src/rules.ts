@@ -28,9 +28,16 @@ export const PALACE_SLUG: Record<string, string> = {
   'Thiên di': 'thien_di', 'Tật ách': 'tat_ach', 'Tài bạch': 'tai_bach', 'Tử tức': 'tu_tuc', 'Phu thê': 'phu_the', 'Huynh đệ': 'huynh_de',
 };
 /** Palaces read in the overview, and the theme each one speaks to. Tật ách is left out on purpose (no health readings). */
-const TUVI_PALACES: Record<string, Theme> = { menh: 'core', quan_loc: 'career', tai_bach: 'money', phu_the: 'relationships', phu_mau: 'family', phuc_duc: 'growth' };
+// Every palace except Tật ách (traditionally the body; not a basis for health).
+const TUVI_PALACES: Record<string, Theme> = {
+  menh: 'core', quan_loc: 'career', tai_bach: 'money', phu_the: 'relationships', phu_mau: 'family', phuc_duc: 'growth',
+  huynh_de: 'family', dien_trach: 'family', no_boc: 'relationships', thien_di: 'relationships', tu_tuc: 'family',
+};
 /** Plain area names used in the ngũ hành readings (same words as the glossary). */
-const TUVI_AREA: Record<string, string> = { menh: 'bản thân', quan_loc: 'công việc, sự nghiệp', tai_bach: 'tiền bạc', phu_the: 'tình cảm, hôn nhân', phu_mau: 'cha mẹ, người bề trên', phuc_duc: 'đời sống tinh thần, dòng họ' };
+const TUVI_AREA: Record<string, string> = {
+  menh: 'bản thân', quan_loc: 'công việc, sự nghiệp', tai_bach: 'tiền bạc', phu_the: 'tình cảm, hôn nhân', phu_mau: 'cha mẹ, người bề trên', phuc_duc: 'đời sống tinh thần, dòng họ',
+  huynh_de: 'anh chị em, bạn thân', dien_trach: 'nhà cửa, nơi ở', no_boc: 'bạn bè, đồng nghiệp', thien_di: 'giao tiếp, môi trường bên ngoài', tu_tuc: 'con cái, sự sáng tạo',
+};
 const BRIGHT_SLUG: Record<string, string> = { M: 'mieu', V: 'vuong', 'Đ': 'dac', B: 'binh', H: 'ham' };
 const BRIGHT_VI: Record<string, string> = { M: 'miếu', V: 'vượng', 'Đ': 'đắc', B: 'bình', H: 'hãm' };
 

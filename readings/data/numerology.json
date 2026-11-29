@@ -11,7 +11,7 @@
    "key": "numerology.personal_year.1",
    "title": "Năm cá nhân 1: Năm khởi đầu",
    "summary": "Thời điểm hợp để bắt đầu dự định mới và chủ động hơn.",
-   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "detail": "Năm cá nhân là số của riêng bạn trong năm nay, tính từ ngày sinh, tháng sinh và năm hiện tại. Các số chạy từ 1 đến 9 rồi lặp lại. Đây là lúc tốt để bắt đầu việc mới và chủ động hơn.",
    "tone": "neutral",
    "labels": [
     "newStart",
@@ -28,7 +28,7 @@
    "key": "numerology.personal_year.2",
    "title": "Năm cá nhân 2: Năm kết nối",
    "summary": "Nhịp chậm hơn, hợp để vun đắp quan hệ và hợp tác.",
-   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "detail": "Năm cá nhân là số của riêng bạn trong năm nay, tính từ ngày sinh, tháng sinh và năm hiện tại. Các số chạy từ 1 đến 9 rồi lặp lại. Đây là lúc tốt để chậm lại, vun đắp quan hệ và làm việc cùng người khác.",
    "tone": "neutral",
    "labels": [
     "connect",
@@ -45,7 +45,7 @@
    "key": "numerology.personal_year.3",
    "title": "Năm cá nhân 3: Năm biểu đạt",
    "summary": "Hợp để sáng tạo, giao lưu và thể hiện bản thân.",
-   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "detail": "Năm cá nhân là số của riêng bạn trong năm nay, tính từ ngày sinh, tháng sinh và năm hiện tại. Các số chạy từ 1 đến 9 rồi lặp lại. Đây là lúc tốt để sáng tạo, gặp gỡ và thể hiện bản thân.",
    "tone": "neutral",
    "labels": [
     "expressive",
@@ -62,7 +62,7 @@
    "key": "numerology.personal_year.4",
    "title": "Năm cá nhân 4: Năm xây nền",
    "summary": "Hợp để sắp xếp, làm việc có kế hoạch và củng cố.",
-   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "detail": "Năm cá nhân là số của riêng bạn trong năm nay, tính từ ngày sinh, tháng sinh và năm hiện tại. Các số chạy từ 1 đến 9 rồi lặp lại. Đây là lúc tốt để sắp xếp, làm việc có kế hoạch và xây nền vững.",
    "tone": "neutral",
    "labels": [
     "consolidate",
@@ -79,7 +79,7 @@
    "key": "numerology.personal_year.5",
    "title": "Năm cá nhân 5: Năm thay đổi",
    "summary": "Nhiều chuyển động và cơ hội mới; giữ sự linh hoạt.",
-   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "detail": "Năm cá nhân là số của riêng bạn trong năm nay, tính từ ngày sinh, tháng sinh và năm hiện tại. Các số chạy từ 1 đến 9 rồi lặp lại. Năm có nhiều thay đổi và cơ hội mới; hãy giữ sự linh hoạt.",
    "tone": "neutral",
    "labels": [
     "change",
@@ -96,7 +96,7 @@
    "key": "numerology.personal_year.6",
    "title": "Năm cá nhân 6: Năm trách nhiệm",
    "summary": "Gia đình và cam kết được chú ý nhiều hơn.",
-   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "detail": "Năm cá nhân là số của riêng bạn trong năm nay, tính từ ngày sinh, tháng sinh và năm hiện tại. Các số chạy từ 1 đến 9 rồi lặp lại. Gia đình và trách nhiệm sẽ cần bạn quan tâm nhiều hơn.",
    "tone": "neutral",
    "labels": [
     "responsible",
@@ -113,7 +113,7 @@
    "key": "numerology.personal_year.7",
    "title": "Năm cá nhân 7: Năm chiêm nghiệm",
    "summary": "Hợp để học hỏi, nghỉ ngơi và nhìn lại bản thân.",
-   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "detail": "Năm cá nhân là số của riêng bạn trong năm nay, tính từ ngày sinh, tháng sinh và năm hiện tại. Các số chạy từ 1 đến 9 rồi lặp lại. Đây là lúc tốt để học hỏi, nghỉ ngơi và nhìn lại bản thân.",
    "tone": "neutral",
    "labels": [
     "reflect",
@@ -130,7 +130,7 @@
    "key": "numerology.personal_year.8",
    "title": "Năm cá nhân 8: Năm gặt hái",
    "summary": "Hợp để tập trung vào mục tiêu và thành quả cụ thể.",
-   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "detail": "Năm cá nhân là số của riêng bạn trong năm nay, tính từ ngày sinh, tháng sinh và năm hiện tại. Các số chạy từ 1 đến 9 rồi lặp lại. Đây là lúc tốt để tập trung vào mục tiêu và kết quả cụ thể.",
    "tone": "neutral",
    "labels": [
     "harvest",
@@ -147,7 +147,7 @@
    "key": "numerology.personal_year.9",
    "title": "Năm cá nhân 9: Năm khép lại",
    "summary": "Hợp để hoàn tất, buông bỏ điều không còn phù hợp và chuẩn bị chu kỳ mới.",
-   "detail": "Năm cá nhân là một chu kỳ 9 năm tính từ ngày, tháng sinh và năm đang xét; xem nó như gợi ý về nhịp độ, không phải lời hứa hay cảnh báo.",
+   "detail": "Năm cá nhân là số của riêng bạn trong năm nay, tính từ ngày sinh, tháng sinh và năm hiện tại. Các số chạy từ 1 đến 9 rồi lặp lại. Đây là lúc tốt để hoàn tất việc dang dở và buông những gì không còn hợp, chuẩn bị cho vòng mới.",
    "tone": "neutral",
    "labels": [
     "reflect",
@@ -178,7 +178,7 @@
    "key": "numerology.karmic_debt.13",
    "title": "Số nợ nghiệp 13: bài học về sự bền bỉ",
    "summary": "Gợi ý rèn tính kiên trì và làm việc có phương pháp.",
-   "detail": "Theo quan niệm thần số học, số nợ nghiệp 13 là bài học về sự chăm chỉ và đi đến cùng: kết quả tốt đến từ từng bước vững chắc hơn là đường tắt. Đây là điều để rèn luyện, không phải điềm xấu.",
+   "detail": "Số nợ nghiệp là các số 13, 14, 16 hoặc 19 xuất hiện khi cộng ra một chỉ số. Thần số học xem đây là một bài học bạn cần rèn luyện trong đời, không phải điềm xấu. Số 13 nhắc bạn kiên trì và làm việc có phương pháp: kết quả tốt đến từ từng bước vững chắc, không phải đường tắt.",
    "tone": "neutral",
    "labels": [
     "disciplined",
@@ -195,7 +195,7 @@
    "key": "numerology.karmic_debt.14",
    "title": "Số nợ nghiệp 14: bài học về tự do và điều độ",
    "summary": "Gợi ý cân bằng giữa mong muốn trải nghiệm và sự cam kết.",
-   "detail": "Theo quan niệm thần số học, số nợ nghiệp 14 là bài học dùng tự do một cách có trách nhiệm: giữ nhịp sống điều độ và theo đuổi điều đã chọn đủ lâu để thấy kết quả. Đây là điều để rèn luyện, không phải điềm xấu.",
+   "detail": "Số nợ nghiệp là các số 13, 14, 16 hoặc 19 xuất hiện khi cộng ra một chỉ số. Thần số học xem đây là một bài học bạn cần rèn luyện trong đời, không phải điềm xấu. Số 14 nhắc bạn dùng sự tự do có trách nhiệm: sống điều độ và theo đuổi điều đã chọn đủ lâu để thấy kết quả.",
    "tone": "neutral",
    "labels": [
     "responsible",
@@ -212,7 +212,7 @@
    "key": "numerology.karmic_debt.16",
    "title": "Số nợ nghiệp 16: bài học về sự khiêm tốn và làm mới",
    "summary": "Gợi ý sẵn sàng nhìn lại và xây lại khi kế hoạch thay đổi.",
-   "detail": "Theo quan niệm thần số học, số nợ nghiệp 16 là bài học về sự khiêm tốn: khi một kế hoạch không như ý, đó là dịp để nhìn lại và xây lại trên nền vững hơn. Đây là điều để rèn luyện, không phải điềm xấu.",
+   "detail": "Số nợ nghiệp là các số 13, 14, 16 hoặc 19 xuất hiện khi cộng ra một chỉ số. Thần số học xem đây là một bài học bạn cần rèn luyện trong đời, không phải điềm xấu. Số 16 nhắc bạn khiêm tốn: khi kế hoạch không như ý, hãy nhìn lại và làm lại trên nền vững hơn.",
    "tone": "neutral",
    "labels": [
     "reflect",
@@ -229,7 +229,7 @@
    "key": "numerology.karmic_debt.19",
    "title": "Số nợ nghiệp 19: bài học về tự lập và nhờ giúp đỡ",
    "summary": "Gợi ý tự đứng vững nhưng vẫn mở lòng đón sự hỗ trợ.",
-   "detail": "Theo quan niệm thần số học, số nợ nghiệp 19 là bài học cân bằng giữa tự lập và biết nhờ người khác: sức mạnh riêng đi xa hơn khi có sự hợp tác. Đây là điều để rèn luyện, không phải điềm xấu.",
+   "detail": "Số nợ nghiệp là các số 13, 14, 16 hoặc 19 xuất hiện khi cộng ra một chỉ số. Thần số học xem đây là một bài học bạn cần rèn luyện trong đời, không phải điềm xấu. Số 19 nhắc bạn cân bằng giữa tự lập và biết nhờ người khác giúp: đi cùng nhau thường đi xa hơn.",
    "tone": "neutral",
    "labels": [
     "independent",
@@ -246,7 +246,7 @@
    "key": "numerology.arrow.full.1-2-3",
    "title": "Mũi tên 1-2-3: kế hoạch",
    "summary": "Thích sắp xếp, tính trước các bước trước khi bắt tay vào việc.",
-   "detail": "Ba số 1, 2, 3 cùng có mặt thường được đọc là khả năng lên kế hoạch và tổ chức công việc gọn gàng. Bạn làm tốt khi có lộ trình rõ. Điều nên nhớ là chừa chỗ cho thay đổi, vì không phải việc gì cũng đi đúng như đã tính.",
+   "detail": "Ba số 1, 2, 3 cùng có mặt thường cho thấy khả năng lên kế hoạch và tổ chức công việc gọn gàng. Bạn làm tốt khi có lộ trình rõ. Điều nên nhớ là chừa chỗ cho thay đổi, vì không phải việc gì cũng đi đúng như đã tính.",
    "tone": "supportive",
    "labels": [
     "disciplined",
@@ -263,7 +263,7 @@
    "key": "numerology.arrow.full.4-5-6",
    "title": "Mũi tên 4-5-6: ý chí",
    "summary": "Bền bỉ và quyết tâm theo đuổi điều mình đã chọn.",
-   "detail": "Ba số 4, 5, 6 cùng có mặt thường gắn với ý chí mạnh: khi đã đặt mục tiêu, bạn ít bỏ cuộc giữa chừng. Bài học là lắng nghe góp ý của người khác, để sự kiên định không thành cứng nhắc.",
+   "detail": "Ba số 4, 5, 6 cùng có mặt thường cho thấy ý chí mạnh: khi đã đặt mục tiêu, bạn ít bỏ cuộc giữa chừng. Bài học là lắng nghe góp ý của người khác, để sự kiên định không thành cứng nhắc.",
    "tone": "supportive",
    "labels": [
     "steady",
@@ -280,7 +280,7 @@
    "key": "numerology.arrow.full.7-8-9",
    "title": "Mũi tên 7-8-9: hành động",
    "summary": "Năng động, thích bắt tay làm ngay thay vì chỉ bàn bạc.",
-   "detail": "Ba số 7, 8, 9 cùng có mặt thường được đọc là năng lượng hành động dồi dào: bạn học nhanh nhất qua việc làm thật. Điều nên để ý là giữ nhịp nghỉ ngơi và hoàn tất việc này trước khi bắt đầu việc khác.",
+   "detail": "Ba số 7, 8, 9 cùng có mặt thường cho thấy năng lượng hành động dồi dào: bạn học nhanh nhất qua việc làm thật. Điều nên để ý là giữ nhịp nghỉ ngơi và hoàn tất việc này trước khi bắt đầu việc khác.",
    "tone": "supportive",
    "labels": [
     "adventurous",
@@ -297,7 +297,7 @@
    "key": "numerology.arrow.full.1-4-7",
    "title": "Mũi tên 1-4-7: thực tế",
    "summary": "Khéo tay, chú trọng kết quả cụ thể và đời sống vật chất ổn định.",
-   "detail": "Ba số 1, 4, 7 cùng có mặt thường gắn với óc thực tế và khả năng làm việc bằng tay, bằng trải nghiệm trực tiếp. Bạn tin vào những gì nhìn thấy và làm được. Bài học là dành thêm chỗ cho cảm xúc và ý tưởng chưa thành hình.",
+   "detail": "Ba số 1, 4, 7 cùng có mặt thường cho thấy óc thực tế và khả năng làm việc bằng tay, bằng trải nghiệm trực tiếp. Bạn tin vào những gì nhìn thấy và làm được. Bài học là dành thêm chỗ cho cảm xúc và ý tưởng chưa thành hình.",
    "tone": "supportive",
    "labels": [
     "practical",
@@ -314,7 +314,7 @@
    "key": "numerology.arrow.full.2-5-8",
    "title": "Mũi tên 2-5-8: cân bằng cảm xúc",
    "summary": "Ổn định cảm xúc, biết lắng nghe và giữ hòa khí.",
-   "detail": "Ba số 2, 5, 8 cùng có mặt thường được đọc là sự cân bằng trong cảm xúc: bạn dễ đồng cảm và giữ được bình tĩnh khi người xung quanh căng thẳng. Bài học là nói ra cảm xúc của chính mình, không chỉ làm chỗ dựa cho người khác.",
+   "detail": "Ba số 2, 5, 8 cùng có mặt thường cho thấy sự cân bằng trong cảm xúc: bạn dễ đồng cảm và giữ được bình tĩnh khi người xung quanh căng thẳng. Bài học là nói ra cảm xúc của chính mình, không chỉ làm chỗ dựa cho người khác.",
    "tone": "supportive",
    "labels": [
     "harmonious",
@@ -331,7 +331,7 @@
    "key": "numerology.arrow.full.3-6-9",
    "title": "Mũi tên 3-6-9: trí tuệ",
    "summary": "Ham hiểu biết, trí nhớ tốt và thích suy nghĩ thấu đáo.",
-   "detail": "Ba số 3, 6, 9 cùng có mặt thường gắn với tư duy và trí nhớ: bạn tiếp thu nhanh và thích đào sâu vấn đề. Bài học là kết hợp suy nghĩ với trải nghiệm thực tế, để hiểu biết không chỉ nằm trên lý thuyết.",
+   "detail": "Ba số 3, 6, 9 cùng có mặt thường cho thấy tư duy và trí nhớ: bạn tiếp thu nhanh và thích đào sâu vấn đề. Bài học là kết hợp suy nghĩ với trải nghiệm thực tế, để hiểu biết không chỉ nằm trên lý thuyết.",
    "tone": "supportive",
    "labels": [
     "analytical",
@@ -348,7 +348,7 @@
    "key": "numerology.arrow.full.1-5-9",
    "title": "Mũi tên 1-5-9: quyết tâm",
    "summary": "Kiên trì, có mục tiêu rõ và đi đến cùng.",
-   "detail": "Ba số 1, 5, 9 cùng có mặt thường được đọc là sự quyết tâm: bạn có khả năng theo đuổi mục tiêu dài hạn dù gặp trở ngại. Bài học là mềm mỏng trong cách làm, để sự kiên trì không khiến người khác thấy áp lực.",
+   "detail": "Ba số 1, 5, 9 cùng có mặt thường cho thấy sự quyết tâm: bạn có khả năng theo đuổi mục tiêu dài hạn dù gặp trở ngại. Bài học là mềm mỏng trong cách làm, để sự kiên trì không khiến người khác thấy áp lực.",
    "tone": "supportive",
    "labels": [
     "ambitious",
@@ -365,7 +365,7 @@
    "key": "numerology.arrow.full.3-5-7",
    "title": "Mũi tên 3-5-7: thấu cảm",
    "summary": "Nhạy bén với cảm xúc người khác và có đời sống nội tâm sâu.",
-   "detail": "Ba số 3, 5, 7 cùng có mặt thường gắn với sự thấu cảm và trực giác: bạn dễ hiểu điều người khác chưa nói ra. Bài học là giữ ranh giới, để sự quan tâm đến người khác không làm bạn kiệt sức.",
+   "detail": "Ba số 3, 5, 7 cùng có mặt thường cho thấy sự thấu cảm và trực giác: bạn dễ hiểu điều người khác chưa nói ra. Bài học là giữ ranh giới, để sự quan tâm đến người khác không làm bạn kiệt sức.",
    "tone": "supportive",
    "labels": [
     "intuitive",
@@ -382,7 +382,7 @@
    "key": "numerology.arrow.empty.1-2-3",
    "title": "Mũi tên trống 1-2-3: kế hoạch",
    "summary": "Gợi ý luyện thói quen ghi chép và chia việc thành từng bước.",
-   "detail": "Khi cả ba ô 1, 2, 3 đều trống, nhiều người đọc đây là lời nhắc dành thời gian lên kế hoạch thay vì làm theo cảm hứng. (Với người sinh từ năm 1800 đến 2300, năm sinh luôn có số 1 hoặc 2 nên mũi tên này gần như không xuất hiện.)",
+   "detail": "Khi cả ba ô 1, 2, 3 đều trống, điều này thường cho thấy lời nhắc dành thời gian lên kế hoạch thay vì làm theo cảm hứng. (Với người sinh từ năm 1800 đến 2300, năm sinh luôn có số 1 hoặc 2 nên mũi tên này gần như không xuất hiện.)",
    "tone": "neutral",
    "labels": [
     "learning",
@@ -399,7 +399,7 @@
    "key": "numerology.arrow.empty.4-5-6",
    "title": "Mũi tên trống 4-5-6: kiên nhẫn",
    "summary": "Gợi ý rèn sự kiên nhẫn khi mọi việc chưa như ý.",
-   "detail": "Khi cả ba ô 4, 5, 6 đều trống, người thực hành thường xem đây là bài học về sự kiên nhẫn: dễ nản khi kết quả đến chậm. Chia mục tiêu thành từng phần nhỏ và ghi nhận tiến bộ mỗi ngày giúp giữ được động lực.",
+   "detail": "Khi cả ba ô 4, 5, 6 đều trống, điều này thường là bài học về sự kiên nhẫn: dễ nản khi kết quả đến chậm. Chia mục tiêu thành từng phần nhỏ và ghi nhận tiến bộ mỗi ngày giúp giữ được động lực.",
    "tone": "neutral",
    "labels": [
     "learning",
@@ -416,7 +416,7 @@
    "key": "numerology.arrow.empty.7-8-9",
    "title": "Mũi tên trống 7-8-9: chủ động",
    "summary": "Gợi ý bắt đầu từ việc nhỏ để tạo đà hành động.",
-   "detail": "Khi cả ba ô 7, 8, 9 đều trống, nhiều người đọc đây là xu hướng chờ thời điểm thật hoàn hảo rồi mới bắt đầu. Một bước nhỏ làm ngay thường giúp ích hơn một kế hoạch lớn chưa thực hiện.",
+   "detail": "Khi cả ba ô 7, 8, 9 đều trống, điều này thường cho thấy xu hướng chờ thời điểm thật hoàn hảo rồi mới bắt đầu. Một bước nhỏ làm ngay thường giúp ích hơn một kế hoạch lớn chưa thực hiện.",
    "tone": "neutral",
    "labels": [
     "learning",
@@ -433,7 +433,7 @@
    "key": "numerology.arrow.empty.1-4-7",
    "title": "Mũi tên trống 1-4-7: trật tự",
    "summary": "Gợi ý xây thói quen sắp xếp đồ đạc, thời gian và công việc.",
-   "detail": "Khi cả ba ô 1, 4, 7 đều trống, người thực hành thường xem đây là bài học về sự ngăn nắp và nhịp sinh hoạt đều đặn. Những thói quen nhỏ lặp lại mỗi ngày giúp mọi việc nhẹ nhàng hơn.",
+   "detail": "Khi cả ba ô 1, 4, 7 đều trống, điều này thường là bài học về sự ngăn nắp và nhịp sinh hoạt đều đặn. Những thói quen nhỏ lặp lại mỗi ngày giúp mọi việc nhẹ nhàng hơn.",
    "tone": "neutral",
    "labels": [
     "learning",
@@ -450,7 +450,7 @@
    "key": "numerology.arrow.empty.2-5-8",
    "title": "Mũi tên trống 2-5-8: cảm xúc",
    "summary": "Gợi ý chăm sóc cảm xúc và chia sẻ với người tin cậy.",
-   "detail": "Khi cả ba ô 2, 5, 8 đều trống, nhiều người đọc đây là sự nhạy cảm cao, dễ bị tác động bởi lời nói của người khác. Gọi tên cảm xúc của mình và trò chuyện với người mình tin tưởng giúp giữ được sự cân bằng.",
+   "detail": "Khi cả ba ô 2, 5, 8 đều trống, điều này thường cho thấy sự nhạy cảm cao, dễ bị tác động bởi lời nói của người khác. Gọi tên cảm xúc của mình và trò chuyện với người mình tin tưởng giúp giữ được sự cân bằng.",
    "tone": "neutral",
    "labels": [
     "sensitive",
@@ -467,7 +467,7 @@
    "key": "numerology.arrow.empty.3-6-9",
    "title": "Mũi tên trống 3-6-9: ghi nhớ",
    "summary": "Gợi ý ghi chép và ôn lại để giữ thông tin lâu hơn.",
-   "detail": "Khi cả ba ô 3, 6, 9 đều trống, người thực hành thường xem đây là lời nhắc dựa vào ghi chép, sơ đồ và sự lặp lại khi học điều mới. Đây là phương pháp học phù hợp, không phải hạn chế về trí tuệ.",
+   "detail": "Khi cả ba ô 3, 6, 9 đều trống, điều này thường là lời nhắc dựa vào ghi chép, sơ đồ và sự lặp lại khi học điều mới. Đây là phương pháp học phù hợp, không phải hạn chế về trí tuệ.",
    "tone": "neutral",
    "labels": [
     "learning",
@@ -484,7 +484,7 @@
    "key": "numerology.arrow.empty.1-5-9",
    "title": "Mũi tên trống 1-5-9: trì hoãn",
    "summary": "Gợi ý đặt thời hạn rõ ràng để không để việc dồn lại.",
-   "detail": "Khi cả ba ô 1, 5, 9 đều trống, nhiều người đọc đây là xu hướng để việc sang ngày mai. Đặt mốc thời gian cụ thể và chia nhỏ công việc giúp biến ý định thành kết quả.",
+   "detail": "Khi cả ba ô 1, 5, 9 đều trống, điều này thường cho thấy xu hướng để việc sang ngày mai. Đặt mốc thời gian cụ thể và chia nhỏ công việc giúp biến ý định thành kết quả.",
    "tone": "neutral",
    "labels": [
     "disciplined",
@@ -501,7 +501,7 @@
    "key": "numerology.arrow.empty.3-5-7",
    "title": "Mũi tên trống 3-5-7: niềm tin",
    "summary": "Gợi ý mở lòng thử những điều chưa từng trải qua.",
-   "detail": "Khi cả ba ô 3, 5, 7 đều trống, người thực hành thường đọc đây là thói quen cần bằng chứng rõ ràng trước khi tin. Sự cẩn trọng ấy hữu ích; bài học là đôi khi cho phép mình thử điều mới mà chưa cần chắc chắn.",
+   "detail": "Khi cả ba ô 3, 5, 7 đều trống, điều này thường cho thấy thói quen cần bằng chứng rõ ràng trước khi tin. Sự cẩn trọng ấy hữu ích; bài học là đôi khi cho phép mình thử điều mới mà chưa cần chắc chắn.",
    "tone": "neutral",
    "labels": [
     "cautious",
@@ -680,7 +680,7 @@
    "key": "numerology.number.11.life_path",
    "title": "{label} 11 (số Master): người truyền tải",
    "summary": "Con đường của bạn gắn với trực giác và khả năng truyền cảm hứng.",
-   "detail": "Đường đời 11 được xem là bản nâng cao của số 2: nhạy cảm, giàu tầm nhìn, đôi khi kèm áp lực nội tâm. Bài học là giữ nhịp sống cân bằng để trực giác trở thành sức mạnh.",
+   "detail": "Số Master (11, 22, 33) là số không cộng gộp tiếp; thần số học xem đây là phiên bản mạnh hơn của số 2. Bạn nhạy cảm, có tầm nhìn, đôi khi tự tạo áp lực cho mình. Điều nên tập: giữ nhịp sống cân bằng để trực giác trở thành điểm mạnh.",
    "tone": "supportive",
    "labels": [
     "intuitive",
@@ -698,7 +698,7 @@
    "key": "numerology.number.22.life_path",
    "title": "{label} 22 (số Master): người kiến tạo",
    "summary": "Con đường của bạn là biến tầm nhìn lớn thành việc cụ thể.",
-   "detail": "Đường đời 22 được xem là bản nâng cao của số 4, kết hợp ý tưởng lớn với khả năng thực hiện. Bài học là chia mục tiêu thành từng bước và không đòi hỏi quá mức ở bản thân.",
+   "detail": "Số Master (11, 22, 33) là số không cộng gộp tiếp; thần số học xem đây là phiên bản mạnh hơn của số 4. Bạn có ý tưởng lớn và khả năng biến nó thành việc cụ thể. Điều nên tập: chia mục tiêu thành từng bước và đừng đòi hỏi quá mức ở bản thân.",
    "tone": "supportive",
    "labels": [
     "practical",
@@ -716,7 +716,7 @@
    "key": "numerology.number.33.life_path",
    "title": "{label} 33 (số Master): người nâng đỡ",
    "summary": "Con đường của bạn gắn với phụng sự, dạy dỗ và nâng đỡ người khác.",
-   "detail": "Đường đời 33 được xem là bản nâng cao của số 6, với tinh thần chăm sóc mạnh mẽ. Bài học là giữ sức cho mình để sự giúp đỡ được bền lâu.",
+   "detail": "Số Master (11, 22, 33) là số không cộng gộp tiếp; thần số học xem đây là phiên bản mạnh hơn của số 6. Bạn có tinh thần chăm sóc và dìu dắt người khác rất mạnh. Điều nên tập: giữ sức cho mình để sự giúp đỡ được lâu dài.",
    "tone": "supportive",
    "labels": [
     "caring",

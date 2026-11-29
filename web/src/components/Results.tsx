@@ -218,7 +218,7 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
 
         <h3 className="section-title">Luận giải</h3>
         {pal.name === 'Tật ách' ? <p className="hint">Laso không luận giải cung Tật ách: các hệ thống này không phải là căn cứ về sức khoẻ.</p>
-          : items.length ? <Readings items={items} /> : <p className="hint">Bản tổng quan hiện luận giải các cung Mệnh, Quan lộc, Tài bạch, Phu thê, Phụ mẫu và Phúc đức. Dưới đây là ý nghĩa của từng sao trong cung này.</p>}
+          : items.length ? <Readings items={items} /> : <p className="hint">Dưới đây là ý nghĩa của từng sao trong cung này.</p>}
 
         <h3 className="section-title">Các sao trong cung</h3>
         <StarList title="Chính tinh" stars={pal.majorStars} />

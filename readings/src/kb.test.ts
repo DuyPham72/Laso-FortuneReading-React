@@ -21,7 +21,8 @@ describe('resolution chain', () => {
   it('exact → shorter prefix → fallback', () => {
     expect(resolve('tuvi.star.tu_vi.menh.mieu')!.key).toBe('tuvi.star.tu_vi.menh');
     expect(resolve('tuvi.star.that_sat.quan_loc.ham')!.key).toBe('tuvi.star.that_sat');
-    expect(resolve('western.planet.moon.leo')!.key).toBe('western.planet._fallback');
+    expect(resolve('western.planet.moon.leo')!.key).toBe('western.planet.moon.leo');
+    expect(resolve('western.planet.jupiter.leo')!.key).toBe('western._fallback');
     expect(resolve('numerology.number.33.life_path')!.key).toBe('numerology.number.33.life_path');
     expect(resolve('numerology.number.33.other_position')!.key).toBe('numerology._fallback');
   });
