@@ -46,15 +46,15 @@
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) { --ground: #15100b; --surface: #211811; --surface-2: #2b2017; --ink: #f6ecdf; --muted: #c2ad94; --line: #3d2f22; --line-strong: #6a5641;
-    --shell: #0e0a07; --shell-2: #1d150e; --shell-ink: #f6ecdf; --shell-muted: #c2ad94; --shell-line: #55422f; --bronze: #e8a24c; --bronze-ink: #1b1309; --bronze-soft: #45301a; --sun: #e8a24c;
+  :root:not([data-theme='light']) { --ground: #120e0a; --surface: #1a1510; --surface-2: #241c15; --ink: #f6ecdf; --muted: #c4b09a; --line: #33291f; --line-strong: #5e4b39;
+    --shell: #3d2a19; --shell-2: #4a3320; --shell-ink: #f7ecdc; --shell-muted: #dcc7ab; --shell-line: #6e5136; --bronze: #eaa652; --bronze-ink: #1b1309; --bronze-soft: #3a2815; --sun: #eaa652;
     --danger: #ff8a73; --warn-bg: #3d2c12; --warn-ink: #f6dcae;
-    --sys-western: #7ea2ff; --sys-tuvi: #45d1a8; --sys-bazi: #ff8a5c; --sys-numerology: #f5c34e; --sys-matrix: #ff8aa0; --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: #f6ecdf; --sel-ink: #1d150e; --head-bg: #2b2017; }
+    --sys-western: #7ea2ff; --sys-tuvi: #45d1a8; --sys-bazi: #ff8a5c; --sys-numerology: #f5c34e; --sys-matrix: #ff8aa0; --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: var(--shell-2); --sel-ink: var(--shell-ink); --head-bg: var(--shell); }
 }
-:root[data-theme='dark'] { --ground: #15100b; --surface: #211811; --surface-2: #2b2017; --ink: #f6ecdf; --muted: #c2ad94; --line: #3d2f22; --line-strong: #6a5641;
-  --shell: #0e0a07; --shell-2: #1d150e; --shell-ink: #f6ecdf; --shell-muted: #c2ad94; --shell-line: #55422f; --bronze: #e8a24c; --bronze-ink: #1b1309; --bronze-soft: #45301a; --sun: #e8a24c;
+:root[data-theme='dark'] { --ground: #120e0a; --surface: #1a1510; --surface-2: #241c15; --ink: #f6ecdf; --muted: #c4b09a; --line: #33291f; --line-strong: #5e4b39;
+  --shell: #3d2a19; --shell-2: #4a3320; --shell-ink: #f7ecdc; --shell-muted: #dcc7ab; --shell-line: #6e5136; --bronze: #eaa652; --bronze-ink: #1b1309; --bronze-soft: #3a2815; --sun: #eaa652;
   --danger: #ff8a73; --warn-bg: #3d2c12; --warn-ink: #f6dcae;
-  --sys-western: #7ea2ff; --sys-tuvi: #45d1a8; --sys-bazi: #ff8a5c; --sys-numerology: #f5c34e; --sys-matrix: #ff8aa0; --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: #f6ecdf; --sel-ink: #1d150e; --head-bg: #2b2017; }
+  --sys-western: #7ea2ff; --sys-tuvi: #45d1a8; --sys-bazi: #ff8a5c; --sys-numerology: #f5c34e; --sys-matrix: #ff8aa0; --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: var(--shell-2); --sel-ink: var(--shell-ink); --head-bg: var(--shell); }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -159,8 +159,13 @@ button, input, select { font: inherit; color: inherit; }
 .reading .pending { margin-top: 8px; font-size: 13px; color: var(--muted); font-style: italic; }
 .reading-labels { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .reading .label { font-size: 12px; border-radius: 20px; padding: 2px 10px; color: var(--sys-ink); background: var(--tint-strong); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .reading { --tint-base: var(--surface); --tint: color-mix(in oklab, var(--vivid) 9%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 18%, var(--tint-base)); --sys-ink: color-mix(in oklab, var(--vivid) 75%, var(--ink)); } }
-:root[data-theme='dark'] .reading { --tint-base: var(--surface); --tint: color-mix(in oklab, var(--vivid) 9%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 18%, var(--tint-base)); --sys-ink: color-mix(in oklab, var(--vivid) 75%, var(--ink)); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .reading { --tint: var(--surface); --tint-strong: var(--surface-2); --sys-ink: color-mix(in oklab, var(--vivid) 85%, var(--ink)); border: 1px solid color-mix(in oklab, var(--vivid) 40%, var(--line)); } }
+:root[data-theme='dark'] .reading { --tint: var(--surface); --tint-strong: var(--surface-2); --sys-ink: color-mix(in oklab, var(--vivid) 85%, var(--ink)); border: 1px solid color-mix(in oklab, var(--vivid) 40%, var(--line)); }
+/* Dark: cards stay on the neutral surface (the 70%); the system hue is only a hairline border, the dot and accent text,
+   so warm-hue tints never turn into muddy brown next to the shell. */
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .takeaway { border: 1px solid color-mix(in oklab, var(--vivid) 30%, var(--line)); } :root:not([data-theme='light']) .reading .label { background: transparent; border: 1px solid color-mix(in oklab, var(--vivid) 45%, var(--line)); } }
+:root[data-theme='dark'] .takeaway { border: 1px solid color-mix(in oklab, var(--vivid) 30%, var(--line)); }
+:root[data-theme='dark'] .reading .label { background: transparent; border: 1px solid color-mix(in oklab, var(--vivid) 45%, var(--line)); }
 @media (max-width: 640px) {
   .reading { padding: 14px 14px 12px; }
   .reading h3 { font-size: 16px; }
@@ -254,6 +259,9 @@ details.advanced[open] { padding-bottom: 6px; }
 .palace:hover rect.bg { fill: var(--surface-2); }
 .palace[aria-pressed='true'] rect.bg { fill: var(--bronze-soft); }
 .dim { opacity: .5; transition: opacity 180ms ease-out; }
+/* Dark: warm hues at half opacity on near-black turn to mud; dim them toward grey instead. */
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .dim { opacity: .6; filter: saturate(.3); } }
+:root[data-theme='dark'] .dim { opacity: .6; filter: saturate(.3); }
 .chart-svg [role='button']:focus-visible { outline: none; }
 .chart-svg [role='button']:focus-visible > .focus-ring { stroke: var(--bronze); stroke-width: 2; }
 .hair { stroke-width: 1; vector-effect: non-scaling-stroke; }
@@ -281,6 +289,14 @@ details.advanced[open] { padding-bottom: 6px; }
 .tv-centre { position: relative; background: var(--surface); display: grid; place-items: center; overflow: hidden; }
 .tv-sun { width: 36px; height: 36px; display: block; margin: 0 auto 8px; color: var(--sun); }
 .tv-info { position: relative; text-align: center; padding: 16px; max-width: 280px; }
+/* Tam hợp triangle and xung chiếu line of the selected palace, drawn under the centre text. */
+.tv-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.tv-tri { fill: none; stroke: color-mix(in oklab, var(--sys-tuvi) 80%, transparent); stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.tv-opp { stroke: color-mix(in oklab, var(--bronze) 75%, transparent); stroke-width: 2; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
+.tv-cell.tam-hop { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--sys-tuvi) 70%, transparent); }
+.tv-cell.xung { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--bronze) 45%, transparent); }
+.tv-key-tri, .tv-key-opp { display: inline-block; width: 18px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 2px solid var(--sys-tuvi); }
+.tv-key-opp { border-top: 2px dashed var(--bronze); }
 .tv-cuc { font-size: 26px; font-weight: 700; color: var(--sys-tuvi); line-height: 1.1; }
 .tv-sub { font-size: 12px; color: var(--muted); margin-top: 6px; }
 .tv-facts { display: grid; grid-template-columns: auto auto; justify-content: center; gap: 2px 12px; font-size: 13px; margin-top: 10px; }

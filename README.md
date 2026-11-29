@@ -16,8 +16,8 @@ they disagree, with plain-language readings written for people who know nothing 
 3. **A Reading for Every Case** – Over 1,300 possible results, each with its own text; no "coming soon" placeholders.
 4. **Written for Beginners** – Plain Vietnamese: every term explained, one takeaway per reading, 109 Tử Vi stars glossed.
 5. **Easy to Scan** – Readings in colour-coded cards: summary first, a highlighted tip, the long explanation on tap.
-6. **Cross-System Synthesis** – A Đông Sơn drum chart shows where the five systems agree or disagree.
-7. **Đông Sơn Look** – Bronze palette balanced 70/20/10, one bright colour per system, light and dark themes, AA contrast.
+6. **Readable Charts** – A drum chart shows where the systems agree; tam hợp lines on Tử Vi; bold aspects on the wheel.
+7. **Đông Sơn Look** – Bronze palette balanced 70/20/10 in both light and dark themes, one bright colour per system, AA contrast.
 8. **Vietnamese Numerology** – Vowels follow Vietnamese (Y is always a vowel), with every addition step shown.
 9. **Private and Offline** – Runs fully in the browser: no server, no login, installable as an app.
 10. **Transparent and Safe** – Method and reliability pages; no accuracy scores, no health, money or death predictions.
@@ -176,7 +176,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/tuvi.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Tử Vi board with palace chips, ngũ hành colours and the plain-language panel</i></p>
+<p align="center"><i>Tử Vi board: tam hợp triangle and xung chiếu line for the selected palace, ngũ hành colours, plain-language panel</i></p>
 
 <p align="center">
   <img src="demo/western.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
@@ -184,7 +184,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/numerology.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Western natal wheel and Thần số học</i></p>
+<p align="center"><i>Western natal wheel with bold aspect lines, and Thần số học</i></p>
 
 <p align="center">
   <img src="demo/matrix.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
@@ -200,7 +200,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/phone-tuvi.png" height="600" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Phone, dark theme: the system colours brighten on the dark ground</i></p>
+<p align="center"><i>Phone, dark theme: near-black ground, bronze-brown shell, bright system colours (70/20/10)</i></p>
 
 ---
 

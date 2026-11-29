@@ -12,8 +12,19 @@ export const isHoa = (key: string) => /^Hoa(Loc|Quyen|Khoa|Ky)$/.test(key);
 
 interface Props { chart: TuviResult; selected: number; onSelect: (branch: number) => void }
 
+/** Where a palace's line meets the centre square (0–100 on each axis): the cell centre clamped to the square. */
+function anchor(branch: number) {
+  const [row, col] = CELL[branch]!;
+  const k = (v: number) => (v <= 1 ? 0 : v >= 4 ? 100 : v === 2 ? 25 : 75);
+  return { x: k(col), y: k(row) };
+}
+
 export function TuviBoard({ chart, selected, onSelect }: Props) {
   const starStyle = (key: string, element: string) => (isHoa(key) ? undefined : { color: EL_VAR[element] });
+  // Tam hợp: the selected palace and the two four branches away; xung chiếu: the one opposite.
+  const tamHop = [selected, (selected + 4) % 12, (selected + 8) % 12];
+  const xung = (selected + 6) % 12;
+  const tri = tamHop.map(anchor), opp = anchor(xung);
   return (
     <>
       <div className="tuvi-board" role="group" aria-label="Lá số Tử Vi, 12 cung">
@@ -21,8 +32,9 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
           const [row, col] = CELL[p.branch]!;
           const good = p.stars.filter((s) => s.kind < 10), bad = p.stars.filter((s) => s.kind >= 10);
           const on = p.branch === selected, menh = p.branch === chart.menhPalace;
+          const rel = on ? ' on' : tamHop.includes(p.branch) ? ' tam-hop' : p.branch === xung ? ' xung' : '';
           return (
-            <button key={p.branch} type="button" className={`tv-cell${on ? ' on' : ''}`} style={{ gridRow: row, gridColumn: col }}
+            <button key={p.branch} type="button" className={`tv-cell${rel}`} style={{ gridRow: row, gridColumn: col }}
               aria-pressed={on} onClick={() => onSelect(p.branch)}>
               <span className="tv-head">
                 <b className={`tv-chip${menh ? ' menh' : ''}`}>{p.name}{p.isBody ? ' · Thân' : ''}</b>
@@ -42,6 +54,10 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
           );
         })}
         <div className="tv-centre" style={{ gridRow: '2 / 4', gridColumn: '2 / 4' }}>
+          <svg className="tv-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <polygon points={tri.map((a) => `${a.x},${a.y}`).join(' ')} className="tv-tri" />
+            <line x1={tri[0]!.x} y1={tri[0]!.y} x2={opp.x} y2={opp.y} className="tv-opp" />
+          </svg>
           <div className="tv-info">
             <DrumMark detail="small" className="tv-sun" />
             <div className="tv-cuc">{chart.cuc.name}</div>
@@ -64,6 +80,8 @@ export function TuviBoard({ chart, selected, onSelect }: Props) {
         {Object.entries(EL_VAR).map(([el, v]) => <span key={el}><i className="dot" style={{ background: v }} />{el}</span>)}
         <span><b className="tv-chip">Tên cung</b>lĩnh vực</span>
         <span style={{ color: 'var(--bronze)', fontWeight: 600 }}>Tứ Hóa</span>
+        <span><i className="tv-key-tri" aria-hidden="true" />tam hợp</span>
+        <span><i className="tv-key-opp" aria-hidden="true" />xung chiếu</span>
       </div>
     </>
   );

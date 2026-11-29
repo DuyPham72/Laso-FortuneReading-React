@@ -29,7 +29,8 @@ for (const n of pages) {
     const r = raw[i] / 255, g = raw[i + 1] / 255, bl = raw[i + 2] / 255;
     const mx = Math.max(r, g, bl), mn = Math.min(r, g, bl), l = (mx + mn) / 2, c = mx - mn;
     if (!dark(n)) { if (l < 0.32 && c < 0.25) sec++; else if (c < 0.12) neu++; else acc++; }
-    else { if (l < 0.11 && c < 0.12) neu++; else if (c < 0.12) sec++; else acc++; }
+    // Dark: near-black ground/cards and cream text are dominant; the warm bronze-brown shell is secondary.
+    else { if (l < 0.16 && c < 0.07) neu++; else if (l < 0.36 && c < 0.3) sec++; else if (c < 0.12) neu++; else acc++; }
   }
   const tot = neu + sec + acc, pc = (x) => Math.round((x / tot) * 100);
   console.log(`${n.padEnd(24)} dominant ${pc(neu)}%  secondary ${pc(sec)}%  accent ${pc(acc)}%`);
