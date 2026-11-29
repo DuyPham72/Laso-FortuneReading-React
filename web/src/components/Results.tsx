@@ -77,19 +77,31 @@ function Synthesis({ result }: { result: ComputeResult }) {
         <div className="legend drum-key" aria-label="Cách đọc mặt trống">
           <span><i className="key-cell" style={{ opacity: 0.22 }} /><i className="key-cell" style={{ opacity: 0.58 }} /><i className="key-cell" style={{ opacity: 0.92 }} />ô càng đậm, càng nhiều hệ thống nói giống nhau</span>
           <span><i className="key-agree" />cùng hướng</span>
-          <span><i className="key-diff" />trái ngược</span>
           <span><b className="key-count">· 1</b>số điểm cùng hướng</span>
         </div>
         <ul className="theme-list" aria-label="Chủ đề">{result.synthesis.map((x) => <li key={x.theme}><button type="button" aria-pressed={x.theme === sel} onClick={() => setSel(x.theme)}>{THEME_SHORT[x.theme]}</button></li>)}</ul>
       </div>
       <section className="panel" aria-live="polite">
+        <div className="agree-card">
+          <h2 className="agree-title">Cùng hướng ở 9 chủ đề</h2>
+          <p className="agree-note">Nét được ít nhất ba hệ thống cùng nói tới trong một chủ đề. Bấm một chủ đề để xem luận giải.</p>
+          <ul className="agree-list">
+            {result.synthesis.map((x) => (
+              <li key={x.theme} className={x.theme === sel ? 'on' : ''}>
+                <button type="button" className="agree-theme" aria-pressed={x.theme === sel} onClick={() => setSel(x.theme)}>{THEME_SHORT[x.theme]}</button>
+                <div className="agree-items">
+                  {x.convergent.length
+                    ? x.convergent.map((c) => <p key={c.label}><b>{c.text}</b> <span>— {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}</span></p>)
+                    : <p className="agree-none">chưa có</p>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
         <header className="panel-head">
           <h2>{THEMES[sel]}</h2>
           <p className="lead">Mỗi lát trên mặt trống là một chủ đề, mỗi vòng là một hệ thống (ngoài cùng là Tử Vi). Bấm một lát để xem các hệ thống nói gì.</p>
         </header>
-        {t.convergent.map((c) => <p key={c.label} className="callout"><b>Cùng hướng: {c.text}</b> — {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}.</p>)}
-        {t.divergent.map((d) => <p key={d.a.label + d.b.label} className="callout diff"><b>Khác nhau:</b> {d.a.text} ({d.a.systems.map((s) => SYSTEM_META[s].label).join(', ')}) và {d.b.text} ({d.b.systems.map((s) => SYSTEM_META[s].label).join(', ')}).</p>)}
-        {items.length > 0 && !t.convergent.length && <p className="callout">Chủ đề này chưa có điểm cùng hướng.</p>}
         {!items.length && <p className="hint">Chưa hệ thống nào có luận giải cho chủ đề này.</p>}
         <Readings items={items} showSystem />
         <p className="hint" style={{ marginTop: 16 }}>{SYNTHESIS_NOTE}</p>

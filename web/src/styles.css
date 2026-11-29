@@ -129,7 +129,6 @@ button, input, select { font: inherit; color: inherit; }
 .callout { border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); padding: 12px 14px; font-size: 14px; margin-bottom: 10px; }
 .callout b { color: var(--bronze); }
 .callout.warn { background: var(--warn-bg); color: var(--warn-ink); border-color: transparent; }
-.callout.diff b { color: var(--ink); }
 
 /* Readings: one band per reading, tinted with its system's hue (flat: no border, no shadow). The summary leads,
    the takeaway stands out, the longer explanation opens on demand. */
@@ -420,9 +419,24 @@ table.data.age-cycle th, table.data.age-cycle td { padding: 6px 4px; }
 .drum-key { justify-content: center; gap: 6px 16px; margin-top: 10px; font-size: 13px; color: var(--muted); }
 .drum-key > span { display: inline-flex; align-items: center; gap: 6px; }
 .key-cell { width: 12px; height: 12px; border-radius: 2px; background: var(--sys-tuvi); display: inline-block; margin-right: -4px; }
-.key-agree, .key-diff { position: relative; width: 18px; height: 12px; display: inline-block; }
-.key-agree::before, .key-diff::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 2.5px solid var(--bronze); transform: translateY(-50%); }
-.key-agree::after, .key-diff::after { content: ''; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; border-radius: 50%; background: var(--bronze); transform: translate(-50%, -50%); }
-.key-diff::before { border-top: 1.5px solid var(--ink); }
-.key-diff::after { background: var(--surface); border: 2px solid var(--ink); box-sizing: border-box; }
+.key-agree { position: relative; width: 18px; height: 12px; display: inline-block; }
+.key-agree::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 2.5px solid var(--bronze); transform: translateY(-50%); }
+.key-agree::after { content: ''; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; border-radius: 50%; background: var(--bronze); transform: translate(-50%, -50%); }
 .key-count { color: var(--bronze); font-weight: 700; }
+
+/* "Cùng hướng ở 9 chủ đề": every theme's agreements at once; the selected theme's row is lit. */
+.agree-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px 8px; margin-bottom: 16px; }
+.agree-title { font-size: 20px !important; font-weight: 800; letter-spacing: -0.01em; margin-bottom: 2px !important; }
+.agree-note { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+.agree-list { list-style: none; padding: 0; margin: 0; }
+.agree-list li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 7px 8px; margin: 0 -8px; border-top: 1px solid var(--line); border-radius: 6px; }
+.agree-list li:first-child { border-top: 0; }
+.agree-list li.on { background: color-mix(in oklab, var(--bronze-soft) 65%, var(--surface)); border-top-color: transparent; }
+.agree-list li.on + li { border-top-color: transparent; }
+.agree-theme { border: 0; background: none; padding: 0; text-align: left; font-weight: 700; font-size: 14px; color: var(--ink); cursor: pointer; }
+.agree-theme:hover { text-decoration: underline; text-underline-offset: 3px; }
+.agree-items p { font-size: 14px; line-height: 1.45; }
+.agree-items b { color: var(--bronze); font-weight: 700; }
+.agree-items span { color: var(--muted); }
+.agree-none { color: var(--muted); }
+@media (max-width: 640px) { .agree-list li { grid-template-columns: 78px minmax(0, 1fr); gap: 8px; } }
