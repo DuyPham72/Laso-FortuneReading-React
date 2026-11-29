@@ -14,7 +14,7 @@ const desk = await b.newPage({ viewport: { width: 1280, height: 860 }, deviceSca
 await fill(desk); await desk.screenshot({ path: 'demo/form.png' });
 await desk.getByRole('button', { name: 'Lập lá số' }).click(); await desk.locator('.drum, svg.chart-svg').first().waitFor(); await desk.waitForTimeout(600);
 await desk.screenshot({ path: 'demo/overview.png' });
-for (const [tab, file] of [['Tử Vi', 'tuvi'], ['Bản đồ sao', 'western'], ['Bát Tự', 'bazi'], ['Ma Trận Định Mệnh', 'matrix']]) {
+for (const [tab, file] of [['Tử Vi', 'tuvi'], ['Bản đồ sao', 'western'], ['Thần số học', 'numerology'], ['Ma Trận Định Mệnh', 'matrix'], ['Bát Tự', 'bazi']]) {
   await desk.getByRole('tab', { name: new RegExp(tab) }).first().click(); await desk.waitForTimeout(700);
   await desk.screenshot({ path: `demo/${file}.png` });
 }

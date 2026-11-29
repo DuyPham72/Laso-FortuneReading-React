@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { SYNTHESIS_NOTE, THEMES, type Theme } from '@laso/readings/vocab';
 import type { ComputeResult } from '../services/compute.worker';
 import { SYSTEM_META, TABS, RING_ORDER, fmtDeg, type TabId } from '../services/systems';
@@ -71,7 +71,7 @@ function Synthesis({ result }: { result: ComputeResult }) {
     <div className="split">
       <div className="chart-col">
         <DrumFace themes={result.synthesis} selected={sel} onSelect={setSel} centre={`${l.day}/${l.month}${l.leap ? 'N' : ''}`} centreSub={`âm lịch ${l.year}`} showLabels={false} />
-        <div className="chart-tools"><div className="legend">{RING_ORDER.map((s) => <span key={s}><i className="dot" style={{ background: SYSTEM_META[s].color }} />{SYSTEM_META[s].label}</span>)}</div></div>
+        <div className="chart-tools"><div className="legend legend-pills">{RING_ORDER.map((s) => <span key={s} style={{ '--c': SYSTEM_META[s].color } as CSSProperties}><i className="dot" />{SYSTEM_META[s].label}</span>)}</div></div>
         <ul className="theme-list" aria-label="Chủ đề">{result.synthesis.map((x) => <li key={x.theme}><button type="button" aria-pressed={x.theme === sel} onClick={() => setSel(x.theme)}>{THEME_SHORT[x.theme]}</button></li>)}</ul>
       </div>
       <section className="panel" aria-live="polite">
@@ -98,7 +98,7 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
     <div className="split">
       <div className="chart-col">
         <Wheel chart={w} selected={sel} onSelect={setSel} showConstruction={build} />
-        <div className="legend" style={{ justifyContent: 'center', marginTop: 8 }} aria-label="Màu các cung theo nguyên tố"><span>Màu cung theo nguyên tố:</span>{ELEMENT_NAME.map((n, i) => <span key={n}><i className="dot" style={{ background: ELEMENT_FILL[i] }} />{n}</span>)}</div>
+        <div className="legend legend-pills" style={{ justifyContent: 'center', marginTop: 8 }} aria-label="Màu các cung theo nguyên tố"><span className="legend-title">Màu cung theo nguyên tố:</span>{ELEMENT_NAME.map((n, i) => <span key={n} style={{ '--c': ELEMENT_FILL[i] } as CSSProperties}><i className="dot" />{n}</span>)}</div>
         <div className="chart-tools">
           <label className="switch"><input type="checkbox" checked={build} onChange={(e) => setBuild(e.target.checked)} disabled={!w.angles} />Hiện đường dựng (ASC, MC, vạch 10°)</label>
           <label>Hệ nhà{' '}<select value={opts.houseSystem} onChange={(e) => onOpts({ ...opts, houseSystem: e.target.value as ChartOptions['houseSystem'] })} style={{ width: 'auto', minHeight: 34 }}>

@@ -296,8 +296,15 @@ td.dm .pl-big { color: var(--sys-bazi); }
 .theme-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
 .theme-list button { border: 1px solid var(--line-strong); background: var(--surface); border-radius: 20px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
 .theme-list button[aria-pressed='true'] { background: var(--bronze); color: var(--bronze-ink); border-color: var(--bronze); font-weight: 600; }
+/* Legend: one pill per system, tinted with its hue (as the readings), ink text so it reads at a glance. */
 .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--muted); }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend-pills { gap: 6px 8px; font-size: 13px; font-weight: 500; color: var(--ink); }
+.legend-pills > span.legend-title { color: var(--muted); font-weight: 400; background: none; padding: 0; }
+.legend-pills > span { --vivid: var(--c); --vivid: oklch(from var(--c) l calc(c * 1.7) h); display: inline-flex; align-items: center; gap: 7px; padding: 3px 11px 3px 9px; border-radius: 20px; background: color-mix(in oklab, var(--vivid) 18%, #fff); }
+.legend-pills > span .dot { width: 10px; height: 10px; background: var(--vivid) !important; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .legend-pills > span { background: color-mix(in oklab, var(--vivid) 24%, var(--surface)); } }
+:root[data-theme='dark'] .legend-pills > span { background: color-mix(in oklab, var(--vivid) 24%, var(--surface)); }
 .linklike { background: none; border: 0; padding: 0; color: var(--bronze); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: inherit; }
 
 /* chart labels scale up on small screens (sizes are in SVG units) */

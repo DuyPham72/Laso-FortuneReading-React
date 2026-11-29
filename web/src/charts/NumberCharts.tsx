@@ -29,9 +29,9 @@ export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; sel
       <g role="button" tabIndex={0} aria-pressed={selected === 'lifePath'} style={{ cursor: 'pointer' }}
         onClick={() => onSelect('lifePath')} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect('lifePath'); } }}>
         <circle cx={C} cy={C} r={104} fill="var(--shell)" />
-        <DrumSun cx={C} cy={C} rOut={98} rIn={62} />
-        <circle cx={C} cy={C} r={60} fill="var(--shell)" />
-        <text x={C} y={C + 12} textAnchor="middle" fontSize={50} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{r.lifePath.display}</text>
+        <DrumSun cx={C} cy={C} rOut={100} rIn={68} />
+        <circle cx={C} cy={C} r={66} fill="var(--shell)" />
+        <text x={C} y={C + 12} textAnchor="middle" fontSize={r.lifePath.display.length > 2 ? 36 : 50} fontWeight={700} className="svg-text" style={{ fill: 'var(--shell-ink)' }}>{r.lifePath.display}</text>
         <text x={C} y={C + 34} textAnchor="middle" fontSize={11} className="svg-text" style={{ fill: 'var(--shell-muted)' }}>Đường đời</text>
       </g>
     </svg>

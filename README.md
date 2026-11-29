@@ -1,7 +1,7 @@
 # Five Systems of Vietnamese Fortune Reading in One Private Web App
-**Laso** is a free, Vietnamese-first web app that draws and explains a person's **Western natal chart**, **Tử Vi**
-(Vietnamese school), **Bát Tự**, **Thần số học** (Pythagorean numerology) and **Ma Trận Định Mệnh** (Destiny
-Matrix) from one birth form.
+**Laso** is a free, Vietnamese-first web app that draws and explains a person's **Tử Vi** (Vietnamese school),
+**Western natal chart**, **Thần số học** (Pythagorean numerology), **Ma Trận Định Mệnh** (Destiny Matrix) and
+**Bát Tự** from one birth form.
 
 **Private by design**. Every calculation runs in the browser. There is no server, no database, no login and no
 analytics; the birth data never leaves the device. A **Tổng hợp** view shows where the five systems agree and where
@@ -11,12 +11,15 @@ they disagree, with plain-language readings written for people who know nothing 
 
 ## Project Features
 
-1. **Five Systems, One Form** – Bản đồ sao, Tử Vi, Bát Tự, Thần số học and Ma Trận Định Mệnh from one birth date.
+1. **Five Systems, One Form** – Tử Vi, Bản đồ sao, Thần số học, Ma Trận Định Mệnh and Bát Tự from one birth date.
 2. **Accurate Lunar Calendar** – Computed from astronomy, with Vietnam's historical time zones.
-3. **Tử Vi for Beginners** – Ngũ hành colours, palace chips and a plain-language explanation for every palace.
-4. **Cross-System Synthesis** – A Đông Sơn drum chart shows where the five systems agree or disagree.
-5. **Private and Offline** – Runs fully in the browser: no server, no login, installable as an app.
-6. **Transparent and Safe** – Method and reliability pages; no accuracy scores, no health, money or death predictions.
+3. **A Reading for Every Case** – Over 1,300 possible results, each with its own text; no "coming soon" placeholders.
+4. **Written for Beginners** – Plain Vietnamese: every term explained, one takeaway per reading, 109 Tử Vi stars glossed.
+5. **Easy to Scan** – Readings in colour-coded cards: summary first, a highlighted tip, the long explanation on tap.
+6. **Cross-System Synthesis** – A Đông Sơn drum chart shows where the five systems agree or disagree.
+7. **Vietnamese Numerology** – Vowels follow Vietnamese (Y is always a vowel), with every addition step shown.
+8. **Private and Offline** – Runs fully in the browser: no server, no login, installable as an app.
+9. **Transparent and Safe** – Method and reliability pages; no accuracy scores, no health, money or death predictions.
 
 ---
 
@@ -36,27 +39,27 @@ laso/
 │       ├── App.tsx              # Routing, header, share panel
 │       ├── main.tsx             # Entry point, service worker registration
 │       ├── styles.css           # Design tokens, light and dark theme
-│       ├── components/          # Birth form, result tabs, reading cards
-│       ├── charts/              # SVG charts: drum face, natal wheel, Tử Vi board, Bát Tự pillars, Ma Trận Định Mệnh
+│       ├── components/          # Birth form, result tabs, colour-coded reading cards
+│       ├── charts/              # SVG charts: drum face, Tử Vi board, natal wheel, numerology drum, Ma Trận, Bát Tự
 │       ├── pages/               # Phương pháp, Về độ tin cậy
 │       └── services/
 │           ├── compute.worker.ts# Runs every engine in a Web Worker
 │           ├── useCompute.ts    # React hook for the worker
 │           ├── storage.ts       # localStorage + share-link encoding
 │           ├── shareImage.ts    # Summary PNG drawn on a canvas
-│           └── systems.ts       # Tab and colour metadata per system
+│           └── systems.ts       # Tab order, ring order and colour per system
 │
 ├── engines/                     # THE CALCULATION ENGINES (pure TypeScript, zod-validated output)
 │   └── src/
 │       ├── time/                # Vietnamese lunar calendar, historical time zones, true solar time, places
+│       ├── tuvi/                # Tử Vi: palaces, 109 stars, brightness, Tứ Hóa, đại/tiểu hạn
 │       ├── western/             # Planets, nodes, Lilith, houses (Placidus, Equal, Whole Sign)
-│       ├── tuvi/                # Tử Vi: palaces, 100+ stars, brightness, Tứ Hóa, đại/tiểu hạn
-│       ├── bazi/                # Four pillars from exact solar terms, ten gods, đại vận
-│       ├── numerology/          # Life path, expression, soul urge, birth grid, personal year
-│       └── matrix/              # Destiny Matrix points, love/money lines, chakra table, age cycle
+│       ├── numerology/          # 7 core numbers, karmic debt, birth grid and arrows, personal year
+│       ├── matrix/              # Destiny Matrix points, love/money lines, chakra table, age cycle
+│       └── bazi/                # Four pillars from exact solar terms, ten gods, đại vận
 │
 ├── readings/                    # THE INTERPRETATION TEXTS (see readings/README.md)
-│   ├── data/                    # Readings per system (JSON) + Tử Vi glossary for beginners
+│   ├── data/                    # Readings per system (JSON) + Tử Vi glossary (12 palaces, 109 stars)
 │   └── src/
 │       ├── rules.ts             # Turns engine results into reading keys
 │       ├── index.ts             # Lookup with fallbacks, cross-system synthesis
@@ -84,11 +87,11 @@ Every engine is checked by golden tests against an independent source.
 | Engines | Functions | Checked against |
 |---|---|---|
 | Lunar calendar | Vietnamese lunar date, leap months, Tết | Hồ Ngọc Đức's tables, lunar-javascript, @nghiavuive/lunar_date_vi |
-| Western chart | Planets, nodes, Lilith, houses | Swiss Ephemeris (dev only, not shipped) |
 | Tử Vi | Every star's palace, brightness, palaces, hạn | 40 charts from [tuvi.cohoc.net](https://tuvi.cohoc.net), lasotuvi, iztro |
-| Bát Tự | Pillars, solar terms, đại vận | lunar-javascript |
-| Thần số học | Core numbers, birth grid | Hand-worked examples |
+| Western chart | Planets, nodes, Lilith, houses | Swiss Ephemeris (dev only, not shipped) |
+| Thần số học | 7 core numbers, karmic debt, birth grid | Hand-worked Vietnamese worksheets (3 people, every step) |
 | Ma Trận Định Mệnh | All points, love/money lines, chakra table, age cycle | 13 charts from [bandosao.me](https://bandosao.me/matrix-ca-nhan) |
+| Bát Tự | Pillars, solar terms, đại vận | lunar-javascript |
 
 Reference charts were fetched with made-up birth dates only (`tools/reference-charts/`).
 
@@ -113,9 +116,11 @@ Reference charts were fetched with made-up birth dates only (`tools/reference-ch
 
 | Check | Result |
 |---|---|
-| Unit, golden and property tests | 402 passing |
+| Unit, golden and property tests | 588 passing |
 | End-to-end tests (desktop + phone, real CSP, offline) | 18 passing |
+| Reading coverage | 1,324 / 1,324 possible results have their own text |
 | Tử Vi vs tuvi.cohoc.net | 40 / 40 charts match on every star position |
+| Thần số học vs hand-worked worksheets | 3 / 3 people match on all 7 numbers |
 | Ma Trận Định Mệnh vs bandosao.me | 13 / 13 charts match on every point |
 | Lighthouse (mobile) | Performance 90–95, Accessibility 100, Best Practices 100, SEO 100 |
 
@@ -164,7 +169,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/overview.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Tổng hợp: the drum face shows each theme across the five systems</i></p>
+<p align="center"><i>Tổng hợp: the drum face shows each theme across the five systems; readings in colour-coded cards</i></p>
 
 <p align="center">
   <img src="demo/tuvi.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
@@ -175,16 +180,18 @@ npm run dev          # http://localhost:5173
 <p align="center">
   <img src="demo/western.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
   &nbsp;&nbsp;&nbsp;
+  <img src="demo/numerology.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
+</p>
+
+<p align="center"><i>Western natal wheel and Thần số học</i></p>
+
+<p align="center">
+  <img src="demo/matrix.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
+  &nbsp;&nbsp;&nbsp;
   <img src="demo/bazi.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Western natal wheel and Bát Tự pillars</i></p>
-
-<p align="center">
-  <img src="demo/matrix.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
-</p>
-
-<p align="center"><i>Ma Trận Định Mệnh</i></p>
+<p align="center"><i>Ma Trận Định Mệnh and Bát Tự pillars</i></p>
 
 <p align="center">
   <img src="demo/phone-overview.png" height="600" style="border-radius:12px; border:1px solid #ddd;" />

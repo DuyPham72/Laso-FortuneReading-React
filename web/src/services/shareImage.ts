@@ -1,12 +1,13 @@
 // Summary card (1080×1350 PNG) drawn on a canvas in the browser; nothing is uploaded.
 import type { ComputeResult } from './compute.worker';
 import { drumMark, sunPath } from '../charts/drum';
+import { RING_ORDER, SYSTEM_META } from './systems';
 
 const W = 1080, H = 1350;
 const C = { ground: '#e7e4dd', surface: '#f3f1ec', ink: '#1f1b17', muted: '#5f564d', shell: '#2f2a24', shellInk: '#efe9df', sun: '#b07a3c', bronze: '#9c5f24' };
-const SYS: [keyof ComputeResult['synthesis'][number]['bySystem'], string, string][] = [
-  ['western', '#4f6787', 'Bản đồ sao'], ['tuvi', '#3f7f6b', 'Tử Vi'], ['bazi', '#8a4a2a', 'Bát Tự'], ['numerology', '#8a6d20', 'Thần số học'], ['matrix', '#9b5f63', 'Ma Trận Định Mệnh'],
-];
+// Light-theme system hues (the canvas has no CSS variables). Rings and lines follow RING_ORDER, the tab order.
+const HUE: Record<string, string> = { western: '#4f6787', tuvi: '#3f7f6b', bazi: '#8a4a2a', numerology: '#8a6d20', matrix: '#9b5f63' };
+const SYS = RING_ORDER.map((s) => [s, HUE[s]!, SYSTEM_META[s].label] as const);
 const FONT = "'Be Vietnam Pro', system-ui, sans-serif";
 
 /** The 14-ray drum star, in the current fill colour. */
@@ -56,26 +57,30 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
     });
     ctx.strokeStyle = C.surface; ctx.lineWidth = 3; ctx.beginPath();
     ctx.moveTo(cx + rIn * Math.cos(a0), cy + rIn * Math.sin(a0)); ctx.lineTo(cx + (rOut + 40) * Math.cos(a0), cy + (rOut + 40) * Math.sin(a0)); ctx.stroke();
-    const mid = a0 + step / 2;
+    const mid = a0 + step / 2, lx = cx + (rOut + 20) * Math.cos(mid), ly = cy + (rOut + 20) * Math.sin(mid);
+    const lower = Math.sin(mid) > 0.0001;
+    ctx.save(); ctx.translate(lx, ly); ctx.rotate(mid + Math.PI / 2 + (lower ? Math.PI : 0));
     ctx.fillStyle = C.ink; ctx.font = `600 22px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    ctx.fillText(SHORT[t.theme] ?? t.title, cx + (rOut + 20) * Math.cos(mid), cy + (rOut + 20) * Math.sin(mid));
+    ctx.fillText(SHORT[t.theme] ?? t.title, 0, 0);
+    ctx.restore();
   });
   ctx.fillStyle = C.shell; ctx.beginPath(); ctx.arc(cx, cy, rIn, 0, Math.PI * 2); ctx.fill();
   ctx.strokeStyle = C.sun; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.arc(cx, cy, 100, 0, Math.PI * 2); ctx.stroke();
-  ctx.fillStyle = C.sun; sun(ctx, cx, cy, 90, 46);
-  ctx.fillStyle = C.shell; ctx.beginPath(); ctx.arc(cx, cy, 44, 0, Math.PI * 2); ctx.fill();
-  ctx.fillStyle = C.shellInk; ctx.font = `700 28px ${FONT}`; ctx.fillText(`${m.lunar.day}/${m.lunar.month}`, cx, cy);
+  ctx.fillStyle = C.sun; sun(ctx, cx, cy, 96, 60);
+  ctx.fillStyle = C.shell; ctx.beginPath(); ctx.arc(cx, cy, 58, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = C.shellInk; ctx.font = `700 30px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(`${m.lunar.day}/${m.lunar.month}`, cx, cy);
 
   // one line per system
   const sun_ = r.western.positions.find((p) => p.body === 'Sun')!;
   const menh = r.tuvi?.palaces[r.tuvi.menhPalace];
-  const lines: [string, string, string][] = [
-    ['#4f6787', 'Bản đồ sao', `Mặt Trời ở ${sun_.signName}${r.western.angles ? ` · Cung Mọc ${SIGNS[Math.floor(r.western.angles.asc / 30)]}` : ''}`],
-    ['#3f7f6b', 'Tử Vi', r.tuvi && menh ? `Mệnh ${menh.majorStars.map((s) => s.name).join(', ') || 'vô chính diệu'} · ${r.tuvi.cuc.name}` : 'Cần giờ sinh'],
-    ['#8a4a2a', 'Bát Tự', `Nhật chủ ${r.bazi.dayMaster.stem} ${r.bazi.dayMaster.element} · ${r.bazi.strength.verdict}`],
-    ['#8a6d20', 'Thần số học', r.numerology ? `Đường đời ${r.numerology.lifePath.value}` : 'Cần họ tên'],
-    ['#9b5f63', 'Ma Trận Định Mệnh', `Năng lượng trung tâm ${r.matrix.E.value}`],
-  ];
+  const text: Record<string, string> = {
+    tuvi: r.tuvi && menh ? `Mệnh ${menh.majorStars.map((s) => s.name).join(', ') || 'không có sao chính'} · ${r.tuvi.cuc.name}` : 'Cần giờ sinh',
+    western: `Mặt Trời ở ${sun_.signName}${r.western.angles ? ` · Cung Mọc ${SIGNS[Math.floor(r.western.angles.asc / 30)]}` : ''}`,
+    numerology: r.numerology ? `Đường đời ${r.numerology.lifePath.display} · Sứ mệnh ${r.numerology.expression.display}` : 'Cần họ tên',
+    matrix: `Năng lượng trung tâm ${r.matrix.E.value}`,
+    bazi: `Nhật chủ ${r.bazi.dayMaster.stem} ${r.bazi.dayMaster.element} · ${r.bazi.strength.verdict}`,
+  };
+  const lines = SYS.map(([s, color, label]) => [color, label, text[s]!] as const);
   ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
   ctx.font = `500 24px ${FONT}`;
   const col = 104 + Math.max(...lines.map(([, label]) => ctx.measureText(label).width)) + 28;
