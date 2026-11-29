@@ -123,15 +123,19 @@ button, input, select { font: inherit; color: inherit; }
 /* Readings: one band per reading, tinted with its system's hue (flat: no border, no shadow). The summary leads,
    the takeaway stands out, the longer explanation opens on demand. */
 .readings { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-.reading { --sys: var(--bronze); --tint: color-mix(in oklab, var(--sys) 10%, var(--surface)); --sys-ink: color-mix(in oklab, var(--sys) 72%, var(--ink));
+/* --vivid lifts the earthy system hue's chroma for fills; --tint-base is white in light mode (clean pastel) and the
+   surface in dark mode. Text keeps the darker --sys-ink for contrast. */
+.reading { --sys: var(--bronze); --vivid: var(--sys); --vivid: oklch(from var(--sys) l calc(c * 1.7) h); --tint-base: #fff;
+  --tint: color-mix(in oklab, var(--vivid) 14%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 26%, var(--tint-base));
+  --sys-ink: color-mix(in oklab, var(--sys) 78%, var(--ink));
   background: var(--tint); border-radius: var(--radius-md, 6px); padding: 16px 18px 14px; max-width: 72ch; }
 .reading h3 { display: flex; align-items: baseline; gap: 10px; font-size: 17px; font-weight: 650; line-height: 1.35; text-wrap: balance; }
-.reading h3 .dot { background: var(--sys); transform: translateY(-2px); }
+.reading h3 .dot { background: var(--vivid); transform: translateY(-2px); }
 .reading .ctx { display: flex; flex-wrap: wrap; gap: 2px 12px; margin: 2px 0 0 19px; font-size: 13px; color: var(--muted); }
 .reading .ctx-sys { color: var(--sys-ink); font-weight: 600; }
 .reading-summary { margin: 10px 0 0; font-size: 16px; font-weight: 500; line-height: 1.5; color: var(--ink); text-wrap: pretty; }
 .takeaway { display: flex; gap: 10px; align-items: flex-start; margin: 12px 0 0; padding: 10px 12px; border-radius: var(--radius-sm, 4px);
-  background: color-mix(in oklab, var(--sys) 16%, var(--surface)); font-size: 15px; line-height: 1.5; color: var(--ink); }
+  background: var(--tint-strong); font-size: 15px; line-height: 1.5; color: var(--ink); }
 .takeaway b { display: block; font-size: 13px; font-weight: 650; color: var(--sys-ink); }
 .takeaway-icon { flex: none; width: 20px; height: 20px; margin-top: 1px; color: var(--sys-ink); }
 .reading-more { margin-top: 8px; }
@@ -143,7 +147,9 @@ button, input, select { font: inherit; color: inherit; }
 .reading-more p { margin: 2px 0 4px; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
 .reading .pending { margin-top: 8px; font-size: 13px; color: var(--muted); font-style: italic; }
 .reading-labels { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-.reading .label { font-size: 12px; border-radius: 20px; padding: 2px 10px; color: var(--sys-ink); background: color-mix(in oklab, var(--sys) 18%, var(--surface)); }
+.reading .label { font-size: 12px; border-radius: 20px; padding: 2px 10px; color: var(--sys-ink); background: var(--tint-strong); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .reading { --tint-base: var(--surface); --tint: color-mix(in oklab, var(--vivid) 16%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 28%, var(--tint-base)); --sys-ink: color-mix(in oklab, var(--vivid) 75%, var(--ink)); } }
+:root[data-theme='dark'] .reading { --tint-base: var(--surface); --tint: color-mix(in oklab, var(--vivid) 16%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 28%, var(--tint-base)); --sys-ink: color-mix(in oklab, var(--vivid) 75%, var(--ink)); }
 @media (max-width: 640px) {
   .reading { padding: 14px 14px 12px; }
   .reading h3 { font-size: 16px; }

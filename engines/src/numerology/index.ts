@@ -16,11 +16,12 @@ export const NumerologyInput = z.object({
   options: z.object({
     /** 'sum-all': add every digit of dd/mm/yyyy (common in Vietnamese books). 'reduce-parts': reduce day, month, year first. */
     lifePath: z.enum(['sum-all', 'reduce-parts']).default('sum-all'),
-    /** 'auto' (default): Y is a vowel only when its name part has no other vowel (LY, MY; but NGUYEN, DUY: consonant).
-     *  'vowel' / 'consonant': always. */
-    y: z.enum(['auto', 'vowel', 'consonant']).default('auto'),
+    /** 'vowel' (default): Y is always a vowel, as in Vietnamese (a ă â e ê i o ô ơ u ư y), so DUY, NGUYỄN, THÙY
+     *  count it with the vowels. 'auto': English-style, a vowel only when its name part has no other vowel
+     *  (the Thần-số-học.pdf worked example). 'consonant': always a consonant. */
+    y: z.enum(['auto', 'vowel', 'consonant']).default('vowel'),
     keepMasters: z.boolean().default(true),
-  }).default({ lifePath: 'sum-all', y: 'auto', keepMasters: true }),
+  }).default({ lifePath: 'sum-all', y: 'vowel', keepMasters: true }),
 });
 export type NumerologyInput = z.input<typeof NumerologyInput>;
 

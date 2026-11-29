@@ -76,7 +76,7 @@ function Synthesis({ result }: { result: ComputeResult }) {
       </div>
       <section className="panel" aria-live="polite">
         <h2>{THEMES[sel]}</h2>
-        <p className="lead">Các hệ thống nói gì về cùng một chủ đề. Vòng ngoài cùng là Bản đồ sao, vòng trong cùng là Ma Trận Định Mệnh.{t.convergent.length ? ' Vạch đồng trên mặt trống nối các hệ thống cùng hướng.' : ''}</p>
+        <p className="lead">Các hệ thống nói gì về cùng một chủ đề. Các vòng xếp theo thứ tự tab: ngoài cùng là Tử Vi, trong cùng là Bát Tự.{t.convergent.length ? ' Vạch đồng trên mặt trống nối các hệ thống cùng hướng.' : ''}</p>
         {t.convergent.map((c) => <p key={c.label} className="callout"><b>Cùng hướng: {c.text}</b> — {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}.</p>)}
         {t.divergent.map((d) => <p key={d.a.label + d.b.label} className="callout diff"><b>Khác nhau:</b> {d.a.text} ({d.a.systems.map((s) => SYSTEM_META[s].label).join(', ')}) và {d.b.text} ({d.b.systems.map((s) => SYSTEM_META[s].label).join(', ')}).</p>)}
         {items.length > 0 && !t.convergent.length && <p className="callout">Ở chủ đề này chưa có ba hệ thống nào cùng hướng{t.divergent.length ? '' : ', và cũng không có nhận định trái ngược'}.</p>}
@@ -292,7 +292,7 @@ function NumerologyTab({ result, onEdit }: { result: ComputeResult; onEdit: () =
           : <p className="hint">Không có số nợ nghiệp (13, 14, 16, 19) trong các chỉ số chính.</p>}
         <h3 className="section-title">Mũi tên</h3>
         <Readings items={result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith('Mũi tên'))} />
-        <HowBox lines={[`Tên đã chuẩn hoá: ${n.normalizedName} (bỏ dấu, đ → d).`, `Đường đời: ${n.options.lifePath === 'sum-all' ? 'cộng tất cả chữ số' : 'rút gọn ngày, tháng, năm rồi cộng'}.`, `Chữ Y: ${n.options.y === 'auto' ? 'nguyên âm khi phần tên không có nguyên âm nào khác (LÝ), ngược lại là phụ âm (NGUYỄN)' : n.options.y === 'vowel' ? 'luôn là nguyên âm' : 'luôn là phụ âm'}. Giữ số Master 11/22/33 ở tổng cuối: ${n.options.keepMasters ? 'có' : 'không'}.`, 'Số từ tên: mỗi phần của tên rút về một chữ số rồi mới cộng các phần.', 'Số nợ nghiệp: 13, 14, 16, 19, ghi dạng 19/1.']} />
+        <HowBox lines={[`Tên đã chuẩn hoá: ${n.normalizedName} (bỏ dấu, đ → d).`, `Đường đời: ${n.options.lifePath === 'sum-all' ? 'cộng tất cả chữ số' : 'rút gọn ngày, tháng, năm rồi cộng'}.`, `Chữ Y: ${n.options.y === 'auto' ? 'nguyên âm khi phần tên không có nguyên âm nào khác (LÝ), ngược lại là phụ âm (NGUYỄN)' : n.options.y === 'vowel' ? 'luôn là nguyên âm, như trong tiếng Việt (DUY, NGUYỄN, THÙY)' : 'luôn là phụ âm'}. Giữ số Master 11/22/33 ở tổng cuối: ${n.options.keepMasters ? 'có' : 'không'}.`, 'Số từ tên: mỗi phần của tên rút về một chữ số rồi mới cộng các phần.', 'Số nợ nghiệp: 13, 14, 16, 19, ghi dạng 19/1.']} />
       </section>
     </div>
   );

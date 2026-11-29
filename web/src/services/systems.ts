@@ -9,7 +9,7 @@ export const SYSTEM_META: Record<SystemId, { label: string; color: string }> = {
   matrix: { label: 'Ma Trận Định Mệnh', color: 'var(--sys-matrix)' },
 };
 /** Order of the drum rings, outermost first. */
-export const RING_ORDER: SystemId[] = ['western', 'tuvi', 'bazi', 'numerology', 'matrix'];
+export const RING_ORDER: SystemId[] = ['tuvi', 'western', 'numerology', 'matrix', 'bazi']; // same order as the tabs
 
 export type TabId = 'tong-hop' | SystemId;
 export const TABS: { id: TabId; label: string }[] = [

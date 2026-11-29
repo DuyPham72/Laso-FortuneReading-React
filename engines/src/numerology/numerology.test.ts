@@ -22,16 +22,18 @@ describe('Nguyễn Văn An, 21/03/1998', () => {
     expect(numerology({ ...base, options: { lifePath: 'reduce-parts' } }).lifePath.value).toBe(6);
   });
   it('Expression: NGUYEN 32→5, VAN 10→1, AN 6 → 12 → 3', () => expect(r.expression.value).toBe(3));
-  it('Soul Urge (Y always a vowel): U3+Y7+E5 = 15→6, A1, A1 → 8', () => {
-    expect(numerology({ ...base, options: { y: 'vowel' } }).soulUrge.value).toBe(8);
+  it('Soul Urge (default, Vietnamese: Y is a vowel): U3+Y7+E5 = 15→6, A1, A1 → 8', () => expect(r.soulUrge.value).toBe(8));
+  it('Soul Urge (Y auto: NGUYEN has U, E, so Y is a consonant): 8, 1, 1 → 10 → 1', () => {
+    expect(numerology({ ...base, options: { y: 'auto' } }).soulUrge.value).toBe(1);
   });
-  it('Soul Urge (Y auto: NGUYEN has U, E, so Y is a consonant): 8, 1, 1 → 10 → 1', () => expect(r.soulUrge.value).toBe(1));
   it('Soul Urge (Y consonant): U3+E5 = 8, 1, 1 → 10 → 1', () => {
     expect(numerology({ ...base, options: { y: 'consonant' } }).soulUrge.value).toBe(1);
   });
-  it('Personality (Y auto): N5+G7+Y7+N5 = 24→6, V4+N5 = 9, N5 → 20 → 2', () => expect(r.personality.value).toBe(2));
-  it('Personality (Y vowel): N5+G7+N5 = 17→8, V4+N5 = 9, N5 → 22 (master)', () => {
-    expect(numerology({ ...base, options: { y: 'vowel' } }).personality).toMatchObject({ value: 22, master: true });
+  it('Personality (Y auto): N5+G7+Y7+N5 = 24→6, V4+N5 = 9, N5 → 20 → 2', () => {
+    expect(numerology({ ...base, options: { y: 'auto' } }).personality.value).toBe(2);
+  });
+  it('Personality (default, Y vowel): N5+G7+N5 = 17→8, V4+N5 = 9, N5 → 22 (master)', () => {
+    expect(r.personality).toMatchObject({ value: 22, master: true });
   });
   it('Birthday 21 → 3; Maturity 33 + 3 = 36 → 9', () => {
     expect(r.birthday.value).toBe(3);
@@ -93,9 +95,9 @@ describe('reference worksheet', () => {
   });
 });
 
-// The worked example in Thần-số-học.pdf (Pythagorean, Vietnamese name without diacritics).
-describe('Thần-số-học.pdf: NGUYỄN ANH MINH, 15/06/1990', () => {
-  const r = numerology({ fullName: 'Nguyễn Anh Minh', birth: { y: 1990, m: 6, d: 15 }, forYear: 2026 });
+// The worked example in Thần-số-học.pdf, which treats Y in NGUYỄN as a consonant (the 'auto' option).
+describe('Thần-số-học.pdf: NGUYỄN ANH MINH, 15/06/1990 (Y auto)', () => {
+  const r = numerology({ fullName: 'Nguyễn Anh Minh', birth: { y: 1990, m: 6, d: 15 }, forYear: 2026, options: { y: 'auto' } });
   it('Life Path 1+5+0+6+1+9+9+0 = 31 → 4', () => expect(r.lifePath.value).toBe(4));
   it('Expression 32 + 14 + 26 → 9', () => expect(r.expression.value).toBe(9));
   it('Soul Urge U+E+A+I = 18 → 9 (Y in NGUYEN is a consonant)', () => expect(r.soulUrge.value).toBe(9));
@@ -104,4 +106,16 @@ describe('Thần-số-học.pdf: NGUYỄN ANH MINH, 15/06/1990', () => {
     expect(r.maturity).toMatchObject({ value: 4, display: '4', karmicDebt: null });
   });
   it('Personal Year 2026: 6 + 6 + 1 = 13 → 4', () => expect(r.personalYear.value).toBe(4));
+});
+
+// Default rule (Vietnamese vowels a ă â e ê i o ô ơ u ư y: Y is always a vowel).
+describe('Y is a vowel by default, as in Vietnamese', () => {
+  const r = numerology({ fullName: 'Nguyễn Anh Minh', birth: { y: 1990, m: 6, d: 15 }, forYear: 2026 });
+  it('Soul Urge NGUYEN U3+Y7+E5 = 15→6, ANH 1, MINH 9 → 16 → 7', () => expect(r.soulUrge.value).toBe(7));
+  it('Personality NGUYEN N5+G7+N5 = 17→8, ANH 13→4, MINH 17→8 → 20 → 2', () => expect(r.personality.value).toBe(2));
+  it('Trần Minh Duy: DUY counts U and Y as vowels', () => {
+    const d = numerology({ fullName: 'Trần Minh Duy', birth: { y: 2000, m: 1, d: 1 }, forYear: 2026 });
+    expect(d.soulUrge.steps).toContain('DUY: U3+Y7 = 10 → 1');
+    expect(d.personality.steps).toContain('DUY: D4 = 4');
+  });
 });

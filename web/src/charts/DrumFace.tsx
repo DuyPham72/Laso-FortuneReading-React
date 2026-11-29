@@ -11,7 +11,7 @@ export const THEME_SHORT: Record<Theme, string> = {
 
 const C = 360, R_IN = 100, R_OUT = 296, R_LABEL = 324;
 const RING_W = (R_OUT - R_IN) / RING_ORDER.length;
-/** Ring radii for a system (outermost = western). */
+/** Ring radii for a system (outermost = first in RING_ORDER). */
 export const ringOf = (s: SystemId) => {
   const i = RING_ORDER.indexOf(s);
   return { r1: R_OUT - i * RING_W, r0: R_OUT - (i + 1) * RING_W };
