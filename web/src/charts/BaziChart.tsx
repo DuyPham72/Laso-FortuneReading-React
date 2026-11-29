@@ -67,16 +67,19 @@ export function ElementRing({ chart }: { chart: BaziResult }) {
         return <g key={el}><path d={bandPath(C, C, 96, 154, a0, a1 - 0.6)} fill={EL_COLOR[el]} fillOpacity={0.75} />
         </g>;
       })}
-      <text x={C} y={C + 2} textAnchor="middle" fontSize={26} fontWeight={700} className="svg-text">{chart.dayMaster.stem}</text>
-      <text x={C} y={C + 24} textAnchor="middle" fontSize={13} className="svg-text" style={{ fill: 'var(--muted)' }}>Nhật chủ · {chart.dayMaster.element}</text>
+      {/* the day master's stem; its element and role are spelled out in the heading above */}
+      <text x={C} y={C + 14} textAnchor="middle" fontSize={40} fontWeight={800} className="svg-text">{chart.dayMaster.stem}</text>
     </svg>
   );
 }
 
 export function ElementLegend({ chart }: { chart: BaziResult }) {
   return (
-    <ul className="legend" aria-label="Số lượng ngũ hành" style={{ listStyle: 'none', padding: 0, marginTop: 8 }}>
-      {Object.entries(chart.elements).map(([el, v]) => <li key={el}><span><i className="dot" style={{ background: EL_COLOR[el] }} />{el} <b>{v}</b></span></li>)}
+    <ul className="el-bars" aria-label="Số lượng ngũ hành">
+      {Object.entries(chart.elements).map(([el, v]) => {
+        const max = Math.max(...Object.values(chart.elements), 1);
+        return <li key={el}><span className="el-name"><i className="dot" style={{ background: EL_COLOR[el] }} />{el}</span><span className="el-bar"><i style={{ width: `${(v / max) * 100}%`, background: EL_COLOR[el] }} /></span><b>{v}</b></li>;
+      })}
     </ul>
   );
 }
@@ -130,11 +133,9 @@ export function PillarCard({ chart, k, detail }: { chart: BaziResult; k: PillarK
   const yy = (i: number) => (i % 2 === 0 ? 'dương' : 'âm');
   const rel = chart.relations.filter((r) => r.pillars.includes(k));
   return (
-    <section className="pl-card" aria-live="polite">
-      <header className="panel-head">
-        <h2>{title}: {p.name}</h2>
-        <p className="lead">{about}</p>
-      </header>
+    <section className="bz-card pl-card" aria-live="polite">
+      <h3 className="bz-card-title"><span className="pl-tag">{title}</span> {p.name}</h3>
+      <p className="pl-about">{about}</p>
       <dl className="facts">
         <dt>Thiên can</dt><dd>{stem} · {EL[Math.floor(p.stem / 2)]} {yy(p.stem)}</dd>
         <dt>{k === 'day' ? 'Vai trò' : 'Thập thần'}</dt><dd>{p.tenGod ? <>{p.tenGod}: {TEN_GOD_PLAIN[p.tenGod]}</> : 'Nhật chủ, đại diện cho chính bạn'}</dd>

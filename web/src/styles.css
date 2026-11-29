@@ -548,12 +548,38 @@ table.pillars .pl-col.on { background: color-mix(in oklab, var(--bronze-soft) 80
 table.pillars thead .pl-col.on { box-shadow: inset 0 -3px 0 var(--bronze); }
 .pl-pick { border: 0; background: none; padding: 0; font: inherit; color: inherit; font-weight: 700; cursor: pointer; }
 table.pillars td[data-dm] .pl-big { color: var(--sys-bazi); }
-.pl-card { margin-bottom: 8px; }
 .pl-rel { margin-top: 12px; }
 .pl-rel li { grid-template-columns: 150px minmax(0, 1fr); }
-.bz-top { display: grid; grid-template-columns: minmax(0, 220px) 1fr; gap: 20px; align-items: center; margin-top: 24px; }
-@media (max-width: 640px) { .bz-top { grid-template-columns: minmax(0, 1fr); gap: 12px; } .bz-top .chart-svg { max-width: 240px !important; } }
 .num-disc-main { stroke-width: 2; }
 .num-centre.on .num-disc-main { stroke-width: 3.5; }
 /* A short caption under a clickable chart: small, muted, centred; no icon. */
 .chart-cap { margin: 8px 0 0; text-align: center; font-size: 13px; color: var(--muted); }
+
+/* Bát Tự: every block is its own card, evenly spaced, so the parts read apart. */
+.bz-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-top: 16px; }
+.chart-col > .bz-card:first-child { margin-top: 0; }
+.bz-card-title { font-size: 16px; font-weight: 700; margin: 0 0 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.bz-card-sub { font-size: 13px; font-weight: 500; color: var(--muted); }
+.bz-card table.pillars { margin: 0; }
+.bz-card .chart-cap { margin-top: 10px; }
+.bz-tools { margin-top: 10px; }
+.bz-card .luck { margin: 0; }
+.chart-col > .bz-card + .guide { margin-top: 16px; }
+.pl-tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 4px; background: var(--shell); color: var(--shell-ink); }
+.pl-card .bz-card-title { font-size: 22px; font-weight: 800; letter-spacing: -0.01em; align-items: center; margin-bottom: 4px; }
+.pl-about { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
+.pl-card .facts { margin-top: 4px; }
+.bz-el-body { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 20px; align-items: center; }
+.bz-el-body .chart-svg { max-width: 180px !important; }
+.bz-el-body .hint { margin-top: 10px; }
+.el-bars { list-style: none; padding: 0; margin: 0; display: grid; gap: 7px; font-size: 14px; }
+.el-bars li { display: grid; grid-template-columns: 64px minmax(0, 1fr) 34px; gap: 10px; align-items: center; }
+.el-name { display: inline-flex; align-items: center; gap: 6px; }
+.el-bar { height: 8px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+.el-bar i { display: block; height: 100%; border-radius: 4px; opacity: 0.85; }
+.el-bars b { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) {
+  .bz-card { padding: 14px 12px; }
+  .bz-el-body { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .bz-el-body .chart-svg { max-width: 200px !important; margin: 0 auto; }
+}

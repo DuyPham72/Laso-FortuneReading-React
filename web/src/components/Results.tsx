@@ -435,11 +435,16 @@ function BaziTab({ result }: { result: ComputeResult }) {
   return (
     <div className="split">
       <div className="chart-col">
-        <Pillars chart={b} showHan={han} detail={expert} selected={pil} onSelect={pickPillar} />
-        <p className="chart-cap">Bấm vào một trụ để xem chi tiết</p>
-        {expert && <div className="chart-tools"><label className="switch"><input type="checkbox" checked={hanOn} onChange={(e) => setHan(e.target.checked)} />Hiện chữ Hán</label></div>}
-        <h3 className="section-title">Đại vận {b.luck.forward ? '(thuận)' : '(nghịch)'} · khởi vận {b.luck.start.years} năm {b.luck.start.months} tháng</h3>
-        <LuckBand chart={b} age={age} />
+        <section className="bz-card" aria-labelledby="bz-pillars-h">
+          <h3 className="bz-card-title" id="bz-pillars-h">Tứ trụ</h3>
+          <Pillars chart={b} showHan={han} detail={expert} selected={pil} onSelect={pickPillar} />
+          <p className="chart-cap">Bấm vào một trụ để xem chi tiết</p>
+          {expert && <div className="chart-tools bz-tools"><label className="switch"><input type="checkbox" checked={hanOn} onChange={(e) => setHan(e.target.checked)} />Hiện chữ Hán</label></div>}
+        </section>
+        <section className="bz-card" aria-labelledby="bz-luck-h">
+          <h3 className="bz-card-title" id="bz-luck-h">Đại vận <span className="bz-card-sub">{b.luck.forward ? 'thuận' : 'nghịch'} · khởi vận {b.luck.start.years} năm {b.luck.start.months} tháng</span></h3>
+          <LuckBand chart={b} age={age} />
+        </section>
         <GuideBox id="bazi" {...GUIDES.bazi} />
       </div>
       <div className="synth-read" ref={readRef}>
@@ -451,11 +456,18 @@ function BaziTab({ result }: { result: ComputeResult }) {
         </nav>
       )}
       <section className="panel">
+        <header className="panel-head"><h2>Nhật chủ {b.dayMaster.stem} {b.dayMaster.element}</h2><p className="lead">Nhật chủ {b.strength.verdict}. Hành gợi ý để cân bằng: {b.usefulElements.elements.join(', ')}.</p></header>
         <PillarCard chart={b} k={pil} detail={expert} />
-        <div className="bz-top">
-          <div><ElementRing chart={b} /><ElementLegend chart={b} /></div>
-          <div className="panel-head"><h2>Nhật chủ {b.dayMaster.stem} {b.dayMaster.element}</h2><p className="lead">Nhật chủ {b.strength.verdict}. Hành gợi ý để cân bằng: {b.usefulElements.elements.join(', ')}.</p></div>
-        </div>
+        <section className="bz-card bz-elements" aria-labelledby="bz-el-h">
+          <h3 className="bz-card-title" id="bz-el-h">Ngũ hành trong lá số</h3>
+          <div className="bz-el-body">
+            <ElementRing chart={b} />
+            <div>
+              <ElementLegend chart={b} />
+              <p className="hint">Số càng lớn, hành đó càng nhiều trong tám chữ (tính cả tàng can).{Object.entries(b.elements).filter(([, n]) => n === 0).map(([e]) => e).length ? ` Thiếu hành ${Object.entries(b.elements).filter(([, n]) => n === 0).map(([e]) => e).join(', ')}.` : ''}</p>
+            </div>
+          </div>
+        </section>
         <h3 className="section-title">Luận giải</h3>
         <Readings items={result.readings.filter((r) => r.system === 'bazi')} />
         {expert && <>
