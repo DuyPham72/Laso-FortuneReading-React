@@ -53,6 +53,7 @@ export function DrumFace({ themes, selected, onSelect, centre, centreSub, showLa
             })}
             </g>
             {/* labels stay at full contrast; only the bands dim */}
+            {/* Labels follow the outer circle, like the zodiac signs on the wheel; flipped on the lower half. */}
             <text x={lp.x} y={lp.y} transform={`rotate(${(mid > 90 && mid < 270 ? mid + 180 : mid).toFixed(2)} ${lp.x.toFixed(2)} ${lp.y.toFixed(2)})`} textAnchor="middle" dominantBaseline="middle" className="svg-text drum-label" fontWeight={on ? 700 : 500} style={{ fill: on ? 'var(--ink)' : 'var(--muted)' }}>{THEME_SHORT[t.theme]}</text>
             <path d={bandPath(C, C, R_IN, 352, a0, a1)} fill="none" className="focus-ring" stroke="transparent" />
           </g>
