@@ -119,3 +119,27 @@ describe('Y is a vowel by default, as in Vietnamese', () => {
     expect(d.personality.steps).toContain('DUY: D4 = 4');
   });
 });
+
+describe('pinnacles, challenges, name chart and name numbers (worked by hand: Nguyễn Văn An, 21/3/1998)', () => {
+  // Month 3, day 21 → 3, year 1998 → 27 → 9. Life path 2+1+0+3+1+9+9+8 = 33/6, so the first pinnacle ends at 36 − 6 = 30.
+  const r = numerology({ fullName: 'Nguyễn Văn An', birth: { y: 1998, m: 3, d: 21 }, forYear: 2026 });
+  it('pinnacles: 3+3 = 6, 3+9 = 12 → 3, 6+3 = 9, 3+9 = 12 → 3; spans 0–30, 31–39, 40–48, 49+', () => {
+    expect(r.pinnacles.map((p) => p.value)).toEqual([6, 3, 9, 3]);
+    expect(r.pinnacles.map((p) => [p.from, p.to])).toEqual([[0, 30], [31, 39], [40, 48], [49, null]]);
+  });
+  it('challenges: |3−3| = 0, |3−9| = 6, |0−6| = 6, |3−9| = 6', () => {
+    expect(r.challenges.map((c) => c.value)).toEqual([0, 6, 6, 6]);
+  });
+  it('name chart: NGUYEN VAN AN → 1×2, 3×1, 4×1, 5×5, 7×2; combined chart adds the birth digits', () => {
+    expect(r.nameChart).toEqual({ 1: 2, 2: 0, 3: 1, 4: 1, 5: 5, 6: 0, 7: 2, 8: 0, 9: 0 });
+    for (let i = 1; i <= 9; i++) expect(r.combinedChart[i]).toBe(r.chart[i]! + r.nameChart[i]!);
+  });
+  it('karmic lessons 2, 6, 8, 9; hidden passion 5; balance N5+V4+A1 = 10 → 1', () => {
+    expect(r.karmicLessons).toEqual([2, 6, 8, 9]);
+    expect(r.hiddenPassion).toEqual([5]);
+    expect(r.balance.value).toBe(1);
+  });
+  it('bridges: |Đường đời 6 − Sứ mệnh 3| = 3, |Linh hồn 8 − Nhân cách 22→4| = 4', () => {
+    expect(r.bridges).toEqual({ lifeExpression: 3, soulPersonality: 4 });
+  });
+});

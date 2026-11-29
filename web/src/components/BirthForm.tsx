@@ -1,7 +1,7 @@
 import { useEffect, useId, useState, type CSSProperties } from 'react';
 import { searchPlaces, type Place } from '@laso/engines/time/places';
 import { DrumMark } from '../charts/DrumMark';
-import { RING_ORDER, SYSTEM_META } from '../services/systems';
+import { RING_ORDER, SYSTEM_META, SYSTEM_ABOUT } from '../services/systems';
 import type { BirthInput } from '@laso/engines/time';
 
 interface Props { initial: BirthInput | null; onSubmit: (input: BirthInput) => void; onClear: () => void }
@@ -82,6 +82,12 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
         </ul>
         <div className="hero-drum" aria-hidden="true"><DrumMark detail="full" /></div>
       </header>
+
+      {/* What each system is, in one line: open beside the form on wide screens, folded on phones. */}
+      <details className="sys-intro" open={typeof matchMedia === 'function' && matchMedia('(min-width: 981px)').matches}>
+        <summary>Năm hệ thống này là gì?</summary>
+        <dl>{RING_ORDER.map((sys) => <div key={sys} style={{ '--c': SYSTEM_META[sys].color } as CSSProperties}><dt><span className="dot" aria-hidden="true" />{SYSTEM_META[sys].label}</dt><dd>{SYSTEM_ABOUT[sys]}</dd></div>)}</dl>
+      </details>
 
       <div className="field">
         <label htmlFor={`${ids}-name`}>Họ tên khai sinh <span className="hint">(không bắt buộc)</span></label>

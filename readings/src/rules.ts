@@ -68,6 +68,21 @@ export function numerologyRequests(r: NumerologyResult): Request[] {
     const [kind, digits] = a.split(':') as [string, string];
     out.push({ system: 'numerology', key: `numerology.arrow.${kind}.${digits}`, themes: ['mind'], context: `Mũi tên ${kind === 'full' ? '' : 'trống '}${digits}`, vars: { value: digits, label: 'Mũi tên' } });
   }
+  // Full arrows the name completes: present on the combined chart but not on the birth chart alone.
+  for (const a of r.combinedArrows.filter((x) => x.startsWith('full:') && !r.arrows.includes(x))) {
+    const digits = a.slice(5);
+    out.push({ system: 'numerology', key: `numerology.arrow.full.${digits}`, themes: ['mind'], context: `Mũi tên ${digits} (biểu đồ tổng hợp, tên bù đủ)`, vars: { value: digits, label: 'Mũi tên' } });
+  }
+  // The pinnacle and challenge of the current period.
+  const now = (x: { from: number; to: number | null }) => r.age >= x.from && (x.to === null || r.age <= x.to);
+  const span = (x: { from: number; to: number | null }) => (x.to === null ? `từ ${x.from} tuổi` : `${x.from}–${x.to} tuổi`);
+  const pi = Math.max(0, r.pinnacles.findIndex(now)), ci = Math.max(0, r.challenges.findIndex(now));
+  const pn = r.pinnacles[pi]!, ch = r.challenges[ci]!;
+  out.push({ system: 'numerology', key: `numerology.pinnacle.${pn.value}`, themes: ['now'], context: `Đỉnh cao ${pi + 1} (${span(pn)}): số ${pn.display}`, vars: { value: pn.display, label: 'Đỉnh cao' } });
+  out.push({ system: 'numerology', key: `numerology.challenge.${ch.value}`, themes: ['growth'], context: `Thử thách ${ci + 1} (${span(ch)}): số ${ch.value}`, vars: { value: ch.value, label: 'Thử thách' } });
+  for (const d of r.karmicLessons) out.push({ system: 'numerology', key: `numerology.lesson.${d}`, themes: ['growth'], context: `Tên thiếu số ${d}`, vars: { value: d, label: 'Số thiếu' } });
+  for (const d of r.hiddenPassion.slice(0, 2)) out.push({ system: 'numerology', key: `numerology.passion.${d}`, themes: ['core'], context: `Số đam mê ẩn ${d}`, vars: { value: d, label: 'Đam mê ẩn' } });
+  out.push({ system: 'numerology', key: `numerology.balance.${r.balance.value}`, themes: ['emotion'], context: `Số cân bằng ${r.balance.value}`, vars: { value: r.balance.value, label: 'Số cân bằng' } });
   return out;
 }
 
@@ -167,6 +182,9 @@ export function allPossibleKeys(): Record<SystemId, string[]> {
   for (const v of [13, 14, 16, 19]) k.numerology.push(`numerology.karmic_debt.${v}`);
   for (let v = 1; v <= 9; v++) k.numerology.push(`numerology.personal_year.${v}`);
   for (const kind of ['full', 'empty']) for (const a of ARROWS) k.numerology.push(`numerology.arrow.${kind}.${a}`);
+  for (const v of [1, 2, 3, 4, 5, 6, 7, 8, 9, 11]) k.numerology.push(`numerology.pinnacle.${v}`);
+  for (let v = 0; v <= 8; v++) k.numerology.push(`numerology.challenge.${v}`);
+  for (let v = 1; v <= 9; v++) k.numerology.push(`numerology.lesson.${v}`, `numerology.passion.${v}`, `numerology.balance.${v}`);
   for (let v = 1; v <= 22; v++) for (const [, pos] of MATRIX_POS) k.matrix.push(`matrix.energy.${v}.${pos}`);
   for (const s of STEM_SLUG) k.bazi.push(`bazi.day_master.${s}`);
   k.bazi.push('bazi.strength.vuong', 'bazi.strength.nhuoc');

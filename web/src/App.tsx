@@ -18,7 +18,7 @@ export function App() {
   const [editing, setEditing] = useState(input === null);
   const [tab, setTabState] = useState<TabId>(() => { const t = new URLSearchParams(location.search).get('tab'); return (TABS.some((x) => x.id === t) ? t : 'tong-hop') as TabId; });
   const setTab = (t: TabId) => { setTabState(t); const u = new URL(location.href); if (t === 'tong-hop') u.searchParams.delete('tab'); else u.searchParams.set('tab', t); history.replaceState(null, '', u); };
-  const [opts, setOpts] = useState<ChartOptions>({ houseSystem: 'placidus', tuHoa: 'vietnam', khoiViet: 'verse', leapMonth: 'same' });
+  const [opts, setOpts] = useState<ChartOptions>({ houseSystem: 'placidus', tuHoa: 'vietnam', khoiViet: 'verse', leapMonth: 'same', numLifePath: 'sum-all', numY: 'vowel', year: new Date().getFullYear() });
   const [share, setShare] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
 
@@ -26,8 +26,9 @@ export function App() {
   const nav = (r: Route) => { history.pushState(null, '', r === 'app' ? '/' : `/${r}`); setRoute(r); scrollTo(0, 0); };
 
   const req = useMemo(() => (input && !editing ? {
-    input, forYear: new Date().getFullYear(), western: { houseSystem: opts.houseSystem },
+    input, forYear: opts.year, western: { houseSystem: opts.houseSystem },
     tuviOptions: { tuHoa: opts.tuHoa, khoiViet: opts.khoiViet, leapMonth: opts.leapMonth }, ...(opts.tuviHour !== undefined ? { tuviHour: opts.tuviHour } : {}),
+    numerologyOptions: { lifePath: opts.numLifePath, y: opts.numY, keepMasters: true },
   } : null), [input, editing, opts]);
   const state = useCompute(req);
 

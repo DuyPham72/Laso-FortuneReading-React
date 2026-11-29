@@ -8,7 +8,7 @@ export const ELEMENT_FILL = ['var(--sys-bazi)', 'var(--sys-numerology)', 'var(--
 export const ELEMENT_NAME = ['Lửa', 'Đất', 'Khí', 'Nước'];
 export const PLANET_SHORT: Record<string, string> = {
   Sun: 'Mặt Trời', Moon: 'Mặt Trăng', Mercury: 'Thủy', Venus: 'Kim', Mars: 'Hỏa', Jupiter: 'Mộc', Saturn: 'Thổ',
-  Uranus: 'Th.Vương', Neptune: 'H.Vương', Pluto: 'D.Vương', TrueNode: 'Bắc GĐ', MeanNode: 'Bắc GĐ', MeanLilith: 'Lilith',
+  Uranus: 'Thiên Vương', Neptune: 'Hải Vương', Pluto: 'Diêm Vương', TrueNode: 'Bắc Giao Điểm', MeanNode: 'Bắc Giao Điểm', MeanLilith: 'Lilith',
 };
 export const HARMONY = new Set(['trine', 'sextile']), TENSION = new Set(['square', 'opposition', 'quincunx']);
 /** Planet glyphs, forced to text presentation (U+FE0E) so phones do not draw ♀ ♂ as emoji. */

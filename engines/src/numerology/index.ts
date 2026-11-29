@@ -66,6 +66,22 @@ export const NumerologyResult = z.object({
   chart: z.record(z.string(), z.number().int()),
   /** Arrows: keys like 'full:1-5-9' or 'empty:3-6-9'. */
   arrows: z.array(z.string()),
+  /** Biểu đồ tên: how many letters of the name carry each digit 1–9. */
+  nameChart: z.record(z.string(), z.number().int()),
+  /** Biểu đồ tổng hợp (birth + name) and the arrows read on it. */
+  combinedChart: z.record(z.string(), z.number().int()),
+  combinedArrows: z.array(z.string()),
+  /** Four pinnacles (đỉnh cao) and four challenges (thử thách), with their age spans (to: null = rest of life). */
+  pinnacles: z.array(z.object({ value: z.number().int(), display: z.string(), from: z.number().int(), to: z.number().int().nullable(), steps: z.string() })),
+  challenges: z.array(z.object({ value: z.number().int(), from: z.number().int(), to: z.number().int().nullable(), steps: z.string() })),
+  /** Digits missing from the name (bài học), the most frequent digit(s) in it (đam mê ẩn), and the balance number. */
+  karmicLessons: z.array(z.number().int()),
+  hiddenPassion: z.array(z.number().int()),
+  balance: NumberResult,
+  /** Bridge numbers: the gap between Đường đời and Sứ mệnh, and between Linh hồn and Nhân cách. */
+  bridges: z.object({ lifeExpression: z.number().int(), soulPersonality: z.number().int() }),
+  /** Age reached in forYear (forYear − birth year), used to pick the current pinnacle and challenge. */
+  age: z.number().int(),
   options: z.object({ lifePath: z.string(), y: z.string(), keepMasters: z.boolean() }),
 });
 export type NumerologyResult = z.infer<typeof NumerologyResult>;
@@ -151,17 +167,47 @@ export function numerology(raw: NumerologyInput): NumerologyResult {
   const karmicDebts = (['lifePath', 'expression', 'personality', 'soulUrge', 'birthday'] as const)
     .filter((k) => numbers[k].karmicDebt !== null).map((k) => ({ number: k, debt: numbers[k].karmicDebt! }));
 
-  const chart: Record<string, number> = {};
-  for (let i = 1; i <= 9; i++) chart[i] = [...digits].filter((c) => +c === i).length;
-  const arrows: string[] = [];
-  for (const a of ARROWS) {
-    const key = a.join('-');
-    if (a.every((n) => chart[n]! > 0)) arrows.push(`full:${key}`);
-    else if (a.every((n) => chart[n] === 0)) arrows.push(`empty:${key}`);
+  const chart: Record<string, number> = {}, nameChart: Record<string, number> = {}, combinedChart: Record<string, number> = {};
+  const letters = [...name.replace(/ /g, '')];
+  for (let i = 1; i <= 9; i++) {
+    chart[i] = [...digits].filter((c) => +c === i).length;
+    nameChart[i] = letters.filter((c) => letterValue(c) === i).length;
+    combinedChart[i] = chart[i]! + nameChart[i]!;
   }
+  const arrowsOf = (c: Record<string, number>) => {
+    const out: string[] = [];
+    for (const a of ARROWS) {
+      const key = a.join('-');
+      if (a.every((n) => c[n]! > 0)) out.push(`full:${key}`);
+      else if (a.every((n) => c[n] === 0)) out.push(`empty:${key}`);
+    }
+    return out;
+  };
+  const arrows = arrowsOf(chart), combinedArrows = arrowsOf(combinedChart);
+
+  // Pinnacles and challenges from month, day and year each reduced to one digit. The first pinnacle ends at
+  // 36 minus the (one-digit) life path; each later one lasts nine years, the last for the rest of life.
+  const M = digit(b.m), D = digit(b.d), Y = digit(digitSum(b.y));
+  const end1 = 36 - lp1;
+  const spans: [number, number | null][] = [[0, end1], [end1 + 1, end1 + 9], [end1 + 10, end1 + 18], [end1 + 19, null]];
+  const pin = (expr: string, total: number) => { const r = result(expr, total, keep, false); return { value: r.value, display: r.display, steps: r.steps }; };
+  const p1 = pin(`tháng ${M} + ngày ${D}`, M + D), p2 = pin(`ngày ${D} + năm ${Y}`, D + Y);
+  const p3 = pin(`đỉnh 1 (${digit(p1.value)}) + đỉnh 2 (${digit(p2.value)})`, digit(p1.value) + digit(p2.value)), p4 = pin(`tháng ${M} + năm ${Y}`, M + Y);
+  const pinnacles = [p1, p2, p3, p4].map((x, i) => ({ ...x, from: spans[i]![0], to: spans[i]![1] }));
+  const c1 = Math.abs(M - D), c2 = Math.abs(D - Y), c3 = Math.abs(c1 - c2), c4 = Math.abs(M - Y);
+  const cSteps = [`|tháng ${M} − ngày ${D}| = ${c1}`, `|ngày ${D} − năm ${Y}| = ${c2}`, `|thử thách 1 (${c1}) − thử thách 2 (${c2})| = ${c3}`, `|tháng ${M} − năm ${Y}| = ${c4}`];
+  const challenges = [c1, c2, c3, c4].map((v, i) => ({ value: v, from: spans[i]![0], to: spans[i]![1], steps: cSteps[i]! }));
+
+  const karmicLessons = [1, 2, 3, 4, 5, 6, 7, 8, 9].filter((i) => nameChart[i] === 0);
+  const most = Math.max(...Object.values(nameChart));
+  const hiddenPassion = [1, 2, 3, 4, 5, 6, 7, 8, 9].filter((i) => nameChart[i] === most);
+  const initials = parts.map((x) => x[0]!);
+  const balance = result(`chữ cái đầu ${initials.map((c) => `${c}${letterValue(c)}`).join('+')}`, initials.reduce((a, c) => a + letterValue(c), 0), false, false);
+  const bridges = { lifeExpression: Math.abs(lp1 - ex1), soulPersonality: Math.abs(digit(soulUrge.value) - digit(personality.value)) };
 
   return NumerologyResult.parse({
     system: 'pythagorean', normalizedName: name, ...numbers, personalYear,
-    ...(personalMonth ? { personalMonth } : {}), karmicDebts, chart, arrows, options: o,
+    ...(personalMonth ? { personalMonth } : {}), karmicDebts, chart, arrows, nameChart, combinedChart, combinedArrows,
+    pinnacles, challenges, karmicLessons, hiddenPassion, balance, bridges, age: input.forYear - b.y, options: o,
   });
 }

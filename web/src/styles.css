@@ -486,3 +486,29 @@ td.dig { font-weight: 600; color: var(--ink); }
 .balance span.top { border-color: var(--sys-western); font-weight: 600; }
 .balance b { font-weight: 700; }
 @media (max-width: 640px) { .asp-grid th, .asp-grid td { width: 24px; height: 26px; } .asp-s { font-size: 13px; } .asp-o { font-size: 8.5px; } .asp-grid tbody th { font-size: 12px; } }
+
+/* Thần số học: chart switch and the pinnacle table's current row. */
+.bgrid-seg { display: flex; width: fit-content; margin: 0 auto 10px; }
+.pin-table tr.now td { background: color-mix(in oklab, var(--sys-numerology) 16%, var(--surface)); font-weight: 600; }
+
+/* View bar at the head of each result tab: what the system is, the year viewed, Cơ bản / Chuyên sâu. */
+.viewbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin: -4px 0 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.sys-about { flex: 1 1 360px; margin: 0; font-size: 14px; color: var(--muted); max-width: 80ch; }
+.sys-about b { color: var(--ink); font-weight: 650; }
+.viewbar-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.year-pick { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; }
+.year-pick .btn { min-height: 34px; width: 34px; padding: 0; justify-content: center; font-size: 18px; line-height: 1; }
+.year-pick b { font-weight: 700; }
+.year-pick .linklike { font-size: 13px; }
+@media (max-width: 640px) { .viewbar-ctl { width: 100%; justify-content: space-between; } }
+/* Form: one line per system. */
+.sys-intro { margin: -12px 0 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 0 14px; font-size: 14px; }
+.sys-intro > summary { cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--bronze); }
+.sys-intro[open] { padding-bottom: 10px; }
+.sys-intro dl { display: grid; gap: 6px; margin: 0; }
+.sys-intro dl > div { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 2px 12px; }
+.sys-intro dt { font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+.sys-intro dt .dot { background: var(--c); }
+.sys-intro dd { color: var(--muted); margin: 0; }
+@media (max-width: 640px) { .sys-intro dl > div { grid-template-columns: minmax(0, 1fr); } .sys-intro { margin-top: -6px; } }
+@media (max-width: 640px) { .viewbar .seg label { padding: 6px 11px; font-size: 13px; } .year-pick .btn { width: 30px; min-height: 30px; } }

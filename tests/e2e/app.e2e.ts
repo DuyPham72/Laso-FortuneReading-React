@@ -107,3 +107,67 @@ test('works offline after the first visit', async ({ page, context }) => {
   await page.reload();
   await expect(page.getByRole('heading', { name: 'Tính cách cốt lõi' })).toBeVisible();
 });
+
+test('Cơ bản / Chuyên sâu: expert parts hidden by default, shown on demand, remembered', async ({ page }) => {
+  const problems = guard(page);
+  await page.goto(`/?tab=western${shareHash(SAMPLE)}`);
+  await expect(page.getByText(/Bản đồ sao:/).first()).toBeVisible(); // one-line introduction
+  await expect(page.getByRole('heading', { name: 'Bảng góc chiếu' })).toHaveCount(0);
+  await expect(page.getByRole('checkbox', { name: /Ký hiệu và độ/ })).toHaveCount(0);
+  await page.getByText('Chuyên sâu', { exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Bảng góc chiếu' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Chủ tinh các nhà' })).toBeVisible();
+  await page.getByRole('checkbox', { name: /Ký hiệu và độ/ }).check();
+  await expect(page.locator('.wheel-label').filter({ hasText: '☉' })).toHaveCount(1);
+  await page.reload();
+  await expect(page.getByRole('heading', { name: 'Bảng góc chiếu' })).toBeVisible();
+  expect(problems).toEqual([]);
+});
+
+test('Tử Vi lưu niên and the year picker', async ({ page }) => {
+  const problems = guard(page);
+  await page.addInitScript(() => localStorage.setItem('laso:mode', 'expert'));
+  await page.goto(`/?tab=tuvi${shareHash(SAMPLE)}`);
+  const year = new Date().getFullYear();
+  await expect(page.locator('.tv-luu')).toHaveCount(0);
+  await page.getByRole('checkbox', { name: /Hiện lưu niên/ }).check();
+  await expect(page.locator('.tv-luu').filter({ hasText: 'L.Thái Tuế' })).toHaveCount(1);
+  await page.getByRole('button', { name: 'Năm sau' }).click();
+  await expect(page.getByRole('group', { name: 'Năm đang xem' })).toContainText(String(year + 1));
+  await expect(page.getByRole('checkbox', { name: new RegExp(`Hiện lưu niên năm ${year + 1}`) })).toBeVisible();
+  await page.getByRole('button', { name: 'Về năm nay' }).click();
+  await expect(page.getByRole('group', { name: 'Năm đang xem' })).toContainText(String(year));
+  expect(problems).toEqual([]);
+});
+
+test('Thần số học: chart switch, pinnacles, Đường đời method', async ({ page }) => {
+  const problems = guard(page);
+  await page.addInitScript(() => localStorage.setItem('laso:mode', 'expert'));
+  await page.goto(`/?tab=numerology${shareHash(SAMPLE)}`);
+  await page.getByText('Tên', { exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Biểu đồ tên' })).toBeVisible();
+  await expect(page.locator('.pin-table tr.now')).toHaveCount(1);
+  await expect(page.getByRole('heading', { name: /Số Đường đời 33\/6/ })).toBeVisible(); // 2+1+0+3+1+9+9+8 = 33
+  await page.getByText('Tuỳ chọn cho người đã biết').click();
+  await page.getByLabel('Đường đời').selectOption('reduce-parts'); // 3 + 3 + 9 = 15 → 6
+  await expect(page.getByRole('heading', { name: /^Số Đường đời 6$/ })).toBeVisible();
+  expect(problems).toEqual([]);
+});
+
+test('Bát Tự relations and Ma Trận tables only in the expert view; form explains the systems', async ({ page }) => {
+  const problems = guard(page);
+  await page.goto(`/?tab=bazi${shareHash(SAMPLE)}`);
+  await expect(page.getByRole('heading', { name: 'Hợp, xung trong lá số' })).toHaveCount(0);
+  await page.getByText('Chuyên sâu', { exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Hợp, xung trong lá số' })).toBeVisible();
+  await expect(page.getByRole('rowheader', { name: 'Trường sinh' })).toBeVisible();
+  await page.getByRole('tab', { name: 'Ma Trận Định Mệnh' }).click();
+  await expect(page.getByRole('heading', { name: 'Các điểm trên ma trận' })).toBeVisible();
+  await page.getByText('Cơ bản', { exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Các điểm trên ma trận' })).toHaveCount(0);
+  await page.goto('/');
+  await page.evaluate(() => localStorage.clear());
+  await page.goto('/');
+  await expect(page.getByText('Năm hệ thống này là gì?')).toBeVisible();
+  expect(problems).toEqual([]);
+});

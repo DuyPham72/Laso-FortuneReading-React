@@ -14,7 +14,7 @@ they disagree, with plain-language readings written for people who know nothing 
 1. **Five Systems, One Form** – Tử Vi, Western, Numerology, Destiny Matrix and Bát Tự.
 2. **Accurate Lunar Calendar** – Astronomical, with Vietnam's historical time zones.
 3. **A Reading for Every Case** – Over 1,300 results, each with its own text.
-4. **Written for Beginners** – Plain Vietnamese, a “how to read” guide beside every chart.
+4. **Beginner and Expert Views** – Guides for newcomers; full tables and options for experts.
 5. **Easy to Scan** – Plain-language headings, the technical name below, a tip, details on tap.
 6. **Where Systems Agree** – A drum shaded by agreement, every shared trait listed by theme.
 7. **Đông Sơn Look** – Bronze palette balanced 70/20/10 in light and dark, AA contrast.
@@ -90,7 +90,7 @@ Every engine is checked by golden tests against an independent source.
 | Lunar calendar | Vietnamese lunar date, leap months, Tết | Hồ Ngọc Đức's tables, lunar-javascript, @nghiavuive/lunar_date_vi |
 | Tử Vi | Every star's palace, brightness, palace stems, hạn, lưu niên | 40 charts from [tuvi.cohoc.net](https://tuvi.cohoc.net), lasotuvi, iztro |
 | Western chart | Planets, nodes, Lilith, houses, dignities, house rulers, aspect grid | Swiss Ephemeris (dev only, not shipped) |
-| Thần số học | 7 core numbers, karmic debt, birth grid | Hand-worked Vietnamese worksheets (3 people, every step) |
+| Thần số học | 7 core numbers, karmic debt, birth/name/combined charts, pinnacles, challenges | Hand-worked Vietnamese worksheets (3 people, every step) |
 | Ma Trận Định Mệnh | All points, love/money lines, chakra table, age cycle | 13 charts from [bandosao.me](https://bandosao.me/matrix-ca-nhan) |
 | Bát Tự | Pillars, ten gods, đại vận, life stages, không vong, hợp/xung | lunar-javascript, tyme4py, cnlunar, PyEphem |
 
@@ -117,9 +117,9 @@ Reference charts were fetched with made-up birth dates only (`tools/reference-ch
 
 | Check | Result |
 |---|---|
-| Unit, golden and property tests | 595 passing |
-| End-to-end tests (desktop + phone, real CSP, offline) | 18 passing |
-| Reading coverage | 1,324 / 1,324 possible results have their own text |
+| Unit, golden and property tests | 646 passing |
+| End-to-end tests (desktop + phone, real CSP, offline) | 26 passing |
+| Reading coverage | 1,370 / 1,370 possible results have their own text |
 | Tử Vi vs tuvi.cohoc.net | 40 / 40 charts match on every star position |
 | Thần số học vs hand-worked worksheets | 3 / 3 people match on all 7 numbers |
 | Ma Trận Định Mệnh vs bandosao.me | 13 / 13 charts match on every point |

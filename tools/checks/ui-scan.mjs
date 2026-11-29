@@ -1,4 +1,4 @@
-// Dev-only: scans every tab (desktop/phone, light/dark, two people) for console errors, horizontal scroll,
+// Dev-only: scans every tab (desktop/phone, light/dark, two people, basic and expert view) for console errors, horizontal scroll,
 // placeholder/NaN text, clipped text and WCAG AA contrast. Usage: npm run build && npm run preview, then node tools/checks/ui-scan.mjs
 import { chromium } from '@playwright/test';
 const b = await chromium.launch();
@@ -7,9 +7,9 @@ const TABS = ['Tổng hợp', 'Tử Vi', 'Bản đồ sao', 'Thần số học',
 const people = [['Lý Xuân An', '1', '6', '2006', '10:00', 'Nữ'], ['Nguyễn Văn An', '21', '3', '1998', '09:30', 'Nam']];
 for (const [vpName, vp] of [['desk', { width: 1440, height: 900 }], ['phone', { width: 390, height: 844 }]]) {
   for (const scheme of ['light', 'dark']) {
-    for (const [name, d, m, y, t, g] of people) {
+    for (const [name, d, m, y, t, g] of people) for (const mode of ['basic', 'expert']) {
       const p = await b.newPage({ viewport: vp, colorScheme: scheme, isMobile: vp.width < 500 });
-      const tag = `${vpName}/${scheme}/${name}`;
+      const tag = `${vpName}/${scheme}/${name}/${mode}`;
       p.on('console', (msg) => { if (msg.type() === 'error' || msg.type() === 'warning') issues.push(`${tag} console ${msg.type()}: ${msg.text()}`); });
       p.on('pageerror', (e) => issues.push(`${tag} pageerror: ${e.message}`));
       await p.goto('http://localhost:4173/'); await p.evaluate(() => localStorage.clear()); await p.goto('http://localhost:4173/');
@@ -18,8 +18,11 @@ for (const [vpName, vp] of [['desk', { width: 1440, height: 900 }], ['phone', { 
       await p.getByLabel('Giờ sinh', { exact: true }).fill(t); await p.getByText(g, { exact: true }).click();
       await p.getByRole('combobox', { name: 'Nơi sinh' }).fill('ha noi'); await p.getByRole('listbox', { name: 'Gợi ý nơi sinh' }).getByRole('option').first().click();
       await p.getByRole('button', { name: 'Lập lá số' }).click(); await p.locator('svg.chart-svg').first().waitFor();
+      if (mode === 'expert') await p.getByText('Chuyên sâu', { exact: true }).click();
       for (const tab of TABS) {
         await p.getByRole('tab', { name: new RegExp(tab) }).first().click(); await p.waitForTimeout(250);
+        // expert view: switch on the optional layers too (lưu niên, glyph labels, Hán characters)
+        if (mode === 'expert') for (const box of [/Hiện lưu niên/, /Ký hiệu và độ/, /Hiện chữ Hán/]) { const c = p.getByRole('checkbox', { name: box }); if (await c.count()) await c.check(); }
         // open all disclosures so hidden text is checked too
         await p.evaluate(() => document.querySelectorAll('details').forEach((x) => (x.open = true)));
         const r = await p.evaluate(() => {

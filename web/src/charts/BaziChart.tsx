@@ -6,7 +6,7 @@ const EL_COLOR: Record<string, string> = { Mộc: 'var(--sys-tuvi)', Hỏa: 'var
 const COLS: [keyof BaziResult['pillars'], string][] = [['year', 'Năm'], ['month', 'Tháng'], ['day', 'Ngày'], ['hour', 'Giờ']];
 
 /** Tứ Trụ table: four pillars as columns, Năm → Giờ. */
-export function Pillars({ chart, showHan }: { chart: BaziResult; showHan: boolean }) {
+export function Pillars({ chart, showHan, detail = true }: { chart: BaziResult; showHan: boolean; detail?: boolean }) {
   const cell = (p: Pillar | null, part: 'stem' | 'branch') => {
     if (!p) return <span className="hint">—</span>;
     const [vi, han] = part === 'stem' ? [p.name.split(' ')[0], p.han[0]] : [p.name.split(' ')[1], p.han[1]];
@@ -18,12 +18,12 @@ export function Pillars({ chart, showHan }: { chart: BaziResult; showHan: boolea
       <tbody>
         <tr><th scope="row">Thập thần</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? (p.tenGod ?? 'Nhật chủ') : '—'}</td>; })}</tr>
         <tr className="pl-row"><th scope="row">Thiên can</th>{COLS.map(([k]) => <td key={k} className={k === 'day' ? 'dm' : ''}>{cell(chart.pillars[k], 'stem')}</td>)}</tr>
-        <tr className="pl-row"><th scope="row">Địa chi</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{cell(p, 'branch')}{p?.void && <span className="pl-void">không vong</span>}</td>; })}</tr>
-        <tr><th scope="row">Tàng can</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.hidden.map((h) => <div key={h.stem}>{h.stem} <span className="hint">{h.tenGod}</span></div>) : '—'}</td>; })}</tr>
+        <tr className="pl-row"><th scope="row">Địa chi</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{cell(p, 'branch')}{detail && p?.void && <span className="pl-void">không vong</span>}</td>; })}</tr>
+        {detail && <><tr><th scope="row">Tàng can</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.hidden.map((h) => <div key={h.stem}>{h.stem} <span className="hint">{h.tenGod}</span></div>) : '—'}</td>; })}</tr>
         <tr><th scope="row">Nạp âm</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.nayin : '—'}</td>; })}</tr>
-        <tr><th scope="row">Trường sinh</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.lifeStage : '—'}</td>; })}</tr>
+        <tr><th scope="row">Trường sinh</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k}>{p ? p.lifeStage : '—'}</td>; })}</tr></>}
       </tbody>
-      <caption className="pl-caption">Trường sinh: trạng thái của Nhật chủ trên chi của từng trụ. Không vong (theo trụ ngày): {chart.voidBranches.join(', ')}.</caption>
+      {detail && <caption className="pl-caption">Trường sinh: trạng thái của Nhật chủ trên chi của từng trụ. Không vong (theo trụ ngày): {chart.voidBranches.join(', ')}.</caption>}
     </table>
   );
 }

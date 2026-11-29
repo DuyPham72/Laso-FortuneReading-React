@@ -1911,6 +1911,725 @@
     "idealistic",
     "sensitive"
    ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.pinnacle.1",
+   "key": "numerology.pinnacle.1",
+   "title": "Đỉnh cao 1: giai đoạn tự lập",
+   "summary": "Giai đoạn học cách tự đứng trên đôi chân mình và chủ động hơn.",
+   "detail": "Đỉnh cao là giai đoạn của đời người, tính từ ngày sinh; mỗi người có bốn đỉnh cao nối tiếp nhau. Số của đỉnh cao cho biết chủ đề nổi bật của giai đoạn ấy. Đây là lúc bạn được thúc đẩy tự quyết định, tự bắt đầu và chịu trách nhiệm cho lựa chọn của mình. Điều nên tập: tin vào khả năng của mình nhưng vẫn lắng nghe góp ý.",
+   "tone": "supportive",
+   "labels": [
+    "newStart",
+    "independent"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.pinnacle.2",
+   "key": "numerology.pinnacle.2",
+   "title": "Đỉnh cao 2: giai đoạn hợp tác",
+   "summary": "Giai đoạn của các mối quan hệ, sự kiên nhẫn và làm việc cùng người khác.",
+   "detail": "Đỉnh cao là giai đoạn của đời người, tính từ ngày sinh; mỗi người có bốn đỉnh cao nối tiếp nhau. Số của đỉnh cao cho biết chủ đề nổi bật của giai đoạn ấy. Thành quả trong giai đoạn này thường đến từ sự phối hợp hơn là sức một mình. Điều nên tập: kiên nhẫn và nói rõ mong muốn của mình thay vì nhường nhịn mãi.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "connect"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.pinnacle.3",
+   "key": "numerology.pinnacle.3",
+   "title": "Đỉnh cao 3: giai đoạn biểu đạt",
+   "summary": "Giai đoạn hợp để thể hiện bản thân, sáng tạo và mở rộng giao lưu.",
+   "detail": "Đỉnh cao là giai đoạn của đời người, tính từ ngày sinh; mỗi người có bốn đỉnh cao nối tiếp nhau. Số của đỉnh cao cho biết chủ đề nổi bật của giai đoạn ấy. Bạn dễ được chú ý nhờ cách nói, cách viết hay óc sáng tạo của mình. Điều nên tập: chọn một vài việc để theo đến cùng thay vì dàn trải.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "expressive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.pinnacle.4",
+   "key": "numerology.pinnacle.4",
+   "title": "Đỉnh cao 4: giai đoạn xây nền",
+   "summary": "Giai đoạn làm việc chăm chỉ để xây nền móng vững chắc.",
+   "detail": "Đỉnh cao là giai đoạn của đời người, tính từ ngày sinh; mỗi người có bốn đỉnh cao nối tiếp nhau. Số của đỉnh cao cho biết chủ đề nổi bật của giai đoạn ấy. Mọi thứ tiến chậm nhưng chắc; công sức bỏ ra lúc này là nền cho những năm sau. Điều nên tập: kiên trì với kế hoạch và cho mình thời gian nghỉ ngơi đúng lúc.",
+   "tone": "neutral",
+   "labels": [
+    "consolidate",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.pinnacle.5",
+   "key": "numerology.pinnacle.5",
+   "title": "Đỉnh cao 5: giai đoạn đổi thay",
+   "summary": "Giai đoạn nhiều thay đổi, đi lại và trải nghiệm mới.",
+   "detail": "Đỉnh cao là giai đoạn của đời người, tính từ ngày sinh; mỗi người có bốn đỉnh cao nối tiếp nhau. Số của đỉnh cao cho biết chủ đề nổi bật của giai đoạn ấy. Bạn có thể đổi việc, đổi nơi ở hay đổi cách sống; sự tự do giúp bạn lớn lên nhanh. Điều nên tập: cân nhắc trước khi đổi hướng để thay đổi mang lại điều tốt.",
+   "tone": "neutral",
+   "labels": [
+    "change",
+    "free"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.pinnacle.6",
+   "key": "numerology.pinnacle.6",
+   "title": "Đỉnh cao 6: giai đoạn trách nhiệm",
+   "summary": "Giai đoạn gắn với gia đình, sự chăm lo và trách nhiệm với người thân.",
+   "detail": "Đỉnh cao là giai đoạn của đời người, tính từ ngày sinh; mỗi người có bốn đỉnh cao nối tiếp nhau. Số của đỉnh cao cho biết chủ đề nổi bật của giai đoạn ấy. Bạn thường được người khác tin cậy và tìm đến; mái ấm và cộng đồng là trọng tâm. Điều nên tập: chăm lo cho người khác mà không quên chăm lo cho chính mình.",
+   "tone": "supportive",
+   "labels": [
+    "responsible",
+    "caring"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.pinnacle.7",
+   "key": "numerology.pinnacle.7",
+   "title": "Đỉnh cao 7: giai đoạn đào sâu",
+   "summary": "Giai đoạn hợp để học hỏi, nghiên cứu và nhìn lại bản thân.",
+   "detail": "Đỉnh cao là giai đoạn của đời người, tính từ ngày sinh; mỗi người có bốn đỉnh cao nối tiếp nhau. Số của đỉnh cao cho biết chủ đề nổi bật của giai đoạn ấy. Bạn có xu hướng sống hướng nội hơn, tìm hiểu kỹ và phát triển chuyên môn sâu. Điều nên tập: chia sẻ điều mình hiểu với người khác thay vì giữ riêng.",
+   "tone": "neutral",
+   "labels": [
+    "reflect",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.pinnacle.8",
+   "key": "numerology.pinnacle.8",
+   "title": "Đỉnh cao 8: giai đoạn thành tựu",
+   "summary": "Giai đoạn hợp để làm việc lớn, quản lý và gặt hái thành tựu.",
+   "detail": "Đỉnh cao là giai đoạn của đời người, tính từ ngày sinh; mỗi người có bốn đỉnh cao nối tiếp nhau. Số của đỉnh cao cho biết chủ đề nổi bật của giai đoạn ấy. Năng lực tổ chức và tham vọng của bạn được thử thách và ghi nhận. Điều nên tập: giữ cân bằng giữa công việc với gia đình và sức khoẻ tinh thần.",
+   "tone": "supportive",
+   "labels": [
+    "harvest",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.pinnacle.9",
+   "key": "numerology.pinnacle.9",
+   "title": "Đỉnh cao 9: giai đoạn hoàn thiện",
+   "summary": "Giai đoạn khép lại những việc cũ, bao dung và cho đi nhiều hơn.",
+   "detail": "Đỉnh cao là giai đoạn của đời người, tính từ ngày sinh; mỗi người có bốn đỉnh cao nối tiếp nhau. Số của đỉnh cao cho biết chủ đề nổi bật của giai đoạn ấy. Bạn dễ quan tâm đến những điều lớn hơn bản thân và muốn giúp người khác. Điều nên tập: buông những gì đã xong để có chỗ cho điều mới.",
+   "tone": "neutral",
+   "labels": [
+    "harvest",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.pinnacle.11",
+   "key": "numerology.pinnacle.11",
+   "title": "Đỉnh cao 11/2: giai đoạn truyền cảm hứng",
+   "summary": "Giai đoạn trực giác mạnh và dễ truyền cảm hứng cho người khác.",
+   "detail": "Đỉnh cao là giai đoạn của đời người, tính từ ngày sinh; mỗi người có bốn đỉnh cao nối tiếp nhau. Số của đỉnh cao cho biết chủ đề nổi bật của giai đoạn ấy. Đây là phiên bản mạnh của số 2: bạn nhạy với cảm xúc của người xung quanh và có thể dẫn dắt bằng sự thấu hiểu. Điều nên tập: giữ nhịp sống cân bằng để không bị quá tải cảm xúc.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.challenge.0",
+   "key": "numerology.challenge.0",
+   "title": "Thử thách 0: tự chọn bài học",
+   "summary": "Giai đoạn không có một bài học cố định; bạn được tự chọn hướng đi.",
+   "detail": "Thử thách là bài học đi kèm từng giai đoạn của đời người; mỗi người có bốn thử thách tương ứng bốn đỉnh cao. Số của thử thách cho biết điều bạn cần rèn trong giai đoạn ấy. Số 0 nghĩa là bạn có nhiều lựa chọn, nhưng cũng dễ do dự vì không biết bắt đầu từ đâu. Điều nên tập: chọn một hướng rõ ràng và cam kết với nó.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.challenge.1",
+   "key": "numerology.challenge.1",
+   "title": "Thử thách 1: tự tin vào chính mình",
+   "summary": "Bài học là tin vào bản thân và dám đứng ra vì điều mình muốn.",
+   "detail": "Thử thách là bài học đi kèm từng giai đoạn của đời người; mỗi người có bốn thử thách tương ứng bốn đỉnh cao. Số của thử thách cho biết điều bạn cần rèn trong giai đoạn ấy. Bạn có thể hay chờ người khác quyết định thay, hoặc ngược lại quá cứng đầu. Điều nên tập: nói lên ý kiến của mình một cách điềm tĩnh và rõ ràng.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.challenge.2",
+   "key": "numerology.challenge.2",
+   "title": "Thử thách 2: bớt nhạy cảm quá mức",
+   "summary": "Bài học là không để lời nói của người khác làm mình dao động quá nhiều.",
+   "detail": "Thử thách là bài học đi kèm từng giai đoạn của đời người; mỗi người có bốn thử thách tương ứng bốn đỉnh cao. Số của thử thách cho biết điều bạn cần rèn trong giai đoạn ấy. Bạn dễ tổn thương và dễ nhường nhịn để giữ hòa khí. Điều nên tập: đặt ranh giới nhẹ nhàng và tin vào cảm nhận của chính mình.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.challenge.3",
+   "key": "numerology.challenge.3",
+   "title": "Thử thách 3: bày tỏ đúng cách",
+   "summary": "Bài học là nói ra cảm xúc và ý tưởng thay vì giữ kín hay nói quá đà.",
+   "detail": "Thử thách là bài học đi kèm từng giai đoạn của đời người; mỗi người có bốn thử thách tương ứng bốn đỉnh cao. Số của thử thách cho biết điều bạn cần rèn trong giai đoạn ấy. Bạn có thể ngại thể hiện bản thân, hoặc phân tán năng lượng vào quá nhiều thứ. Điều nên tập: chọn lúc và cách nói phù hợp, rồi theo đuổi một ý tưởng đến cùng.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.challenge.4",
+   "key": "numerology.challenge.4",
+   "title": "Thử thách 4: kiên trì và có hệ thống",
+   "summary": "Bài học là làm việc đều đặn, có kế hoạch và đến nơi đến chốn.",
+   "detail": "Thử thách là bài học đi kèm từng giai đoạn của đời người; mỗi người có bốn thử thách tương ứng bốn đỉnh cao. Số của thử thách cho biết điều bạn cần rèn trong giai đoạn ấy. Bạn có thể thấy chán với việc lặp lại, hoặc ngược lại quá cứng nhắc với quy tắc. Điều nên tập: chia việc lớn thành bước nhỏ và giữ nhịp đều.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.challenge.5",
+   "key": "numerology.challenge.5",
+   "title": "Thử thách 5: tự do mà vẫn cam kết",
+   "summary": "Bài học là cân bằng giữa mong muốn tự do và những cam kết đã nhận.",
+   "detail": "Thử thách là bài học đi kèm từng giai đoạn của đời người; mỗi người có bốn thử thách tương ứng bốn đỉnh cao. Số của thử thách cho biết điều bạn cần rèn trong giai đoạn ấy. Bạn dễ bốc đồng, muốn đổi mới liên tục, hoặc ngược lại sợ thay đổi. Điều nên tập: cân nhắc trước khi đổi hướng và giữ lời với những gì đã hứa.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.challenge.6",
+   "key": "numerology.challenge.6",
+   "title": "Thử thách 6: trách nhiệm vừa đủ",
+   "summary": "Bài học là chăm lo cho người khác mà không ôm đồm hay đòi hỏi hoàn hảo.",
+   "detail": "Thử thách là bài học đi kèm từng giai đoạn của đời người; mỗi người có bốn thử thách tương ứng bốn đỉnh cao. Số của thử thách cho biết điều bạn cần rèn trong giai đoạn ấy. Bạn có thể nhận quá nhiều việc của người khác, hoặc đặt kỳ vọng quá cao với người thân. Điều nên tập: chấp nhận rằng mỗi người có cách sống riêng.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.challenge.7",
+   "key": "numerology.challenge.7",
+   "title": "Thử thách 7: mở lòng và tin tưởng",
+   "summary": "Bài học là bớt hoài nghi, mở lòng với người khác và với điều mới.",
+   "detail": "Thử thách là bài học đi kèm từng giai đoạn của đời người; mỗi người có bốn thử thách tương ứng bốn đỉnh cao. Số của thử thách cho biết điều bạn cần rèn trong giai đoạn ấy. Bạn có thể thu mình, ngại chia sẻ và hay phân tích quá mức. Điều nên tập: kể cho một người tin cậy điều mình đang nghĩ.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.challenge.8",
+   "key": "numerology.challenge.8",
+   "title": "Thử thách 8: cân bằng tham vọng",
+   "summary": "Bài học là có mục tiêu lớn mà không để thành tựu chi phối cả cuộc sống.",
+   "detail": "Thử thách là bài học đi kèm từng giai đoạn của đời người; mỗi người có bốn thử thách tương ứng bốn đỉnh cao. Số của thử thách cho biết điều bạn cần rèn trong giai đoạn ấy. Bạn có thể quá đặt nặng thành công và địa vị, hoặc ngược lại né tránh vai trò dẫn dắt. Điều nên tập: đo thành công bằng cả sự bình an, không chỉ bằng kết quả.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.lesson.1",
+   "key": "numerology.lesson.1",
+   "title": "Tên thiếu số 1: học chủ động",
+   "summary": "Bài học là tự tin đứng ra và chủ động bắt đầu.",
+   "detail": "Số thiếu là chữ số không có trong tên của bạn (tính theo giá trị chữ cái). Theo thần số học, đó là điều bạn học dần qua trải nghiệm; nếu ngày sinh có số này thì biểu đồ tổng hợp đã bù cho bạn. Bạn có thể quen chờ người khác dẫn đường. Điều nên tập: tự nhận một việc nhỏ và làm từ đầu đến cuối.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.lesson.2",
+   "key": "numerology.lesson.2",
+   "title": "Tên thiếu số 2: học kiên nhẫn",
+   "summary": "Bài học là kiên nhẫn, lắng nghe và hợp tác.",
+   "detail": "Số thiếu là chữ số không có trong tên của bạn (tính theo giá trị chữ cái). Theo thần số học, đó là điều bạn học dần qua trải nghiệm; nếu ngày sinh có số này thì biểu đồ tổng hợp đã bù cho bạn. Bạn có thể muốn mọi việc diễn ra nhanh theo ý mình. Điều nên tập: lắng nghe hết ý người khác trước khi đáp lời.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.lesson.3",
+   "key": "numerology.lesson.3",
+   "title": "Tên thiếu số 3: học bày tỏ",
+   "summary": "Bài học là nói ra suy nghĩ và cảm xúc của mình.",
+   "detail": "Số thiếu là chữ số không có trong tên của bạn (tính theo giá trị chữ cái). Theo thần số học, đó là điều bạn học dần qua trải nghiệm; nếu ngày sinh có số này thì biểu đồ tổng hợp đã bù cho bạn. Bạn có thể giữ nhiều điều trong lòng. Điều nên tập: viết hoặc nói ra điều mình nghĩ mỗi ngày một chút.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.lesson.4",
+   "key": "numerology.lesson.4",
+   "title": "Tên thiếu số 4: học kỷ luật",
+   "summary": "Bài học là làm việc có kế hoạch và đến nơi đến chốn.",
+   "detail": "Số thiếu là chữ số không có trong tên của bạn (tính theo giá trị chữ cái). Theo thần số học, đó là điều bạn học dần qua trải nghiệm; nếu ngày sinh có số này thì biểu đồ tổng hợp đã bù cho bạn. Bạn có thể bắt đầu nhiều việc nhưng khó duy trì. Điều nên tập: giữ một thói quen nhỏ thật đều đặn.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.lesson.5",
+   "key": "numerology.lesson.5",
+   "title": "Tên thiếu số 5: học thích nghi",
+   "summary": "Bài học là đón nhận thay đổi và trải nghiệm mới.",
+   "detail": "Số thiếu là chữ số không có trong tên của bạn (tính theo giá trị chữ cái). Theo thần số học, đó là điều bạn học dần qua trải nghiệm; nếu ngày sinh có số này thì biểu đồ tổng hợp đã bù cho bạn. Bạn có thể thích sự quen thuộc và ngại đổi khác. Điều nên tập: thỉnh thoảng thử một việc mình chưa làm bao giờ.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.lesson.6",
+   "key": "numerology.lesson.6",
+   "title": "Tên thiếu số 6: học trách nhiệm",
+   "summary": "Bài học là gắn bó và chăm lo cho gia đình, cộng đồng.",
+   "detail": "Số thiếu là chữ số không có trong tên của bạn (tính theo giá trị chữ cái). Theo thần số học, đó là điều bạn học dần qua trải nghiệm; nếu ngày sinh có số này thì biểu đồ tổng hợp đã bù cho bạn. Bạn có thể ưu tiên việc riêng hơn những người xung quanh. Điều nên tập: dành thời gian cố định cho người thân.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.lesson.7",
+   "key": "numerology.lesson.7",
+   "title": "Tên thiếu số 7: học chiêm nghiệm",
+   "summary": "Bài học là dừng lại suy ngẫm và tìm hiểu sâu.",
+   "detail": "Số thiếu là chữ số không có trong tên của bạn (tính theo giá trị chữ cái). Theo thần số học, đó là điều bạn học dần qua trải nghiệm; nếu ngày sinh có số này thì biểu đồ tổng hợp đã bù cho bạn. Bạn có thể làm nhanh mà ít khi nhìn lại. Điều nên tập: dành ít phút mỗi ngày để nghĩ về điều mình vừa trải qua.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.lesson.8",
+   "key": "numerology.lesson.8",
+   "title": "Tên thiếu số 8: học tổ chức",
+   "summary": "Bài học là quản lý công việc, thời gian và nguồn lực của mình.",
+   "detail": "Số thiếu là chữ số không có trong tên của bạn (tính theo giá trị chữ cái). Theo thần số học, đó là điều bạn học dần qua trải nghiệm; nếu ngày sinh có số này thì biểu đồ tổng hợp đã bù cho bạn. Bạn có thể ngại những việc cần tính toán và sắp xếp. Điều nên tập: lập kế hoạch đơn giản cho tuần và theo dõi nó.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.lesson.9",
+   "key": "numerology.lesson.9",
+   "title": "Tên thiếu số 9: học bao dung",
+   "summary": "Bài học là nhìn rộng hơn bản thân và rộng lượng với người khác.",
+   "detail": "Số thiếu là chữ số không có trong tên của bạn (tính theo giá trị chữ cái). Theo thần số học, đó là điều bạn học dần qua trải nghiệm; nếu ngày sinh có số này thì biểu đồ tổng hợp đã bù cho bạn. Bạn có thể tập trung nhiều vào mục tiêu riêng. Điều nên tập: làm một việc tốt nhỏ cho người khác mà không mong đáp lại.",
+   "tone": "challenge",
+   "labels": []
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.passion.1",
+   "key": "numerology.passion.1",
+   "title": "Đam mê ẩn 1: tự mình làm chủ",
+   "summary": "Bạn thầm thích được tự quyết và dẫn đầu.",
+   "detail": "Số đam mê ẩn là chữ số xuất hiện nhiều nhất trong tên của bạn. Nó cho biết năng lực bạn có nhiều và điều bạn thầm thích làm. Bạn có nhiều năng lượng để khởi xướng và tự đứng ra. Điều nên tập: để người khác cùng tham gia thay vì làm hết một mình.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "leader"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.passion.2",
+   "key": "numerology.passion.2",
+   "title": "Đam mê ẩn 2: kết nối con người",
+   "summary": "Bạn thầm thích làm cầu nối và giữ hòa khí.",
+   "detail": "Số đam mê ẩn là chữ số xuất hiện nhiều nhất trong tên của bạn. Nó cho biết năng lực bạn có nhiều và điều bạn thầm thích làm. Bạn nhạy với cảm xúc người khác và giỏi phối hợp. Điều nên tập: nói rõ mong muốn của mình, không chỉ chiều theo người khác.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.passion.3",
+   "key": "numerology.passion.3",
+   "title": "Đam mê ẩn 3: sáng tạo và biểu đạt",
+   "summary": "Bạn thầm thích được sáng tạo, kể chuyện và thể hiện mình.",
+   "detail": "Số đam mê ẩn là chữ số xuất hiện nhiều nhất trong tên của bạn. Nó cho biết năng lực bạn có nhiều và điều bạn thầm thích làm. Bạn có năng khiếu diễn đạt bằng lời, chữ hoặc hình ảnh. Điều nên tập: hoàn thành tác phẩm thay vì bắt đầu quá nhiều thứ.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.passion.4",
+   "key": "numerology.passion.4",
+   "title": "Đam mê ẩn 4: xây dựng bền vững",
+   "summary": "Bạn thầm thích làm ra những thứ chắc chắn, có trật tự.",
+   "detail": "Số đam mê ẩn là chữ số xuất hiện nhiều nhất trong tên của bạn. Nó cho biết năng lực bạn có nhiều và điều bạn thầm thích làm. Bạn kiên trì, chăm chỉ và đáng tin cậy. Điều nên tập: linh hoạt hơn khi kế hoạch cần thay đổi.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "practical"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.passion.5",
+   "key": "numerology.passion.5",
+   "title": "Đam mê ẩn 5: tự do khám phá",
+   "summary": "Bạn thầm thích đi đây đi đó, thử cái mới.",
+   "detail": "Số đam mê ẩn là chữ số xuất hiện nhiều nhất trong tên của bạn. Nó cho biết năng lực bạn có nhiều và điều bạn thầm thích làm. Bạn nhanh nhạy, thích nghi tốt và tò mò với mọi thứ. Điều nên tập: theo một việc đủ lâu để thấy kết quả.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.passion.6",
+   "key": "numerology.passion.6",
+   "title": "Đam mê ẩn 6: chăm lo và vun đắp",
+   "summary": "Bạn thầm thích chăm sóc người khác và làm đẹp tổ ấm.",
+   "detail": "Số đam mê ẩn là chữ số xuất hiện nhiều nhất trong tên của bạn. Nó cho biết năng lực bạn có nhiều và điều bạn thầm thích làm. Bạn có trách nhiệm và tấm lòng ấm áp. Điều nên tập: để người khác tự lo phần việc của họ.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.passion.7",
+   "key": "numerology.passion.7",
+   "title": "Đam mê ẩn 7: tìm hiểu đến cùng",
+   "summary": "Bạn thầm thích nghiên cứu và hiểu sâu bản chất sự việc.",
+   "detail": "Số đam mê ẩn là chữ số xuất hiện nhiều nhất trong tên của bạn. Nó cho biết năng lực bạn có nhiều và điều bạn thầm thích làm. Bạn có óc phân tích và thích học hỏi. Điều nên tập: chia sẻ hiểu biết của mình với người khác.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.passion.8",
+   "key": "numerology.passion.8",
+   "title": "Đam mê ẩn 8: tổ chức và đạt mục tiêu",
+   "summary": "Bạn thầm thích quản lý, điều phối và đạt mục tiêu lớn.",
+   "detail": "Số đam mê ẩn là chữ số xuất hiện nhiều nhất trong tên của bạn. Nó cho biết năng lực bạn có nhiều và điều bạn thầm thích làm. Bạn có tầm nhìn và khả năng tổ chức công việc. Điều nên tập: lắng nghe người khác trong lúc theo đuổi mục tiêu.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "leader"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.passion.9",
+   "key": "numerology.passion.9",
+   "title": "Đam mê ẩn 9: cống hiến cho người khác",
+   "summary": "Bạn thầm thích giúp đỡ và làm điều có ý nghĩa cho cộng đồng.",
+   "detail": "Số đam mê ẩn là chữ số xuất hiện nhiều nhất trong tên của bạn. Nó cho biết năng lực bạn có nhiều và điều bạn thầm thích làm. Bạn rộng lượng và có lý tưởng. Điều nên tập: giữ sức cho mình để cho đi được lâu dài.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "caring"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.balance.1",
+   "key": "numerology.balance.1",
+   "title": "Số cân bằng 1: tự đứng vững",
+   "summary": "Khi gặp khó, bạn lấy lại thăng bằng bằng cách tự đứng ra giải quyết.",
+   "detail": "Số cân bằng tính từ các chữ cái đầu trong họ tên. Nó gợi ý cách bạn lấy lại thăng bằng khi gặp chuyện khó. Bạn mạnh lên khi chủ động và tin vào bản thân. Điều nên tập: nhờ giúp đỡ khi cần, không phải gánh mọi thứ một mình.",
+   "tone": "supportive",
+   "labels": [
+    "independent"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.balance.2",
+   "key": "numerology.balance.2",
+   "title": "Số cân bằng 2: tìm người đồng hành",
+   "summary": "Khi gặp khó, bạn lấy lại thăng bằng nhờ sự đồng hành và thấu hiểu.",
+   "detail": "Số cân bằng tính từ các chữ cái đầu trong họ tên. Nó gợi ý cách bạn lấy lại thăng bằng khi gặp chuyện khó. Trò chuyện với người tin cậy giúp bạn bình tĩnh lại. Điều nên tập: tìm sự hòa giải thay vì né tránh mâu thuẫn.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.balance.3",
+   "key": "numerology.balance.3",
+   "title": "Số cân bằng 3: nói ra cho nhẹ lòng",
+   "summary": "Khi gặp khó, bạn lấy lại thăng bằng bằng cách chia sẻ và giữ sự lạc quan.",
+   "detail": "Số cân bằng tính từ các chữ cái đầu trong họ tên. Nó gợi ý cách bạn lấy lại thăng bằng khi gặp chuyện khó. Nói, viết hay sáng tạo giúp bạn giải tỏa. Điều nên tập: nhìn thẳng vào vấn đề thay vì chỉ cười cho qua.",
+   "tone": "supportive",
+   "labels": [
+    "expressive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.balance.4",
+   "key": "numerology.balance.4",
+   "title": "Số cân bằng 4: lập kế hoạch",
+   "summary": "Khi gặp khó, bạn lấy lại thăng bằng nhờ sắp xếp mọi việc có trật tự.",
+   "detail": "Số cân bằng tính từ các chữ cái đầu trong họ tên. Nó gợi ý cách bạn lấy lại thăng bằng khi gặp chuyện khó. Một kế hoạch rõ ràng giúp bạn yên tâm. Điều nên tập: chia vấn đề thành từng bước nhỏ và làm lần lượt.",
+   "tone": "supportive",
+   "labels": [
+    "practical"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.balance.5",
+   "key": "numerology.balance.5",
+   "title": "Số cân bằng 5: đổi góc nhìn",
+   "summary": "Khi gặp khó, bạn lấy lại thăng bằng bằng cách đổi không khí, đổi góc nhìn.",
+   "detail": "Số cân bằng tính từ các chữ cái đầu trong họ tên. Nó gợi ý cách bạn lấy lại thăng bằng khi gặp chuyện khó. Ra ngoài, vận động hay thử cách khác giúp bạn thông suốt. Điều nên tập: tránh quyết định vội khi đang bực bội.",
+   "tone": "supportive",
+   "labels": [
+    "free"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.balance.6",
+   "key": "numerology.balance.6",
+   "title": "Số cân bằng 6: dựa vào gia đình",
+   "summary": "Khi gặp khó, bạn lấy lại thăng bằng nhờ gia đình và những người thân yêu.",
+   "detail": "Số cân bằng tính từ các chữ cái đầu trong họ tên. Nó gợi ý cách bạn lấy lại thăng bằng khi gặp chuyện khó. Sự quan tâm qua lại giúp bạn vững lòng. Điều nên tập: nhận sự giúp đỡ, không chỉ là người cho đi.",
+   "tone": "supportive",
+   "labels": [
+    "caring"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.balance.7",
+   "key": "numerology.balance.7",
+   "title": "Số cân bằng 7: lùi lại suy ngẫm",
+   "summary": "Khi gặp khó, bạn lấy lại thăng bằng bằng cách lùi lại một chút để suy nghĩ.",
+   "detail": "Số cân bằng tính từ các chữ cái đầu trong họ tên. Nó gợi ý cách bạn lấy lại thăng bằng khi gặp chuyện khó. Khoảng lặng giúp bạn nhìn rõ vấn đề. Điều nên tập: đừng thu mình quá lâu; chia sẻ với một người tin cậy.",
+   "tone": "supportive",
+   "labels": [
+    "analytical"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.balance.8",
+   "key": "numerology.balance.8",
+   "title": "Số cân bằng 8: giữ vững tay lái",
+   "summary": "Khi gặp khó, bạn lấy lại thăng bằng bằng cách nắm lại quyền chủ động.",
+   "detail": "Số cân bằng tính từ các chữ cái đầu trong họ tên. Nó gợi ý cách bạn lấy lại thăng bằng khi gặp chuyện khó. Bạn bình tĩnh hơn khi biết mình kiểm soát được điều gì. Điều nên tập: chấp nhận những điều nằm ngoài tầm tay.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho Laso, giấy phép MIT",
+   "status": "draft",
+   "id": "numerology.balance.9",
+   "key": "numerology.balance.9",
+   "title": "Số cân bằng 9: nhìn bức tranh lớn",
+   "summary": "Khi gặp khó, bạn lấy lại thăng bằng bằng cách nhìn rộng ra và bao dung.",
+   "detail": "Số cân bằng tính từ các chữ cái đầu trong họ tên. Nó gợi ý cách bạn lấy lại thăng bằng khi gặp chuyện khó. Nghĩ đến ý nghĩa lâu dài giúp bạn nhẹ lòng. Điều nên tập: tha thứ cho mình và cho người khác.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic"
+   ]
   }
  ]
 }

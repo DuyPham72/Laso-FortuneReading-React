@@ -39,17 +39,20 @@ export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; sel
 }
 
 /** Pythagoras 3×3 birth chart (3-6-9 / 2-5-8 / 1-4-7), arrows listed below it. */
-export function BirthGrid({ r }: { r: NumerologyResult }) {
+/** Lo Shu grid (3 6 9 / 2 5 8 / 1 4 7) for one chart: the birth date, the name, or both combined. */
+export function BirthGrid({ chart, label, source }: { chart: Record<string, number>; label: string; source: string }) {
   const rows = [[3, 6, 9], [2, 5, 8], [1, 4, 7]];
   return (
     <>
-      <div className="bgrid" role="table" aria-label="Biểu đồ ngày sinh">
+      <div className="bgrid" role="table" aria-label={label}>
         {rows.map((row, i) => <div role="row" key={i} className="bgrid-row">{row.map((n) => {
-          const c = r.chart[n] ?? 0;
-          return <div role="cell" key={n} className={c ? (c > 3 ? 'has long' : 'has') : ''} aria-label={`Số ${n}: ${c} lần`}>{c ? String(n).repeat(c) : n}</div>;
+          const c = chart[n] ?? 0;
+          // Up to four repeats are written out (5555); more become 5×7 so the cell stays readable.
+          const text = c > 4 ? `${n}×${c}` : String(n).repeat(c);
+          return <div role="cell" key={n} className={c ? (text.length > 3 ? 'has long' : 'has') : ''} aria-label={`Số ${n}: ${c} lần`}>{c ? text : n}</div>;
         })}</div>)}
       </div>
-      <p className="bgrid-key" aria-hidden="true"><span><i className="k-has" />có trong ngày sinh</span><span><i className="k-none" />còn thiếu</span></p>
+      <p className="bgrid-key" aria-hidden="true"><span><i className="k-has" />có trong {source}</span><span><i className="k-none" />còn thiếu</span></p>
     </>
   );
 }

@@ -46,6 +46,10 @@ export const GUIDES: Record<'western' | 'bazi' | 'numerology' | 'matrix', Guide>
       { term: 'Số nợ nghiệp', plain: 'Khi một chỉ số đi qua 13, 14, 16 hoặc 19 trước khi rút gọn, Laso ghi dạng 13/4. Đây là bài học cần rèn thêm, không phải điều xấu.' },
       { term: 'Biểu đồ ngày sinh', plain: 'Lưới 3×3, mỗi chữ số trong ngày sinh được đặt vào ô của nó. Ô có số là điểm mạnh sẵn có; ô trống là số còn thiếu, tức điều bạn học dần.' },
       { term: 'Mũi tên', plain: 'Ba ô thẳng hàng trên lưới cùng có số (hoặc cùng trống) tạo thành một mũi tên. Mỗi mũi tên là một nét tính cách rõ nét.' },
+      { term: 'Biểu đồ tên, biểu đồ tổng hợp', plain: 'Biểu đồ tên đặt từng chữ cái của tên vào ô theo giá trị của nó (A=1 … I=9). Biểu đồ tổng hợp gộp ngày sinh và tên: số nào ngày sinh thiếu mà tên có thì coi như đã được bù.' },
+      { term: 'Đỉnh cao và thử thách', plain: 'Đời người chia thành bốn giai đoạn. Mỗi giai đoạn có một đỉnh cao (chủ đề nổi bật, cơ hội) và một thử thách (điều cần rèn). Giai đoạn đầu kéo dài đến tuổi 36 trừ số Đường đời, các giai đoạn sau mỗi giai đoạn 9 năm.' },
+      { term: 'Số thiếu, đam mê ẩn, cân bằng', plain: 'Số thiếu là chữ số không có trong tên: điều bạn học dần. Đam mê ẩn là chữ số xuất hiện nhiều nhất trong tên: năng lực bạn dồi dào. Số cân bằng, cộng từ các chữ cái đầu, gợi ý cách bạn lấy lại thăng bằng khi gặp khó.' },
+      { term: 'Số cầu nối', plain: 'Khoảng cách giữa hai chỉ số, như Đường đời và Sứ mệnh. Số càng nhỏ, hai mặt ấy càng dễ đi cùng nhau; số lớn gợi ý cần chủ động dung hoà.' },
     ],
   },
   matrix: {

@@ -1,6 +1,6 @@
 // Runs every engine off the main thread. Input is untrusted (form or URL fragment): normalizeBirth validates it.
 import { normalizeBirth, type BirthInput, type BirthMoment } from '@laso/engines/time';
-import { numerology, type NumerologyResult } from '@laso/engines/numerology';
+import { numerology, type NumerologyResult, type NumerologyInput } from '@laso/engines/numerology';
 import { destinyMatrix, type MatrixResult } from '@laso/engines/matrix';
 import { bazi, type BaziResult } from '@laso/engines/bazi';
 import { westernChart, type WesternResult, type WesternOptions } from '@laso/engines/western';
@@ -13,6 +13,7 @@ export interface ComputeRequest {
   tuviHour?: number;
   western?: WesternOptions;
   tuviOptions?: TuviOptions;
+  numerologyOptions?: NumerologyInput['options'];
   forYear: number;
 }
 export interface ComputeResult {
@@ -31,7 +32,7 @@ function compute(req: ComputeRequest): ComputeResult {
   const moment = normalizeBirth(req.input);
   const birth = moment.civil;
   const name = moment.input.name?.trim();
-  const num = name ? numerology({ fullName: name, birth, forYear: req.forYear, forMonth: new Date().getMonth() + 1 }) : null;
+  const num = name ? numerology({ fullName: name, birth, forYear: req.forYear, ...(req.forYear === new Date().getFullYear() ? { forMonth: new Date().getMonth() + 1 } : {}), ...(req.numerologyOptions ? { options: req.numerologyOptions } : {}) }) : null;
   const mat = destinyMatrix({ birth });
   const bz = bazi(moment, { forYear: req.forYear });
   const we = westernChart(moment, req.western ?? {});
