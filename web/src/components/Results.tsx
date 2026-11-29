@@ -25,6 +25,23 @@ function usePhone() {
   return phone;
 }
 
+/** Phones: a one-line strip of choices pinned at the top of the reading column (Tổng hợp, Tử Vi, Thần số học).
+ *  `reveal(fromChart)`: after a pick on the chart above, scroll down to the readings; after a pick on the strip,
+ *  return to their start only when the reader has scrolled past it. The chosen chip is kept centred in the strip. */
+function usePinnedStrip(selected: unknown) {
+  const phone = usePhone();
+  const readRef = useRef<HTMLDivElement>(null), barRef = useRef<HTMLUListElement>(null);
+  useEffect(() => {
+    const bar = barRef.current, btn = bar?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (bar && btn) bar.scrollTo({ left: btn.offsetLeft - bar.clientWidth / 2 + btn.offsetWidth / 2, behavior: 'smooth' });
+  }, [selected, phone]);
+  const reveal = (fromChart: boolean) => {
+    const el = readRef.current;
+    if (phone && el && (fromChart || el.getBoundingClientRect().top < 0)) requestAnimationFrame(() => el.scrollIntoView({ behavior: fromChart ? 'smooth' : 'auto', block: 'start' }));
+  };
+  return { phone, readRef, barRef, reveal };
+}
+
 /** Cơ bản / Chuyên sâu: expert mode shows the practitioner tables, grids and school settings. */
 const ExpertCtx = createContext(false);
 const useExpert = () => useContext(ExpertCtx);
@@ -166,17 +183,8 @@ function Synthesis({ result }: { result: ComputeResult }) {
   const l = result.moment.lunar;
   // Phones: the theme chips ride along at the top of the screen while the readings scroll; choosing a theme from
   // further down brings the new readings to their start.
-  const phone = usePhone();
-  const readRef = useRef<HTMLDivElement>(null), barRef = useRef<HTMLUListElement>(null);
-  const choose = (th: Theme) => {
-    setSel(th);
-    const el = readRef.current;
-    if (phone && el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ block: 'start' });
-  };
-  useEffect(() => { // keep the chosen chip in view inside the one-line strip
-    const bar = barRef.current, btn = bar?.querySelector<HTMLElement>('[aria-pressed="true"]');
-    if (bar && btn) bar.scrollTo({ left: btn.offsetLeft - bar.clientWidth / 2 + btn.offsetWidth / 2, behavior: 'smooth' });
-  }, [sel, phone]);
+  const { phone, readRef, barRef, reveal } = usePinnedStrip(sel);
+  const choose = (th: Theme) => { setSel(th); reveal(false); };
   const chips = (ref?: Ref<HTMLUListElement>) => (
     <ul className="theme-list" aria-label="Chủ đề" ref={ref}>{result.synthesis.map((x) => <li key={x.theme}><button type="button" aria-pressed={x.theme === sel} onClick={() => choose(x.theme)}>{THEME_SHORT[x.theme]}</button></li>)}</ul>
   );
@@ -319,14 +327,10 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
   const t = result.tuvi;
   const [sel, setSel] = useState<number | null>(null);
   const [annualOn, setAnnual] = useState(false);
-  const phone = usePhone();
-  const [openPal, setOpenPal] = useState<Set<number>>(() => new Set(result.tuvi ? [result.tuvi.menhPalace] : []));
-  const pick = (b: number) => {
-    setSel(b);
-    if (!phone) return;
-    setOpenPal((s) => new Set(s).add(b));
-    requestAnimationFrame(() => document.getElementById(`cung-${b}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
-  };
+  // Phones: one palace at a time, as on desktop, with the twelve palace names pinned at the top of the screen.
+  // A tap on the board jumps down to the palace; a tap on the pinned strip from further down returns to its start.
+  const { phone, readRef, barRef, reveal } = usePinnedStrip(sel);
+  const pick = (b: number, fromBoard = true) => { setSel(b); reveal(fromBoard); };
   const expert = useExpert();
   const annual = expert && annualOn;
   const hourPicker = (
@@ -359,25 +363,16 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
         </ExpertOptions>
         <GuideBox id="tuvi" title="Cách đọc lá số Tử Vi" intro="Chọn một cung trên bảng để xem cung đó nói về điều gì, các sao trong cung có ý nghĩa ra sao, và quan hệ ngũ hành với Bản mệnh của bạn." terms={TUVI_GLOSSARY.terms} />
       </div>
-      {phone ? (
-        <section className="panel">
-        {t.annual && <p className="callout" style={{ marginTop: 16 }}><b>Năm {t.annual.year}</b> ({t.annual.age} tuổi): đại hạn tại cung {t.palaces[t.annual.daiHanPalace]?.name}, tiểu hạn tại cung {t.palaces[t.annual.tieuHanPalace]!.name}.</p>}
-          <h3 className="section-title">12 cung của bạn</h3>
-          <p className="hint" style={{ marginTop: -6, marginBottom: 10 }}>Bấm một cung để mở ra đọc, hoặc bấm ô trên lá số để nhảy tới cung đó.</p>
-          {[...t.palaces].sort((a, b) => ((a.branch - t.menhPalace + 12) % 12) - ((b.branch - t.menhPalace + 12) % 12)).map((p) => (
-            <details key={p.branch} id={`cung-${p.branch}`} className="tv-pal" open={openPal.has(p.branch)}
-              onToggle={(e) => { const o = (e.target as HTMLDetailsElement).open; setOpenPal((s) => { const n = new Set(s); if (o) n.add(p.branch); else n.delete(p.branch); return n; }); }}>
-              <summary>
-                <span className="tv-pal-head"><b className={`tv-chip${p.branch === t.menhPalace ? ' menh' : ''}`}>{p.name}{p.isBody ? ' · Thân' : ''}</b><span className="tv-pal-cung">cung {p.stem} {p.branchName}</span></span>
-                <span className="tv-pal-stars">{p.majorStars.map((s) => s.name).join(', ') || 'Vô chính diệu'}</span>
-                <span className="tv-pal-plain">{TUVI_GLOSSARY.palaces[PALACE_SLUG[p.name]!]!.plain}</span>
-              </summary>
-              <div className="tv-pal-body"><PalaceBody result={result} pal={p} /></div>
-            </details>
-          ))}
-          <HowBox lines={t.method} />
-        </section>
-      ) : (
+      <div className="synth-read" ref={readRef}>
+      {phone && (
+        <nav className="theme-sticky" aria-label="Chọn cung">
+          <ul className="theme-list" ref={barRef}>
+            {[...t.palaces].sort((a, b) => ((a.branch - t.menhPalace + 12) % 12) - ((b.branch - t.menhPalace + 12) % 12)).map((p) => (
+              <li key={p.branch}><button type="button" aria-pressed={p.branch === pal.branch} onClick={() => pick(p.branch, false)}>{p.name}</button></li>
+            ))}
+          </ul>
+        </nav>
+      )}
       <section className="panel">
         <header className="panel-head">
           <h2><span className="tv-chip big-chip">{pal.name}</span> <span className="h-sub">cung {pal.stem} {pal.branchName}</span></h2>
@@ -387,7 +382,7 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
         <PalaceBody result={result} pal={pal} />
         <HowBox lines={t.method} />
       </section>
-      )}
+      </div>
     </div>
   );
 }
@@ -464,6 +459,8 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
   const n = result.numerology;
   const [sel, setSel] = useState('lifePath');
   const [grid, setGrid] = useState<'birth' | 'name' | 'combined'>('birth');
+  const { phone, readRef, barRef, reveal } = usePinnedStrip(sel);
+  const pick = (k: string, fromChart = true) => { setSel(k); reveal(fromChart); };
   const expert = useExpert();
   const label: Record<string, string> = { lifePath: 'Số Đường đời', soulUrge: 'Số Linh hồn', expression: 'Số Sứ mệnh', personality: 'Số Nhân cách', attitude: 'Số Thái độ', birthday: 'Số Ngày sinh', maturity: 'Số Trưởng thành', personalYear: 'Năm cá nhân' };
   const items = useMemo(() => result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith(label[sel]!)), [result, sel]);
@@ -478,7 +475,7 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
   return (
     <div className="split">
       <div className="chart-col">
-        <NumberDrum r={n} selected={sel} onSelect={setSel} />
+        <NumberDrum r={n} selected={sel} onSelect={pick} />
         <h3 className="section-title bgrid-title">{GRID_LABEL[grid]}</h3>
         <div className="seg bgrid-seg" role="radiogroup" aria-label="Chọn biểu đồ">
           {(['birth', 'name', 'combined'] as const).map((g) => <label key={g}><input type="radio" name="bgrid" checked={grid === g} onChange={() => setGrid(g)} />{GRID_SHORT[g]}</label>)}
@@ -491,6 +488,14 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
         </ExpertOptions>
         <GuideBox id="numerology" {...GUIDES.numerology} />
       </div>
+      <div className="synth-read" ref={readRef}>
+      {phone && (
+        <nav className="theme-sticky" aria-label="Chọn chỉ số">
+          <ul className="theme-list" ref={barRef}>
+            {NUM_ORDER.map((k) => { const x = (n as unknown as Record<string, { display: string }>)[k]!; return <li key={k}><button type="button" aria-pressed={k === sel} onClick={() => pick(k, false)}>{label[k]!.replace(/^Số /, '')} {x.display}</button></li>; })}
+          </ul>
+        </nav>
+      )}
       <section className="panel">
         <header className="panel-head">
           <h2>{label[sel]} {num.display}</h2>
@@ -527,10 +532,12 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
         <Readings items={result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith('Mũi tên'))} />
         <HowBox lines={[`Tên đã chuẩn hoá: ${n.normalizedName} (bỏ dấu, đ → d).`, `Đường đời: ${n.options.lifePath === 'sum-all' ? 'cộng tất cả chữ số' : 'rút gọn ngày, tháng, năm rồi cộng'}.`, `Chữ Y: ${n.options.y === 'auto' ? 'nguyên âm khi phần tên không có nguyên âm nào khác (LÝ), ngược lại là phụ âm (NGUYỄN)' : n.options.y === 'vowel' ? 'luôn là nguyên âm, như trong tiếng Việt (DUY, NGUYỄN, THÙY)' : 'luôn là phụ âm'}. Giữ số Master 11/22/33 ở tổng cuối: ${n.options.keepMasters ? 'có' : 'không'}.`, 'Số từ tên: mỗi phần của tên rút về một chữ số rồi mới cộng các phần.', 'Số nợ nghiệp: 13, 14, 16, 19, ghi dạng 19/1.', 'Biểu đồ tên: mỗi chữ cái của tên đặt vào ô của giá trị nó (A=1 … I=9, J=1 …); biểu đồ tổng hợp = ngày sinh + tên.', 'Đỉnh cao: tháng, ngày, năm sinh mỗi phần rút về một chữ số; đỉnh 1 = tháng + ngày, đỉnh 2 = ngày + năm, đỉnh 3 = đỉnh 1 + đỉnh 2, đỉnh 4 = tháng + năm. Đỉnh 1 kết thúc ở tuổi 36 trừ Đường đời (một chữ số), mỗi đỉnh sau dài 9 năm. Thử thách: cùng các cặp nhưng lấy hiệu.', 'Số cân bằng: tổng các chữ cái đầu của họ tên. Đam mê ẩn: chữ số xuất hiện nhiều nhất trong tên. Năm cá nhân đổi vào 1/1; tháng cá nhân = năm cá nhân + tháng.']} />
       </section>
+      </div>
     </div>
   );
 }
 
+const NUM_ORDER = ['lifePath', 'expression', 'soulUrge', 'personality', 'attitude', 'birthday', 'maturity', 'personalYear'] as const;
 const GRID_LABEL = { birth: 'Biểu đồ ngày sinh', name: 'Biểu đồ tên', combined: 'Biểu đồ tổng hợp' } as const;
 const GRID_SHORT = { birth: 'Ngày sinh', name: 'Tên', combined: 'Tổng hợp' } as const;
 const GRID_SOURCE = { birth: 'ngày sinh', name: 'tên', combined: 'ngày sinh hoặc tên' } as const;

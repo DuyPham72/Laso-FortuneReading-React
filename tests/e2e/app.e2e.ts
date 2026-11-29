@@ -46,7 +46,7 @@ test('tabs, keyboard and the Tử Vi board', async ({ page }) => {
   await page.goto(`/${shareHash(SAMPLE)}`);
   await page.getByRole('tab', { name: 'Tử Vi' }).click();
   await expect(page.locator('.tv-cuc')).toHaveText('Thủy nhị cục');
-  await page.getByRole('button', { name: /^Quan lộc/ }).click();
+  await page.getByRole('button', { name: /^Quan lộc\s/ }).click();
   await expect(page.getByText('Công việc và sự nghiệp: bạn làm gì, làm theo cách nào.')).toBeVisible();
   await page.getByRole('tab', { name: 'Tử Vi' }).press('ArrowRight');
   await expect(page.getByRole('tab', { name: 'Bản đồ sao' })).toHaveAttribute('aria-selected', 'true');
@@ -172,17 +172,22 @@ test('Bát Tự relations and Ma Trận tables only in the expert view; form exp
   expect(problems).toEqual([]);
 });
 
-test('phone: guides start folded; Tử Vi lists all twelve palaces and a tap on the board opens one', async ({ page }) => {
+test('phone: guides start folded; Tử Vi palace names pinned while reading, a tap on the board jumps to the palace', async ({ page }) => {
   test.skip((page.viewportSize()?.width ?? 1000) > 640, 'phone layout only');
   const problems = guard(page);
   await page.addInitScript(() => localStorage.setItem('laso:tuvi-guide', 'open')); // an "open" remembered from an older version
   await page.goto(`/?tab=tuvi${shareHash(SAMPLE)}`);
   await expect(page.locator('details.guide')).not.toHaveAttribute('open', '');
-  await expect(page.locator('details.tv-pal')).toHaveCount(12);
-  await expect(page.locator('details.tv-pal[open]')).toHaveCount(1); // Mệnh
-  await page.getByRole('button', { name: /^Quan lộc/ }).click();
-  await expect(page.locator('details.tv-pal[open]')).toHaveCount(2);
-  await expect(page.locator('details.tv-pal[open]').filter({ has: page.locator('summary .tv-chip', { hasText: /^Quan lộc$/ }) })).toBeInViewport();
+  const bar = page.locator('.theme-sticky');
+  await expect(bar.getByRole('button')).toHaveCount(12);
+  await page.getByRole('button', { name: /^Quan lộc\s/ }).click();
+  await expect(page.locator('.panel-head .big-chip')).toHaveText('Quan lộc');
+  await expect(page.locator('.panel-head')).toBeInViewport();
+  await page.evaluate(() => scrollBy(0, 1500));
+  await expect(bar).toBeInViewport();
+  await bar.getByRole('button', { name: 'Tài bạch' }).click();
+  await expect(page.locator('.panel-head .big-chip')).toHaveText('Tài bạch');
+  await expect(page.locator('.panel-head')).toBeInViewport();
   expect(problems).toEqual([]);
 });
 
@@ -195,5 +200,18 @@ test('phone: Tổng hợp theme chips stay pinned while reading and jump to the 
   await expect(bar).toBeInViewport();
   await bar.getByRole('button', { name: 'Tình cảm' }).click();
   await expect(page.getByRole('heading', { name: 'Quan hệ, tình cảm' })).toBeInViewport();
+  expect(problems).toEqual([]);
+});
+
+test('phone: Thần số học number names pinned while reading', async ({ page }) => {
+  test.skip((page.viewportSize()?.width ?? 1000) > 640, 'phone layout only');
+  const problems = guard(page);
+  await page.goto(`/?tab=numerology${shareHash(SAMPLE)}`);
+  const bar = page.locator('.theme-sticky');
+  await expect(bar.getByRole('button')).toHaveCount(8);
+  await page.evaluate(() => scrollBy(0, 2500));
+  await expect(bar).toBeInViewport();
+  await bar.getByRole('button', { name: /^Sứ mệnh/ }).click();
+  await expect(page.getByRole('heading', { name: /^Số Sứ mệnh/ })).toBeInViewport();
   expect(problems).toEqual([]);
 });
