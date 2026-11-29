@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { BaziResult, Pillar } from '@laso/engines/bazi';
 import { bandPath } from './drum';
 
-const EL_COLOR: Record<string, string> = { Mộc: 'var(--sys-tuvi)', Hỏa: 'var(--sys-bazi)', Thổ: 'var(--sys-numerology)', Kim: 'var(--line-strong)', Thủy: 'var(--sys-western)' };
+const EL_COLOR: Record<string, string> = { Mộc: 'var(--wx-air)', Hỏa: 'var(--wx-fire)', Thổ: 'var(--wx-earth)', Kim: 'var(--wx-metal)', Thủy: 'var(--wx-water)' };
 const COLS: [keyof BaziResult['pillars'], string][] = [['year', 'Năm'], ['month', 'Tháng'], ['day', 'Ngày'], ['hour', 'Giờ']];
 
 /** Tứ Trụ table: four pillars as columns, Năm → Giờ. */
@@ -133,8 +133,8 @@ export function PillarCard({ chart, k, detail }: { chart: BaziResult; k: PillarK
   const yy = (i: number) => (i % 2 === 0 ? 'dương' : 'âm');
   const rel = chart.relations.filter((r) => r.pillars.includes(k));
   return (
-    <section className="bz-card pl-card" aria-live="polite">
-      <h3 className="bz-card-title"><span className="pl-tag">{title}</span> {p.name}</h3>
+    <section className="card pl-card" aria-live="polite">
+      <h3 className="card-title"><span className="pl-tag">{title}</span> {p.name}</h3>
       <p className="pl-about">{about}</p>
       <dl className="facts">
         <dt>Thiên can</dt><dd>{stem} · {EL[Math.floor(p.stem / 2)]} {yy(p.stem)}</dd>

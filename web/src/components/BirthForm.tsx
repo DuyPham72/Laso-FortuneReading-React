@@ -78,7 +78,7 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
           <p className="intro">Một lần nhập cho cả năm hệ thống. Mọi phép tính chạy ngay trên trình duyệt của bạn.</p>
         </div>
         <ul className="sys-pills" aria-label="Năm hệ thống">
-          {RING_ORDER.map((s) => <li key={s} style={{ '--c': SYSTEM_META[s].color } as CSSProperties}><span className="dot" aria-hidden="true" />{SYSTEM_META[s].label}</li>)}
+          {RING_ORDER.map((s) => <li key={s}><span className="dot" aria-hidden="true" />{SYSTEM_META[s].label}</li>)}
         </ul>
         <div className="hero-drum" aria-hidden="true"><DrumMark detail="full" /></div>
       </header>
@@ -86,7 +86,7 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
       {/* What each system is, in one line: open beside the form on wide screens, folded on phones. */}
       <details className="sys-intro" open={typeof matchMedia === 'function' && matchMedia('(min-width: 981px)').matches}>
         <summary>Năm hệ thống này là gì?</summary>
-        <dl>{RING_ORDER.map((sys) => <div key={sys} style={{ '--c': SYSTEM_META[sys].color } as CSSProperties}><dt><span className="dot" aria-hidden="true" />{SYSTEM_META[sys].label}</dt><dd>{SYSTEM_ABOUT[sys]}</dd></div>)}</dl>
+        <dl>{RING_ORDER.map((sys) => <div key={sys}><dt><span className="dot" aria-hidden="true" />{SYSTEM_META[sys].label}</dt><dd>{SYSTEM_ABOUT[sys]}</dd></div>)}</dl>
       </details>
 
       <div className="field">

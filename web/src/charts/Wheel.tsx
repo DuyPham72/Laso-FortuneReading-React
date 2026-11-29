@@ -3,7 +3,7 @@ import { bandPath, polar } from './drum';
 
 const C = 360;
 const SIGN_SHORT = ['Bạch Dương', 'Kim Ngưu', 'Song Tử', 'Cự Giải', 'Sư Tử', 'Xử Nữ', 'Thiên Bình', 'Bọ Cạp', 'Nhân Mã', 'Ma Kết', 'Bảo Bình', 'Song Ngư'];
-export const ELEMENT_FILL = ['var(--sys-bazi)', 'var(--sys-numerology)', 'var(--sys-tuvi)', 'var(--sys-western)']; // lửa, đất, khí (xanh lá), nước (xanh dương)
+export const ELEMENT_FILL = ['var(--wx-fire)', 'var(--wx-earth)', 'var(--wx-air)', 'var(--wx-water)']; // lửa, đất, khí (xanh lá), nước (xanh dương)
 export const ELEMENT_NAME = ['Lửa', 'Đất', 'Khí', 'Nước'];
 export const PLANET_SHORT: Record<string, string> = {
   Sun: 'Mặt Trời', Moon: 'Mặt Trăng', Mercury: 'Thủy', Venus: 'Kim', Mars: 'Hỏa', Jupiter: 'Mộc', Saturn: 'Thổ',
@@ -65,7 +65,7 @@ export function Wheel({ chart, selected, onSelect, showConstruction, glyphs = fa
       {chart.aspects.filter((a) => a.type !== 'conjunction').map((a, i) => {
         const p = aspectPt(lonOf(a.a)), q = aspectPt(lonOf(a.b));
         const involved = !selected || a.a === selected || a.b === selected;
-        const color = HARMONY.has(a.type) ? 'var(--sys-tuvi)' : TENSION.has(a.type) ? 'var(--sys-bazi)' : 'var(--line-strong)';
+        const color = HARMONY.has(a.type) ? 'var(--wx-air)' : TENSION.has(a.type) ? 'var(--wx-fire)' : 'var(--line-strong)';
         // Drawn thick (the chart is shown at about half size on phones) and solid enough to follow by eye.
         return <line key={i} x1={p.x} y1={p.y} x2={q.x} y2={q.y} stroke={color} strokeWidth={involved && selected ? 3.5 : 2.2} strokeLinecap="round" opacity={selected ? (involved ? 0.95 : 0.1) : 0.7} />;
       })}
@@ -81,9 +81,9 @@ export function Wheel({ chart, selected, onSelect, showConstruction, glyphs = fa
           <g key={p.body} role="button" tabIndex={0} aria-pressed={on} className={dim ? 'dim' : ''} style={{ cursor: 'pointer' }}
             aria-label={`${PLANET_SHORT[p.body]}${p.retrograde && !p.body.includes('Node') ? ' ℞' : ''} (${p.name}): ${p.signName} ${Math.floor(p.degree)} độ${p.house ? `, nhà ${p.house}` : ''}${p.retrograde ? ', nghịch hành' : ''}`}
             onClick={() => onSelect(on ? null : p.body)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(on ? null : p.body); } }}>
-            <line x1={tick0.x} y1={tick0.y} x2={tick1.x} y2={tick1.y} stroke="var(--sys-western)" strokeWidth={2} />
+            <line x1={tick0.x} y1={tick0.y} x2={tick1.x} y2={tick1.y} stroke="var(--wx-water)" strokeWidth={2} />
             <line x1={lead0.x} y1={lead0.y} x2={lead1.x} y2={lead1.y} stroke="var(--line-strong)" strokeWidth={1} />
-            <circle cx={dotP.x} cy={dotP.y} r={on ? 7.5 : 6} fill={on ? 'var(--bronze)' : 'var(--sys-western)'} />
+            <circle cx={dotP.x} cy={dotP.y} r={on ? 7.5 : 6} fill={on ? 'var(--bronze)' : 'var(--wx-water)'} />
             <circle cx={dotP.x} cy={dotP.y} r={11} fill="none" className="focus-ring" stroke="transparent" />
             <text x={lp.x} y={lp.y} textAnchor={anchor} dominantBaseline="middle" fontWeight={on ? 700 : 500} className="svg-text wheel-label chart-label">{labelText(p)}</text>
           </g>

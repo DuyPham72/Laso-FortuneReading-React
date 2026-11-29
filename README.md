@@ -17,7 +17,7 @@ they disagree, with plain-language readings written for people who know nothing 
 4. **Beginner and Expert Views** – Guides for newcomers; full tables and options for experts.
 5. **Easy to Scan** – Plain-language headings, the technical name below, a tip, details on tap.
 6. **Where Systems Agree** – A drum shaded by agreement, every shared trait listed by theme.
-7. **Đông Sơn Look** – Bronze palette balanced 70/20/10 in light and dark, AA contrast.
+7. **Calm Neutral Look** – Grey and white with one bronze accent (60-30-10), light and dark themes.
 8. **Vietnamese Numerology** – Vietnamese vowels (Y included), every step shown.
 9. **Private and Offline** – Runs in the browser: no server, no login, installable.
 10. **Transparent and Safe** – Method pages; no health, money or death predictions.
@@ -72,7 +72,7 @@ laso/
 ├── tools/                       # DEV-ONLY SCRIPTS, not part of the app (see tools/README.md)
 │   ├── reference-charts/        # Fetch reference charts used by the golden tests
 │   ├── fixtures/                # Generate test fixtures (lasotuvi, Swiss Ephemeris)
-│   ├── checks/                  # Cross-checks (lunar, Bát Tự, iztro), 70/20/10 colour check, UI scan (contrast, overflow)
+│   ├── checks/                  # Cross-checks (lunar, Bát Tự, iztro), 60/30/10 colour check, UI scan (contrast, overflow)
 │   └── data/                    # Build the place list (GeoNames), extract lasotuvi tables
 │
 └── demo/                        # Screenshots used in this README

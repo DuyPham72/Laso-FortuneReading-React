@@ -4,39 +4,44 @@
 @import '@fontsource/be-vietnam-pro/700.css';
 @import '@fontsource/be-vietnam-pro/800.css';
 
-/* Đồng rực: warm cream ground, bronze-dark shell, golden bronze for action and agreement, one clear hue per
-   system. */
+/* Bronze palette, 60-30-10: 60% pale bronze tints (ground, surfaces), 30% deep bronze shell (top bar, tabs, view bar,
+   headers, footer, selected states), 10% bright bronze for action and agreement. Semantic colours for
+   state only. Element / ngũ hành and chakra colours appear only inside the charts that encode them. */
 :root {
-  --ground: #f6efe3;
-  --surface: #fffaf2;
-  --surface-2: #f1e6d4;
-  --ink: #1d150e;
-  --muted: #63513d;
-  --line: #e3d5bf;
-  --line-strong: #b59e7f;
-  --shell: #3a2a1c;
-  --shell-2: #4a3625;
-  --shell-ink: #f7ecdc;
-  --shell-muted: #dccab1;
-  --shell-line: #7a6148;
+  --ground: #15100b;
+  --surface: #1e1710;
+  --surface-2: #2a2016;
+  --ink: #f7ecdd;
+  --muted: #c9b399;
+  --line: #3a2c1f;
+  --line-strong: #6a5440;
+  --shell: #3f2a18;
+  --shell-2: #523822;
+  --shell-ink: #f7ecdd;
+  --shell-muted: #dcc7ab;
+  --shell-line: #6e5136;
   --bronze: #9a5410;
   --bronze-ink: #ffffff;
-  --bronze-soft: #f6dfbd;
+  --bronze-soft: #3d2b18;
   --sun: #c8862e;
+  /* semantic */
+  --ok: #11694f;
+  --bad: #b63f20;
   --danger: #b3261e;
-  --warn-bg: #fbe9c8;
+  --warn-bg: #fbeed5;
   --warn-ink: #5c3c0c;
-  --sys-western: #3d6fd1;
-  --sys-tuvi: #1f9a7a;
-  --sys-bazi: #c4552a;
-  --sys-numerology: #d79a12;
-  --sys-matrix: #d1546a;
-  /* Ngũ hành, only for element data (star and palace elements). Text-safe (AA) on surfaces. */
+  /* the five systems no longer carry their own hue: every system mark is the accent */
+  --sys-western: var(--bronze); --sys-tuvi: var(--bronze); --sys-bazi: var(--bronze); --sys-numerology: var(--bronze); --sys-matrix: var(--bronze);
+  /* element colours, only in charts that encode elements (Western signs, Bát Tự five-element ring, Tử Vi marks) */
+  --wx-fire: #c4552a; --wx-earth: #d79a12; --wx-air: #1f9a7a; --wx-water: #3d6fd1; --wx-metal: #8a7660;
+  /* Ngũ hành text colours (star and palace elements). Text-safe (AA) on surfaces. */
   --el-kim: #4a4d54;
   --el-moc: #166a4f;
   --el-thuy: #1a467f;
   --el-hoa: #a12f16;
   --el-tho: #6f500a;
+  /* chakra colours, only in the Destiny Matrix chart and its chakra table */
+  --ch-1: #8e44ad; --ch-2: #3f51d6; --ch-3: #1fb3cf; --ch-4: #7cb342; --ch-5: #f2d00f; --ch-6: #f5a01a; --ch-7: #e53935;
   --sel-bg: var(--shell);
   --sel-ink: var(--shell-ink);
   --head-bg: var(--shell);
@@ -46,15 +51,17 @@
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) { --ground: #120e0a; --surface: #1a1510; --surface-2: #241c15; --ink: #f6ecdf; --muted: #c4b09a; --line: #33291f; --line-strong: #5e4b39;
-    --shell: #3d2a19; --shell-2: #4a3320; --shell-ink: #f7ecdc; --shell-muted: #dcc7ab; --shell-line: #6e5136; --bronze: #eaa652; --bronze-ink: #1b1309; --bronze-soft: #3a2815; --sun: #eaa652;
-    --danger: #ff8a73; --warn-bg: #3d2c12; --warn-ink: #f6dcae;
-    --sys-western: #7ea2ff; --sys-tuvi: #45d1a8; --sys-bazi: #ff8a5c; --sys-numerology: #f5c34e; --sys-matrix: #ff8aa0; --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: var(--shell-2); --sel-ink: var(--shell-ink); --head-bg: var(--shell); }
+  :root:not([data-theme='light']) { --ground: #15100b; --surface: #1e1710; --surface-2: #2a2016; --ink: #f7ecdd; --muted: #c9b399; --line: #3a2c1f; --line-strong: #6a5440;
+    --shell: #3f2a18; --shell-2: #523822; --shell-ink: #f7ecdd; --shell-muted: #dcc7ab; --shell-line: #6e5136; --bronze: #eaa652; --bronze-ink: #1b1309; --bronze-soft: #3d2b18; --sun: #eaa652;
+    --ok: #4fd1a5; --bad: #ff8a5c; --danger: #ff8a73; --warn-bg: #3d2c12; --warn-ink: #f6dcae;
+    --wx-fire: #ff8a5c; --wx-earth: #f5c34e; --wx-air: #45d1a8; --wx-water: #7ea2ff; --wx-metal: #8a7660;
+    --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: var(--shell-2); --sel-ink: var(--shell-ink); --head-bg: var(--shell); }
 }
-:root[data-theme='dark'] { --ground: #120e0a; --surface: #1a1510; --surface-2: #241c15; --ink: #f6ecdf; --muted: #c4b09a; --line: #33291f; --line-strong: #5e4b39;
-  --shell: #3d2a19; --shell-2: #4a3320; --shell-ink: #f7ecdc; --shell-muted: #dcc7ab; --shell-line: #6e5136; --bronze: #eaa652; --bronze-ink: #1b1309; --bronze-soft: #3a2815; --sun: #eaa652;
-  --danger: #ff8a73; --warn-bg: #3d2c12; --warn-ink: #f6dcae;
-  --sys-western: #7ea2ff; --sys-tuvi: #45d1a8; --sys-bazi: #ff8a5c; --sys-numerology: #f5c34e; --sys-matrix: #ff8aa0; --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: var(--shell-2); --sel-ink: var(--shell-ink); --head-bg: var(--shell); }
+:root[data-theme='dark'] { --ground: #15100b; --surface: #1e1710; --surface-2: #2a2016; --ink: #f7ecdd; --muted: #c9b399; --line: #3a2c1f; --line-strong: #6a5440;
+    --shell: #3f2a18; --shell-2: #523822; --shell-ink: #f7ecdd; --shell-muted: #dcc7ab; --shell-line: #6e5136; --bronze: #eaa652; --bronze-ink: #1b1309; --bronze-soft: #3d2b18; --sun: #eaa652;
+    --ok: #4fd1a5; --bad: #ff8a5c; --danger: #ff8a73; --warn-bg: #3d2c12; --warn-ink: #f6dcae;
+    --wx-fire: #ff8a5c; --wx-earth: #f5c34e; --wx-air: #45d1a8; --wx-water: #7ea2ff; --wx-metal: #8a7660;
+    --el-kim: #cfd2d8; --el-moc: #6fd3ae; --el-thuy: #8fb6ff; --el-hoa: #ff9f85; --el-tho: #ecc463; color-scheme: dark; --sel-bg: var(--shell-2); --sel-ink: var(--shell-ink); --head-bg: var(--shell); }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -133,23 +140,20 @@ button, input, select { font: inherit; color: inherit; }
 /* Readings: one band per reading, tinted with its system's hue (flat: no border, no shadow). The summary leads,
    the takeaway stands out, the longer explanation opens on demand. */
 .readings { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-/* --vivid lifts the earthy system hue's chroma for fills; --tint-base is white in light mode (clean pastel) and the
-   surface in dark mode. Text keeps the darker --sys-ink for contrast. */
-.reading { --sys: var(--bronze); --vivid: var(--sys); --vivid: oklch(from var(--sys) l calc(c * 1.15) h); --tint-base: #fff;
-  --tint: color-mix(in oklab, var(--vivid) 14%, var(--tint-base)); --tint-strong: color-mix(in oklab, var(--vivid) 26%, var(--tint-base));
-  --sys-ink: color-mix(in oklab, var(--sys) 55%, var(--ink));
-  background: var(--tint); border-radius: var(--radius-md, 6px); padding: 16px 18px 14px; max-width: 72ch; }
+/* Readings: white cards with a hairline; the accent marks the dot and the practical tip only. */
+.reading { --vivid: var(--bronze); --tint: var(--surface); --tint-strong: var(--surface-2); --sys-ink: var(--bronze);
+  background: var(--tint); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 14px; max-width: 72ch; }
 .reading h3 { display: flex; align-items: baseline; gap: 10px; font-size: 18px; font-weight: 650; line-height: 1.4; text-wrap: pretty; }
 .reading h3 .dot { background: var(--vivid); transform: translateY(-2px); }
 .reading .ctx { display: flex; flex-wrap: wrap; gap: 2px 10px; margin: 4px 0 0 19px; font-size: 13px; color: var(--muted); }
 .reading .ctx-term { font-weight: 500; }
-.reading .ctx-sys { color: var(--sys-ink); font-weight: 600; }
+.reading .ctx-sys { color: var(--ink); font-weight: 600; }
 .takeaway { display: flex; gap: 10px; align-items: flex-start; margin: 12px 0 0; padding: 10px 12px; border-radius: var(--radius-sm, 4px);
   background: var(--tint-strong); font-size: 15px; line-height: 1.5; color: var(--ink); }
 .takeaway b { display: block; font-size: 13px; font-weight: 650; color: var(--sys-ink); }
 .takeaway-icon { flex: none; width: 20px; height: 20px; margin-top: 1px; color: var(--sys-ink); }
 .reading-more { margin-top: 8px; }
-.reading-more summary { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; cursor: pointer; list-style: none; font-size: 14px; font-weight: 600; color: var(--sys-ink); }
+.reading-more summary { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; cursor: pointer; list-style: none; font-size: 14px; font-weight: 600; color: var(--muted); }
 .reading-more summary::-webkit-details-marker { display: none; }
 .reading-more summary::after { content: ''; width: 7px; height: 7px; border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 180ms ease-out; }
 .reading-more[open] summary::after { transform: translateY(1px) rotate(-135deg); }
@@ -157,14 +161,7 @@ button, input, select { font: inherit; color: inherit; }
 .reading-more p { margin: 2px 0 4px; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
 .reading .pending { margin-top: 8px; font-size: 13px; color: var(--muted); font-style: italic; }
 .reading-labels { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-.reading .label { font-size: 12px; border-radius: 20px; padding: 2px 10px; color: var(--sys-ink); background: var(--tint-strong); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .reading { --tint: var(--surface); --tint-strong: var(--surface-2); --sys-ink: color-mix(in oklab, var(--vivid) 85%, var(--ink)); border: 1px solid color-mix(in oklab, var(--vivid) 40%, var(--line)); } }
-:root[data-theme='dark'] .reading { --tint: var(--surface); --tint-strong: var(--surface-2); --sys-ink: color-mix(in oklab, var(--vivid) 85%, var(--ink)); border: 1px solid color-mix(in oklab, var(--vivid) 40%, var(--line)); }
-/* Dark: cards stay on the neutral surface (the 70%); the system hue is only a hairline border, the dot and accent text,
-   so warm-hue tints never turn into muddy brown next to the shell. */
-@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .takeaway { border: 1px solid color-mix(in oklab, var(--vivid) 30%, var(--line)); } :root:not([data-theme='light']) .reading .label { background: transparent; border: 1px solid color-mix(in oklab, var(--vivid) 45%, var(--line)); } }
-:root[data-theme='dark'] .takeaway { border: 1px solid color-mix(in oklab, var(--vivid) 30%, var(--line)); }
-:root[data-theme='dark'] .reading .label { background: transparent; border: 1px solid color-mix(in oklab, var(--vivid) 45%, var(--line)); }
+.reading .label { font-size: 12px; border-radius: 20px; padding: 2px 10px; color: var(--muted); background: var(--surface-2); }
 @media (max-width: 640px) {
   .reading { padding: 14px 14px 12px; }
   .reading h3 { font-size: 16.5px; }
@@ -199,8 +196,8 @@ table.data td.num, table.data th.num { text-align: right; }
 .hero-drum { width: 188px; height: 188px; display: grid; place-items: center; }
 .hero-drum svg { width: 184px; height: 184px; color: var(--sun); }
 .sys-pills { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 16px 0 0; padding: 0; list-style: none; font-size: 13px; font-weight: 600; }
-.sys-pills li { display: inline-flex; align-items: center; gap: 7px; padding: 4px 12px 4px 10px; border-radius: 20px; color: var(--shell-ink); background: color-mix(in oklab, var(--c) 26%, var(--head-bg)); }
-.sys-pills .dot { width: 10px; height: 10px; background: var(--c); }
+.sys-pills li { display: inline-flex; align-items: center; gap: 7px; padding: 4px 12px; border-radius: 20px; color: var(--shell-ink); background: var(--shell-2); }
+.sys-pills .dot { display: none; }
 @media (max-width: 640px) {
   .form-hero { grid-template-columns: minmax(0, 1fr) 92px; grid-template-areas: 'text drum' 'pills pills'; gap: 0 14px; margin-bottom: 20px; padding: 20px 18px; }
   .hero-drum { align-self: start; }
@@ -291,10 +288,10 @@ details.advanced[open] { padding-bottom: 6px; }
 .tv-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
 .tv-tri { stroke: color-mix(in oklab, var(--bronze) 38%, transparent); stroke-width: 1.5; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
 .tv-opp { stroke: color-mix(in oklab, var(--bronze) 38%, transparent); stroke-width: 1.5; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
-.tv-cell.tam-hop { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--sys-tuvi) 70%, transparent); }
+.tv-cell.tam-hop { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--bronze) 55%, transparent); }
 .tv-cell.xung { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--bronze) 45%, transparent); }
 .tv-key-tri { display: inline-block; width: 18px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 2px dashed var(--bronze); }
-.tv-cuc { font-size: 26px; font-weight: 700; color: var(--sys-tuvi); line-height: 1.1; }
+.tv-cuc { font-size: 26px; font-weight: 700; color: var(--el-moc); line-height: 1.1; }
 .tv-sub { font-size: 12px; color: var(--muted); margin-top: 6px; }
 .tv-facts { display: grid; grid-template-columns: auto auto; justify-content: center; gap: 2px 12px; font-size: 13px; margin-top: 10px; }
 .tv-facts dt { color: var(--muted); text-align: right; }
@@ -325,7 +322,7 @@ table.pillars tbody th { text-align: left; color: var(--muted); font-weight: 500
 .pl-row td { padding: 12px 6px; }
 .pl-big { display: block; font-size: 26px; font-weight: 700; line-height: 1.1; }
 .pl-han { display: block; font-size: 18px; color: var(--muted); margin-top: 2px; }
-td.dm .pl-big { color: var(--sys-bazi); }
+td.dm .pl-big { color: var(--bronze); }
 .luck { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 8px; }
 .luck li { background: var(--surface); padding: 8px 10px; display: grid; font-size: 13px; }
 .luck li b { font-size: 15px; }
@@ -334,11 +331,11 @@ td.dm .pl-big { color: var(--sys-bazi); }
 .bgrid { display: grid; gap: 6px; width: min(100%, 360px); margin: 8px auto 0; }
 .bgrid-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
 .bgrid-row > div { aspect-ratio: 1.15; display: grid; place-items: center; border-radius: 10px; border: 1px dashed var(--line-strong); background: transparent; font-size: 18px; font-weight: 500; color: var(--muted); }
-.bgrid-row > div.has { border: 1px solid color-mix(in oklab, var(--sys-numerology) 45%, var(--line)); background: color-mix(in oklab, var(--sys-numerology) 16%, var(--surface)); color: var(--ink); font-size: 30px; font-weight: 800; letter-spacing: 0.04em; }
+.bgrid-row > div.has { border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink); font-size: 30px; font-weight: 800; letter-spacing: 0.04em; }
 .bgrid-row > div.long { font-size: 22px; letter-spacing: 0; }
 .bgrid-key { display: flex; justify-content: center; gap: 16px; margin-top: 10px; font-size: 13px; color: var(--muted); }
 .bgrid-key i { display: inline-block; width: 14px; height: 14px; border-radius: 4px; vertical-align: -2px; margin-right: 6px; }
-.bgrid-key .k-has { border: 1px solid color-mix(in oklab, var(--sys-numerology) 45%, var(--line)); background: color-mix(in oklab, var(--sys-numerology) 16%, var(--surface)); }
+.bgrid-key .k-has { border: 1px solid var(--line-strong); background: var(--surface-2); }
 .bgrid-key .k-none { border: 1px dashed var(--line-strong); }
 .chart-col > .section-title.bgrid-title { text-align: center; margin-top: 28px; }
 .section-title { font-size: 18px; font-weight: 700; margin: 24px 0 8px; }
@@ -407,15 +404,13 @@ table.data.age-cycle th, table.data.age-cycle td { padding: 6px 4px; }
 /* Drum key: how to read shading and marks. */
 .drum-key { justify-content: center; gap: 6px 16px; margin-top: 10px; font-size: 13px; color: var(--muted); }
 .drum-key > span { display: inline-flex; align-items: center; gap: 6px; }
-.key-cell { width: 12px; height: 12px; border-radius: 2px; background: var(--sys-tuvi); display: inline-block; margin-right: -4px; }
+.key-cell { width: 12px; height: 12px; border-radius: 2px; background: var(--bronze); display: inline-block; margin-right: -4px; }
 .key-agree { position: relative; width: 18px; height: 12px; display: inline-block; }
 .key-agree::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 2.5px solid var(--bronze); transform: translateY(-50%); }
 .key-agree::after { content: ''; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; border-radius: 50%; background: var(--bronze); transform: translate(-50%, -50%); }
 .key-count { color: var(--bronze); font-weight: 700; }
 
 /* "Cùng hướng ở 9 chủ đề": every theme's agreements at once; the selected theme's row is lit. */
-.agree-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px 8px; margin-bottom: 16px; }
-.agree-title { font-size: 20px !important; font-weight: 800; letter-spacing: -0.01em; margin-bottom: 2px !important; }
 .agree-note { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
 .agree-list { list-style: none; padding: 0; margin: 0; }
 .agree-list li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 7px 8px; margin: 0 -8px; border-top: 1px solid var(--line); border-radius: 6px; }
@@ -452,42 +447,42 @@ table.pillars caption.pl-caption { caption-side: bottom; text-align: left; font-
 .bz-rel { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
 .bz-rel li { display: grid; grid-template-columns: 150px minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline; padding: 8px 12px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); font-size: 14px; }
 .bz-rel li b { font-size: 13px; font-weight: 700; }
-.bz-rel li.hop b { color: color-mix(in oklab, var(--sys-tuvi) 70%, var(--ink)); }
-.bz-rel li.xung b { color: color-mix(in oklab, var(--sys-bazi) 75%, var(--ink)); }
+.bz-rel li.hop b { color: var(--ok); }
+.bz-rel li.xung b { color: var(--bad); }
 .bz-rel-p { font-size: 12.5px; color: var(--muted); }
 @media (max-width: 640px) { .bz-rel li { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
 
 /* Bản đồ sao: aspect grid, balance, glyphs, dignity column. */
-.glyph { display: inline-block; width: 1.4em; color: color-mix(in oklab, var(--sys-western) 72%, var(--ink)); font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
+.glyph { display: inline-block; width: 1.4em; color: var(--ink); font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
 td.dig { font-weight: 600; color: var(--ink); }
 .asp-wrap { overflow-x: auto; }
 .asp-grid { border-collapse: collapse; font-size: 13px; }
 .asp-grid th, .asp-grid td { width: 30px; height: 30px; padding: 0; text-align: center; }
-.asp-grid thead th { font-weight: 500; color: color-mix(in oklab, var(--sys-western) 72%, var(--ink)); font-size: 17px; font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
+.asp-grid thead th { font-weight: 500; color: var(--ink); font-size: 17px; font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
 .asp-grid tbody th { width: auto; text-align: left; padding-right: 8px; font-weight: 500; color: var(--ink); white-space: nowrap; font-size: 13px; }
-.asp-g { display: inline-block; width: 1.3em; font-size: 15px; color: color-mix(in oklab, var(--sys-western) 72%, var(--ink)); font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
+.asp-g { display: inline-block; width: 1.3em; font-size: 15px; color: var(--ink); font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
 .asp-grid tbody td { border: 1px solid var(--line); line-height: 1; }
 .asp-grid tbody td.empty { border: 0; }
 .asp-s { display: block; font-size: 17px; font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
 .asp-o { display: block; font-size: 9.5px; color: var(--muted); margin-top: 1px; }
-.asp-grid td.h { background: color-mix(in oklab, var(--sys-tuvi) 14%, var(--surface)); color: color-mix(in oklab, var(--sys-tuvi) 70%, var(--ink)); }
-.asp-grid td.t { background: color-mix(in oklab, var(--sys-bazi) 14%, var(--surface)); color: color-mix(in oklab, var(--sys-bazi) 72%, var(--ink)); }
+.asp-grid td.h { background: color-mix(in oklab, var(--ok) 12%, var(--surface)); color: var(--ok); }
+.asp-grid td.t { background: color-mix(in oklab, var(--bad) 12%, var(--surface)); color: var(--bad); }
 .asp-grid td.n { background: var(--surface-2); color: var(--ink); }
 .asp-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; font-size: 13px; color: var(--muted); }
 .asp-key b { font-weight: 500; font-size: 15px; font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
-.asp-key b.h { color: color-mix(in oklab, var(--sys-tuvi) 70%, var(--ink)); }
-.asp-key b.t { color: color-mix(in oklab, var(--sys-bazi) 72%, var(--ink)); }
+.asp-key b.h { color: var(--ok); }
+.asp-key b.t { color: var(--bad); }
 .asp-key .hint { flex-basis: 100%; }
 .balance p { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; margin: 0 0 6px; font-size: 14px; }
 .balance-k { width: 84px; color: var(--muted); font-size: 13px; }
 .balance span:not(.balance-k) { padding: 3px 10px; border-radius: 20px; border: 1px solid var(--line); background: var(--surface); }
-.balance span.top { border-color: var(--sys-western); font-weight: 600; }
+.balance span.top { border-color: var(--ink); font-weight: 600; }
 .balance b { font-weight: 700; }
 @media (max-width: 640px) { .asp-grid th, .asp-grid td { width: 24px; height: 26px; } .asp-s { font-size: 13px; } .asp-o { font-size: 8.5px; } .asp-grid tbody th { font-size: 12px; } }
 
 /* Thần số học: chart switch and the pinnacle table's current row. */
 .bgrid-seg { display: flex; width: fit-content; margin: 0 auto 10px; }
-.pin-table tr.now td { background: color-mix(in oklab, var(--sys-numerology) 16%, var(--surface)); font-weight: 600; }
+.pin-table tr.now td { background: var(--bronze-soft); font-weight: 600; }
 
 /* View bar at the head of each result tab: what the system is, the year viewed, Cơ bản / Chuyên sâu. */
 .viewbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin: -4px 0 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
@@ -506,7 +501,7 @@ td.dig { font-weight: 600; color: var(--ink); }
 .sys-intro dl { display: grid; gap: 6px; margin: 0; }
 .sys-intro dl > div { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 2px 12px; }
 .sys-intro dt { font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
-.sys-intro dt .dot { background: var(--c); }
+.sys-intro dt .dot { display: none; }
 .sys-intro dd { color: var(--muted); margin: 0; }
 @media (max-width: 640px) { .sys-intro dl > div { grid-template-columns: minmax(0, 1fr); } .sys-intro { margin-top: -6px; } }
 @media (max-width: 640px) { .viewbar .seg label { padding: 6px 11px; font-size: 13px; } .year-pick .btn { width: 30px; min-height: 30px; } }
@@ -521,7 +516,7 @@ td.dig { font-weight: 600; color: var(--ink); }
 
 /* Clickable charts: a bronze ring on hover/focus. */
 .num-node, .num-centre { cursor: pointer; outline: none; }
-.num-disc { fill: var(--surface); stroke: var(--sys-numerology); stroke-width: 1.2; transition: fill 150ms ease-out, stroke 150ms ease-out, stroke-width 150ms ease-out; }
+.num-disc { fill: var(--surface); stroke: var(--line-strong); stroke-width: 1.2; transition: fill 150ms ease-out, stroke 150ms ease-out, stroke-width 150ms ease-out; }
 .num-node:hover .num-disc, .num-node:focus-visible .num-disc { fill: color-mix(in oklab, var(--bronze-soft) 55%, var(--surface)); stroke: var(--bronze); stroke-width: 2.5; }
 .num-node.on .num-disc { fill: var(--bronze-soft); stroke: var(--bronze); stroke-width: 3; }
 
@@ -547,7 +542,7 @@ table.pillars .pl-col.hover { background: color-mix(in oklab, var(--bronze-soft)
 table.pillars .pl-col.on { background: color-mix(in oklab, var(--bronze-soft) 80%, transparent); }
 table.pillars thead .pl-col.on { box-shadow: inset 0 -3px 0 var(--bronze); }
 .pl-pick { border: 0; background: none; padding: 0; font: inherit; color: inherit; font-weight: 700; cursor: pointer; }
-table.pillars td[data-dm] .pl-big { color: var(--sys-bazi); }
+table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 .pl-rel { margin-top: 12px; }
 .pl-rel li { grid-template-columns: 150px minmax(0, 1fr); }
 .num-disc-main { stroke-width: 2; }
@@ -555,18 +550,28 @@ table.pillars td[data-dm] .pl-big { color: var(--sys-bazi); }
 /* A short caption under a clickable chart: small, muted, centred; no icon. */
 .chart-cap { margin: 8px 0 0; text-align: center; font-size: 13px; color: var(--muted); }
 
-/* Bát Tự: every block is its own card, evenly spaced, so the parts read apart. */
-.bz-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-top: 16px; }
-.chart-col > .bz-card:first-child { margin-top: 0; }
-.bz-card-title { font-size: 16px; font-weight: 700; margin: 0 0 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
-.bz-card-sub { font-size: 13px; font-weight: 500; color: var(--muted); }
-.bz-card table.pillars { margin: 0; }
-.bz-card .chart-cap { margin-top: 10px; }
-.bz-tools { margin-top: 10px; }
-.bz-card .luck { margin: 0; }
-.chart-col > .bz-card + .guide { margin-top: 16px; }
+/* Cards: every block of a result tab is its own card, evenly spaced, so the parts read apart (all tabs). */
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-top: 16px; }
+.chart-col > .card:first-child, .panel > .card:first-child { margin-top: 0; }
+.panel-head + .card, .callout + .card { margin-top: 16px; }
+.card-title { font-size: 16px; font-weight: 700; margin: 0 0 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.card-sub { font-size: 13px; font-weight: 500; color: var(--muted); }
+.card-lead { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
+.card table.pillars, .card table.data { margin: 0; }
+.card .chart-cap { margin-top: 10px; }
+.card-tools { margin-top: 10px; }
+.card .luck { margin: 0; }
+.card > .chart-tools, .card > .legend, .card > .drum-key { margin-top: 10px; }
+.chart-col > .card + .guide, .chart-col > .card + .expert-opts, .chart-col > .expert-opts + .guide { margin-top: 16px; }
+.panel .card + .readings, .panel .card + .section-title { margin-top: 16px; }
+.panel > .section-title + .card { margin-top: 0; }
+.palace-detail { font-size: 14px; color: var(--muted); margin: 0 0 10px; max-width: 62ch; }
+.annual-callout { margin: 16px 0 0; }
+.card .star-list:first-of-type h4 { margin-top: 0; }
+.card .facts dt:first-of-type, .card .facts dd:first-of-type { border-top: 0; }
+@media (max-width: 640px) { .card { padding: 14px 12px; } }
 .pl-tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 4px; background: var(--shell); color: var(--shell-ink); }
-.pl-card .bz-card-title { font-size: 22px; font-weight: 800; letter-spacing: -0.01em; align-items: center; margin-bottom: 4px; }
+.pl-card .card-title { font-size: 22px; font-weight: 800; letter-spacing: -0.01em; align-items: center; margin-bottom: 4px; }
 .pl-about { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
 .pl-card .facts { margin-top: 4px; }
 .bz-el-body { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 20px; align-items: center; }
@@ -579,7 +584,27 @@ table.pillars td[data-dm] .pl-big { color: var(--sys-bazi); }
 .el-bar i { display: block; height: 100%; border-radius: 4px; opacity: 0.85; }
 .el-bars b { text-align: right; font-variant-numeric: tabular-nums; }
 @media (max-width: 640px) {
-  .bz-card { padding: 14px 12px; }
   .bz-el-body { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .bz-el-body .chart-svg { max-width: 200px !important; margin: 0 auto; }
 }
+
+/* Destiny Matrix chakra table: a colour bar per chakra row, matching the chart. */
+.chakra-table th[scope=row] { position: relative; padding-left: 14px !important; }
+.chakra-table th[scope=row]::before { content: ''; position: absolute; left: 0; top: 4px; bottom: 4px; width: 5px; border-radius: 3px; background: var(--ch); }
+.ring-order { margin: 10px 0 0; font-size: 13px; color: var(--muted); text-align: center; }
+.ring-order b { color: var(--ink); font-weight: 600; }
+
+/* The view bar joins the dark header (top bar, tabs): one shell band, the 30% layer. */
+.viewbar { background: var(--head-bg); color: var(--shell-ink); border-bottom: 0; margin: -24px 0 24px; padding: 14px 0; box-shadow: 0 0 0 100vmax var(--head-bg); clip-path: inset(0 -100vmax); }
+.viewbar .sys-about { color: var(--shell-muted); }
+.viewbar .sys-about b { color: var(--shell-ink); }
+.viewbar .seg { border-color: var(--shell-line); }
+.viewbar .seg label { color: var(--shell-ink); }
+.viewbar .seg label:has(input:checked) { background: var(--shell-ink); color: var(--shell); }
+.viewbar .btn { background: transparent; color: var(--shell-ink); border-color: var(--shell-line); }
+.viewbar .btn:hover { border-color: var(--shell-ink); }
+.viewbar .year-pick { color: var(--shell-ink); }
+.viewbar .linklike { color: var(--sun); }
+@media (max-width: 640px) { .viewbar { margin-top: -16px; } }
+/* the open tab opens into the dark view bar below it */
+@media (min-width: 641px) { .tab[aria-selected='true'] { background: var(--head-bg); color: var(--shell-ink); } }

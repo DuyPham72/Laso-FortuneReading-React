@@ -149,7 +149,7 @@ test('Thần số học: chart switch, pinnacles, Đường đời method', asyn
   await expect(page.locator('.pin-table tr.now')).toHaveCount(1);
   await expect(page.getByRole('heading', { name: /Số Đường đời 33\/6/ })).toBeVisible(); // 2+1+0+3+1+9+9+8 = 33
   await page.getByText('Tuỳ chọn cho người đã biết').click();
-  await page.getByLabel('Đường đời').selectOption('reduce-parts'); // 3 + 3 + 9 = 15 → 6
+  await page.getByRole('combobox', { name: 'Đường đời' }).selectOption('reduce-parts'); // 3 + 3 + 9 = 15 → 6
   await expect(page.getByRole('heading', { name: /^Số Đường đời 6$/ })).toBeVisible();
   expect(problems).toEqual([]);
 });
