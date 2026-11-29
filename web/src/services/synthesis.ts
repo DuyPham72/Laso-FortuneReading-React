@@ -1,5 +1,5 @@
-import type { Reading, ThemeSynthesis } from '@laso/readings';
-import { LABELS, type Label, type SystemId } from '@laso/readings/vocab';
+import type { ThemeSynthesis } from '@laso/readings';
+import type { SystemId } from '@laso/readings/vocab';
 import { RING_ORDER } from './systems';
 
 /** How strongly one system's say on a theme is echoed by the others: the most systems sharing any one of its
@@ -16,14 +16,3 @@ export function echo(t: ThemeSynthesis, s: SystemId): number {
 
 /** Fill opacity of a drum cell for its echo level. */
 export const echoOpacity = (e: number) => (e >= 3 ? 0.92 : e === 2 ? 0.58 : e === 1 ? 0.22 : e === 0 ? 0.1 : 0.04);
-
-export interface Trait { label: Label; text: string; systems: SystemId[] }
-
-/** The person's traits across every theme: each label with the systems that give it, strongest first. */
-export function traits(readings: Reading[]): Trait[] {
-  const real = readings.filter((r) => !r.fallback);
-  return (Object.keys(LABELS) as Label[])
-    .map((label) => ({ label, text: LABELS[label], systems: RING_ORDER.filter((s) => real.some((r) => r.system === s && r.entry.labels.includes(label))) }))
-    .filter((t) => t.systems.length >= 2)
-    .sort((a, b) => b.systems.length - a.systems.length);
-}

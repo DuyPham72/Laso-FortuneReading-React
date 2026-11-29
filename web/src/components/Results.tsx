@@ -9,7 +9,6 @@ import { Wheel, PLANET_SHORT, ELEMENT_FILL, ELEMENT_NAME } from '../charts/Wheel
 import { Pillars, ElementRing, ElementLegend, LuckBand } from '../charts/BaziChart';
 import { NumberDrum, BirthGrid, MatrixStar } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
-import { TraitMatrix } from '../charts/TraitMatrix';
 
 export interface ChartOptions {
   houseSystem: 'placidus' | 'wholeSign' | 'equal';
@@ -38,6 +37,17 @@ export function ResultsSkeleton({ tab }: { tab: TabId }) {
 }
 
 export function Results({ result, tab, onTab, opts, onOpts, onEdit }: Props) {
+  // A sticky chart column taller than the window would hide its bottom until the page ends. Pin it by its
+  // bottom instead (negative top): it scrolls with the page until its last part is in view, then stays.
+  useEffect(() => {
+    const cols = [...document.querySelectorAll<HTMLElement>('.chart-col')];
+    const fit = () => cols.forEach((el) => { el.style.top = `${Math.min(16, innerHeight - el.offsetHeight - 16)}px`; });
+    const ro = new ResizeObserver(fit);
+    cols.forEach((el) => ro.observe(el));
+    addEventListener('resize', fit);
+    fit();
+    return () => { ro.disconnect(); removeEventListener('resize', fit); };
+  }, [tab]);
   const go = (dir: number) => { const i = TABS.findIndex((t) => t.id === tab); onTab(TABS[(i + dir + TABS.length) % TABS.length]!.id); };
   return (
     <>
@@ -83,16 +93,15 @@ function Synthesis({ result }: { result: ComputeResult }) {
       </div>
       <section className="panel" aria-live="polite">
         <div className="agree-card">
-          <h2 className="agree-title">Cùng hướng ở 9 chủ đề</h2>
+          <h2 className="agree-title">Các điểm cùng hướng</h2>
           <p className="agree-note">Nét được ít nhất ba hệ thống cùng nói tới trong một chủ đề. Bấm một chủ đề để xem luận giải.</p>
+          {!result.synthesis.some((x) => x.convergent.length) && <p className="agree-none">Chưa có chủ đề nào được ba hệ thống cùng nói tới.</p>}
           <ul className="agree-list">
-            {result.synthesis.map((x) => (
+            {result.synthesis.filter((x) => x.convergent.length).map((x) => (
               <li key={x.theme} className={x.theme === sel ? 'on' : ''}>
                 <button type="button" className="agree-theme" aria-pressed={x.theme === sel} onClick={() => setSel(x.theme)}>{THEME_SHORT[x.theme]}</button>
                 <div className="agree-items">
-                  {x.convergent.length
-                    ? x.convergent.map((c) => <p key={c.label}><b>{c.text}</b> <span>— {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}</span></p>)
-                    : <p className="agree-none">chưa có</p>}
+                  {x.convergent.map((c) => <p key={c.label}><b>{c.text}</b> <span>— {c.systems.map((s) => SYSTEM_META[s].label).join(', ')}</span></p>)}
                 </div>
               </li>
             ))}
@@ -107,11 +116,6 @@ function Synthesis({ result }: { result: ComputeResult }) {
         <p className="hint" style={{ marginTop: 16 }}>{SYNTHESIS_NOTE}</p>
       </section>
     </div>
-    <section className="traits-panel ov-card" aria-labelledby="traits-h">
-      <h2 id="traits-h">Được nhiều hệ thống nhắc tới</h2>
-      <p className="ov-note">Những nét tính cách mà ít nhất hai hệ thống cùng nói về bạn, gộp từ mọi chủ đề. Mỗi chấm màu là một hệ thống.</p>
-      <TraitMatrix readings={result.readings} />
-    </section>
     </>
   );
 }

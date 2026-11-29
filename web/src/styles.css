@@ -343,6 +343,11 @@ td.dm .pl-big { color: var(--sys-bazi); }
 .bgrid-key .k-none { border: 1px dashed var(--line-strong); }
 .chart-col > .section-title.bgrid-title { text-align: center; margin-top: 28px; }
 .section-title { font-size: 18px; font-weight: 700; margin: 24px 0 8px; }
+/* Section names inside a result panel (Luận giải, Các chỉ số khác, Số nợ nghiệp, Mũi tên…): large, with a hairline
+   rule and a short bronze bar under the start, so the long reading column has clear stops. */
+.panel .section-title { position: relative; font-size: 24px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.2; margin: 40px 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line-strong); }
+.panel .section-title::after { content: ''; position: absolute; left: 0; bottom: -2px; width: 44px; height: 3px; border-radius: 2px; background: var(--bronze); }
+@media (max-width: 640px) { .panel .section-title { font-size: 21px; margin-top: 32px; } }
 .theme-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
 .theme-list button { border: 1px solid var(--line-strong); background: var(--surface); border-radius: 20px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
 .theme-list button[aria-pressed='true'] { background: var(--sel-bg); color: var(--sel-ink); border-color: var(--sel-bg); font-weight: 600; }
@@ -400,28 +405,6 @@ details.guide[open] { padding-bottom: 12px; }
 .page[aria-busy='true'] { min-height: 100vh; }
 table.data.age-cycle th, table.data.age-cycle td { padding: 6px 4px; }
 
-/* --- Tổng hợp: "Được nhiều hệ thống nhắc tới" trait table, under the drum and readings ------------------- */
-.ov-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px 12px; }
-.traits-panel { margin-top: 32px; max-width: 760px; }
-.traits-panel h2 { font-size: 22px; font-weight: 800; letter-spacing: -0.01em; margin-bottom: 4px; }
-.ov-note { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
-.trait-table { width: 100%; border-collapse: collapse; font-size: 15px; }
-.trait-table th, .trait-table td { padding: 7px 2px; border-bottom: 1px solid var(--line); text-align: center; }
-.trait-table tbody tr:last-child > * { border-bottom: 0; }
-.trait-table thead th { font-size: 12px; font-weight: 600; color: var(--muted); border-bottom-color: var(--line-strong); vertical-align: bottom; white-space: nowrap; }
-.trait-table thead th .dot { display: block; margin: 0 auto 4px; background: var(--c); }
-.trait-table .trait-name { text-align: left; font-weight: 500; padding-left: 0; }
-.trait-table tr.strong .trait-name { font-weight: 700; }
-.trait-dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--c); vertical-align: middle; }
-.trait-none { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--line-strong); vertical-align: middle; }
-.trait-n { width: 40px; text-align: right !important; font-size: 13px; font-weight: 600; color: var(--muted); padding-right: 0 !important; }
-.trait-table tr.strong .trait-n { color: var(--bronze); }
-@media (max-width: 640px) {
-  .ov-card { padding: 14px 12px 8px; }
-  .trait-table { font-size: 14px; }
-  .trait-table thead th { font-size: 10.5px; letter-spacing: -0.01em; }
-  .trait-n { width: 32px; }
-}
 /* Drum key: how to read shading and marks. */
 .drum-key { justify-content: center; gap: 6px 16px; margin-top: 10px; font-size: 13px; color: var(--muted); }
 .drum-key > span { display: inline-flex; align-items: center; gap: 6px; }
