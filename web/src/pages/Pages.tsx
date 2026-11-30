@@ -1,4 +1,10 @@
-export function MethodPage() {
+import { LANG } from '../services/i18n';
+import { MethodPageEn, ReliabilityPageEn } from './PagesEn';
+
+export const MethodPage = () => (LANG === 'en' ? <MethodPageEn /> : <MethodPageVi />);
+export const ReliabilityPage = () => (LANG === 'en' ? <ReliabilityPageEn /> : <ReliabilityPageVi />);
+
+function MethodPageVi() {
   return (
     <main className="page">
       <article className="prose">
@@ -42,7 +48,7 @@ export function MethodPage() {
   );
 }
 
-export function ReliabilityPage() {
+function ReliabilityPageVi() {
   return (
     <main className="page">
       <article className="prose">

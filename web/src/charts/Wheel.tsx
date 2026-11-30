@@ -1,13 +1,14 @@
+import { t, sign, signName } from '../services/i18n';
 import type { WesternResult } from '@laso/engines/western';
 import { bandPath, polar } from './drum';
 
 const C = 360;
-const SIGN_SHORT = ['Bạch Dương', 'Kim Ngưu', 'Song Tử', 'Cự Giải', 'Sư Tử', 'Xử Nữ', 'Thiên Bình', 'Bọ Cạp', 'Nhân Mã', 'Ma Kết', 'Bảo Bình', 'Song Ngư'];
+const SIGN_SHORT = Array.from({ length: 12 }, (_, i) => sign(i));
 export const ELEMENT_FILL = ['var(--wx-fire)', 'var(--wx-earth)', 'var(--wx-air)', 'var(--wx-water)']; // lửa, đất, khí (xanh lá), nước (xanh dương)
-export const ELEMENT_NAME = ['Lửa', 'Đất', 'Khí', 'Nước'];
+export const ELEMENT_NAME = [t('Lửa', 'Fire'), t('Đất', 'Earth'), t('Khí', 'Air'), t('Nước', 'Water')];
 export const PLANET_SHORT: Record<string, string> = {
-  Sun: 'Mặt Trời', Moon: 'Mặt Trăng', Mercury: 'Thủy', Venus: 'Kim', Mars: 'Hỏa', Jupiter: 'Mộc', Saturn: 'Thổ',
-  Uranus: 'Thiên Vương', Neptune: 'Hải Vương', Pluto: 'Diêm Vương', TrueNode: 'Bắc Giao Điểm', MeanNode: 'Bắc Giao Điểm', MeanLilith: 'Lilith',
+  Sun: t('Mặt Trời', 'Sun'), Moon: t('Mặt Trăng', 'Moon'), Mercury: t('Thủy', 'Mercury'), Venus: t('Kim', 'Venus'), Mars: t('Hỏa', 'Mars'), Jupiter: t('Mộc', 'Jupiter'), Saturn: t('Thổ', 'Saturn'),
+  Uranus: t('Thiên Vương', 'Uranus'), Neptune: t('Hải Vương', 'Neptune'), Pluto: t('Diêm Vương', 'Pluto'), TrueNode: t('Bắc Giao Điểm', 'North Node'), MeanNode: t('Bắc Giao Điểm', 'North Node'), MeanLilith: 'Lilith',
 };
 export const HARMONY = new Set(['trine', 'sextile']), TENSION = new Set(['square', 'opposition', 'quincunx']);
 /** Planet glyphs, forced to text presentation (U+FE0E) so phones do not draw ♀ ♂ as emoji. */
@@ -32,7 +33,7 @@ export function Wheel({ chart, selected, onSelect, showConstruction, glyphs = fa
   const lonOf = (id: string) => id === 'ASC' ? chart.angles!.asc : id === 'MC' ? chart.angles!.mc : chart.positions.find((p) => p.body === id)!.lon;
 
   return (
-    <svg className="chart-svg" viewBox="0 0 720 720" role="group" aria-label="Bản đồ sao: 12 cung hoàng đạo, cung nhà và hành tinh">
+    <svg className="chart-svg" viewBox="0 0 720 720" role="group" aria-label={t('Bản đồ sao: 12 cung hoàng đạo, cung nhà và hành tinh', 'Natal chart: the twelve signs, the houses and the planets')}>
       <circle cx={C} cy={C} r={354} fill="var(--surface)" stroke="var(--line)" className="hair" />
       {SIGN_SHORT.map((name, s) => {
         const a0 = ang(s * 30 + 30), a1 = ang(s * 30), mid = ang(s * 30 + 15);
@@ -79,7 +80,7 @@ export function Wheel({ chart, selected, onSelect, showConstruction, glyphs = fa
         const dim = selected !== null && !on;
         return (
           <g key={p.body} role="button" tabIndex={0} aria-pressed={on} className={`wheel-pt${dim ? ' dim' : ''}`}
-            aria-label={`${PLANET_SHORT[p.body]}${p.retrograde && !p.body.includes('Node') ? ' ℞' : ''} (${p.name}): ${p.signName} ${Math.floor(p.degree)} độ${p.house ? `, nhà ${p.house}` : ''}${p.retrograde ? ', nghịch hành' : ''}`}
+            aria-label={`${PLANET_SHORT[p.body]}${p.retrograde && !p.body.includes('Node') ? ' ℞' : ''}: ${signName(p.signName)} ${Math.floor(p.degree)}°${p.house ? `, ${t('nhà', 'house')} ${p.house}` : ''}${p.retrograde ? t(', nghịch hành', ', retrograde') : ''}`}
             onClick={() => onSelect(on ? null : p.body)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(on ? null : p.body); } }}>
             <line x1={tick0.x} y1={tick0.y} x2={tick1.x} y2={tick1.y} stroke="var(--wx-water)" strokeWidth={2} />
             <line x1={lead0.x} y1={lead0.y} x2={lead1.x} y2={lead1.y} stroke="var(--line-strong)" strokeWidth={1} />

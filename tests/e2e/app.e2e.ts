@@ -269,3 +269,17 @@ test('Bát Tự: each pillar has its reading; Ma Trận shows the year viewed', 
   await expect(page.getByRole('heading', { name: 'Năm đang xem' })).toBeVisible();
   await expect(page.locator('.ctx-term', { hasText: /^Năm nay: năng lượng/ })).toHaveCount(1);
 });
+
+test('English mode: the switch keeps the chart open; Vietnamese stays the default', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Lập lá số' })).toBeVisible(); // Vietnamese by default
+  await page.evaluate((s) => localStorage.setItem('laso:last-input', JSON.stringify(s)), SAMPLE);
+  await page.reload();
+  await page.getByRole('button', { name: 'Lập lá số' }).click();
+  await expect(page.getByRole('tab', { name: 'Tổng hợp' })).toBeVisible();
+  await page.getByRole('button', { name: 'Chuyển sang tiếng Anh' }).click();
+  await expect(page.getByRole('tab', { name: 'Overview' })).toBeVisible(); // the chart reopens after the reload
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await page.getByRole('button', { name: 'Switch to Vietnamese' }).click();
+  await expect(page.getByRole('tab', { name: 'Tổng hợp' })).toBeVisible();
+});

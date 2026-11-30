@@ -1,3 +1,4 @@
+import { t } from '../services/i18n';
 import type React from 'react';
 import type { NumerologyResult } from '@laso/engines/numerology';
 import type { MatrixResult } from '@laso/engines/matrix';
@@ -8,12 +9,12 @@ import { MATRIX_ZONES } from '@laso/readings/rules';
 export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; selected: string; onSelect: (k: string) => void }) {
   const C = 300;
   const ring: [string, string, string][] = [
-    ['expression', 'Sứ mệnh', r.expression.display], ['personality', 'Nhân cách', r.personality.display], ['soulUrge', 'Linh hồn', r.soulUrge.display],
-    ['attitude', 'Thái độ', r.attitude.display], ['birthday', 'Ngày sinh', r.birthday.display], ['maturity', 'Trưởng thành', r.maturity.display],
-    ['personalYear', 'Năm cá nhân', r.personalYear.display],
+    ['expression', t('Sứ mệnh', 'Expression'), r.expression.display], ['personality', t('Nhân cách', 'Personality'), r.personality.display], ['soulUrge', t('Linh hồn', 'Soul urge'), r.soulUrge.display],
+    ['attitude', t('Thái độ', 'Attitude'), r.attitude.display], ['birthday', t('Ngày sinh', 'Birthday'), r.birthday.display], ['maturity', t('Trưởng thành', 'Maturity'), r.maturity.display],
+    ['personalYear', t('Năm cá nhân', 'Personal year'), r.personalYear.display],
   ];
   return (
-    <svg className="chart-svg" viewBox="0 0 600 600" role="group" aria-label="Các chỉ số thần số học" style={{ maxWidth: 600 }}>
+    <svg className="chart-svg" viewBox="0 0 600 600" role="group" aria-label={t('Các chỉ số thần số học', 'Numerology numbers')} style={{ maxWidth: 600 }}>
       <circle cx={C} cy={C} r={290} fill="var(--surface)" stroke="var(--line)" className="hair" />
       <circle cx={C} cy={C} r={210} fill="none" stroke="var(--line)" className="hair" />
       {ring.map(([k, label, v], i) => {
@@ -21,7 +22,7 @@ export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; sel
         return (
           <g key={k} role="button" tabIndex={0} aria-pressed={on} className={`num-node${on ? ' on' : ''}`}
             onClick={() => onSelect(k)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(k); } }}>
-            <title>{`${label} ${v}: bấm để xem luận giải`}</title>
+            <title>{`${label} ${v}: ${t('bấm để xem luận giải', 'press for the reading')}`}</title>
             <circle cx={p.x} cy={p.y} r={54} className="num-disc" />
             <text x={p.x} y={p.y + 4} textAnchor="middle" fontSize={v.length > 2 ? 25 : 32} fontWeight={700} className="svg-text">{v}</text>
             <text x={p.x} y={p.y + 26} textAnchor="middle" fontSize={11.5} className="svg-text" style={{ fill: 'var(--muted)' }}>{label}</text>
@@ -30,10 +31,10 @@ export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; sel
       })}
       <g role="button" tabIndex={0} aria-pressed={selected === 'lifePath'} className={`num-node num-centre${selected === 'lifePath' ? ' on' : ''}`}
         onClick={() => onSelect('lifePath')} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect('lifePath'); } }}>
-        <title>{`Đường đời ${r.lifePath.display}: bấm để xem luận giải`}</title>
+        <title>{`${t('Đường đời', 'Life path')} ${r.lifePath.display}: ${t('bấm để xem luận giải', 'press for the reading')}`}</title>
         <circle cx={C} cy={C} r={82} className="num-disc num-disc-main" />
         <text x={C} y={C + 12} textAnchor="middle" fontSize={r.lifePath.display.length > 2 ? 40 : 52} fontWeight={700} className="svg-text">{r.lifePath.display}</text>
-        <text x={C} y={C + 38} textAnchor="middle" fontSize={13} className="svg-text" style={{ fill: 'var(--muted)' }}>Đường đời</text>
+        <text x={C} y={C + 38} textAnchor="middle" fontSize={13} className="svg-text" style={{ fill: 'var(--muted)' }}>{t('Đường đời', 'Life path')}</text>
       </g>
     </svg>
   );
@@ -53,10 +54,10 @@ export function BirthGrid({ chart, label, source, selected = null, onPick }: { c
           const text = c > 4 ? `${n}×${c}` : String(n).repeat(c);
           const cls = `${c ? (text.length > 3 ? 'has long' : 'has') : ''}${onPick ? ' pick' : ''}${selected === n ? ' on' : ''}`;
           const act = onPick ? { tabIndex: 0, 'aria-pressed': selected === n, onClick: () => onPick(n), onKeyDown: (e: React.KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onPick(n); } } } : {};
-          return <div role={onPick ? 'button' : 'cell'} key={n} className={cls} aria-label={`Số ${n}: ${c} lần`} {...act}>{c ? text : n}</div>;
+          return <div role={onPick ? 'button' : 'cell'} key={n} className={cls} aria-label={t(`Số ${n}: ${c} lần`, `Number ${n}: ${c} times`)} {...act}>{c ? text : n}</div>;
         })}</div>)}
       </div>
-      <p className="bgrid-key" aria-hidden="true"><span><i className="k-has" />có trong {source}</span><span><i className="k-none" />còn thiếu</span></p>
+      <p className="bgrid-key" aria-hidden="true"><span><i className="k-has" />{t('có trong', 'in the')} {source}</span><span><i className="k-none" />{t('còn thiếu', 'missing')}</span></p>
     </>
   );
 }
@@ -115,10 +116,10 @@ export function MatrixStar({ r, showAges, zone = null, onZone }: { r: MatrixResu
   const d1 = at(180, 0.66), c1 = at(90, 0.66);
   // a point on the love/money diagonal; `off` moves it toward the centre side
   const along = (t: number, off = 0) => ({ x: d1.x + (c1.x - d1.x) * t - off * 0.7071, y: d1.y + (c1.y - d1.y) * t - off * 0.7071 });
-  const lines: [number, string][] = [[315, 'dòng nam'], [135, ''], [45, 'dòng nữ'], [225, '']];
+  const lines: [number, string][] = [[315, t('dòng nam', 'male line')], [135, ''], [45, t('dòng nữ', 'female line')], [225, '']];
   return (
     <svg className="chart-svg" viewBox="0 0 720 720" role="img" style={{ maxWidth: 760 }}
-      aria-label={`Ma Trận Định Mệnh: trung tâm ${r.E.value}, A ${r.A.value}, B ${r.B.value}, C ${r.C.value}, D ${r.D.value}`}>
+      aria-label={`${t('Ma Trận Định Mệnh: trung tâm', 'Destiny Matrix: centre')} ${r.E.value}, A ${r.A.value}, B ${r.B.value}, C ${r.C.value}, D ${r.D.value}`}>
       <circle cx={C} cy={C} r={352} fill="var(--surface)" stroke="var(--line)" className="hair" />
       <g opacity={zone ? 0.22 : 1} className="mx-frame">
       {/* frame: octagon (age ring), main square, ancestral square, axes */}
@@ -138,7 +139,7 @@ export function MatrixStar({ r, showAges, zone = null, onZone }: { r: MatrixResu
       })}
       {/* karmic tail: the three points of the D arm (D+E, D+(D+E), D) run down from here. The label sits left of the
           axis just above D+E, the one spot that the main square, the ancestral lines and the love/money line all miss. */}
-      {(() => { const m = at(180, 0.53); return <text x={m.x - 10} y={m.y + 5} textAnchor="end" fontSize={13} fontWeight={700} className="svg-text" style={{ fill: 'var(--muted)' }}>đuôi nghiệp ↓</text>; })()}
+      {(() => { const m = at(180, 0.53); return <text x={m.x - 10} y={m.y + 5} textAnchor="end" fontSize={13} fontWeight={700} className="svg-text" style={{ fill: 'var(--muted)' }}>{t('đuôi nghiệp ↓', 'karmic tail ↓')}</text>; })()}
       {/* love / money diagonal from D+E to C+E */}
       <line x1={d1.x} y1={d1.y} x2={c1.x} y2={c1.y} stroke="var(--bronze)" strokeDasharray="5 4" />
       </g>
@@ -160,7 +161,7 @@ export function MatrixStar({ r, showAges, zone = null, onZone }: { r: MatrixResu
         const lab = polar(C, C, R + 52, deg);
         return (
           <g key={deg}>
-            <text x={lab.x} y={lab.y + 4} transform={deg === 270 ? `rotate(-90 ${lab.x} ${lab.y})` : deg === 90 ? `rotate(90 ${lab.x} ${lab.y})` : undefined} textAnchor="middle" fontSize={12.5} fontWeight={600} className="svg-text" style={{ fill: 'var(--muted)' }}>{i * 10} tuổi</text>
+            <text x={lab.x} y={lab.y + 4} transform={deg === 270 ? `rotate(-90 ${lab.x} ${lab.y})` : deg === 90 ? `rotate(90 ${lab.x} ${lab.y})` : undefined} textAnchor="middle" fontSize={12.5} fontWeight={600} className="svg-text" style={{ fill: 'var(--muted)' }}>{i * 10} {t('tuổi', 'yrs')}</text>
             {[1, 2, 3, 4, 5, 6, 7].map((k) => {
               const t = k / 8, px = v0.x + (v1.x - v0.x) * t, py = v0.y + (v1.y - v0.y) * t;
               const val = r.ageCycle[i * 8 + k]!.value, major = k === 4;
@@ -204,9 +205,9 @@ export function MatrixStar({ r, showAges, zone = null, onZone }: { r: MatrixResu
         const shape = seg ? seg(at, along, true).map(([u, w], i) => <polygon key={i} points={band(u, w, 30).map(xy).join(' ')} className="mx-hit" />)
           : <circle cx={C} cy={C} r={42} className="mx-hit" />;
         return (
-          <g key={z.id} role="button" tabIndex={0} aria-pressed={on} aria-label={`${z.title}: ${on ? 'bỏ chọn' : 'xem luận giải'}`} className={`mx-zone${on ? ' on' : ''}`}
+          <g key={z.id} role="button" tabIndex={0} aria-pressed={on} aria-label={`${z.title}: ${on ? t('bỏ chọn', 'deselect') : t('xem luận giải', 'show the reading')}`} className={`mx-zone${on ? ' on' : ''}`}
             onClick={pick} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } }}>
-            <title>{`${z.title}: bấm để xem chi tiết`}</title>
+            <title>{`${z.title}: ${t('bấm để xem chi tiết', 'press for details')}`}</title>
             {shape}
           </g>
         );

@@ -1,3 +1,4 @@
+import { t } from '../services/i18n';
 import { useEffect, useId, useState, type CSSProperties } from 'react';
 import { searchPlaces, type Place } from '@laso/engines/time/places';
 import { DrumMark } from '../charts/DrumMark';
@@ -46,14 +47,14 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
     e.preventDefault();
     const err: Record<string, string> = {};
     const [yy, mm, dd] = [Number(y), Number(m), Number(d)];
-    if (!Number.isInteger(yy) || yy < 1800 || yy > 2300) err.date = 'Năm sinh cần từ 1800 đến 2300.';
-    else if (!Number.isInteger(mm) || mm < 1 || mm > 12) err.date = 'Tháng cần từ 1 đến 12.';
-    else if (!Number.isInteger(dd) || dd < 1 || dd > (kind === 'solar' ? daysIn(yy, mm) : 30)) err.date = kind === 'solar' ? `Tháng ${mm}/${yy} có ${daysIn(yy, mm)} ngày.` : 'Ngày âm lịch cần từ 1 đến 30.';
-    if (!noTime && !/^\d{2}:\d{2}$/.test(time)) err.time = 'Nhập giờ sinh, hoặc chọn “Không rõ giờ sinh”.';
-    if (!gender) err.gender = 'Chọn giới tính: Tử Vi và Bát Tự cần để tính chiều đại vận.';
-    if (!place) err.place = 'Chọn nơi sinh từ danh sách gợi ý.';
+    if (!Number.isInteger(yy) || yy < 1800 || yy > 2300) err.date = t('Năm sinh cần từ 1800 đến 2300.', 'The birth year must be between 1800 and 2300.');
+    else if (!Number.isInteger(mm) || mm < 1 || mm > 12) err.date = t('Tháng cần từ 1 đến 12.', 'The month must be between 1 and 12.');
+    else if (!Number.isInteger(dd) || dd < 1 || dd > (kind === 'solar' ? daysIn(yy, mm) : 30)) err.date = kind === 'solar' ? t(`Tháng ${mm}/${yy} có ${daysIn(yy, mm)} ngày.`, `Month ${mm}/${yy} has ${daysIn(yy, mm)} days.`) : t('Ngày âm lịch cần từ 1 đến 30.', 'A lunar day is between 1 and 30.');
+    if (!noTime && !/^\d{2}:\d{2}$/.test(time)) err.time = t('Nhập giờ sinh, hoặc chọn “Không rõ giờ sinh”.', 'Enter the birth time, or tick “Birth time unknown”.');
+    if (!gender) err.gender = t('Chọn giới tính: Tử Vi và Bát Tự cần để tính chiều đại vận.', 'Choose a gender: Purple Star and BaZi need it for the direction of the 10-year periods.');
+    if (!place) err.place = t('Chọn nơi sinh từ danh sách gợi ý.', 'Choose the birthplace from the suggestions.');
     const off = offset.trim() === '' ? undefined : Number(offset.replace(',', '.'));
-    if (off !== undefined && (!Number.isFinite(off) || off < -12 || off > 14)) err.offset = 'Độ lệch UTC cần từ −12 đến +14 giờ.';
+    if (off !== undefined && (!Number.isFinite(off) || off < -12 || off > 14)) err.offset = t('Độ lệch UTC cần từ −12 đến +14 giờ.', 'The UTC offset must be between −12 and +14 hours.');
     setErrors(err);
     if (Object.keys(err).length || !place || !gender) return;
     const [hh, mi] = time.split(':').map(Number) as [number, number];
@@ -74,10 +75,10 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
     <form className="form-wrap" onSubmit={submit} noValidate>
       <header className="form-hero">
         <div className="hero-text">
-          <h1>Lập lá số</h1>
-          <p className="intro">Một lần nhập cho cả năm hệ thống. Mọi phép tính chạy ngay trên trình duyệt của bạn.</p>
+          <h1>{t('Lập lá số', 'Draw your chart')}</h1>
+          <p className="intro">{t('Một lần nhập cho cả năm hệ thống. Mọi phép tính chạy ngay trên trình duyệt của bạn.', 'One form for all five systems. Every calculation runs right in your browser.')}</p>
         </div>
-        <ul className="sys-pills" aria-label="Năm hệ thống">
+        <ul className="sys-pills" aria-label={t('Năm hệ thống', 'Five systems')}>
           {RING_ORDER.map((s) => <li key={s}><span className="dot" aria-hidden="true" />{SYSTEM_META[s].label}</li>)}
         </ul>
         <div className="hero-drum" aria-hidden="true"><DrumMark detail="full" /></div>
@@ -85,50 +86,50 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
 
       {/* What each system is, in one line: open beside the form on wide screens, folded on phones. */}
       <details className="sys-intro" open={typeof matchMedia === 'function' && matchMedia('(min-width: 981px)').matches}>
-        <summary>Năm hệ thống này là gì?</summary>
+        <summary>{t('Năm hệ thống này là gì?', 'What are these five systems?')}</summary>
         <dl>{RING_ORDER.map((sys) => <div key={sys}><dt><span className="dot" aria-hidden="true" />{SYSTEM_META[sys].label}</dt><dd>{SYSTEM_ABOUT[sys]}</dd></div>)}</dl>
       </details>
 
       <div className="field">
-        <label htmlFor={`${ids}-name`}>Họ tên khai sinh <span className="hint">(không bắt buộc)</span></label>
+        <label htmlFor={`${ids}-name`}>{t('Họ tên khai sinh', 'Full birth name')} <span className="hint">{t('(không bắt buộc)', '(optional)')}</span></label>
         <input id={`${ids}-name`} type="text" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} maxLength={200} />
-        <span className="hint">Chỉ dùng cho thần số học.</span>
+        <span className="hint">{t('Chỉ dùng cho thần số học.', 'Used for numerology only.')}</span>
       </div>
 
       <fieldset>
-        <legend className="field-label">Ngày sinh</legend>
-        <div className="seg" role="radiogroup" aria-label="Loại lịch" style={{ margin: '6px 0 10px' }}>
-          <label><input type="radio" name="kind" checked={kind === 'solar'} onChange={() => setKind('solar')} />Dương lịch</label>
-          <label><input type="radio" name="kind" checked={kind === 'lunar'} onChange={() => setKind('lunar')} />Âm lịch</label>
+        <legend className="field-label">{t('Ngày sinh', 'Birth date')}</legend>
+        <div className="seg" role="radiogroup" aria-label={t('Loại lịch', 'Calendar')} style={{ margin: '6px 0 10px' }}>
+          <label><input type="radio" name="kind" checked={kind === 'solar'} onChange={() => setKind('solar')} />{t('Dương lịch', 'Solar')}</label>
+          <label><input type="radio" name="kind" checked={kind === 'lunar'} onChange={() => setKind('lunar')} />{t('Âm lịch', 'Lunar')}</label>
         </div>
         <div className="row">
-          <div className="field"><label htmlFor={`${ids}-d`}>Ngày</label><input id={`${ids}-d`} type="number" inputMode="numeric" min={1} max={31} value={d} onChange={(e) => setD(e.target.value)} aria-invalid={!!errors.date} /></div>
-          <div className="field"><label htmlFor={`${ids}-m`}>Tháng</label><input id={`${ids}-m`} type="number" inputMode="numeric" min={1} max={12} value={m} onChange={(e) => setM(e.target.value)} aria-invalid={!!errors.date} /></div>
-          <div className="field"><label htmlFor={`${ids}-y`}>Năm</label><input id={`${ids}-y`} type="number" inputMode="numeric" min={1800} max={2300} placeholder={String(today.getFullYear() - 30)} value={y} onChange={(e) => setY(e.target.value)} aria-invalid={!!errors.date} /></div>
+          <div className="field"><label htmlFor={`${ids}-d`}>{t('Ngày', 'Day')}</label><input id={`${ids}-d`} type="number" inputMode="numeric" min={1} max={31} value={d} onChange={(e) => setD(e.target.value)} aria-invalid={!!errors.date} /></div>
+          <div className="field"><label htmlFor={`${ids}-m`}>{t('Tháng', 'Month')}</label><input id={`${ids}-m`} type="number" inputMode="numeric" min={1} max={12} value={m} onChange={(e) => setM(e.target.value)} aria-invalid={!!errors.date} /></div>
+          <div className="field"><label htmlFor={`${ids}-y`}>{t('Năm', 'Year')}</label><input id={`${ids}-y`} type="number" inputMode="numeric" min={1800} max={2300} placeholder={String(today.getFullYear() - 30)} value={y} onChange={(e) => setY(e.target.value)} aria-invalid={!!errors.date} /></div>
         </div>
-        {kind === 'lunar' && <label className="check"><input type="checkbox" checked={leap} onChange={(e) => setLeap(e.target.checked)} />Tháng nhuận</label>}
+        {kind === 'lunar' && <label className="check"><input type="checkbox" checked={leap} onChange={(e) => setLeap(e.target.checked)} />{t('Tháng nhuận', 'Leap month')}</label>}
         {errors.date && <p className="err" role="alert">{errors.date}</p>}
       </fieldset>
 
       <div className="row2 time-gender">
         <div className="field">
-          <label htmlFor={`${ids}-t`}>Giờ sinh</label>
+          <label htmlFor={`${ids}-t`}>{t('Giờ sinh', 'Birth time')}</label>
           <input id={`${ids}-t`} type="time" value={time} disabled={noTime} onChange={(e) => setTime(e.target.value)} aria-invalid={!!errors.time} />
-          <label className="check"><input type="checkbox" checked={noTime} onChange={(e) => setNoTime(e.target.checked)} />Không rõ giờ sinh</label>
+          <label className="check"><input type="checkbox" checked={noTime} onChange={(e) => setNoTime(e.target.checked)} />{t('Không rõ giờ sinh', 'Birth time unknown')}</label>
           {errors.time && <p className="err" role="alert">{errors.time}</p>}
         </div>
         <fieldset className="field">
-          <legend className="field-label">Giới tính</legend>
-          <div className="seg"><label><input type="radio" name="gender" checked={gender === 'female'} onChange={() => setGender('female')} />Nữ</label><label><input type="radio" name="gender" checked={gender === 'male'} onChange={() => setGender('male')} />Nam</label></div>
+          <legend className="field-label">{t('Giới tính', 'Gender')}</legend>
+          <div className="seg"><label><input type="radio" name="gender" checked={gender === 'female'} onChange={() => setGender('female')} />{t('Nữ', 'Female')}</label><label><input type="radio" name="gender" checked={gender === 'male'} onChange={() => setGender('male')} />{t('Nam', 'Male')}</label></div>
           {errors.gender && <p className="err" role="alert">{errors.gender}</p>}
         </fieldset>
       </div>
 
       <div className="field combo">
-        <label htmlFor={`${ids}-place`}>Nơi sinh</label>
+        <label htmlFor={`${ids}-place`}>{t('Nơi sinh', 'Birthplace')}</label>
         <input id={`${ids}-place`} type="text" role="combobox" aria-expanded={open && hits.length > 0} aria-controls={listId} aria-autocomplete="list"
           aria-activedescendant={active >= 0 ? `${listId}-${active}` : undefined} aria-invalid={!!errors.place} autoComplete="off"
-          placeholder="Ví dụ: Hà Nội, Sài Gòn, Huế, Paris" value={query}
+          placeholder={t('Ví dụ: Hà Nội, Sài Gòn, Huế, Paris', 'For example: Hanoi, Saigon, Hue, Paris')} value={query}
           onChange={(e) => { setQuery(e.target.value); setPlace(null); setOpen(true); }} onFocus={() => setOpen(true)} onBlur={() => setTimeout(() => setOpen(false), 150)}
           onKeyDown={(e) => {
             if (!hits.length) return;
@@ -138,27 +139,27 @@ export function BirthForm({ initial, onSubmit, onClear }: Props) {
             if (e.key === 'Escape') setOpen(false);
           }} />
         {open && hits.length > 0 && (
-          <ul id={listId} role="listbox" aria-label="Gợi ý nơi sinh">
+          <ul id={listId} role="listbox" aria-label={t('Gợi ý nơi sinh', 'Birthplace suggestions')}>
             {hits.map((p, i) => <li key={`${p.name}-${p.lat}-${i}`} id={`${listId}-${i}`} role="option" aria-selected={i === active} onMouseDown={(e) => { e.preventDefault(); choose(p); }}>{p.name}<small>{p.label}</small></li>)}
           </ul>
         )}
-        <span className="hint">{place ? `${place.lat.toFixed(3)}°, ${place.lon.toFixed(3)}°${place.zone ? ` · ${place.zone}` : ''}` : 'Gõ ít nhất 2 chữ, có dấu hoặc không dấu. Có cả tên tỉnh cũ trước 2025.'}</span>
+        <span className="hint">{place ? `${place.lat.toFixed(3)}°, ${place.lon.toFixed(3)}°${place.zone ? ` · ${place.zone}` : ''}` : t('Gõ ít nhất 2 chữ, có dấu hoặc không dấu. Có cả tên tỉnh cũ trước 2025.', 'Type at least 2 letters, with or without accents. Former province names (before 2025) work too.')}</span>
         {errors.place && <p className="err" role="alert">{errors.place}</p>}
       </div>
 
       <details className="advanced">
-        <summary>Tuỳ chọn nâng cao</summary>
+        <summary>{t('Tuỳ chọn nâng cao', 'Advanced options')}</summary>
         <div className="row2">
-          <div className="field"><label htmlFor={`${ids}-region`}>Miền (1954–1975)</label><select id={`${ids}-region`} value={region} onChange={(e) => setRegion(e.target.value)}><option value="">Tự xác định theo vĩ độ</option><option value="north">Miền Bắc</option><option value="south">Miền Nam</option></select></div>
-          <div className="field"><label htmlFor={`${ids}-cal`}>Âm lịch</label><select id={`${ids}-cal`} value={cal} onChange={(e) => setCal(e.target.value as typeof cal)}><option value="auto">Tự động theo nơi và năm sinh</option><option value="vn-utc7">Việt Nam (UTC+7)</option><option value="vn-utc8">Việt Nam trước 1968 (UTC+8)</option><option value="cn">Trung Quốc (UTC+8)</option></select></div>
+          <div className="field"><label htmlFor={`${ids}-region`}>{t('Miền (1954–1975)', 'Region (1954–1975)')}</label><select id={`${ids}-region`} value={region} onChange={(e) => setRegion(e.target.value)}><option value="">{t('Tự xác định theo vĩ độ', 'From the latitude')}</option><option value="north">{t('Miền Bắc', 'North')}</option><option value="south">{t('Miền Nam', 'South')}</option></select></div>
+          <div className="field"><label htmlFor={`${ids}-cal`}>{t('Âm lịch', 'Lunar calendar')}</label><select id={`${ids}-cal`} value={cal} onChange={(e) => setCal(e.target.value as typeof cal)}><option value="auto">{t('Tự động theo nơi và năm sinh', 'From the birthplace and year')}</option><option value="vn-utc7">{t('Việt Nam (UTC+7)', 'Vietnam (UTC+7)')}</option><option value="vn-utc8">{t('Việt Nam trước 1968 (UTC+8)', 'Vietnam before 1968 (UTC+8)')}</option><option value="cn">{t('Trung Quốc (UTC+8)', 'China (UTC+8)')}</option></select></div>
         </div>
-        <div className="field"><label htmlFor={`${ids}-off`}>Độ lệch UTC (giờ) <span className="hint">để trống nếu không chắc</span></label><input id={`${ids}-off`} type="text" inputMode="decimal" placeholder="ví dụ 7 hoặc 8" value={offset} onChange={(e) => setOffset(e.target.value)} aria-invalid={!!errors.offset} />{errors.offset && <p className="err" role="alert">{errors.offset}</p>}</div>
-        <div className="field"><label className="check"><input type="checkbox" checked={trueSolar} onChange={(e) => setTrueSolar(e.target.checked)} />Dùng giờ mặt trời thật cho Bát Tự và Tử Vi</label><span className="hint">Giờ địa phương + hiệu chỉnh kinh độ + phương trình thời gian. Các trường phái khác nhau; mặc định tắt.</span></div>
-        <div className="field"><label className="check"><input type="checkbox" checked={lateZi} onChange={(e) => setLateZi(e.target.checked)} />Giờ 23:00–23:59 tính sang ngày hôm sau</label><span className="hint">Cách phổ biến ở Việt Nam (giờ Tý đầu ngày).</span></div>
+        <div className="field"><label htmlFor={`${ids}-off`}>{t('Độ lệch UTC (giờ)', 'UTC offset (hours)')} <span className="hint">{t('để trống nếu không chắc', 'leave empty if unsure')}</span></label><input id={`${ids}-off`} type="text" inputMode="decimal" placeholder={t('ví dụ 7 hoặc 8', 'e.g. 7 or 8')} value={offset} onChange={(e) => setOffset(e.target.value)} aria-invalid={!!errors.offset} />{errors.offset && <p className="err" role="alert">{errors.offset}</p>}</div>
+        <div className="field"><label className="check"><input type="checkbox" checked={trueSolar} onChange={(e) => setTrueSolar(e.target.checked)} />{t('Dùng giờ mặt trời thật cho Bát Tự và Tử Vi', 'Use true solar time for BaZi and Purple Star')}</label><span className="hint">{t('Giờ địa phương + hiệu chỉnh kinh độ + phương trình thời gian. Các trường phái khác nhau; mặc định tắt.', 'Local time + longitude correction + equation of time. Schools differ; off by default.')}</span></div>
+        <div className="field"><label className="check"><input type="checkbox" checked={lateZi} onChange={(e) => setLateZi(e.target.checked)} />{t('Giờ 23:00–23:59 tính sang ngày hôm sau', 'Count 23:00–23:59 as the next day')}</label><span className="hint">{t('Cách phổ biến ở Việt Nam (giờ Tý đầu ngày).', 'The common Vietnamese practice (the Rat hour opens the day).')}</span></div>
       </details>
 
-      <button type="submit" className="btn primary" style={{ minHeight: 46, padding: '0 24px', fontSize: 16 }}>Lập lá số</button>
-      <p className="privacy">Ngày giờ sinh và họ tên không rời khỏi máy của bạn: không gửi lên máy chủ, không lưu ở máy chủ. NurtuRealm chỉ nhớ lần nhập gần nhất trên trình duyệt này. <button type="button" className="linklike" onClick={onClear}>Xoá dữ liệu của tôi</button></p>
+      <button type="submit" className="btn primary" style={{ minHeight: 46, padding: '0 24px', fontSize: 16 }}>{t('Lập lá số', 'Draw the chart')}</button>
+      <p className="privacy">{t('Ngày giờ sinh và họ tên không rời khỏi máy của bạn: không gửi lên máy chủ, không lưu ở máy chủ. NurtuRealm chỉ nhớ lần nhập gần nhất trên trình duyệt này.', 'Your birth details and name never leave your device: nothing is sent to or kept on a server. NurtuRealm only remembers the last entry in this browser.')} <button type="button" className="linklike" onClick={onClear}>{t('Xoá dữ liệu của tôi', 'Delete my data')}</button></p>
     </form>
   );
 }

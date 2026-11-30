@@ -1,3 +1,4 @@
+import { t } from './i18n';
 import { useEffect, useRef, useState } from 'react';
 import type { ComputeRequest, ComputeResult, WorkerReply } from './compute.worker';
 
@@ -17,8 +18,8 @@ export function useCompute(req: ComputeRequest | null): State {
       if (!live) return;
       setState(e.data.ok ? { status: 'done', result: e.data.result } : { status: 'error', error: e.data.error });
     };
-    w.onerror = (e) => { if (live) setState({ status: 'error', error: `Không chạy được bộ tính toán: ${e.message || 'lỗi không rõ'}` }); };
-    w.onmessageerror = () => { if (live) setState({ status: 'error', error: 'Không đọc được kết quả tính toán.' }); };
+    w.onerror = (e) => { if (live) setState({ status: 'error', error: `${t('Không chạy được bộ tính toán', 'The calculator could not run')}: ${e.message || t('lỗi không rõ', 'unknown error')}` }); };
+    w.onmessageerror = () => { if (live) setState({ status: 'error', error: t('Không đọc được kết quả tính toán.', 'The results could not be read.') }); };
     w.postMessage(req);
     return () => { live = false; };
   }, [req]);

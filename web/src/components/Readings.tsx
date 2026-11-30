@@ -1,5 +1,6 @@
 import type { CSSProperties } from 'react';
 import { LABELS } from '@laso/readings/vocab';
+import { t, label } from '../services/i18n';
 import type { Reading } from '@laso/readings';
 import { SYSTEM_META } from '../services/systems';
 import { readingMark, type ReadingMark } from '../services/readingMark';
@@ -59,7 +60,7 @@ const Sprout = () => (
  *  the technical name (star, number, energy…) sits on the line under it for those who know the terms; the
  *  takeaway stands out, and the longer explanation opens on demand. */
 export function Readings({ items, showSystem = false }: { items: Reading[]; showSystem?: boolean }) {
-  if (!items.length) return <p className="hint">Chưa có luận giải cho phần này.</p>;
+  if (!items.length) return <p className="hint">{t('Chưa có luận giải cho phần này.', 'No reading for this part yet.')}</p>;
   return (
     <ul className="readings">
       {items.map((r, i) => {
@@ -72,19 +73,19 @@ export function Readings({ items, showSystem = false }: { items: Reading[]; show
             <span className="reading-mark" aria-hidden="true">{markBig(mk)}</span>
             <h3><span className="reading-badge" aria-hidden="true">{markSmall(mk)}</span><span>{r.summary}</span></h3>
             <div className="ctx">{showSystem && <span className="ctx-sys">{SYSTEM_META[r.system].label}</span>}<span className="ctx-term">{term}</span></div>
-            {r.fallback ? <p className="pending">Phần luận giải chi tiết đang được soạn.</p> : (
+            {r.fallback ? <p className="pending">{t('Phần luận giải chi tiết đang được soạn.', 'The full reading is being written.')}</p> : (
               <>
-                {takeaway && <p className="takeaway"><Sprout /><span><b>Lời khuyên</b>{takeaway}</span></p>}
+                {takeaway && <p className="takeaway"><Sprout /><span><b>{t('Lời khuyên', 'Advice')}</b>{takeaway}</span></p>}
                 {explain && (
                   <details className="reading-more">
-                    <summary>Giải thích</summary>
+                    <summary>{t('Giải thích', 'Explanation')}</summary>
                     <p>{explain}</p>
                   </details>
                 )}
               </>
             )}
             {showSystem && r.entry.labels.length > 0 && (
-              <div className="reading-labels">{r.entry.labels.map((l) => <span className="label" key={l}>{LABELS[l]}</span>)}</div>
+              <div className="reading-labels">{r.entry.labels.map((l) => <span className="label" key={l}>{label(l, LABELS[l])}</span>)}</div>
             )}
           </li>
         );
@@ -94,7 +95,7 @@ export function Readings({ items, showSystem = false }: { items: Reading[]; show
 }
 
 /** "Cách tính" box: the method lines behind a chart. */
-export function HowBox({ lines, title = 'Cách tính' }: { lines: string[]; title?: string }) {
+export function HowBox({ lines, title = t('Cách tính', 'How it is calculated') }: { lines: string[]; title?: string }) {
   return (
     <details className="how">
       <summary>{title}</summary>

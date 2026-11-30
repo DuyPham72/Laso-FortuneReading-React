@@ -1,3 +1,4 @@
+import { themeShort, themeTitle, t as tr } from '../services/i18n';
 import type { ThemeSynthesis } from '@laso/readings';
 import type { Theme, SystemId } from '@laso/readings/vocab';
 import { bandPath, polar } from './drum';
@@ -5,8 +6,8 @@ import { RING_ORDER, SYSTEM_META } from '../services/systems';
 import { echo, echoOpacity } from '../services/synthesis';
 
 export const THEME_SHORT: Record<Theme, string> = {
-  core: 'Cốt lõi', emotion: 'Cảm xúc', mind: 'Tư duy', career: 'Sự nghiệp', money: 'Tiền bạc',
-  relationships: 'Tình cảm', family: 'Gia đình', growth: 'Bài học', now: 'Hiện tại',
+  core: themeShort('core'), emotion: themeShort('emotion'), mind: themeShort('mind'), career: themeShort('career'), money: themeShort('money'),
+  relationships: themeShort('relationships'), family: themeShort('family'), growth: themeShort('growth'), now: themeShort('now'),
 };
 
 const C = 360, R_IN = 100, R_OUT = 296, R_LABEL = 324;
@@ -23,7 +24,7 @@ interface Props { themes: ThemeSynthesis[]; selected: Theme; onSelect: (t: Theme
 export function DrumFace({ themes, selected, onSelect, centre, centreSub, showLabels }: Props) {
   const step = 360 / themes.length;
   return (
-    <svg className="chart-svg" viewBox="0 0 720 720" role="group" aria-label="Mặt trống: năm hệ thống theo chín chủ đề">
+    <svg className="chart-svg" viewBox="0 0 720 720" role="group" aria-label={tr('Mặt trống: năm hệ thống theo chín chủ đề', 'The drum: five systems across nine themes')}>
       <circle cx={C} cy={C} r={352} fill="var(--surface)" stroke="var(--line)" className="hair" />
       {themes.map((t, i) => {
         const a0 = i * step, a1 = a0 + step, mid = a0 + step / 2;
@@ -31,9 +32,9 @@ export function DrumFace({ themes, selected, onSelect, centre, centreSub, showLa
         const lp = polar(C, C, R_LABEL, mid);
         return (
           <g key={t.theme} role="button" tabIndex={0} aria-pressed={on} className={`drum-sector${on ? ' on' : ''}`}
-            aria-label={`${t.title}: ${Object.keys(t.bySystem).length} hệ thống${t.convergent.length ? `, ${t.convergent.length} điểm cùng hướng` : ''}`}
+            aria-label={`${themeTitle(t.theme)}: ${Object.keys(t.bySystem).length} ${tr('hệ thống', 'systems')}${t.convergent.length ? `, ${t.convergent.length} ${tr('điểm cùng hướng', 'agreements')}` : ''}`}
             onClick={() => onSelect(t.theme)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(t.theme); } }}>
-            <title>{`${t.title}: bấm để xem các hệ thống nói gì`}</title>
+            <title>{`${themeTitle(t.theme)}: ${tr('bấm để xem các hệ thống nói gì', 'press to see what the systems say')}`}</title>
             <path d={bandPath(C, C, R_OUT, 352, a0, a1)} className="drum-rim" />
             <g>
             {RING_ORDER.map((s) => {

@@ -1,4 +1,5 @@
 // Summary card (1080×1350 PNG) drawn on a canvas in the browser; nothing is uploaded.
+import { t, el, sign, signName, themeShort } from './i18n';
 import type { ComputeResult } from './compute.worker';
 import { echo, echoOpacity } from './synthesis';
 import { drumMark } from '../charts/drum';
@@ -34,7 +35,7 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
   ctx.font = `500 26px ${FONT}`; ctx.textAlign = 'right';
   ctx.fillText(m.input.name ?? '', W - 60, 68);
   ctx.fillStyle = '#dccab1';
-  ctx.fillText(`${m.civil.d}/${m.civil.m}/${m.civil.y}${m.timeKnown ? ` · ${String(m.civil.h).padStart(2, '0')}:${String(m.civil.mi).padStart(2, '0')}` : ''} · âm lịch ${m.lunar.day}/${m.lunar.month}/${m.lunar.year}`, W - 60, 108);
+  ctx.fillText(`${m.civil.d}/${m.civil.m}/${m.civil.y}${m.timeKnown ? ` · ${String(m.civil.h).padStart(2, '0')}:${String(m.civil.mi).padStart(2, '0')}` : ''} · ${t('âm lịch', 'lunar')} ${m.lunar.day}/${m.lunar.month}/${m.lunar.year}`, W - 60, 108);
   ctx.textAlign = 'left';
 
   // drum face: 5 rings × 9 themes
@@ -63,17 +64,17 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
   });
   // centre: the lunar date, plain text in the hole of the rings
   ctx.fillStyle = C.ink; ctx.font = `700 40px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(`${m.lunar.day}/${m.lunar.month}`, cx, cy - 8);
-  ctx.fillStyle = C.muted; ctx.font = `500 20px ${FONT}`; ctx.fillText(`âm lịch ${m.lunar.year}`, cx, cy + 28);
+  ctx.fillStyle = C.muted; ctx.font = `500 20px ${FONT}`; ctx.fillText(`${t('âm lịch', 'lunar')} ${m.lunar.year}`, cx, cy + 28);
 
   // one line per system
   const sun_ = r.western.positions.find((p) => p.body === 'Sun')!;
   const menh = r.tuvi?.palaces[r.tuvi.menhPalace];
   const text: Record<string, string> = {
-    tuvi: r.tuvi && menh ? `Mệnh ${menh.majorStars.map((s) => s.name).join(', ') || 'không có sao chính'} · ${r.tuvi.cuc.name}` : 'Cần giờ sinh',
-    western: `Mặt Trời ở ${sun_.signName}${r.western.angles ? ` · Cung Mọc ${SIGNS[Math.floor(r.western.angles.asc / 30)]}` : ''}`,
-    numerology: r.numerology ? `Đường đời ${r.numerology.lifePath.display} · Sứ mệnh ${r.numerology.expression.display}` : 'Cần họ tên',
-    matrix: `Năng lượng trung tâm ${r.matrix.E.value}`,
-    bazi: `Nhật chủ ${r.bazi.dayMaster.stem} ${r.bazi.dayMaster.element} · ${r.bazi.strength.verdict}`,
+    tuvi: r.tuvi && menh ? `${t('Mệnh', 'Self palace')} ${menh.majorStars.map((s) => s.name).join(', ') || t('không có sao chính', 'no major star')} · ${r.tuvi.cuc.name}` : t('Cần giờ sinh', 'Needs the birth time'),
+    western: `${t('Mặt Trời ở', 'Sun in')} ${signName(sun_.signName)}${r.western.angles ? ` · ${t('Cung Mọc', 'Ascendant')} ${sign(Math.floor(r.western.angles.asc / 30))}` : ''}`,
+    numerology: r.numerology ? `${t('Đường đời', 'Life path')} ${r.numerology.lifePath.display} · ${t('Sứ mệnh', 'Expression')} ${r.numerology.expression.display}` : t('Cần họ tên', 'Needs the full name'),
+    matrix: `${t('Năng lượng trung tâm', 'Centre energy')} ${r.matrix.E.value}`,
+    bazi: `${t('Nhật chủ', 'Day master')} ${r.bazi.dayMaster.stem} ${el(r.bazi.dayMaster.element)} · ${t(r.bazi.strength.verdict, r.bazi.strength.verdict === 'vượng' ? 'strong' : 'weak')}`,
   };
   const lines = SYS.map(([s, color, label]) => [color, label, text[s]!] as const);
   ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
@@ -86,13 +87,12 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
     ctx.fillStyle = C.ink; ctx.font = `600 28px ${FONT}`; ctx.fillText(text, col, y);
   });
   ctx.fillStyle = C.muted; ctx.font = `400 20px ${FONT}`;
-  ctx.fillText('NurtuRealm · tính trên trình duyệt · để tham khảo, chiêm nghiệm và giải trí', 60, H - 40);
+  ctx.fillText(t('NurtuRealm · tính trên trình duyệt · để tham khảo, chiêm nghiệm và giải trí', 'NurtuRealm · calculated in the browser · for reference, reflection and fun'), 60, H - 40);
 
-  return new Promise((ok, fail) => canvas.toBlob((b) => (b ? ok(b) : fail(new Error('Không tạo được ảnh'))), 'image/png'));
+  return new Promise((ok, fail) => canvas.toBlob((b) => (b ? ok(b) : fail(new Error(t('Không tạo được ảnh', 'The image could not be made')))), 'image/png'));
 }
 
-const SHORT: Record<string, string> = { core: 'Cốt lõi', emotion: 'Cảm xúc', mind: 'Tư duy', career: 'Sự nghiệp', money: 'Tiền bạc', relationships: 'Tình cảm', family: 'Gia đình', growth: 'Bài học', now: 'Hiện tại' };
-const SIGNS = ['Bạch Dương', 'Kim Ngưu', 'Song Tử', 'Cự Giải', 'Sư Tử', 'Xử Nữ', 'Thiên Bình', 'Bọ Cạp', 'Nhân Mã', 'Ma Kết', 'Bảo Bình', 'Song Ngư'];
+const SHORT: Record<string, string> = Object.fromEntries(['core', 'emotion', 'mind', 'career', 'money', 'relationships', 'family', 'growth', 'now'].map((k) => [k, themeShort(k)]));
 
 export async function downloadSummary(r: ComputeResult) {
   const blob = await drawSummary(r);

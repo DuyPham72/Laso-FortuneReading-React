@@ -1,7 +1,9 @@
 /** "Cách đọc …" guides: plain-language keys to each chart, shown beside it (as the Tử Vi guide). */
 export interface Guide { title: string; intro: string; terms: { term: string; plain: string }[] }
 
-export const GUIDES: Record<'western' | 'bazi' | 'numerology' | 'matrix', Guide> = {
+import { LANG } from './i18n';
+
+const GUIDES_VI: Record<'western' | 'bazi' | 'numerology' | 'matrix', Guide> = {
   western: {
     title: 'Cách đọc bản đồ sao',
     intro: 'Bản đồ sao là hình bầu trời lúc bạn sinh, nhìn từ nơi bạn sinh. Bấm một hành tinh trên vòng tròn hoặc trong bảng để xem luận giải và các góc chiếu của nó.',
@@ -68,3 +70,72 @@ export const GUIDES: Record<'western' | 'bazi' | 'numerology' | 'matrix', Guide>
     ],
   },
 };
+
+const GUIDES_EN: Record<'western' | 'bazi' | 'numerology' | 'matrix', Guide> = {
+  western: {
+    title: 'How to read the natal chart',
+    intro: 'The natal chart is the sky at the moment you were born, seen from your birthplace. Press a planet on the wheel or in the table for its readings and aspects.',
+    terms: [
+      { term: 'Signs', plain: 'The outer ring: twelve equal parts of the sky, 30° each. A planet takes on the “style” of the sign it stands in.' },
+      { term: 'Elements', plain: 'The colours of the signs: Fire (enthusiasm), Earth (practicality), Air (ideas, communication), Water (feeling). Each element has three signs.' },
+      { term: 'Planets', plain: 'Each blue dot is a planet, and each looks after one area: the Sun is your core self, the Moon your feelings, Mercury how you think and speak, Venus how you love, Mars how you act.' },
+      { term: 'Ascendant (ASC)', plain: 'The sign rising on the eastern horizon at your birth: the first impression you make. It needs the birth time. The Midheaven (MC) is the highest point of the sky, tied to career.' },
+      { term: 'Houses', plain: 'The numbers 1–12 on the inner ring: the sky divided by birth time and place into twelve houses, each an area of life. House 1 is the self, house 7 relationships, house 10 career.' },
+      { term: 'Aspects', plain: 'A line joins two planets at a special angle. Green lines (trine, sextile): two parts of you that work together easily. Orange lines (square, opposition): two parts that pull apart and ask for balance.' },
+      { term: 'Retrograde (℞)', plain: 'A planet that seems to move backwards as seen from Earth. Readers often take its energy as turned more inward.' },
+      { term: 'House systems', plain: 'Placidus, Whole Sign and Equal are three ways of dividing the houses. Changing it only shifts the houses; the planets keep their signs.' },
+    ],
+  },
+  bazi: {
+    title: 'How to read the BaZi chart',
+    intro: 'BaZi (the Four Pillars) writes your birth moment as eight characters: four columns of two. Everything is read through the five elements and their relation to the day master, which is you.',
+    terms: [
+      { term: 'Four pillars', plain: 'The year, month, day and hour columns. Each has a heavenly stem above and an earthly branch below. Without the birth time there are three.' },
+      { term: 'Stems and branches', plain: 'Ten stems (Giáp, Ất, Bính…) and twelve branches (Tý, Sửu, Dần…, the twelve zodiac animals). Each belongs to an element and is yin or yang.' },
+      { term: 'Day master', plain: 'The stem of the day pillar: it stands for you. The other characters are read by how they support or test it.' },
+      { term: 'Five elements', plain: 'Metal, Wood, Water, Fire, Earth. The ring shows how much of each the chart holds. They feed each other: Wood feeds Fire, Fire feeds Earth, Earth feeds Metal, Metal feeds Water, Water feeds Wood. They control each other: Wood controls Earth, Earth controls Water, Water controls Fire, Fire controls Metal, Metal controls Wood.' },
+      { term: 'Ten gods', plain: 'The names of the relations between the day master and each other stem, shown in the Ten god row: Friend (a peer), Eating God (expression), Direct Wealth (earned results), Direct Officer (order), Direct Resource (support)…' },
+      { term: 'Hidden stems', plain: 'Each branch holds one to three stems inside it, listed in the Hidden stems row. They count too when the elements are tallied.' },
+      { term: 'Combinations and clashes', plain: 'Relations between the characters of the four pillars. Combinations bind two or three characters, sometimes into one element. Clashes, punishments, harms and breaks set characters against each other and weaken them. “Combinations and clashes” lists each pair.' },
+      { term: 'Life stages', plain: 'Twelve states of the day master on each branch, like a life cycle: Birth, Bath, Cap and belt, Coming of age, Peak (strongest), Decline, Sickness, Rest, Tomb, Severed, Conception, Nurture. These are traditional names for strength, not statements about health.' },
+      { term: 'Void', plain: 'Two branches left “empty” by the day pillar. A pillar whose branch is void is marked under it; readers take that character as weaker.' },
+      { term: 'Na Yin', plain: 'A poetic element name for each stem-branch pair, such as “Lộ Bàng Thổ” (roadside earth). A traditional extra to consult.' },
+      { term: 'Strong, weak and helpful elements', plain: 'The day master is strong with much of its own element or the one feeding it, weak with little. Helpful elements bring the chart back into balance. Schools score this differently, so it is one way of looking.' },
+      { term: 'Luck pillars', plain: 'The band under the four columns: a new pillar every ten years, giving the setting of that stretch of life. The marked one is the period you are in.' },
+    ],
+  },
+  numerology: {
+    title: 'How to read numerology',
+    intro: 'Numerology turns your birth date and full name into numbers from 1 to 9, each one a trait. Press a number for its reading.',
+    terms: [
+      { term: 'Life path', plain: 'The centre number, the sum of every digit of the birth date. It is the main number: your road and your big lesson.' },
+      { term: 'Expression, soul urge, personality', plain: 'Three numbers from the name. Expression, from every letter: natural talents. Soul urge, from the vowels: what you want inside. Personality, from the consonants: the impression others get.' },
+      { term: 'Birthday, attitude, maturity', plain: 'Birthday: an inborn strength. Attitude (day plus month): how you meet new situations. Maturity (life path plus expression): where you grow later on.' },
+      { term: 'Personal year', plain: 'Where this year sits in your nine-year cycle: a year of starting, of building, of harvest…' },
+      { term: 'Master numbers', plain: '11, 22 and 33 are kept in the final sum instead of being reduced, written as 33/6. Readers take them as a stronger form of the base number.' },
+      { term: 'Karmic debt', plain: 'When a number passes through 13, 14, 16 or 19 before reducing, NurtuRealm writes it as 13/4. It is a lesson to work on, not something bad.' },
+      { term: 'Birth chart', plain: 'A 3×3 grid where each digit of the birth date goes into its cell. A filled cell is a ready strength; an empty one is a missing number, something you learn over time.' },
+      { term: 'Arrows', plain: 'Three cells in a line that are all filled (or all empty) form an arrow. Each arrow is a clear trait.' },
+      { term: 'Name chart, combined chart', plain: 'The name chart puts each letter of the name in the cell of its value (A=1 … I=9). The combined chart joins birth date and name: a number the birth date lacks but the name has counts as made up.' },
+      { term: 'Pinnacles and challenges', plain: 'Life falls into four stages, each with a pinnacle (the main theme and its chances) and a challenge (what to work on). The first lasts until 36 minus the life path, each later one nine years.' },
+      { term: 'Missing numbers, hidden passion, balance', plain: 'Missing numbers are digits absent from the name: things you learn over time. The hidden passion is the digit that appears most: a plentiful strength. The balance number, from the initials, suggests how you regain your footing.' },
+      { term: 'Bridge numbers', plain: 'The distance between two numbers, such as life path and expression. The smaller it is, the more easily the two sides go together; a large one asks you to reconcile them.' },
+    ],
+  },
+  matrix: {
+    title: 'How to read the Destiny Matrix',
+    intro: 'The Destiny Matrix sets the numbers of your birth date on an octagon. Each number from 1 to 22 is an energy, and where it sits on the figure tells which area it speaks of.',
+    terms: [
+      { term: '22 energies', plain: 'Each number from 1 to 22 is a major arcana card of the Tarot: 1 the Magician, 3 the Empress. Any sum above 22 has its digits added.' },
+      { term: 'A, B, C, D', plain: 'The four corners of the main square: A is the birth day, B the month, C the year, D their sum. They are how you see yourself, how others see you, and what you carry with you.' },
+      { term: 'E (centre)', plain: 'The centre number, the sum of the four corners: the core energy where every other part meets.' },
+      { term: 'Karmic tail', plain: 'The three numbers on the lower arm of corner D, read from the outside in: D, D+(D+E), D+E. The method sees them as “homework” carried from before, to recognise and transform. The points table lists all three and how they add up.' },
+      { term: 'Ancestral square', plain: 'The tilted square (F, G, H, I) and the male and female lines: what you receive from the family across generations.' },
+      { term: 'Love and money lines', plain: 'The points on the short diagonal between corners D and C: one end is how you connect with others, the other how you work with money. The love and money table lists every point.' },
+      { term: 'Three purposes', plain: 'The personal purpose (for yourself), the social one (with the people around you) and the spiritual one (what you aim for in the long run), added from the points of the figure.' },
+      { term: 'Age cycle', plain: 'The ring of numbers around the figure: each side is ten years, starting at age 0 at corner A and going clockwise.' },
+      { term: 'Chakra table', plain: 'How the method arranges the numbers along seven points of the body. It is only an arrangement and says nothing about health.' },
+    ],
+  },
+};
+export const GUIDES = LANG === 'en' ? GUIDES_EN : GUIDES_VI;

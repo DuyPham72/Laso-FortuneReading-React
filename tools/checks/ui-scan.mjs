@@ -49,7 +49,7 @@ for (const [vpName, vp] of [['desk', { width: 1440, height: 900 }], ['phone', { 
             const need = size >= 24 || (size >= 18.66 && bold) ? 3 : 4.5;
             if (ratio < need) { const k = `${el.className}|${n.textContent.trim().slice(0, 20)}`; if (!seen.has(k)) { seen.add(k); out.push(`contrast ${ratio.toFixed(2)} <${need}: "${n.textContent.trim().slice(0, 30)}" .${el.className}`); } }
             // text overflowing its box
-            if (el.scrollWidth > el.clientWidth + 2 && cs.overflow !== 'visible' && cs.overflowX !== 'auto' && el.clientWidth > 0) out.push(`clipped text: "${n.textContent.trim().slice(0, 30)}"`);
+            if (el.scrollWidth > el.clientWidth + 2 && cs.clipPath !== 'inset(50%)' && cs.overflow !== 'visible' && cs.overflowX !== 'auto' && el.clientWidth > 0) out.push(`clipped text: "${n.textContent.trim().slice(0, 30)}"`);
           }
           return out.slice(0, 15);
         });
