@@ -85,7 +85,7 @@ test('Xoá dữ liệu của tôi clears what was stored', async ({ page }) => {
 
 test('content pages are prerendered for search engines', async ({ request }) => {
   const html = await (await request.get('/do-tin-cay')).text();
-  expect(html).toContain('<title>Về độ tin cậy — Laso</title>');
+  expect(html).toContain('<title>Về độ tin cậy — NurtuRealm</title>');
   expect(html).toContain('Carlson');
   const method = await (await request.get('/phuong-phap')).text();
   expect(method).toContain('Hồ Ngọc Đức');

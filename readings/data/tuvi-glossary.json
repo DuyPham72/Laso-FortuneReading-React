@@ -1,6 +1,6 @@
 {
- "source": "Giải thích phổ thông về Tử Vi Đẩu Số, trường phái Việt Nam; diễn đạt mới cho Laso",
- "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+ "source": "Giải thích phổ thông về Tử Vi Đẩu Số, trường phái Việt Nam; diễn đạt mới cho NurtuRealm",
+ "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
  "palaces": {
   "menh": {
    "name": "Mệnh",
@@ -47,14 +47,14 @@
   "tat_ach": {
    "name": "Tật ách",
    "area": "thể trạng",
-   "plain": "Theo truyền thống là cung về thể trạng. Laso không luận giải cung này.",
+   "plain": "Theo truyền thống là cung về thể trạng. NurtuRealm không luận giải cung này.",
    "detail": "Tử Vi không phải là căn cứ về sức khỏe. Nếu bạn lo lắng điều gì về sức khỏe, hãy hỏi bác sĩ hoặc người có chuyên môn."
   },
   "tai_bach": {
    "name": "Tài bạch",
    "area": "tiền bạc",
    "plain": "Tiền bạc: cách bạn kiếm, giữ và tiêu tiền.",
-   "detail": "Cung này nói về thái độ của bạn với tiền và cách bạn tạo ra thu nhập. Laso không đưa ra lời khuyên tài chính."
+   "detail": "Cung này nói về thái độ của bạn với tiền và cách bạn tạo ra thu nhập. NurtuRealm không đưa ra lời khuyên tài chính."
   },
   "tu_tuc": {
    "name": "Tử tức",
@@ -66,7 +66,7 @@
    "name": "Phu thê",
    "area": "tình cảm, hôn nhân",
    "plain": "Vợ chồng, người yêu và đời sống tình cảm.",
-   "detail": "Cung này nói về cách bạn yêu và điều bạn mong muốn ở một mối quan hệ gắn bó. Laso không khuyên kết hôn hay chia xa dựa trên lá số."
+   "detail": "Cung này nói về cách bạn yêu và điều bạn mong muốn ở một mối quan hệ gắn bó. NurtuRealm không khuyên kết hôn hay chia xa dựa trên lá số."
   },
   "huynh_de": {
    "name": "Huynh đệ",
@@ -109,7 +109,7 @@
   {
    "id": "sinh_khac",
    "term": "Sinh và khắc",
-   "plain": "Năm hành nuôi nhau theo vòng Mộc → Hỏa → Thổ → Kim → Thủy → Mộc (gọi là \"sinh\", như gỗ cháy thành lửa), và chế ngự nhau theo vòng Mộc → Thổ → Thủy → Hỏa → Kim → Mộc (gọi là \"khắc\", như nước dập lửa). Laso dùng quan hệ này để so hành bản mệnh của bạn với hành của từng cung."
+   "plain": "Năm hành nuôi nhau theo vòng Mộc → Hỏa → Thổ → Kim → Thủy → Mộc (gọi là \"sinh\", như gỗ cháy thành lửa), và chế ngự nhau theo vòng Mộc → Thổ → Thủy → Hỏa → Kim → Mộc (gọi là \"khắc\", như nước dập lửa). NurtuRealm dùng quan hệ này để so hành bản mệnh của bạn với hành của từng cung."
   },
   {
    "id": "am_duong",
@@ -134,7 +134,7 @@
   {
    "id": "tieu_han",
    "term": "Tiểu hạn",
-   "plain": "Mỗi năm có một cung được chú ý riêng, gọi là tiểu hạn. Laso ghi rõ cung tiểu hạn của năm nay."
+   "plain": "Mỗi năm có một cung được chú ý riêng, gọi là tiểu hạn. NurtuRealm ghi rõ cung tiểu hạn của năm nay."
   },
   {
    "id": "cuc",

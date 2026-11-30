@@ -474,7 +474,7 @@ function PalaceBody({ result, pal }: { result: ComputeResult; pal: Palace }) {
       </section>
 
       <h3 className="section-title">Luận giải</h3>
-      {pal.name === 'Tật ách' ? <p className="hint">Laso không luận giải cung Tật ách: các hệ thống này không phải là căn cứ về sức khoẻ.</p>
+      {pal.name === 'Tật ách' ? <p className="hint">NurtuRealm không luận giải cung Tật ách: các hệ thống này không phải là căn cứ về sức khoẻ.</p>
         : items.length ? <Readings items={items} /> : <p className="hint">Dưới đây là ý nghĩa của từng sao trong cung này.</p>}
 
       <section className="card" aria-labelledby={`stars-${pal.branch}`}>
@@ -719,7 +719,7 @@ function MatrixTab({ result }: { result: ComputeResult }) {
                   <h3 className="card-title" id="karmic-h">Vì sao linh hồn bạn chọn cuộc sống này? <span className="card-sub">bốn bài học linh hồn</span></h3>
                   <p className="card-lead">Đuôi nghiệp của bạn (ghi từ số đáy D vào trong): <b>{t.join('-')}</b>{mine.length ? <> · thuộc nhóm {mine.map((x) => <b key={x.lesson}>{x.lesson} ({x.name})</b>).reduce<ReactNode[]>((acc, el, i) => (i ? [...acc, ', ', el] : [el]), [])}</> : ' · không nằm trong các đuôi nghiệp tiêu biểu dưới đây'}.</p>
                   {/* the note sits above the lessons so each lesson, and the card, ends on its tails */}
-                  <p className="laso-note"><DrumMark detail="small" className="laso-note-mark" /><span><b>Laso nhắn:</b> “Đây là cách hiểu về tiền kiếp của phương pháp gốc, để chiêm nghiệm, không phải điều đã định sẵn.”</span></p>
+                  <p className="laso-note"><DrumMark detail="small" className="laso-note-mark" /><span><b>NurtuRealm nhắn:</b> “Đây là cách hiểu về tiền kiếp của phương pháp gốc, để chiêm nghiệm, không phải điều đã định sẵn.”</span></p>
                   {KARMIC_LESSONS.map((l) => (
                     <div key={l.title} className={`karmic-lesson${mine.some((x) => x.lesson === l.title) ? ' on' : ''}`}>
                       <h4>{l.title}</h4>

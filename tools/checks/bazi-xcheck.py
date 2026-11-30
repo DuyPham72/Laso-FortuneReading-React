@@ -1,4 +1,4 @@
-# Dev-only. Cross-check Laso's Bát Tự (exported cases) against independent libraries:
+# Dev-only. Cross-check NurtuRealm's Bát Tự (exported cases) against independent libraries:
 #   tyme4py (6tail, new codebase), cnlunar (independent, table based), PyEphem (independent ephemeris).
 # Convention under test (Tử Bình): year pillar flips at Lập Xuân and month pillar at each jie, at the absolute
 # instant; day and hour pillars follow the local wall clock (UTC+7 here), 23:00 starts the next day.
@@ -107,7 +107,7 @@ for k, label in [('tyme', 'tyme4py: 4 pillars'), ('cnlunar', 'cnlunar: month/day
 print('cnlunar month/day/hour mismatches by kind:', dict(cnClass))
 print('cnlunar year mismatches by month:', dict(cnYearClass))
 
-# Transformed elements of the combinations: Laso's tables vs tyme4py.
+# Transformed elements of the combinations: NurtuRealm's tables vs tyme4py.
 EL_VI = {'木': 'Mộc', '火': 'Hỏa', '土': 'Thổ', '金': 'Kim', '水': 'Thủy'}
 laso_branch = {'子丑': 'Thổ', '寅亥': 'Mộc', '卯戌': 'Hỏa', '辰酉': 'Kim', '巳申': 'Thủy', '午未': 'Thổ'}
 laso_stem = {'甲己': 'Thổ', '乙庚': 'Kim', '丙辛': 'Thủy', '丁壬': 'Mộc', '戊癸': 'Hỏa'}

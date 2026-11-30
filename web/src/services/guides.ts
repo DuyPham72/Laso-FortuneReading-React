@@ -43,7 +43,7 @@ export const GUIDES: Record<'western' | 'bazi' | 'numerology' | 'matrix', Guide>
       { term: 'Ngày sinh, Thái độ, Trưởng thành', plain: 'Ngày sinh: điểm mạnh bẩm sinh. Thái độ (ngày cộng tháng): cách bạn phản ứng với tình huống mới. Trưởng thành (Đường đời cộng Sứ mệnh): hướng bạn phát triển về sau.' },
       { term: 'Năm cá nhân', plain: 'Năm nay nằm ở đâu trong chu kỳ chín năm của bạn: năm khởi đầu, năm vun đắp, năm gặt hái…' },
       { term: 'Số Master', plain: '11, 22 và 33 được giữ nguyên ở tổng cuối thay vì rút về một chữ số, ghi dạng 33/6. Người xem coi đây là phiên bản mạnh hơn của số gốc.' },
-      { term: 'Số nợ nghiệp', plain: 'Khi một chỉ số đi qua 13, 14, 16 hoặc 19 trước khi rút gọn, Laso ghi dạng 13/4. Đây là bài học cần rèn thêm, không phải điều xấu.' },
+      { term: 'Số nợ nghiệp', plain: 'Khi một chỉ số đi qua 13, 14, 16 hoặc 19 trước khi rút gọn, NurtuRealm ghi dạng 13/4. Đây là bài học cần rèn thêm, không phải điều xấu.' },
       { term: 'Biểu đồ ngày sinh', plain: 'Lưới 3×3, mỗi chữ số trong ngày sinh được đặt vào ô của nó. Ô có số là điểm mạnh sẵn có; ô trống là số còn thiếu, tức điều bạn học dần.' },
       { term: 'Mũi tên', plain: 'Ba ô thẳng hàng trên lưới cùng có số (hoặc cùng trống) tạo thành một mũi tên. Mỗi mũi tên là một nét tính cách rõ nét.' },
       { term: 'Biểu đồ tên, biểu đồ tổng hợp', plain: 'Biểu đồ tên đặt từng chữ cái của tên vào ô theo giá trị của nó (A=1 … I=9). Biểu đồ tổng hợp gộp ngày sinh và tên: số nào ngày sinh thiếu mà tên có thì coi như đã được bù.' },

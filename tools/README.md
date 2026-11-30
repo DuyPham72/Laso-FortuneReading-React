@@ -1,5 +1,5 @@
 # Development Tools
-Scripts used while building and checking Laso. **None of them is part of the app** or the Vercel build. They have their
+Scripts used while building and checking NurtuRealm. **None of them is part of the app** or the Vercel build. They have their
 own dependencies: run `npm install` inside `tools/` first.
 
 ---

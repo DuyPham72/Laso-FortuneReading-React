@@ -59,7 +59,7 @@ export function App() {
       <header className="topbar">
         <div className="topbar-in">
           <a className="brand" href="/" onClick={(e) => { e.preventDefault(); nav('app'); }}>
-            <DrumMark detail="small" className="brand-mark" />Laso
+            <DrumMark detail="small" className="brand-mark" /><span className="brand-name">NurtuRealm</span>
           </a>
           {route === 'app' && !editing && input && (
             // Rendered from the input immediately (same lines as the final summary) so the header never grows.

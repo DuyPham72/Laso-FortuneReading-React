@@ -1,6 +1,6 @@
 import { drumMark, sunPath } from './drum';
 
-/** The Laso mark (Ngọc Lũ drum face) in currentColor. */
+/** The NurtuRealm mark (Ngọc Lũ drum face) in currentColor. */
 export function DrumMark({ detail, className }: { detail: 'small' | 'medium' | 'full'; className?: string }) {
   return (
     <svg viewBox="0 0 200 200" className={className} aria-hidden="true">

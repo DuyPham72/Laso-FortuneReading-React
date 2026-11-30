@@ -1,4 +1,4 @@
-// Dev-only cross-check, skipped in the normal test run. Exports Laso's Bát Tự for 1,320 births (random 1901–2099,
+// Dev-only cross-check, skipped in the normal test run. Exports NurtuRealm's Bát Tự for 1,320 births (random 1901–2099,
 // ±2/±20 min around every jie of ten years, and 22:30–01:30) and compares them with lunar-javascript; then
 // tools/checks/bazi-xcheck.py compares the same cases with tyme4py, cnlunar and PyEphem.
 // Run: BAZI_OUT=/tmp/bazi.json npx vitest run tools/checks/bazi-export.test.ts --silent=false
@@ -45,7 +45,7 @@ it.skipIf(!process.env.BAZI_OUT)('export Bát Tự cases and compare with lunar-
     };
     rows.push(row);
     // lunar-javascript: year/month from the instant in Beijing time; day/hour from the local wall clock, sect 1
-    // (23:00 starts the next day, as Laso's default).
+    // (23:00 starts the next day, as NurtuRealm's default).
     const b = new Date(utc + 8 * 36e5);
     const ecB = lj.Solar.fromYmdHms(b.getUTCFullYear(), b.getUTCMonth() + 1, b.getUTCDate(), b.getUTCHours(), b.getUTCMinutes(), 0).getLunar().getEightChar();
     const ecL = lj.Solar.fromYmdHms(w.getUTCFullYear(), w.getUTCMonth() + 1, w.getUTCDate(), w.getUTCHours(), w.getUTCMinutes(), 0).getLunar().getEightChar();

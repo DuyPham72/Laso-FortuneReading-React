@@ -1,7 +1,7 @@
 // A symbol for each reading, drawn as a small badge beside its heading and as a large faint mark behind the card,
 // so a long list of readings reads as distinct things at a glance: the number for numerology, a tarot card
 // emblem for the matrix energies, planet and sign glyphs for the Western chart, pictographic icons (the five phases, the
-// palaces, the roles of the ten gods) for Tử Vi and Bát Tự, the Laso drum mark where nothing fits.
+// palaces, the roles of the ten gods) for Tử Vi and Bát Tự, the NurtuRealm drum mark where nothing fits.
 export type ReadingMark =
   | { kind: 'num' | 'glyph'; badge: string; mark: string }
   | { kind: 'icon'; badge: string; mark: string } // Picto names

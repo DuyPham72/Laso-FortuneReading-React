@@ -14,7 +14,7 @@ Mỗi hệ thống có một file `data/<system>.json`. Mỗi mục:
   "tone": "neutral | supportive | challenge",
   "labels": ["leader", "responsible"],
   "source": "Sách / trường phái tham khảo",
-  "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+  "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
   "status": "draft | reviewed"
 }
 ```

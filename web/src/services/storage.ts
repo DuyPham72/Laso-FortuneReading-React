@@ -23,7 +23,7 @@ export function saveLast(input: BirthInput, now = Date.now()) {
 export function forgetInput() {
   try { localStorage.removeItem(KEY); } catch { /* nothing stored */ }
 }
-/** "Xoá dữ liệu của tôi": remove everything Laso stored on this device. */
+/** "Xoá dữ liệu của tôi": remove everything NurtuRealm stored on this device. */
 export function clearAll() {
   try { for (const k of Object.keys(localStorage)) if (k.startsWith('laso:')) localStorage.removeItem(k); } catch { /* nothing stored */ }
 }

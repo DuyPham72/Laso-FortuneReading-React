@@ -12,7 +12,7 @@ const HUE: Record<string, string> = { western: '#c8862e', tuvi: '#c8862e', bazi:
 const SYS = RING_ORDER.map((s) => [s, HUE[s]!, SYSTEM_META[s].label] as const);
 const FONT = "'Be Vietnam Pro', system-ui, sans-serif";
 
-/** The Laso mark (200×200 design box) at (x, y) with the given size. */
+/** The NurtuRealm mark (200×200 design box) at (x, y) with the given size. */
 function mark(ctx: CanvasRenderingContext2D, x: number, y: number, size: number, color: string) {
   ctx.save(); ctx.translate(x, y); ctx.scale(size / 200, size / 200);
   ctx.fillStyle = color; ctx.strokeStyle = color; ctx.lineJoin = 'round';
@@ -29,7 +29,7 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
   // shell band
   ctx.fillStyle = C.shell; ctx.fillRect(0, 0, W, 150);
   mark(ctx, 52, 33, 84, C.sun);
-  ctx.fillStyle = C.shellInk; ctx.font = `700 46px ${FONT}`; ctx.fillText('Laso', 152, 92);
+  ctx.fillStyle = C.shellInk; ctx.font = `700 46px ${FONT}`; ctx.fillText('NurtuRealm', 152, 92);
   const m = r.moment;
   ctx.font = `500 26px ${FONT}`; ctx.textAlign = 'right';
   ctx.fillText(m.input.name ?? '', W - 60, 68);
@@ -86,7 +86,7 @@ export async function drawSummary(r: ComputeResult): Promise<Blob> {
     ctx.fillStyle = C.ink; ctx.font = `600 28px ${FONT}`; ctx.fillText(text, col, y);
   });
   ctx.fillStyle = C.muted; ctx.font = `400 20px ${FONT}`;
-  ctx.fillText('Laso · tính trên trình duyệt · để tham khảo, chiêm nghiệm và giải trí', 60, H - 40);
+  ctx.fillText('NurtuRealm · tính trên trình duyệt · để tham khảo, chiêm nghiệm và giải trí', 60, H - 40);
 
   return new Promise((ok, fail) => canvas.toBlob((b) => (b ? ok(b) : fail(new Error('Không tạo được ảnh'))), 'image/png'));
 }

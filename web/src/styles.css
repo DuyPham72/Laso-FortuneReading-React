@@ -378,6 +378,9 @@ td.dm .pl-big { color: var(--bronze); }
   .topbar-in { gap: 8px 12px; padding: 8px 16px; }
   .summary { order: 3; width: 100%; font-size: 12px; gap: 2px 12px; }
   .top-actions .btn { min-height: 34px; padding: 0 10px; font-size: 13px; }
+  /* the name and the three buttons share one line from 390 px; narrower, the drum mark alone stands for the name */
+  .brand { font-size: 15px; gap: 7px; } .brand svg { width: 24px; height: 24px; } .top-actions { gap: 4px; }
+  .top-actions .btn { padding: 0 8px; }
   .page { padding: 16px; }
   .panel h2 { font-size: 26px; }
 }
@@ -679,7 +682,8 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 .wheel-pt:hover .focus-ring, .wheel-pt:focus-visible .focus-ring { stroke: var(--bronze); stroke-width: 1.5; stroke-dasharray: 3 3; }
 .wheel-pt[aria-pressed="true"] .focus-ring { stroke: var(--bronze); stroke-width: 1.5; stroke-dasharray: none; }
 .wheel-pt:hover .wheel-label { fill: var(--bronze); }
-/* a note from Laso itself (not part of the reading): the drum mark, a label, the words in quotes */
+/* a note from NurtuRealm itself (not part of the reading): the drum mark, a label, the words in quotes */
 .laso-note { display: flex; gap: 8px; align-items: flex-start; margin: 6px 0 10px; font-size: 13px; line-height: 1.5; color: var(--muted); font-style: italic; }
 .laso-note b { font-style: normal; color: var(--ink); font-weight: 650; }
 .laso-note-mark { flex: none; width: 18px; height: 18px; margin-top: 1px; color: var(--bronze); }
+@media (max-width: 389px) { .brand-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } }

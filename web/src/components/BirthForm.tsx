@@ -4,7 +4,7 @@ import { DrumMark } from '../charts/DrumMark';
 import { RING_ORDER, SYSTEM_META, SYSTEM_ABOUT } from '../services/systems';
 import type { BirthInput } from '@laso/engines/time';
 
-interface Props { initial: BirthInput | null; onSubmit: (input: BirthInput) => void; onClear: () => void; /** True after Laso deleted the data on its own, 15 minutes after it was entered. */ expired?: boolean }
+interface Props { initial: BirthInput | null; onSubmit: (input: BirthInput) => void; onClear: () => void; /** True after NurtuRealm deleted the data on its own, 15 minutes after it was entered. */ expired?: boolean }
 
 const today = new Date();
 const daysIn = (y: number, m: number) => new Date(Date.UTC(y, m, 0)).getUTCDate();
@@ -75,7 +75,7 @@ export function BirthForm({ initial, onSubmit, onClear, expired = false }: Props
       <header className="form-hero">
         <div className="hero-text">
           <h1>Lập lá số</h1>
-          {expired && <p className="callout" role="status">Đã quá 15 phút nên Laso đã tự xoá ngày giờ sinh và họ tên bạn nhập. Hãy nhập lại nếu muốn xem tiếp.</p>}
+          {expired && <p className="callout" role="status">Đã quá 15 phút nên NurtuRealm đã tự xoá ngày giờ sinh và họ tên bạn nhập. Hãy nhập lại nếu muốn xem tiếp.</p>}
           <p className="intro">Một lần nhập cho cả năm hệ thống. Mọi phép tính chạy ngay trên trình duyệt của bạn.</p>
         </div>
         <ul className="sys-pills" aria-label="Năm hệ thống">
@@ -159,7 +159,7 @@ export function BirthForm({ initial, onSubmit, onClear, expired = false }: Props
       </details>
 
       <button type="submit" className="btn primary" style={{ minHeight: 46, padding: '0 24px', fontSize: 16 }}>Lập lá số</button>
-      <p className="privacy">Ngày giờ sinh và họ tên không rời khỏi máy của bạn: không gửi lên máy chủ, không lưu ở máy chủ. Laso chỉ giữ lần nhập gần nhất trên trình duyệt này trong 15 phút, sau đó tự xoá, kể cả khi bạn không bấm xoá. <button type="button" className="linklike" onClick={onClear}>Xoá dữ liệu của tôi</button></p>
+      <p className="privacy">Ngày giờ sinh và họ tên không rời khỏi máy của bạn: không gửi lên máy chủ, không lưu ở máy chủ. NurtuRealm chỉ giữ lần nhập gần nhất trên trình duyệt này trong 15 phút, sau đó tự xoá, kể cả khi bạn không bấm xoá. <button type="button" className="linklike" onClick={onClear}>Xoá dữ liệu của tôi</button></p>
     </form>
   );
 }

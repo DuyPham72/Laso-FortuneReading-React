@@ -1,8 +1,8 @@
 # Third-party notices
 
-Laso includes or is derived from the following works. Each keeps its own license, reproduced here
+NurtuRealm includes or is derived from the following works. Each keeps its own license, reproduced here
 as its license requires. These licenses apply to those parts only; they do not change the license of
-Laso itself (see `LICENSE` and `LICENSE-CONTENT`).
+NurtuRealm itself (see `LICENSE` and `LICENSE-CONTENT`).
 
 ## lasotuvi
 
@@ -221,7 +221,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 The 22 major arcana in `web/public/tarot/` are the Rider–Waite deck drawn by Pamela Colman Smith (published 1909,
 artist died 1951), from the scans on Wikimedia Commons (https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck).
-They are in the public domain; resized and converted to WebP for Laso.
+They are in the public domain; resized and converted to WebP for NurtuRealm.
 
 ## GeoNames
 
@@ -232,4 +232,4 @@ remains under CC BY 4.0.
 ## Vietnamese lunar calendar
 
 The lunar calendar follows the published rules of Hồ Ngọc Đức (<https://www.informatik.uni-leipzig.de/~duc/amlich/>),
-reimplemented for Laso on top of astronomy-engine.
+reimplemented for NurtuRealm on top of astronomy-engine.

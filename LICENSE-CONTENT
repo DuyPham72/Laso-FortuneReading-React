@@ -1,4 +1,4 @@
-Laso: content license
+NurtuRealm: content license
 
 Applies to the interpretation texts and the Tử Vi glossary in readings/data/*.json, and to the
 "how to read" guides in web/src/services/guides.ts.
@@ -7,7 +7,7 @@ Copyright (c) 2026 Duy Pham. Licensed under the Creative Commons Attribution-Non
 International license (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/
 
 Tóm tắt (không thay thế văn bản giấy phép bên dưới): bạn được chia sẻ và chỉnh sửa nội dung này với
-điều kiện ghi rõ nguồn (Laso, Duy Pham) và không dùng cho mục đích thương mại. Đăng nội dung lên một
+điều kiện ghi rõ nguồn (NurtuRealm, Duy Pham) và không dùng cho mục đích thương mại. Đăng nội dung lên một
 website có quảng cáo, thu phí hay kiếm tiền dưới bất kỳ hình thức nào là mục đích thương mại và không
 được phép.
 

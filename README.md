@@ -1,5 +1,5 @@
 # Five Systems of Vietnamese Fortune Reading in One Private Web App
-**Laso** is a free, Vietnamese-first web app that draws and explains a person's **Tử Vi** (Vietnamese school),
+**NurtuRealm** (nurture + realm: a space for the inner self to grow) is a free, Vietnamese-first web app that draws and explains a person's **Tử Vi** (Vietnamese school),
 **Western natal chart**, **Thần số học** (Pythagorean numerology), **Ma Trận Định Mệnh** (Destiny Matrix) and
 **Bát Tự** from one birth form.
 
@@ -207,13 +207,13 @@ npm run dev          # http://localhost:5173
 ---
 
 ## License
-Laso is source-available for **non-commercial use only**.
+NurtuRealm is source-available for **non-commercial use only**.
 
 - **Code:** [PolyForm Noncommercial 1.0.0](LICENSE). You may read, study, change and run it for personal,
   educational, research or non-profit purposes. Any commercial use is not allowed, including deploying it as
   your own website with ads, paid features or any other way of making money.
 - **Interpretation texts and glossary** (`readings/data`): [CC BY-NC 4.0](LICENSE-CONTENT). Share and adapt
-  them with credit, never for commercial purposes. The texts were written new for Laso; none is copied from
+  them with credit, never for commercial purposes. The texts were written new for NurtuRealm; none is copied from
   copyrighted books.
 - **Third-party code, fonts and data** keep their own licenses: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - Versions released earlier under the MIT license remain under MIT.
@@ -223,7 +223,7 @@ For commercial use, contact the author for a separate license.
 ---
 
 ## Acknowledgements
-Laso builds on [astronomy-engine](https://github.com/cosinekitty/astronomy) (MIT), [zod](https://github.com/colinhacks/zod)
+NurtuRealm builds on [astronomy-engine](https://github.com/cosinekitty/astronomy) (MIT), [zod](https://github.com/colinhacks/zod)
 (MIT) and [React](https://react.dev) (MIT). The Tử Vi placement rules are ported from
 [lasotuvi](https://github.com/doanguyen/lasotuvi) (MIT, © 2016 doanguyen), with three corrections found against the
 verses and [tuvi.cohoc.net](https://tuvi.cohoc.net). Place names come from [GeoNames](https://www.geonames.org)

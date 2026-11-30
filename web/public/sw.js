@@ -1,4 +1,4 @@
-// Laso service worker: offline after the first visit. No birth data ever passes through here
+// NurtuRealm service worker: offline after the first visit. No birth data ever passes through here
 // (it stays in the page and the URL fragment, which is never part of a request).
 // shortcut: runtime caching only (no precache list); a build-generated precache manifest would make
 // the very first offline load complete even for chunks the visitor has not opened yet.

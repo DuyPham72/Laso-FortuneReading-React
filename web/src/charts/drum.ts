@@ -70,7 +70,7 @@ export function birdRingPath(cx: number, cy: number, r: number, n: number, size:
 }
 
 export interface MarkPart { d: string; stroke?: number }
-/** The Laso mark in a 200×200 box, one colour. `small` for ≤32 px, `medium` for ~48–64 px, `full` for icons. */
+/** The NurtuRealm mark in a 200×200 box, one colour. `small` for ≤32 px, `medium` for ~48–64 px, `full` for icons. */
 export function drumMark(detail: 'small' | 'medium' | 'full'): MarkPart[] {
   const c = 100;
   const ring = (r: number, w: number): MarkPart => ({ d: `${dot(c, c, r)}`, stroke: w });
