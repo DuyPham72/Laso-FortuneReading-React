@@ -172,13 +172,13 @@ npm run dev          # http://localhost:5173
   <img src="demo/overview.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Tổng hợp: the drum shaded by agreement, the list of agreements, and readings per theme</i></p>
+<p align="center"><i>Tổng hợp: the drum shaded by agreement across every reading, agreement lines, and each theme's readings with their own symbols</i></p>
 
 <p align="center">
   <img src="demo/tuvi.png" width="800" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Tử Vi board: dashed tam hợp and xung chiếu lines from the selected palace, ngũ hành colours, plain-language panel</i></p>
+<p align="center"><i>Tử Vi board: tam hợp and xung chiếu lines from the selected palace, ngũ hành colours, the palace's readings, đại hạn and tiểu hạn</i></p>
 
 <p align="center">
   <img src="demo/western.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
@@ -186,7 +186,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/numerology.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Western natal wheel with bold aspect lines, and Thần số học</i></p>
+<p align="center"><i>Bản đồ sao: one point at a time (sign, house, aspects), and Thần số học</i></p>
 
 <p align="center">
   <img src="demo/matrix.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
@@ -194,7 +194,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/bazi.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Ma Trận Định Mệnh and Bát Tự pillars</i></p>
+<p align="center"><i>Ma Trận Định Mệnh: one zone lit, Rider–Waite card behind each energy; Bát Tự: each pillar with its own reading</i></p>
 
 <p align="center">
   <img src="demo/phone-overview.png" height="600" style="border-radius:12px; border:1px solid #ddd;" />
@@ -202,7 +202,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/phone-tuvi.png" height="600" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Phone, dark theme: near-black ground, bronze-brown shell, bright system colours (70/20/10)</i></p>
+<p align="center"><i>Phone, dark theme: warm graphite surfaces, bronze for heads and accents, a pinned strip to pick what to read</i></p>
 
 ---
 
