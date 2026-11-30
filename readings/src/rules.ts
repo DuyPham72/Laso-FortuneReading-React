@@ -261,18 +261,19 @@ export const MATRIX_ZONES: MatrixZone[] = [
 ];
 
 /** "Vì sao linh hồn bạn chọn cuộc sống này?": the four soul lessons of the karmic tail, with the tails each is known
- *  for (written outer to inner or inner to outer; matched both ways). Shown in the expert view. */
+ *  for. Tails are written from D (the bottom point) inwards: D, D+(D+E), D+E. International lists write the same 26
+ *  tails the other way round (18-6-6 for our 6-6-18); a tail is matched both ways. Shown in the expert view. */
 export const KARMIC_LESSONS: { title: string; text: string; tails: [string, string][] }[] = [
   { title: 'Quốc gia', text: 'Linh hồn chọn đất nước để học nhanh các bài học của mình và để mọi nghiệp quả có chỗ bộc lộ. Nhiều người tin rằng những linh hồn “già” ưu tiên những nơi khó sống để học bài học cao hơn. Các đuôi nghiệp dưới đây thường gắn với tuổi thơ trong hoàn cảnh nhiều thử thách.',
     tails: [['13-7-21', 'sự huỷ diệt'], ['7-19-12', 'người chiến binh'], ['21-3-9', 'người giám thị (chính trị)']] },
   { title: 'Gia đình', text: 'Người thân là những bạn đồng hành, dạy bạn các bài học chính và giúp bạn nâng tầm ý thức. Các đuôi nghiệp dưới đây thường mang bài học hàn gắn với người trong dòng họ, những tổn thương từng xảy ra giữa bạn và họ.',
-    tails: [['20-5-15', 'nổi loạn'], ['20-8-6', 'thất vọng gia tộc'], ['8-5-15', 'phản bội gia đình']] },
+    tails: [['5-20-15', 'nổi loạn'], ['20-8-6', 'thất vọng gia tộc'], ['8-5-15', 'phản bội gia đình']] },
   { title: 'Đối tác (bạn bè, người xung quanh, bạn đời)', text: 'Đây là phần nghiệp phức tạp: đối tác phản chiếu điều mà linh hồn bạn chưa giải quyết. Bạn sẽ còn gặp những người giống nhau, những tình huống giống nhau, cho tới khi học được bài học của riêng mình. Các đuôi nghiệp dưới đây nói về nghiệp quả giữa những mối nhân duyên.',
-    tails: [['6-6-18', 'ma thuật tình yêu'], ['8-5-15', 'sự phản bội gia đình'], ['6-15-18', 'pháp sư hắc ám'], ['6-9-15', 'đam mê, cổ tích']] },
+    tails: [['6-6-18', 'ma thuật tình yêu'], ['8-5-15', 'sự phản bội gia đình'], ['15-6-18', 'pháp sư hắc ám'], ['6-15-9', 'đam mê, cổ tích']] },
   { title: 'Vẻ bề ngoài, hình tượng bản thân', text: 'Linh hồn chọn ngoại hình làm bài học cho lần tái sinh này. Một ngoại hình không nổi bật thúc đẩy người đó tìm cách thể hiện bản thân và hiểu rõ chính mình.',
-    tails: [['17-5-6', 'kiêu ngạo'], ['17-11-6', 'mất tài năng'], ['9-9-18', 'kiến thức bí mật']] },
+    tails: [['17-5-6', 'kiêu ngạo'], ['11-17-6', 'mất tài năng'], ['9-9-18', 'kiến thức bí mật']] },
 ];
-/** The lessons whose tail list contains this tail (given outer to inner: D, D+(D+E), D+E). */
+/** The lessons whose tail list contains this tail (given outer to inner: D, D+(D+E), D+E), read either way. */
 export function karmicLessonsFor(tail: [number, number, number]) {
   const a = tail.join('-'), b = [...tail].reverse().join('-');
   return KARMIC_LESSONS.flatMap((l) => l.tails.filter(([t]) => t === a || t === b).map(([t, name]) => ({ lesson: l.title, tail: t, name })));

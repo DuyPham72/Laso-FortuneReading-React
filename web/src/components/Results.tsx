@@ -648,7 +648,7 @@ function MatrixTab({ result }: { result: ComputeResult }) {
               return (
                 <section className="card karmic" aria-labelledby="karmic-h">
                   <h3 className="card-title" id="karmic-h">Vì sao linh hồn bạn chọn cuộc sống này? <span className="card-sub">bốn bài học linh hồn</span></h3>
-                  <p className="card-lead">Đuôi nghiệp của bạn: <b>{t.join('-')}</b>{mine.length ? <> · thuộc nhóm {mine.map((x) => <b key={x.lesson}>{x.lesson} ({x.name})</b>).reduce<ReactNode[]>((acc, el, i) => (i ? [...acc, ', ', el] : [el]), [])}</> : ' · không nằm trong các đuôi nghiệp tiêu biểu dưới đây'}.</p>
+                  <p className="card-lead">Đuôi nghiệp của bạn (ghi từ số đáy D vào trong): <b>{t.join('-')}</b>{mine.length ? <> · thuộc nhóm {mine.map((x) => <b key={x.lesson}>{x.lesson} ({x.name})</b>).reduce<ReactNode[]>((acc, el, i) => (i ? [...acc, ', ', el] : [el]), [])}</> : ' · không nằm trong các đuôi nghiệp tiêu biểu dưới đây'}.</p>
                   {KARMIC_LESSONS.map((l) => (
                     <div key={l.title} className={`karmic-lesson${mine.some((x) => x.lesson === l.title) ? ' on' : ''}`}>
                       <h4>{l.title}</h4>
