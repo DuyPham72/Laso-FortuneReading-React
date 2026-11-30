@@ -2,26 +2,11 @@
 import type { BirthInput } from '@laso/engines/time';
 
 const KEY = 'laso:last-input';
-/** Birth data is kept at most 15 minutes after it is entered, whether or not the person deletes it. */
-export const DATA_TTL_MS = 15 * 60 * 1000;
-interface Stored { savedAt: number; input: BirthInput }
-function readStored(): Stored | null {
-  try { const s = localStorage.getItem(KEY); const v = s ? (JSON.parse(s) as Partial<Stored>) : null; return v && typeof v.savedAt === 'number' && v.input ? (v as Stored) : null; } catch { return null; }
+export function loadLast(): BirthInput | null {
+  try { const s = localStorage.getItem(KEY); const v = s ? JSON.parse(s) : null; return v?.input ?? v; } catch { return null; } // v.input: records saved by the 15-minute version
 }
-/** The last input, if it is younger than 15 minutes; an older (or old-format) record is deleted on the spot. */
-export function loadLast(now = Date.now()): BirthInput | null {
-  const v = readStored();
-  if (!v || now - v.savedAt >= DATA_TTL_MS) { forgetInput(); return null; }
-  return v.input;
-}
-/** When the stored input expires (ms since epoch), or null when nothing is stored. */
-export function storedExpiry(): number | null { const v = readStored(); return v ? v.savedAt + DATA_TTL_MS : null; }
-export function saveLast(input: BirthInput, now = Date.now()) {
-  try { localStorage.setItem(KEY, JSON.stringify({ savedAt: now, input } satisfies Stored)); } catch { /* storage unavailable: nothing to remember */ }
-}
-/** Remove the personal data only (birth date, time, place, name); display preferences stay. */
-export function forgetInput() {
-  try { localStorage.removeItem(KEY); } catch { /* nothing stored */ }
+export function saveLast(input: BirthInput) {
+  try { localStorage.setItem(KEY, JSON.stringify(input)); } catch { /* storage unavailable: nothing to remember */ }
 }
 /** "Xoá dữ liệu của tôi": remove everything NurtuRealm stored on this device. */
 export function clearAll() {

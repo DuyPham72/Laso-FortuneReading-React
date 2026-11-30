@@ -697,3 +697,17 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 .bgrid-row > .pick:hover, .bgrid-row > .pick:focus-visible { box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--bronze) 60%, transparent); }
 .bgrid-row > .pick.on { box-shadow: inset 0 0 0 2.5px var(--bronze); background: var(--bronze-soft); color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { .bgrid-row > .pick { transition: none; } }
+/* phone fixes: the Tử Vi centre keeps each fact on one line, and its text (like the wheel's planet names) wears a
+   halo of the surface colour so dashed lines and house numbers under it never cut through the letters */
+.tv-info { text-shadow: 0 0 3px var(--surface), 0 0 3px var(--surface), 0 0 3px var(--surface); }
+.wheel-label { paint-order: stroke; stroke: var(--surface); stroke-width: 7px; stroke-linejoin: round; }
+@media (max-width: 640px) {
+  .tv-info { padding: 8px 4px; }
+  .tv-facts { font-size: 10.5px; gap: 1px 6px; }
+  .tv-facts dt { white-space: nowrap; }
+  .tv-sub { font-size: 10.5px; }
+}
+/* an unselected planet fades its dot only: a half-transparent group would let the house numbers show through its name */
+:root .chart-svg .wheel-pt.dim { opacity: 1; filter: none; }
+.wheel-pt.dim circle, .wheel-pt.dim line { opacity: .45; }
+.wheel-pt.dim .wheel-label { fill: var(--muted); }

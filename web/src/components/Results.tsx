@@ -580,6 +580,17 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
     </section>
   );
   const num = (n as unknown as Record<string, { value: number; display: string; steps: string }>)[sel]!;
+  // on a phone the 3×3 chart sits right above its own readings, so switching charts or cells needs no scrolling back
+  const gridCard = (
+        <section className="card" aria-label={GRID_LABEL[grid]}>
+        {!phone && <h3 className="card-title" id="grid-h">{GRID_LABEL[grid]}</h3>}
+        <div className="seg bgrid-seg" role="radiogroup" aria-label="Chọn biểu đồ">
+          {(['birth', 'name', 'combined'] as const).map((g) => <label key={g}><input type="radio" name="bgrid" checked={grid === g} onChange={() => setGrid(g)} />{GRID_SHORT[g]}</label>)}
+        </div>
+        <BirthGrid chart={grid === 'birth' ? n.chart : grid === 'name' ? n.nameChart : n.combinedChart} label={GRID_LABEL[grid]} source={GRID_SOURCE[grid]} selected={cell} onPick={pickCell} />
+        <p className="chart-cap">Bấm vào một ô để xem ý nghĩa con số và các mũi tên đi qua nó</p>
+        </section>
+  );
   return (
     <div className="split">
       <div className="chart-col">
@@ -588,14 +599,7 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
         <NumberDrum r={n} selected={sel} onSelect={pick} />
         <p className="chart-cap">Bấm vào một con số để xem chi tiết</p>
         </section>
-        <section className="card" aria-labelledby="grid-h">
-        <h3 className="card-title" id="grid-h">{GRID_LABEL[grid]}</h3>
-        <div className="seg bgrid-seg" role="radiogroup" aria-label="Chọn biểu đồ">
-          {(['birth', 'name', 'combined'] as const).map((g) => <label key={g}><input type="radio" name="bgrid" checked={grid === g} onChange={() => setGrid(g)} />{GRID_SHORT[g]}</label>)}
-        </div>
-        <BirthGrid chart={grid === 'birth' ? n.chart : grid === 'name' ? n.nameChart : n.combinedChart} label={GRID_LABEL[grid]} source={GRID_SOURCE[grid]} selected={cell} onPick={pickCell} />
-        <p className="chart-cap">Bấm vào một ô để xem ý nghĩa con số và các mũi tên đi qua nó</p>
-        </section>
+        {!phone && gridCard}
         <ExpertOptions current={`Đường đời ${opts.numLifePath === 'sum-all' ? 'cộng tất cả chữ số' : 'rút gọn từng phần'} · chữ Y ${Y_LABEL[opts.numY]}`}>
           <label>Đường đời{' '}<select value={opts.numLifePath} onChange={(e) => onOpts({ ...opts, numLifePath: e.target.value as ChartOptions['numLifePath'] })} style={{ width: 'auto', minHeight: 34 }}><option value="sum-all">Cộng tất cả chữ số</option><option value="reduce-parts">Rút gọn ngày, tháng, năm rồi cộng</option></select></label>
           <label>Chữ Y{' '}<select value={opts.numY} onChange={(e) => onOpts({ ...opts, numY: e.target.value as ChartOptions['numY'] })} style={{ width: 'auto', minHeight: 34 }}><option value="vowel">Luôn là nguyên âm (như tiếng Việt)</option><option value="auto">Tự động (theo cách phương Tây)</option><option value="consonant">Luôn là phụ âm</option></select></label>
@@ -645,6 +649,7 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
         {n.karmicDebts.length ? <Readings items={result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith('Số nợ nghiệp'))} />
           : <p className="hint">Không có số nợ nghiệp (13, 14, 16, 19) trong các chỉ số chính.</p>}
         <h3 className="section-title" ref={gridRef}>{GRID_LABEL[grid]}{cell ? ` · ô ${cell}` : ''}</h3>
+        {phone && gridCard}
         {(() => {
           const all = result.numerologyGrids?.[grid] ?? [];
           const shown = cell ? all.filter((r) => r.requestedKey.startsWith(`numerology.grid.${cell}.`) || (r.requestedKey.startsWith('numerology.arrow.') && r.requestedKey.split('.')[3]!.split('-').includes(String(cell)))) : all;

@@ -4,7 +4,7 @@
 **Bát Tự** from one birth form.
 
 **Private by design**. Every calculation runs in the browser. There is no server, no database, no login and no
-analytics; the birth data never leaves the device and is deleted automatically 15 minutes after it is entered. A **Tổng hợp** view shows where the five systems agree and where
+analytics; the birth data never leaves the device. A **Tổng hợp** view shows where the five systems agree and where
 they disagree, with plain-language readings written for people who know nothing about astrology.
 
 ---
@@ -19,14 +19,14 @@ they disagree, with plain-language readings written for people who know nothing 
 6. **Where Systems Agree** – A drum shaded by agreement, every shared trait listed by theme.
 7. **Bronze Look** – Shades of bronze only (60-30-10), light and dark themes, AA contrast.
 8. **Vietnamese Numerology** – Vietnamese vowels (Y included), every step shown.
-9. **Private and Offline** – Runs in the browser: no server, no login, birth data auto-deleted after 15 minutes, installable.
+9. **Private and Offline** – Runs in the browser: no server, no login, installable.
 10. **Transparent and Safe** – Method pages; no health, money or death predictions.
 
 ---
 
 ## Project Structure
 ```
-laso/
+NurtuRealm-FortuneReading-React/
 ├── vercel.json                  # Vercel: build command, output folder, security headers (CSP), SPA rewrite
 ├── package.json                 # npm workspaces + root scripts (dev, build, test, e2e, typecheck)
 │
@@ -46,7 +46,7 @@ laso/
 │       └── services/
 │           ├── compute.worker.ts# Runs every engine in a Web Worker
 │           ├── useCompute.ts    # React hook for the worker
-│           ├── storage.ts       # localStorage (15-minute expiry) + share-link encoding
+│           ├── storage.ts       # localStorage + share-link encoding
 │           ├── shareImage.ts    # Summary PNG drawn on a canvas
 │           └── systems.ts       # Tab order, ring order and colour per system
 │
@@ -117,8 +117,8 @@ Reference charts were fetched with made-up birth dates only (`tools/reference-ch
 
 | Check | Result |
 |---|---|
-| Unit, golden and property tests | 958 passing |
-| End-to-end tests (desktop + phone, real CSP, offline) | 39 passing |
+| Unit, golden and property tests | 956 passing |
+| End-to-end tests (desktop + phone, real CSP, offline) | 37 passing |
 | Reading coverage | 1,675 / 1,675 possible results have their own text |
 | Tử Vi vs tuvi.cohoc.net | 40 / 40 charts match on every star position |
 | Thần số học vs hand-worked worksheets | 3 / 3 people match on all 7 numbers |
@@ -131,7 +131,7 @@ Reference charts were fetched with made-up birth dates only (`tools/reference-ch
 
 ## Quick Start
 ```bash
-git clone https://github.com/DuyPham72/Laso-VietAstrology-React.git && cd Laso-VietAstrology-React
+git clone https://github.com/DuyPham72/NurtuRealm-FortuneReading-React.git && cd NurtuRealm-FortuneReading-React
 npm install
 npm run dev          # http://localhost:5173
 ```

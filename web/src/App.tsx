@@ -4,7 +4,7 @@ import { BirthForm } from './components/BirthForm';
 import { Results, ResultsSkeleton, type ChartOptions } from './components/Results';
 import { MethodPage, ReliabilityPage } from './pages/Pages';
 import { useCompute } from './services/useCompute';
-import { loadLast, saveLast, clearAll, forgetInput, storedExpiry, encodeShare, decodeShare, DATA_TTL_MS } from './services/storage';
+import { loadLast, saveLast, clearAll, encodeShare, decodeShare } from './services/storage';
 import { DrumMark } from './charts/DrumMark';
 import { downloadSummary } from './services/shareImage';
 import { TABS, type TabId } from './services/systems';
@@ -20,24 +20,8 @@ export function App() {
   const setTab = (t: TabId) => { setTabState(t); const u = new URL(location.href); if (t === 'tong-hop') u.searchParams.delete('tab'); else u.searchParams.set('tab', t); history.replaceState(null, '', u); };
   const [opts, setOpts] = useState<ChartOptions>({ houseSystem: 'placidus', tuHoa: 'vietnam', khoiViet: 'verse', leapMonth: 'same', numLifePath: 'sum-all', numY: 'vowel', year: new Date().getFullYear() });
   const [share, setShare] = useState<string | null>(null);
-  const [copied, setCopied] = useState(false);
-  // Privacy: birth data lives at most 15 minutes from when it was entered (or a share link was opened). Then it is
-  // removed from storage, from the screen and from the address bar, whether or not the person pressed "Xoá".
-  const [expiresAt, setExpiresAt] = useState<number | null>(() => (input ? Date.now() + DATA_TTL_MS : storedExpiry()));
-  const [expired, setExpired] = useState(false);
   const [formKey, setFormKey] = useState(0);
-  useEffect(() => {
-    if (expiresAt === null) return;
-    const check = () => {
-      if (Date.now() < expiresAt) return;
-      forgetInput(); setInput(null); setEditing(true); setShare(null); setExpiresAt(null); setExpired(true); setFormKey((k) => k + 1);
-      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
-    };
-    // a timer for the exact moment, plus checks when the tab wakes up (background tabs throttle timers)
-    const id = setTimeout(check, Math.max(0, expiresAt - Date.now()) + 50), tick = setInterval(check, 15000);
-    addEventListener('visibilitychange', check); addEventListener('focus', check);
-    return () => { clearTimeout(id); clearInterval(tick); removeEventListener('visibilitychange', check); removeEventListener('focus', check); };
-  }, [expiresAt]);
+  const [copied, setCopied] = useState(false);
 
   useEffect(() => { const f = () => setRoute(routeOf(location.pathname)); addEventListener('popstate', f); return () => removeEventListener('popstate', f); }, []);
   const nav = (r: Route) => { history.pushState(null, '', r === 'app' ? '/' : `/${r}`); setRoute(r); scrollTo(0, 0); };
@@ -49,8 +33,8 @@ export function App() {
   } : null), [input, editing, opts]);
   const state = useCompute(req);
 
-  const submit = (i: BirthInput) => { saveLast(i); setExpiresAt(Date.now() + DATA_TTL_MS); setExpired(false); setInput(i); setEditing(false); setShare(null); if (location.hash) history.replaceState(null, '', location.pathname); scrollTo(0, 0); };
-  const clear = () => { clearAll(); setExpiresAt(null); setFormKey((k) => k + 1); setInput(null); setEditing(true); setShare(null); history.replaceState(null, '', location.pathname); };
+  const submit = (i: BirthInput) => { saveLast(i); setInput(i); setEditing(false); setShare(null); if (location.hash) history.replaceState(null, '', location.pathname); scrollTo(0, 0); };
+  const clear = () => { clearAll(); setFormKey((k) => k + 1); setInput(null); setEditing(true); setShare(null); history.replaceState(null, '', location.pathname); };
 
   const r = state.status === 'done' ? state.result : null;
   const m = r?.moment;
@@ -95,7 +79,7 @@ export function App() {
       {route === 'phuong-phap' && <MethodPage />}
       {route === 'do-tin-cay' && <ReliabilityPage />}
       {route === 'app' && (editing || !input
-        ? <main className="page"><BirthForm key={formKey} initial={input ?? loadLast()} onSubmit={submit} onClear={clear} expired={expired} /></main>
+        ? <main className="page"><BirthForm key={formKey} initial={input ?? loadLast()} onSubmit={submit} onClear={clear} /></main>
         : state.status === 'error' ? <main className="page"><div className="form-wrap"><h1>Không lập được lá số</h1><p className="callout warn" role="alert">{state.error}</p><button className="btn primary" onClick={() => setEditing(true)}>Sửa thông tin</button></div></main>
         : r ? <Results result={r} tab={tab} onTab={setTab} opts={opts} onOpts={setOpts} onEdit={() => setEditing(true)} />
         : <ResultsSkeleton tab={tab} />)}

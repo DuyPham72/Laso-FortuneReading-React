@@ -145,7 +145,7 @@ test('Thần số học: chart switch, pinnacles, Đường đời method', asyn
   await page.addInitScript(() => localStorage.setItem('laso:mode', 'expert'));
   await page.goto(`/?tab=numerology${shareHash(SAMPLE)}`);
   await page.getByText('Tên', { exact: true }).click();
-  await expect(page.getByRole('heading', { name: 'Biểu đồ tên' })).toHaveCount(2); // the chart card and its readings
+  await expect(page.getByRole('heading', { name: 'Biểu đồ tên' }).first()).toBeVisible(); // phones show one heading, desktop two
   await expect(page.locator('.ctx-term', { hasText: 'trên biểu đồ tên' }).first()).toBeVisible();
   await page.locator('.bgrid .pick').filter({ hasText: /^1+$/ }).click(); // a cell narrows the chart's readings to its number
   await expect(page.locator('.bgrid .pick.on')).toHaveCount(1);
@@ -268,16 +268,4 @@ test('Bát Tự: each pillar has its reading; Ma Trận shows the year viewed', 
   await page.goto(`/?tab=matrix${shareHash(SAMPLE)}`);
   await expect(page.getByRole('heading', { name: 'Năm đang xem' })).toBeVisible();
   await expect(page.locator('.ctx-term', { hasText: /^Năm nay: năng lượng/ })).toHaveCount(1);
-});
-
-test('birth data is deleted on its own 15 minutes after it was entered', async ({ page }) => {
-  await page.clock.install();
-  await page.goto(`/${shareHash(SAMPLE)}`);
-  await expect(page.getByRole('tab', { name: 'Tổng hợp' })).toBeVisible();
-  await page.evaluate(() => localStorage.setItem('laso:last-input', JSON.stringify({ savedAt: Date.now(), input: {} })));
-  await page.clock.fastForward('15:01');
-  await expect(page.getByRole('heading', { name: 'Lập lá số' })).toBeVisible();
-  await expect(page.getByRole('status')).toContainText('tự xoá');
-  expect(await page.evaluate(() => localStorage.getItem('laso:last-input'))).toBeNull();
-  expect(page.url()).not.toContain('#b=');
 });
