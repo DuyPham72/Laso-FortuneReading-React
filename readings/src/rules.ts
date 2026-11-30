@@ -112,8 +112,33 @@ export function baziRequests(r: BaziResult): Request[] {
     const stem = (((r.annual.year - 4) % 10) + 10) % 10;
     const god = tenGodName(s, stem);
     out.push({ system: 'bazi', key: `bazi.annual.ten_god.${TEN_GOD_SLUG[god]}`, themes: ['now'], context: `Năm ${r.annual.name}: ${god}`, vars: { value: god, year: r.annual.year } });
+    // the luck pillar running in the year viewed
+    const run = [...r.luck.periods].reverse().find((p) => p.startYear <= r.annual!.year);
+    const ls = run ? STEM_VI.indexOf(run.name.split(' ')[0]!) : -1;
+    if (run && ls >= 0) {
+      const lg = tenGodName(s, ls);
+      out.push({ system: 'bazi', key: `bazi.luck.ten_god.${TEN_GOD_SLUG[lg]}`, themes: ['now'], context: `Đại vận ${run.name} (từ ${Math.floor(run.startAge)} tuổi): ${lg}`, vars: { value: lg } });
+    }
   }
   return out;
+}
+
+/** The ten god of the year, month and hour pillars' stems, read with the pillar chosen in the Bát Tự tab. */
+export function baziPillarRequests(r: BaziResult): Record<string, Request[]> {
+  const out: Record<string, Request[]> = {};
+  for (const k of ['year', 'month', 'hour'] as const) {
+    const p = r.pillars[k], slug = p?.tenGod ? TEN_GOD_SLUG[p.tenGod] : undefined;
+    out[k] = p && slug ? [{ system: 'bazi', key: `bazi.pillar.${k}.${slug}`, themes: ['core'], context: `Trụ ${{ year: 'năm', month: 'tháng', hour: 'giờ' }[k]} ${p.name}: ${p.tenGod}`, vars: {} }] : [];
+  }
+  return out;
+}
+
+/** The energy of the age-cycle period the person is in during the year viewed. */
+export function matrixYearRequests(r: MatrixResult, year: number, birthYear: number): Request[] {
+  const age = year - birthYear;
+  const cur = [...r.ageCycle].sort((a, b) => a.age - b.age).filter((a) => a.age <= age + 0.5).pop();
+  if (!cur || age < 0) return [];
+  return [{ system: 'matrix', key: `matrix.energy.${cur.value}.year`, themes: ['now'], context: `Năm ${year} (khoảng ${age} tuổi): năng lượng ${cur.value}`, vars: { value: cur.value } }];
 }
 const GODS = Object.keys(TEN_GOD_SLUG);
 function tenGodName(dm: number, other: number) {
@@ -134,6 +159,39 @@ export function westernRequests(r: WesternResult): Request[] {
   }
   const els = Object.entries(r.distribution.element).sort((a, b) => b[1] - a[1]);
   if (els[0] && els[1] && els[0][1] > els[1][1]) out.push({ system: 'western', key: `western.element.dominant.${els[0][0]}`, themes: ['core'], context: `Nguyên tố ${ELEMENT_VI[els[0][0]]} nổi trội`, vars: { value: ELEMENT_VI[els[0][0]]! } });
+  return out;
+}
+/** The deeper layers of the Western chart, read in the Bản đồ sao tab only (kept out of the cross-system synthesis so
+ *  one system does not outweigh the others): Jupiter and Saturn, the generational planets, the North Node, Lilith and
+ *  the Midheaven by sign, the five personal planets by house, and the major aspects between them. */
+const PERSONAL = ['Sun', 'Moon', 'Mercury', 'Venus', 'Mars'];
+const MAJOR_ASPECTS: Record<string, string> = { conjunction: 'hợp', opposition: 'đối', trine: 'tam hợp', square: 'vuông', sextile: 'lục hợp' };
+/** Aspects that can occur between the personal planets (Mercury stays within 28° of the Sun, Venus within 48°). */
+const ASPECT_PAIRS: [string, string, string[]][] = [];
+for (let i = 0; i < PERSONAL.length; i++) for (let j = i + 1; j < PERSONAL.length; j++) {
+  const [a, b] = [PERSONAL[i]!, PERSONAL[j]!];
+  const t = a === 'Sun' && (b === 'Mercury' || b === 'Venus') ? ['conjunction'] : a === 'Mercury' && b === 'Venus' ? ['conjunction', 'sextile'] : Object.keys(MAJOR_ASPECTS);
+  ASPECT_PAIRS.push([a, b, t]);
+}
+const OUTER_BODIES = ['Uranus', 'Neptune', 'Pluto'];
+const baseName = (n: string) => n.replace(/ \(.*\)$/, '');
+export function westernMoreRequests(r: WesternResult): Request[] {
+  const out: Request[] = [];
+  const add = (key: string, theme: Theme, context: string) => out.push({ system: 'western', key, themes: [theme], context, vars: {} });
+  for (const p of r.positions) {
+    const sign = SIGN_SLUG[p.sign]!, name = baseName(p.name);
+    if (p.body === 'Jupiter' || p.body === 'Saturn') add(`western.planet.${p.body.toLowerCase()}.${sign}`, 'growth', `${name} ở ${p.signName}`);
+    else if (OUTER_BODIES.includes(p.body)) add(`western.outer.${p.body.toLowerCase()}.${sign}`, 'growth', `${name} ở ${p.signName}`);
+    else if (p.body === 'TrueNode') add(`western.node.${sign}`, 'growth', `${name} ở ${p.signName}`);
+    else if (p.body === 'MeanLilith') add(`western.lilith.${sign}`, 'growth', `${name} ở ${p.signName}`);
+  }
+  if (r.angles) { const s = Math.floor(r.angles.mc / 30); add(`western.mc.${SIGN_SLUG[s]}`, 'career', `Thiên đỉnh (MC) ở ${SIGN_NAMES[s]}`); }
+  for (const p of r.positions) if (PERSONAL.includes(p.body) && p.house) add(`western.house.${p.body.toLowerCase()}.${p.house}`, WESTERN_PLANETS[p.body]!, `${p.name} ở nhà ${p.house}`);
+  const pos = (b: string) => r.positions.find((p) => p.body === b);
+  for (const [a, b, types] of ASPECT_PAIRS) {
+    const asp = r.aspects.find((x) => ((x.a === a && x.b === b) || (x.a === b && x.b === a)) && types.includes(x.type));
+    if (asp) add(`western.aspect.${a.toLowerCase()}.${b.toLowerCase()}.${asp.type}`, WESTERN_PLANETS[a]!, `${pos(a)?.name} ${MAJOR_ASPECTS[asp.type]} ${pos(b)?.name}`);
+  }
   return out;
 }
 const SIGN_NAMES = ['Bạch Dương', 'Kim Ngưu', 'Song Tử', 'Cự Giải', 'Sư Tử', 'Xử Nữ', 'Thiên Bình', 'Bọ Cạp', 'Nhân Mã', 'Ma Kết', 'Bảo Bình', 'Song Ngư'];
@@ -166,6 +224,8 @@ export function tuviRequests(r: TuviResult): Request[] {
   if (r.annual) {
     const p = r.palaces[r.annual.tieuHanPalace]!;
     out.push({ system: 'tuvi', key: `tuvi.annual.tieu_han.${PALACE_SLUG[p.name]}`, themes: ['now'], context: `Năm ${r.annual.year}: tiểu hạn tại cung ${p.name}`, vars: { palace: p.name, year: r.annual.year } });
+    const d = r.palaces[r.annual.daiHanPalace];
+    if (d) out.push({ system: 'tuvi', key: `tuvi.decade.dai_han.${PALACE_SLUG[d.name]}`, themes: ['now'], context: `Đại hạn ${d.daiHan}–${d.daiHan + 9} tuổi tại cung ${d.name}`, vars: { palace: d.name } });
   }
   return out;
 }
@@ -193,6 +253,18 @@ export function allPossibleKeys(): Record<SystemId, string[]> {
   for (const p of Object.keys(WESTERN_PLANETS)) for (const s of SIGN_SLUG) k.western.push(`western.planet.${p.toLowerCase()}.${s}`);
   for (const s of SIGN_SLUG) k.western.push(`western.asc.${s}`);
   for (const e of Object.keys(ELEMENT_VI)) k.western.push(`western.element.dominant.${e}`);
+  for (const g of Object.values(TEN_GOD_SLUG)) {
+    k.bazi.push(`bazi.luck.ten_god.${g}`);
+    for (const pos of ['year', 'month', 'hour']) k.bazi.push(`bazi.pillar.${pos}.${g}`);
+  }
+  for (const slug of Object.values(PALACE_SLUG)) k.tuvi.push(`tuvi.decade.dai_han.${slug}`);
+  for (let v = 1; v <= 22; v++) k.matrix.push(`matrix.energy.${v}.year`);
+  for (const s of SIGN_SLUG) {
+    k.western.push(`western.planet.jupiter.${s}`, `western.planet.saturn.${s}`, `western.node.${s}`, `western.lilith.${s}`, `western.mc.${s}`);
+    for (const b of OUTER_BODIES) k.western.push(`western.outer.${b.toLowerCase()}.${s}`);
+  }
+  for (const b of PERSONAL) for (let h = 1; h <= 12; h++) k.western.push(`western.house.${b.toLowerCase()}.${h}`);
+  for (const [a, b, types] of ASPECT_PAIRS) for (const t of types) k.western.push(`western.aspect.${a.toLowerCase()}.${b.toLowerCase()}.${t}`);
   for (const slug of Object.keys(TUVI_PALACES)) {
     k.tuvi.push(`tuvi.palace.${slug}.empty`);
     for (const s of MAJOR_STARS) {

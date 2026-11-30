@@ -24,7 +24,7 @@ describe('coverage', () => {
   });
 
   it('families that must never fall back to a generic placeholder resolve to their own entries', () => {
-    const strict = Object.values(possible).flat().filter((k) => /^(tuvi\.element\.|tuvi\.amduong\.|matrix\.energy\.|bazi\.day_master\.|tuvi\.star\.)/.test(k));
+    const strict = Object.values(possible).flat().filter((k) => /^(tuvi\.element\.|tuvi\.amduong\.|matrix\.energy\.|bazi\.day_master\.|tuvi\.star\.|western\.)/.test(k));
     expect(strict.filter((k) => resolve(k)!.key.endsWith('._fallback'))).toEqual([]);
   });
 

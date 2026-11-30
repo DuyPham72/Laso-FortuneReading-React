@@ -282,20 +282,6 @@
   {
    "system": "tuvi",
    "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
-   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
-   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0; ý tưởng gốc từ cổ thư công cộng",
-   "status": "draft",
-   "id": "tuvi._fallback",
-   "key": "tuvi._fallback",
-   "title": "{star}",
-   "summary": "Chưa có luận giải riêng cho mục này.",
-   "detail": "Phần luận giải chi tiết đang được soạn.",
-   "tone": "neutral",
-   "labels": []
-  },
-  {
-   "system": "tuvi",
-   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
    "source": "Quy luật tương sinh, tương khắc của ngũ hành; diễn đạt mới",
    "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
    "status": "draft",
@@ -718,6 +704,219 @@
    "title": "Năm {year}: chú ý cung Huynh đệ",
    "summary": "Năm {year}, chuyện anh chị em, bạn thân được chú ý nhiều hơn.",
    "detail": "Mỗi năm, lá số Tử Vi chỉ ra một cung được chú ý nhiều nhất, gọi là \"tiểu hạn\". Năm {year} là cung Huynh đệ, nói về anh chị em, bạn thân. Đây là lúc tốt để gắn kết với anh chị em và bạn thân.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.menh",
+   "key": "tuvi.decade.dai_han.menh",
+   "title": "Đại hạn tại cung Mệnh",
+   "summary": "Mười năm này bạn tập trung vào chính mình: định hình con người và mục tiêu.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Mệnh, nói về bản thân. Mười năm này bạn tập trung vào chính mình: định hình con người và mục tiêu. Điều nên làm: chăm sóc bản thân và rõ ràng với điều mình muốn. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "independent"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.phu_mau",
+   "key": "tuvi.decade.dai_han.phu_mau",
+   "title": "Đại hạn tại cung Phụ mẫu",
+   "summary": "Mười năm này mối quan hệ với cha mẹ và người đi trước được chú ý nhiều.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Phụ mẫu, nói về cha mẹ, người đi trước. Mười năm này mối quan hệ với cha mẹ và người đi trước được chú ý nhiều. Điều nên làm: dành thời gian cho cha mẹ và học từ người đi trước. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "caring",
+    "learning"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.phuc_duc",
+   "key": "tuvi.decade.dai_han.phuc_duc",
+   "title": "Đại hạn tại cung Phúc đức",
+   "summary": "Mười năm này bạn hướng về đời sống tinh thần và gốc rễ gia đình.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Phúc đức, nói về phúc phần, đời sống tinh thần. Mười năm này bạn hướng về đời sống tinh thần và gốc rễ gia đình. Điều nên làm: nuôi dưỡng sự bình an bên trong. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "reflect",
+    "caring"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.dien_trach",
+   "key": "tuvi.decade.dai_han.dien_trach",
+   "title": "Đại hạn tại cung Điền trạch",
+   "summary": "Mười năm này chuyện nhà cửa, nơi ở và sự ổn định được chú ý.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Điền trạch, nói về nhà cửa, nơi ở. Mười năm này chuyện nhà cửa, nơi ở và sự ổn định được chú ý. Điều nên làm: xây một tổ ấm vững vàng. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "steady",
+    "consolidate"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.quan_loc",
+   "key": "tuvi.decade.dai_han.quan_loc",
+   "title": "Đại hạn tại cung Quan lộc",
+   "summary": "Mười năm này công việc và sự nghiệp là trọng tâm.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Quan lộc, nói về công việc, sự nghiệp. Mười năm này công việc và sự nghiệp là trọng tâm. Điều nên làm: đặt mục tiêu nghề nghiệp rõ và kiên trì với nó. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "ambitious",
+    "responsible"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.no_boc",
+   "key": "tuvi.decade.dai_han.no_boc",
+   "title": "Đại hạn tại cung Nô bộc",
+   "summary": "Mười năm này bạn bè, đồng nghiệp và các mối quan hệ xã hội nổi bật.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Nô bộc, nói về bạn bè, đồng nghiệp. Mười năm này bạn bè, đồng nghiệp và các mối quan hệ xã hội nổi bật. Điều nên làm: chọn người đồng hành tin cậy. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "sociable",
+    "cooperative"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.thien_di",
+   "key": "tuvi.decade.dai_han.thien_di",
+   "title": "Đại hạn tại cung Thiên di",
+   "summary": "Mười năm này nhiều chuyển động: đi xa, đổi môi trường, mở rộng giao lưu.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Thiên di, nói về đi lại, môi trường bên ngoài. Mười năm này nhiều chuyển động: đi xa, đổi môi trường, mở rộng giao lưu. Điều nên làm: đón nhận cái mới mà vẫn giữ gốc rễ. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "adventurous",
+    "change"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.tat_ach",
+   "key": "tuvi.decade.dai_han.tat_ach",
+   "title": "Đại hạn tại cung Tật ách",
+   "summary": "Đại hạn mười năm này ở cung Tật ách; Laso không luận giải cung này.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Tật ách, theo truyền thống nói về thể trạng. Laso không luận giải cung này, vì Tử Vi không phải là căn cứ về sức khỏe. Điều nên làm: giữ nhịp sống đều đặn; nếu có điều gì lo lắng, hãy hỏi người có chuyên môn.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.tai_bach",
+   "key": "tuvi.decade.dai_han.tai_bach",
+   "title": "Đại hạn tại cung Tài bạch",
+   "summary": "Mười năm này cách bạn tạo ra và quản lý nguồn lực được chú ý.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Tài bạch, nói về tiền bạc, nguồn lực. Mười năm này cách bạn tạo ra và quản lý nguồn lực được chú ý. Điều nên làm: lập kế hoạch rõ ràng cho nguồn lực của mình. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "practical"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.tu_tuc",
+   "key": "tuvi.decade.dai_han.tu_tuc",
+   "title": "Đại hạn tại cung Tử tức",
+   "summary": "Mười năm này con cái, học trò, thế hệ sau và những gì bạn tạo ra được chú ý.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Tử tức, nói về con cái, thế hệ sau. Mười năm này con cái, học trò, thế hệ sau và những gì bạn tạo ra được chú ý. Điều nên làm: dành thời gian chăm lo và truyền lại kinh nghiệm. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.phu_the",
+   "key": "tuvi.decade.dai_han.phu_the",
+   "title": "Đại hạn tại cung Phu thê",
+   "summary": "Mười năm này mối quan hệ với người đồng hành được chú ý nhiều.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Phu thê, nói về vợ chồng, người đồng hành. Mười năm này mối quan hệ với người đồng hành được chú ý nhiều. Điều nên làm: lắng nghe và cùng nhau xây dựng. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "cooperative",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Ý nghĩa đại hạn và 12 cung trong Tử Vi Đẩu Số phổ thông; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "tuvi.decade.dai_han.huynh_de",
+   "key": "tuvi.decade.dai_han.huynh_de",
+   "title": "Đại hạn tại cung Huynh đệ",
+   "summary": "Mười năm này mối quan hệ với anh chị em và người thân ngang hàng nổi bật.",
+   "detail": "Mỗi mười năm, lá số Tử Vi chuyển sang một cung gọi là \"đại hạn\", cho biết chủ đề lớn của cả giai đoạn. Đại hạn hiện tại ở cung Huynh đệ, nói về anh chị em. Mười năm này mối quan hệ với anh chị em và người thân ngang hàng nổi bật. Điều nên làm: giữ liên lạc và giúp đỡ nhau. Đây là gợi ý để tham khảo, các sao trong cung sẽ cho biết thêm sắc thái.",
+   "tone": "neutral",
+   "labels": [
+    "cooperative",
+    "caring"
+   ]
+  },
+  {
+   "system": "tuvi",
+   "school": "Tử Vi Đẩu Số, trường phái Việt Nam",
+   "source": "Tính chất phổ thông của 14 chính tinh (tham khảo ý chung của Tử Vi Đẩu Số Toàn Thư); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "tuvi._fallback",
+   "key": "tuvi._fallback",
+   "title": "{star}",
+   "summary": "Chưa có luận giải riêng cho mục này.",
+   "detail": "Phần luận giải chi tiết đang được soạn.",
    "tone": "neutral",
    "labels": []
   }

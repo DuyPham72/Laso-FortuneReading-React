@@ -226,14 +226,40 @@ test('Bát Tự: a pillar is a button; its card explains it', async ({ page }) =
   expect(problems).toEqual([]);
 });
 
-test('Ma Trận: a zone on the chart lights up and narrows the readings to it', async ({ page }) => {
+test('Ma Trận: one zone at a time; a zone on the chart lights up and its readings show', async ({ page }) => {
   const problems = guard(page);
   await page.goto(`/?tab=matrix${shareHash(SAMPLE)}`);
-  await expect(page.locator('.mx-zone-read')).toHaveCount(9);
+  await expect(page.locator('.mx-zone-read')).toHaveCount(1);
+  await expect(page.getByRole('heading', { name: 'Vùng chân dung', level: 2 })).toBeVisible();
   await page.locator('.mx-zone').filter({ hasText: 'Đường tình duyên' }).click();
   await expect(page.locator('.mx-zone-read')).toHaveCount(1);
   await expect(page.getByRole('heading', { name: 'Đường tình duyên', level: 2 })).toBeInViewport();
-  await page.locator('.mx-zone').filter({ hasText: 'Đường tình duyên' }).click(); // tap again: back to all
-  await expect(page.locator('.mx-zone-read')).toHaveCount(9);
+  await page.locator('.mx-zone').filter({ hasText: 'Đường tình duyên' }).click(); // tap again: stays chosen
+  await expect(page.getByRole('heading', { name: 'Đường tình duyên', level: 2 })).toBeVisible();
   expect(problems).toEqual([]);
+});
+
+test('Bản đồ sao: one point at a time; every point has its readings', async ({ page }) => {
+  await page.goto(`/?tab=western${shareHash(SAMPLE)}`);
+  await expect(page.locator('.panel-head h2')).toHaveText('Mặt Trời');
+  await expect(page.locator('.reading .pending')).toHaveCount(0);
+  const rows = page.locator('table.data tbody tr[aria-selected]');
+  const n = await rows.count();
+  expect(n).toBeGreaterThan(12);
+  for (let i = 0; i < n; i++) {
+    await rows.nth(i).click();
+    await expect(rows.nth(i)).toHaveAttribute('aria-selected', 'true');
+    await expect(page.locator('li.reading').first()).toBeVisible();
+  }
+});
+
+test('Bát Tự: each pillar has its reading; Ma Trận shows the year viewed', async ({ page }) => {
+  await page.goto(`/?tab=bazi${shareHash(SAMPLE)}`);
+  for (const col of ['Năm', 'Tháng', 'Giờ']) {
+    await page.locator('thead .pl-col', { hasText: col }).click();
+    await expect(page.locator('.pl-card + .readings li.reading')).toHaveCount(1);
+  }
+  await page.goto(`/?tab=matrix${shareHash(SAMPLE)}`);
+  await expect(page.getByRole('heading', { name: 'Năm đang xem' })).toBeVisible();
+  await expect(page.locator('.ctx-term', { hasText: /^Năm nay: năng lượng/ })).toHaveCount(1);
 });

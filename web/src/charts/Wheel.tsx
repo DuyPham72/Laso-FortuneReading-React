@@ -78,7 +78,7 @@ export function Wheel({ chart, selected, onSelect, showConstruction, glyphs = fa
         const on = selected === p.body;
         const dim = selected !== null && !on;
         return (
-          <g key={p.body} role="button" tabIndex={0} aria-pressed={on} className={dim ? 'dim' : ''} style={{ cursor: 'pointer' }}
+          <g key={p.body} role="button" tabIndex={0} aria-pressed={on} className={`wheel-pt${dim ? ' dim' : ''}`}
             aria-label={`${PLANET_SHORT[p.body]}${p.retrograde && !p.body.includes('Node') ? ' ℞' : ''} (${p.name}): ${p.signName} ${Math.floor(p.degree)} độ${p.house ? `, nhà ${p.house}` : ''}${p.retrograde ? ', nghịch hành' : ''}`}
             onClick={() => onSelect(on ? null : p.body)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(on ? null : p.body); } }}>
             <line x1={tick0.x} y1={tick0.y} x2={tick1.x} y2={tick1.y} stroke="var(--wx-water)" strokeWidth={2} />

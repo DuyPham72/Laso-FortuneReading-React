@@ -673,3 +673,9 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 @media (max-width: 640px) { .reading.mk-tarot .reading-mark { width: 80px; } }
 /* the takeaway lets the reading's mark show through: a translucent tint, held by a bronze rule on its left */
 .reading .takeaway { background: color-mix(in srgb, var(--tint-strong) 50%, transparent); box-shadow: inset 2px 0 0 color-mix(in srgb, var(--bronze) 55%, transparent); }
+/* Bản đồ sao: a planet answers the pointer, so the wheel reads as something to click */
+.wheel-pt { cursor: pointer; outline: none; }
+.wheel-pt .focus-ring { transition: stroke 150ms ease-out; }
+.wheel-pt:hover .focus-ring, .wheel-pt:focus-visible .focus-ring { stroke: var(--bronze); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.wheel-pt[aria-pressed="true"] .focus-ring { stroke: var(--bronze); stroke-width: 1.5; stroke-dasharray: none; }
+.wheel-pt:hover .wheel-label { fill: var(--bronze); }

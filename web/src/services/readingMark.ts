@@ -9,7 +9,8 @@ export type ReadingMark =
   | { kind: 'logo' };
 
 const T = '︎'; // text presentation: phones would otherwise draw ♀ ♈ as emoji
-const PLANET: Record<string, string> = { sun: '☉', moon: '☽', mercury: '☿', venus: `♀${T}`, mars: `♂${T}`, jupiter: '♃', saturn: '♄' };
+const PLANET: Record<string, string> = { sun: '☉', moon: '☽', mercury: '☿', venus: `♀${T}`, mars: `♂${T}`, jupiter: '♃', saturn: '♄', uranus: '♅', neptune: '♆', pluto: '♇' };
+const ASPECT: Record<string, string> = { conjunction: '☌', opposition: '☍', trine: '△', square: '□', sextile: '⚹' };
 const SIGN: Record<string, string> = {
   aries: '♈', taurus: '♉', gemini: '♊', cancer: '♋', leo: '♌', virgo: '♍', libra: '♎', scorpio: '♏', sagittarius: '♐', capricorn: '♑', aquarius: '♒', pisces: '♓',
 };
@@ -40,6 +41,12 @@ export function readingMark(key: string): ReadingMark {
       if (p[1] === 'planet') { const g = PLANET[p[2]!], s = SIGN[p[3]!]; return g && s ? { kind: 'glyph', badge: g, mark: `${s}${T}` } : LOGO; }
       if (p[1] === 'asc') { const s = SIGN[p[2]!]; return s ? { kind: 'glyph', badge: 'AC', mark: `${s}${T}` } : LOGO; }
       if (p[1] === 'element') return icon(W_ELEMENT[p[3]!]);
+      if (p[1] === 'outer') { const g = PLANET[p[2]!], s = SIGN[p[3]!]; return g && s ? { kind: 'glyph', badge: g, mark: `${s}${T}` } : LOGO; }
+      if (p[1] === 'node') { const s = SIGN[p[2]!]; return s ? { kind: 'glyph', badge: '☊', mark: `${s}${T}` } : LOGO; }
+      if (p[1] === 'lilith') { const s = SIGN[p[2]!]; return s ? { kind: 'glyph', badge: '⚸', mark: `${s}${T}` } : LOGO; }
+      if (p[1] === 'mc') { const s = SIGN[p[2]!]; return s ? { kind: 'glyph', badge: 'MC', mark: `${s}${T}` } : LOGO; }
+      if (p[1] === 'house') { const g = PLANET[p[2]!]; return g ? { kind: 'glyph', badge: g, mark: p[3]! } : LOGO; }
+      if (p[1] === 'aspect') { const a = PLANET[p[2]!], b = PLANET[p[3]!], x = ASPECT[p[4]!]; return a && b && x ? { kind: 'glyph', badge: x, mark: `${a}${x}${b}` } : LOGO; }
       return LOGO;
     case 'tuvi':
       // the palace as the badge; for a star, the star's phase behind the card
@@ -47,6 +54,7 @@ export function readingMark(key: string): ReadingMark {
       if (p[1] === 'palace') return icon(p[2]);
       if (p[1] === 'element') return icon(p[4]);
       if (p[1] === 'annual') return icon(p[3]);
+      if (p[1] === 'decade') return icon(p[3]);
       if (p[1] === 'amduong') return icon('amduong');
       return LOGO;
     case 'bazi':
@@ -54,6 +62,7 @@ export function readingMark(key: string): ReadingMark {
       if (p[1] === 'element') return icon(p[3]);
       if (p[1] === 'strength') return icon(p[2] === 'vuong' ? 'strong' : 'gentle');
       if (p[1] === 'annual') return icon(TEN_GOD[p[3]!]);
+      if (p[1] === 'pillar' || p[1] === 'luck') return icon(TEN_GOD[p[3]!]);
       return LOGO;
     default: return LOGO;
   }

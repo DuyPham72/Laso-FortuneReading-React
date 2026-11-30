@@ -5,7 +5,7 @@ import { destinyMatrix, type MatrixResult } from '@laso/engines/matrix';
 import { bazi, type BaziResult } from '@laso/engines/bazi';
 import { westernChart, type WesternResult, type WesternOptions } from '@laso/engines/western';
 import { tuvi, type TuviResult, type TuviOptions } from '@laso/engines/tuvi';
-import { read, synthesize, numerologyRequests, matrixRequests, matrixZoneRequests, MATRIX_ZONES, baziRequests, westernRequests, tuviRequests, type Reading, type ThemeSynthesis } from '@laso/readings';
+import { read, synthesize, numerologyRequests, matrixRequests, matrixZoneRequests, MATRIX_ZONES, baziRequests, baziPillarRequests, matrixYearRequests, westernRequests, westernMoreRequests, tuviRequests, type Reading, type ThemeSynthesis } from '@laso/readings';
 
 export interface ComputeRequest {
   input: BirthInput;
@@ -26,6 +26,10 @@ export interface ComputeResult {
   readings: Reading[];
   /** Destiny Matrix readings grouped by zone / line (id → readings, one per point). */
   matrixZones: Record<string, Reading[]>;
+  /** The deeper Western readings (houses, aspects, Jupiter and Saturn, nodes, MC…), shown in its tab, not in the synthesis. */
+  westernMore: Reading[];
+  /** Bát Tự: the reading of each pillar's ten god (year, month, hour), shown with the chosen pillar. */
+  baziPillars: Record<string, Reading[]>;
   synthesis: ThemeSynthesis[];
 }
 export type WorkerReply = { ok: true; result: ComputeResult } | { ok: false; error: string };
@@ -45,11 +49,11 @@ function compute(req: ComputeRequest): ComputeResult {
     tv = tuvi(withHour, { ...req.tuviOptions, forYear: req.forYear });
   }
   const requests = [
-    ...(num ? numerologyRequests(num) : []), ...matrixRequests(mat), ...baziRequests(bz), ...westernRequests(we), ...(tv ? tuviRequests(tv) : []),
+    ...(num ? numerologyRequests(num) : []), ...matrixRequests(mat), ...baziRequests(bz), ...matrixYearRequests(mat, req.forYear, birth.y), ...westernRequests(we), ...(tv ? tuviRequests(tv) : []),
   ];
   const readings = read(requests);
   const matrixZones = Object.fromEntries(MATRIX_ZONES.map((z) => [z.id, read(matrixZoneRequests(mat, z))]));
-  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, matrixZones, synthesis: synthesize(readings) };
+  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, matrixZones, westernMore: read(westernMoreRequests(we)), baziPillars: Object.fromEntries(Object.entries(baziPillarRequests(bz)).map(([k, v]) => [k, read(v)])), synthesis: synthesize(readings) };
 }
 
 self.onmessage = (e: MessageEvent<ComputeRequest>) => {

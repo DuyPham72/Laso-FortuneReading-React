@@ -388,20 +388,6 @@
   {
    "system": "bazi",
    "school": "Tử Bình",
-   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
-   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0; ý tưởng gốc từ cổ thư công cộng",
-   "status": "draft",
-   "id": "bazi._fallback",
-   "key": "bazi._fallback",
-   "title": "{value}",
-   "summary": "Chưa có luận giải riêng cho mục này.",
-   "detail": "Phần luận giải chi tiết đang được soạn.",
-   "tone": "neutral",
-   "labels": []
-  },
-  {
-   "system": "bazi",
-   "school": "Tử Bình",
    "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0; ý tưởng gốc từ cổ thư công cộng",
    "status": "draft",
    "source": "Ý nghĩa phổ thông của ngũ hành trong Tử Bình; diễn đạt mới",
@@ -466,6 +452,694 @@
    "title": "Lá số không có hành Thủy",
    "summary": "Trong 8 chữ của lá số, không chữ nào thuộc hành Thủy.",
    "detail": "Bát Tự chia mọi thứ thành 5 hành: Kim, Mộc, Thủy, Hỏa, Thổ. Hành Thủy tượng trưng cho trí tuệ, sự linh hoạt và lắng nghe. Khi lá số không có hành này, bạn có thể bổ sung bằng cách dành thời gian yên tĩnh để đọc, quan sát và lắng nghe. Đây không phải là thiếu sót.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.year.ty_kien",
+   "key": "bazi.pillar.year.ty_kien",
+   "title": "Trụ năm: Tỷ Kiên — người ngang hàng",
+   "summary": "Từ nhỏ bạn đã quen tự lập, sống giữa những người ngang hàng.",
+   "detail": "Trụ năm nói về gốc gác, những năm đầu đời và cách xã hội rộng nhìn bạn. Chữ can của trụ này so với Nhật chủ là Tỷ Kiên, nghĩa là \"người ngang hàng\". Từ nhỏ bạn đã quen tự lập, sống giữa những người ngang hàng. Điều nên làm: giữ tinh thần tự lập mà vẫn biết nhờ giúp. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "independent"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.year.kiep_tai",
+   "key": "bazi.pillar.year.kiep_tai",
+   "title": "Trụ năm: Kiếp Tài — người cạnh tranh",
+   "summary": "Bạn lớn lên trong môi trường nhiều cạnh tranh, nên sớm biết giành phần cho mình.",
+   "detail": "Trụ năm nói về gốc gác, những năm đầu đời và cách xã hội rộng nhìn bạn. Chữ can của trụ này so với Nhật chủ là Kiếp Tài, nghĩa là \"người cạnh tranh\". Bạn lớn lên trong môi trường nhiều cạnh tranh, nên sớm biết giành phần cho mình. Điều nên làm: biến tinh thần cạnh tranh thành động lực, không thành đối đầu. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.year.thuc_than",
+   "key": "bazi.pillar.year.thuc_than",
+   "title": "Trụ năm: Thực Thần — sự thưởng thức, tài năng tự nhiên",
+   "summary": "Tuổi thơ của bạn gắn với sự thoải mái và những niềm vui giản dị.",
+   "detail": "Trụ năm nói về gốc gác, những năm đầu đời và cách xã hội rộng nhìn bạn. Chữ can của trụ này so với Nhật chủ là Thực Thần, nghĩa là \"sự thưởng thức, tài năng tự nhiên\". Tuổi thơ của bạn gắn với sự thoải mái và những niềm vui giản dị. Điều nên làm: giữ lại sự hồn nhiên đó khi trưởng thành. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.year.thuong_quan",
+   "key": "bazi.pillar.year.thuong_quan",
+   "title": "Trụ năm: Thương Quan — sự sáng tạo phá cách",
+   "summary": "Bạn sớm có cá tính riêng, hay đặt câu hỏi với lối cũ.",
+   "detail": "Trụ năm nói về gốc gác, những năm đầu đời và cách xã hội rộng nhìn bạn. Chữ can của trụ này so với Nhật chủ là Thương Quan, nghĩa là \"sự sáng tạo phá cách\". Bạn sớm có cá tính riêng, hay đặt câu hỏi với lối cũ. Điều nên làm: nói khác biệt một cách khéo léo. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "free"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.year.thien_tai",
+   "key": "bazi.pillar.year.thien_tai",
+   "title": "Trụ năm: Thiên Tài — cơ hội linh hoạt",
+   "summary": "Gốc gác cho bạn sự nhanh nhạy với cơ hội và những mối quan hệ rộng.",
+   "detail": "Trụ năm nói về gốc gác, những năm đầu đời và cách xã hội rộng nhìn bạn. Chữ can của trụ này so với Nhật chủ là Thiên Tài, nghĩa là \"cơ hội linh hoạt\". Gốc gác cho bạn sự nhanh nhạy với cơ hội và những mối quan hệ rộng. Điều nên làm: chọn lọc cơ hội thay vì chạy theo tất cả. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.year.chinh_tai",
+   "key": "bazi.pillar.year.chinh_tai",
+   "title": "Trụ năm: Chính Tài — nguồn lực ổn định",
+   "summary": "Gia đình cho bạn nền nếp và cảm giác về giá trị của sự chăm chỉ.",
+   "detail": "Trụ năm nói về gốc gác, những năm đầu đời và cách xã hội rộng nhìn bạn. Chữ can của trụ này so với Nhật chủ là Chính Tài, nghĩa là \"nguồn lực ổn định\". Gia đình cho bạn nền nếp và cảm giác về giá trị của sự chăm chỉ. Điều nên làm: trân trọng nền tảng đó mà vẫn dám đổi mới. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.year.that_sat",
+   "key": "bazi.pillar.year.that_sat",
+   "title": "Trụ năm: Thất Sát — áp lực và thử thách",
+   "summary": "Bạn sớm gặp áp lực, và nhờ vậy rèn được bản lĩnh.",
+   "detail": "Trụ năm nói về gốc gác, những năm đầu đời và cách xã hội rộng nhìn bạn. Chữ can của trụ này so với Nhật chủ là Thất Sát, nghĩa là \"áp lực và thử thách\". Bạn sớm gặp áp lực, và nhờ vậy rèn được bản lĩnh. Điều nên làm: nhìn lại những gì mình đã vượt qua như một nguồn sức mạnh. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.year.chinh_quan",
+   "key": "bazi.pillar.year.chinh_quan",
+   "title": "Trụ năm: Chính Quan — kỷ cương và trách nhiệm",
+   "summary": "Bạn lớn lên với kỷ cương, quen sống theo nguyên tắc.",
+   "detail": "Trụ năm nói về gốc gác, những năm đầu đời và cách xã hội rộng nhìn bạn. Chữ can của trụ này so với Nhật chủ là Chính Quan, nghĩa là \"kỷ cương và trách nhiệm\". Bạn lớn lên với kỷ cương, quen sống theo nguyên tắc. Điều nên làm: giữ nguyên tắc mà không quá cứng nhắc. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "responsible",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.year.thien_an",
+   "key": "bazi.pillar.year.thien_an",
+   "title": "Trụ năm: Thiên Ấn — tri thức khác thường",
+   "summary": "Bạn sớm quan tâm đến những điều khác thường, thích tự tìm hiểu.",
+   "detail": "Trụ năm nói về gốc gác, những năm đầu đời và cách xã hội rộng nhìn bạn. Chữ can của trụ này so với Nhật chủ là Thiên Ấn, nghĩa là \"tri thức khác thường\". Bạn sớm quan tâm đến những điều khác thường, thích tự tìm hiểu. Điều nên làm: chia sẻ hiểu biết thay vì giữ cho riêng mình. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "learning"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.year.chinh_an",
+   "key": "bazi.pillar.year.chinh_an",
+   "title": "Trụ năm: Chính Ấn — sự nâng đỡ, học hỏi",
+   "summary": "Bạn được che chở và có điều kiện học hỏi từ sớm.",
+   "detail": "Trụ năm nói về gốc gác, những năm đầu đời và cách xã hội rộng nhìn bạn. Chữ can của trụ này so với Nhật chủ là Chính Ấn, nghĩa là \"sự nâng đỡ, học hỏi\". Bạn được che chở và có điều kiện học hỏi từ sớm. Điều nên làm: tự đứng vững khi không còn người nâng đỡ. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "caring"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.month.ty_kien",
+   "key": "bazi.pillar.month.ty_kien",
+   "title": "Trụ tháng: Tỷ Kiên — người ngang hàng",
+   "summary": "Bạn làm việc tốt nhất khi được tự chủ và làm cùng những người ngang tầm.",
+   "detail": "Trụ tháng là trụ có sức nặng nhất: nó cho biết môi trường bạn lớn lên và cách bạn vận hành trong công việc. Chữ can của trụ này so với Nhật chủ là Tỷ Kiên, nghĩa là \"người ngang hàng\". Bạn làm việc tốt nhất khi được tự chủ và làm cùng những người ngang tầm. Điều nên làm: hợp tác sòng phẳng, chia việc rõ ràng. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "cooperative"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.month.kiep_tai",
+   "key": "bazi.pillar.month.kiep_tai",
+   "title": "Trụ tháng: Kiếp Tài — người cạnh tranh",
+   "summary": "Môi trường của bạn nhiều cạnh tranh; bạn mạnh khi có mục tiêu để vượt lên.",
+   "detail": "Trụ tháng là trụ có sức nặng nhất: nó cho biết môi trường bạn lớn lên và cách bạn vận hành trong công việc. Chữ can của trụ này so với Nhật chủ là Kiếp Tài, nghĩa là \"người cạnh tranh\". Môi trường của bạn nhiều cạnh tranh; bạn mạnh khi có mục tiêu để vượt lên. Điều nên làm: rõ ràng chuyện chung, chuyện riêng, kể cả với người thân quen. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "independent"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.month.thuc_than",
+   "key": "bazi.pillar.month.thuc_than",
+   "title": "Trụ tháng: Thực Thần — sự thưởng thức, tài năng tự nhiên",
+   "summary": "Bạn có tài năng tự nhiên và làm việc tốt khi được thoải mái.",
+   "detail": "Trụ tháng là trụ có sức nặng nhất: nó cho biết môi trường bạn lớn lên và cách bạn vận hành trong công việc. Chữ can của trụ này so với Nhật chủ là Thực Thần, nghĩa là \"sự thưởng thức, tài năng tự nhiên\". Bạn có tài năng tự nhiên và làm việc tốt khi được thoải mái. Điều nên làm: đặt mục tiêu để tài năng không bị lãng phí. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "expressive"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.month.thuong_quan",
+   "key": "bazi.pillar.month.thuong_quan",
+   "title": "Trụ tháng: Thương Quan — sự sáng tạo phá cách",
+   "summary": "Bạn sáng tạo, giỏi tìm cách làm mới, nhưng không hợp khuôn khổ cứng.",
+   "detail": "Trụ tháng là trụ có sức nặng nhất: nó cho biết môi trường bạn lớn lên và cách bạn vận hành trong công việc. Chữ can của trụ này so với Nhật chủ là Thương Quan, nghĩa là \"sự sáng tạo phá cách\". Bạn sáng tạo, giỏi tìm cách làm mới, nhưng không hợp khuôn khổ cứng. Điều nên làm: chọn môi trường cho phép bạn đổi mới, và nói thẳng một cách mềm mỏng. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "free"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.month.thien_tai",
+   "key": "bazi.pillar.month.thien_tai",
+   "title": "Trụ tháng: Thiên Tài — cơ hội linh hoạt",
+   "summary": "Bạn nhạy với cơ hội, hợp công việc linh hoạt, nhiều giao tiếp.",
+   "detail": "Trụ tháng là trụ có sức nặng nhất: nó cho biết môi trường bạn lớn lên và cách bạn vận hành trong công việc. Chữ can của trụ này so với Nhật chủ là Thiên Tài, nghĩa là \"cơ hội linh hoạt\". Bạn nhạy với cơ hội, hợp công việc linh hoạt, nhiều giao tiếp. Điều nên làm: giữ kỷ luật với những cơ hội đã chọn. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.month.chinh_tai",
+   "key": "bazi.pillar.month.chinh_tai",
+   "title": "Trụ tháng: Chính Tài — nguồn lực ổn định",
+   "summary": "Bạn vận hành tốt trong công việc ổn định, có kế hoạch và thành quả rõ ràng.",
+   "detail": "Trụ tháng là trụ có sức nặng nhất: nó cho biết môi trường bạn lớn lên và cách bạn vận hành trong công việc. Chữ can của trụ này so với Nhật chủ là Chính Tài, nghĩa là \"nguồn lực ổn định\". Bạn vận hành tốt trong công việc ổn định, có kế hoạch và thành quả rõ ràng. Điều nên làm: cho phép mình thử những hướng mới. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.month.that_sat",
+   "key": "bazi.pillar.month.that_sat",
+   "title": "Trụ tháng: Thất Sát — áp lực và thử thách",
+   "summary": "Bạn làm tốt nhất dưới áp lực và trong những việc đòi hỏi bản lĩnh.",
+   "detail": "Trụ tháng là trụ có sức nặng nhất: nó cho biết môi trường bạn lớn lên và cách bạn vận hành trong công việc. Chữ can của trụ này so với Nhật chủ là Thất Sát, nghĩa là \"áp lực và thử thách\". Bạn làm tốt nhất dưới áp lực và trong những việc đòi hỏi bản lĩnh. Điều nên làm: nghỉ ngơi đúng lúc để không bị kiệt sức. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.month.chinh_quan",
+   "key": "bazi.pillar.month.chinh_quan",
+   "title": "Trụ tháng: Chính Quan — kỷ cương và trách nhiệm",
+   "summary": "Bạn hợp với tổ chức có quy củ, nơi trách nhiệm và uy tín được coi trọng.",
+   "detail": "Trụ tháng là trụ có sức nặng nhất: nó cho biết môi trường bạn lớn lên và cách bạn vận hành trong công việc. Chữ can của trụ này so với Nhật chủ là Chính Quan, nghĩa là \"kỷ cương và trách nhiệm\". Bạn hợp với tổ chức có quy củ, nơi trách nhiệm và uy tín được coi trọng. Điều nên làm: giữ sự linh hoạt khi quy tắc không còn phù hợp. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "responsible",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.month.thien_an",
+   "key": "bazi.pillar.month.thien_an",
+   "title": "Trụ tháng: Thiên Ấn — tri thức khác thường",
+   "summary": "Bạn có lối nghĩ khác người, hợp với công việc chuyên sâu hoặc độc đáo.",
+   "detail": "Trụ tháng là trụ có sức nặng nhất: nó cho biết môi trường bạn lớn lên và cách bạn vận hành trong công việc. Chữ can của trụ này so với Nhật chủ là Thiên Ấn, nghĩa là \"tri thức khác thường\". Bạn có lối nghĩ khác người, hợp với công việc chuyên sâu hoặc độc đáo. Điều nên làm: biến ý tưởng thành việc cụ thể. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "analytical"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.month.chinh_an",
+   "key": "bazi.pillar.month.chinh_an",
+   "title": "Trụ tháng: Chính Ấn — sự nâng đỡ, học hỏi",
+   "summary": "Bạn học nhanh, được người đi trước nâng đỡ, hợp với giáo dục và nghiên cứu.",
+   "detail": "Trụ tháng là trụ có sức nặng nhất: nó cho biết môi trường bạn lớn lên và cách bạn vận hành trong công việc. Chữ can của trụ này so với Nhật chủ là Chính Ấn, nghĩa là \"sự nâng đỡ, học hỏi\". Bạn học nhanh, được người đi trước nâng đỡ, hợp với giáo dục và nghiên cứu. Điều nên làm: chủ động thay vì chờ được dẫn dắt. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "caring"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.hour.ty_kien",
+   "key": "bazi.pillar.hour.ty_kien",
+   "title": "Trụ giờ: Tỷ Kiên — người ngang hàng",
+   "summary": "Về sau bạn càng muốn tự quyết và sống theo cách của mình.",
+   "detail": "Trụ giờ nói về dự định, những gì bạn tạo ra và giai đoạn về sau của cuộc đời. Chữ can của trụ này so với Nhật chủ là Tỷ Kiên, nghĩa là \"người ngang hàng\". Về sau bạn càng muốn tự quyết và sống theo cách của mình. Điều nên làm: giữ những người bạn đồng hành tin cậy. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "independent"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.hour.kiep_tai",
+   "key": "bazi.pillar.hour.kiep_tai",
+   "title": "Trụ giờ: Kiếp Tài — người cạnh tranh",
+   "summary": "Dự định của bạn nhiều tham vọng, và bạn thích tự mình làm chủ.",
+   "detail": "Trụ giờ nói về dự định, những gì bạn tạo ra và giai đoạn về sau của cuộc đời. Chữ can của trụ này so với Nhật chủ là Kiếp Tài, nghĩa là \"người cạnh tranh\". Dự định của bạn nhiều tham vọng, và bạn thích tự mình làm chủ. Điều nên làm: rõ ràng khi cùng làm với người khác. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.hour.thuc_than",
+   "key": "bazi.pillar.hour.thuc_than",
+   "title": "Trụ giờ: Thực Thần — sự thưởng thức, tài năng tự nhiên",
+   "summary": "Bạn có nhiều ý tưởng sáng tạo, và giai đoạn sau đời dễ thong dong.",
+   "detail": "Trụ giờ nói về dự định, những gì bạn tạo ra và giai đoạn về sau của cuộc đời. Chữ can của trụ này so với Nhật chủ là Thực Thần, nghĩa là \"sự thưởng thức, tài năng tự nhiên\". Bạn có nhiều ý tưởng sáng tạo, và giai đoạn sau đời dễ thong dong. Điều nên làm: đưa ý tưởng ra thành sản phẩm. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.hour.thuong_quan",
+   "key": "bazi.pillar.hour.thuong_quan",
+   "title": "Trụ giờ: Thương Quan — sự sáng tạo phá cách",
+   "summary": "Bạn có khát khao tạo ra điều mới, khác với thế hệ trước.",
+   "detail": "Trụ giờ nói về dự định, những gì bạn tạo ra và giai đoạn về sau của cuộc đời. Chữ can của trụ này so với Nhật chủ là Thương Quan, nghĩa là \"sự sáng tạo phá cách\". Bạn có khát khao tạo ra điều mới, khác với thế hệ trước. Điều nên làm: kiên nhẫn để ý tưởng chín dần. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "free"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.hour.thien_tai",
+   "key": "bazi.pillar.hour.thien_tai",
+   "title": "Trụ giờ: Thiên Tài — cơ hội linh hoạt",
+   "summary": "Bạn có những dự định linh hoạt, nhiều hướng.",
+   "detail": "Trụ giờ nói về dự định, những gì bạn tạo ra và giai đoạn về sau của cuộc đời. Chữ can của trụ này so với Nhật chủ là Thiên Tài, nghĩa là \"cơ hội linh hoạt\". Bạn có những dự định linh hoạt, nhiều hướng. Điều nên làm: chọn một hướng chính để theo đến cùng. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.hour.chinh_tai",
+   "key": "bazi.pillar.hour.chinh_tai",
+   "title": "Trụ giờ: Chính Tài — nguồn lực ổn định",
+   "summary": "Bạn xây dựng những gì bền lâu, cho mình và cho người sau.",
+   "detail": "Trụ giờ nói về dự định, những gì bạn tạo ra và giai đoạn về sau của cuộc đời. Chữ can của trụ này so với Nhật chủ là Chính Tài, nghĩa là \"nguồn lực ổn định\". Bạn xây dựng những gì bền lâu, cho mình và cho người sau. Điều nên làm: tận hưởng thành quả ngay trên đường đi. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.hour.that_sat",
+   "key": "bazi.pillar.hour.that_sat",
+   "title": "Trụ giờ: Thất Sát — áp lực và thử thách",
+   "summary": "Bạn đặt cho mình những mục tiêu khó và dám thử thách bản thân.",
+   "detail": "Trụ giờ nói về dự định, những gì bạn tạo ra và giai đoạn về sau của cuộc đời. Chữ can của trụ này so với Nhật chủ là Thất Sát, nghĩa là \"áp lực và thử thách\". Bạn đặt cho mình những mục tiêu khó và dám thử thách bản thân. Điều nên làm: chọn thử thách vừa sức để giữ niềm vui. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.hour.chinh_quan",
+   "key": "bazi.pillar.hour.chinh_quan",
+   "title": "Trụ giờ: Chính Quan — kỷ cương và trách nhiệm",
+   "summary": "Bạn muốn để lại uy tín và một nề nếp tốt cho người sau.",
+   "detail": "Trụ giờ nói về dự định, những gì bạn tạo ra và giai đoạn về sau của cuộc đời. Chữ can của trụ này so với Nhật chủ là Chính Quan, nghĩa là \"kỷ cương và trách nhiệm\". Bạn muốn để lại uy tín và một nề nếp tốt cho người sau. Điều nên làm: nhẹ nhàng hơn với chính mình. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "responsible"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.hour.thien_an",
+   "key": "bazi.pillar.hour.thien_an",
+   "title": "Trụ giờ: Thiên Ấn — tri thức khác thường",
+   "summary": "Về sau bạn hướng về tri thức sâu, đời sống tinh thần.",
+   "detail": "Trụ giờ nói về dự định, những gì bạn tạo ra và giai đoạn về sau của cuộc đời. Chữ can của trụ này so với Nhật chủ là Thiên Ấn, nghĩa là \"tri thức khác thường\". Về sau bạn hướng về tri thức sâu, đời sống tinh thần. Điều nên làm: chia sẻ điều mình hiểu với người trẻ hơn. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "learning"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.pillar.hour.chinh_an",
+   "key": "bazi.pillar.hour.chinh_an",
+   "title": "Trụ giờ: Chính Ấn — sự nâng đỡ, học hỏi",
+   "summary": "Bạn thích học suốt đời và được nhiều người quý mến, nâng đỡ.",
+   "detail": "Trụ giờ nói về dự định, những gì bạn tạo ra và giai đoạn về sau của cuộc đời. Chữ can của trụ này so với Nhật chủ là Chính Ấn, nghĩa là \"sự nâng đỡ, học hỏi\". Bạn thích học suốt đời và được nhiều người quý mến, nâng đỡ. Điều nên làm: truyền lại sự nâng đỡ đó cho người khác. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "caring"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.luck.ten_god.ty_kien",
+   "key": "bazi.luck.ten_god.ty_kien",
+   "title": "Đại vận: Tỷ Kiên — người ngang hàng",
+   "summary": "Mười năm này hợp để tự lập, làm chủ và kết giao với người cùng chí hướng.",
+   "detail": "Mỗi mười năm, lá số Bát Tự đi qua một trụ mới gọi là Đại vận. So chữ can của trụ đó với Nhật chủ sẽ ra không khí chung của cả giai đoạn. Đại vận hiện tại là Tỷ Kiên (người ngang hàng). Mười năm này hợp để tự lập, làm chủ và kết giao với người cùng chí hướng. Điều nên làm: hợp tác sòng phẳng, đừng gánh hết một mình. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "cooperative"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.luck.ten_god.kiep_tai",
+   "key": "bazi.luck.ten_god.kiep_tai",
+   "title": "Đại vận: Kiếp Tài — người cạnh tranh",
+   "summary": "Mười năm này nhiều cạnh tranh; bạn tiến nhanh khi có mục tiêu rõ.",
+   "detail": "Mỗi mười năm, lá số Bát Tự đi qua một trụ mới gọi là Đại vận. So chữ can của trụ đó với Nhật chủ sẽ ra không khí chung của cả giai đoạn. Đại vận hiện tại là Kiếp Tài (người cạnh tranh). Mười năm này nhiều cạnh tranh; bạn tiến nhanh khi có mục tiêu rõ. Điều nên làm: rõ ràng ngay từ đầu khi cùng làm việc, kể cả với người thân quen. Đây là gợi ý để tham khảo.",
+   "tone": "challenge",
+   "labels": [
+    "ambitious"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.luck.ten_god.thuc_than",
+   "key": "bazi.luck.ten_god.thuc_than",
+   "title": "Đại vận: Thực Thần — sự thưởng thức, tài năng tự nhiên",
+   "summary": "Mười năm này hợp để phát triển tài năng, sống thoải mái và sáng tạo.",
+   "detail": "Mỗi mười năm, lá số Bát Tự đi qua một trụ mới gọi là Đại vận. So chữ can của trụ đó với Nhật chủ sẽ ra không khí chung của cả giai đoạn. Đại vận hiện tại là Thực Thần (sự thưởng thức, tài năng tự nhiên). Mười năm này hợp để phát triển tài năng, sống thoải mái và sáng tạo. Điều nên làm: biến sở thích thành sản phẩm cụ thể. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.luck.ten_god.thuong_quan",
+   "key": "bazi.luck.ten_god.thuong_quan",
+   "title": "Đại vận: Thương Quan — sự sáng tạo phá cách",
+   "summary": "Mười năm này thôi thúc bạn đổi mới, thể hiện cá tính.",
+   "detail": "Mỗi mười năm, lá số Bát Tự đi qua một trụ mới gọi là Đại vận. So chữ can của trụ đó với Nhật chủ sẽ ra không khí chung của cả giai đoạn. Đại vận hiện tại là Thương Quan (sự sáng tạo phá cách). Mười năm này thôi thúc bạn đổi mới, thể hiện cá tính. Điều nên làm: nói thẳng mà vẫn mềm mỏng, chọn nơi cho phép bạn sáng tạo. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "free"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.luck.ten_god.thien_tai",
+   "key": "bazi.luck.ten_god.thien_tai",
+   "title": "Đại vận: Thiên Tài — cơ hội linh hoạt",
+   "summary": "Mười năm này nhiều cơ hội linh hoạt và các mối quan hệ mới.",
+   "detail": "Mỗi mười năm, lá số Bát Tự đi qua một trụ mới gọi là Đại vận. So chữ can của trụ đó với Nhật chủ sẽ ra không khí chung của cả giai đoạn. Đại vận hiện tại là Thiên Tài (cơ hội linh hoạt). Mười năm này nhiều cơ hội linh hoạt và các mối quan hệ mới. Điều nên làm: chọn lọc cơ hội và giữ kỷ luật với lựa chọn của mình. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "sociable"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.luck.ten_god.chinh_tai",
+   "key": "bazi.luck.ten_god.chinh_tai",
+   "title": "Đại vận: Chính Tài — nguồn lực ổn định",
+   "summary": "Mười năm này hợp để xây dựng nền tảng ổn định, tích luỹ từng bước.",
+   "detail": "Mỗi mười năm, lá số Bát Tự đi qua một trụ mới gọi là Đại vận. So chữ can của trụ đó với Nhật chủ sẽ ra không khí chung của cả giai đoạn. Đại vận hiện tại là Chính Tài (nguồn lực ổn định). Mười năm này hợp để xây dựng nền tảng ổn định, tích luỹ từng bước. Điều nên làm: kiên nhẫn, làm đều tay. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.luck.ten_god.that_sat",
+   "key": "bazi.luck.ten_god.that_sat",
+   "title": "Đại vận: Thất Sát — áp lực và thử thách",
+   "summary": "Mười năm này nhiều áp lực, cũng là lúc bạn rèn bản lĩnh và tiến lên.",
+   "detail": "Mỗi mười năm, lá số Bát Tự đi qua một trụ mới gọi là Đại vận. So chữ can của trụ đó với Nhật chủ sẽ ra không khí chung của cả giai đoạn. Đại vận hiện tại là Thất Sát (áp lực và thử thách). Mười năm này nhiều áp lực, cũng là lúc bạn rèn bản lĩnh và tiến lên. Điều nên làm: chọn trận đáng đánh và nghỉ ngơi đúng lúc. Đây là gợi ý để tham khảo.",
+   "tone": "challenge",
+   "labels": [
+    "ambitious",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.luck.ten_god.chinh_quan",
+   "key": "bazi.luck.ten_god.chinh_quan",
+   "title": "Đại vận: Chính Quan — kỷ cương và trách nhiệm",
+   "summary": "Mười năm này đề cao trách nhiệm, uy tín và vị trí trong tổ chức.",
+   "detail": "Mỗi mười năm, lá số Bát Tự đi qua một trụ mới gọi là Đại vận. So chữ can của trụ đó với Nhật chủ sẽ ra không khí chung của cả giai đoạn. Đại vận hiện tại là Chính Quan (kỷ cương và trách nhiệm). Mười năm này đề cao trách nhiệm, uy tín và vị trí trong tổ chức. Điều nên làm: giữ chữ tín và làm đúng quy trình. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "responsible",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.luck.ten_god.thien_an",
+   "key": "bazi.luck.ten_god.thien_an",
+   "title": "Đại vận: Thiên Ấn — tri thức khác thường",
+   "summary": "Mười năm này hợp để học chuyên sâu, khám phá những lĩnh vực khác thường.",
+   "detail": "Mỗi mười năm, lá số Bát Tự đi qua một trụ mới gọi là Đại vận. So chữ can của trụ đó với Nhật chủ sẽ ra không khí chung của cả giai đoạn. Đại vận hiện tại là Thiên Ấn (tri thức khác thường). Mười năm này hợp để học chuyên sâu, khám phá những lĩnh vực khác thường. Điều nên làm: biến hiểu biết thành việc làm cụ thể. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "learning"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Ý nghĩa Thập thần theo vị trí trụ và Đại vận trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Tử Bình Chân Thuyên); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "bazi.luck.ten_god.chinh_an",
+   "key": "bazi.luck.ten_god.chinh_an",
+   "title": "Đại vận: Chính Ấn — sự nâng đỡ, học hỏi",
+   "summary": "Mười năm này được nâng đỡ, hợp để học hỏi và bồi đắp nội lực.",
+   "detail": "Mỗi mười năm, lá số Bát Tự đi qua một trụ mới gọi là Đại vận. So chữ can của trụ đó với Nhật chủ sẽ ra không khí chung của cả giai đoạn. Đại vận hiện tại là Chính Ấn (sự nâng đỡ, học hỏi). Mười năm này được nâng đỡ, hợp để học hỏi và bồi đắp nội lực. Điều nên làm: đón nhận sự giúp đỡ và chủ động đáp lại. Đây là gợi ý để tham khảo.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "caring"
+   ]
+  },
+  {
+   "system": "bazi",
+   "school": "Tử Bình",
+   "source": "Hình tượng thập can phổ biến trong Tử Bình (tham khảo ý chung của Trích Thiên Tủy, Cùng Thông Bảo Giám); diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0; ý tưởng gốc từ cổ thư công cộng",
+   "status": "draft",
+   "id": "bazi._fallback",
+   "key": "bazi._fallback",
+   "title": "{value}",
+   "summary": "Chưa có luận giải riêng cho mục này.",
+   "detail": "Phần luận giải chi tiết đang được soạn.",
    "tone": "neutral",
    "labels": []
   }

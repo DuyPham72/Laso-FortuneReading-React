@@ -46,7 +46,7 @@ function usePinnedStrip(selected: unknown) {
 /** Cơ bản / Chuyên sâu: expert mode shows the practitioner tables, grids and school settings. */
 const ExpertCtx = createContext(false);
 const useExpert = () => useContext(ExpertCtx);
-const YEAR_TABS = new Set<TabId>(['tong-hop', 'tuvi', 'numerology', 'bazi']);
+const YEAR_TABS = new Set<TabId>(['tong-hop', 'tuvi', 'numerology', 'matrix', 'bazi']);
 
 /** Head of every result tab: what the system is, the view mode, and (where it matters) the year viewed. */
 function ViewBar({ tab, expert, setExpert, opts, onOpts, birthYear }: { tab: TabId; expert: boolean; setExpert: (e: boolean) => void; opts: ChartOptions; onOpts: (o: ChartOptions) => void; birthYear: number }) {
@@ -238,21 +238,43 @@ function Synthesis({ result }: { result: ComputeResult }) {
   );
 }
 
+/** Which readings belong to a chosen point of the Western chart: the point in its sign, in its house, and its aspects.
+ *  The Sun also carries the dominant element; ASC and MC are the two angles. */
+const KEY_OF: Record<string, string> = { TrueNode: 'node', MeanLilith: 'lilith' };
+/** Order inside a point: its sign first, then its house, its aspects, and the chart-wide element last. */
+const layer = (k: string) => (k.startsWith('western.house.') ? 1 : k.startsWith('western.aspect.') ? 2 : k.startsWith('western.element.') ? 3 : 0);
+function westernOf(point: string) {
+  if (point === 'ASC') return (k: string) => k.startsWith('western.asc.');
+  if (point === 'MC') return (k: string) => k.startsWith('western.mc.');
+  const b = point.toLowerCase(), own = KEY_OF[point];
+  return (k: string) => (own ? k.startsWith(`western.${own}.`) : new RegExp(`^western\.(planet|outer)\.${b}\.|^western\.house\.${b}\.|^western\.aspect\.(.+\.)?${b}\.`).test(k))
+    || (point === 'Sun' && k.startsWith('western.element.'));
+}
+
 function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartOptions; onOpts: (o: ChartOptions) => void }) {
   const w = result.western;
-  const [sel, setSel] = useState<string | null>(null);
+  // one point is always chosen (the Sun first), and only its readings show, as in Tử Vi, Thần số học and Bát Tự
+  const [sel, setSelRaw] = useState<string>('Sun');
   const [build, setBuild] = useState(false);
   const [glyphsOn, setGlyphs] = useState(false);
   const expert = useExpert();
   const glyphs = expert && glyphsOn;
-  const selName = sel ? w.positions.find((p) => p.body === sel)?.name : undefined;
-  const items = result.readings.filter((r) => r.system === 'western' && (!selName || r.context.startsWith(selName)));
+  const points = [...w.positions.filter((p) => p.body !== 'MeanNode').map((p) => ({ id: p.body, name: p.name.replace(/ \(.*\)$/, ''), glyph: GLYPH[p.body] ?? '', sign: p.signName, house: p.house })),
+    ...(w.angles ? [{ id: 'ASC', name: 'Cung Mọc', glyph: 'AC', sign: SIGN(w.angles.asc), house: 1 }, { id: 'MC', name: 'Thiên đỉnh', glyph: 'MC', sign: SIGN(w.angles.mc), house: 10 }] : [])];
+  const cur = points.find((p) => p.id === sel) ?? points[0]!;
+  const { phone, readRef, barRef, reveal } = usePinnedStrip(cur.id);
+  const pick = (id: string | null, fromChart = true) => { if (id) { setSelRaw(id); reveal(fromChart); } };
+  const setSel = (id: string | null) => pick(id, true);
+  const of = westernOf(cur.id);
+  const items = [...result.readings.filter((r) => r.system === 'western'), ...result.westernMore].filter((r) => of(r.requestedKey))
+    .sort((a, b) => layer(a.requestedKey) - layer(b.requestedKey));
   return (
     <div className="split">
       <div className="chart-col">
         <section className="card" aria-labelledby="wheel-h">
         <h3 className="card-title" id="wheel-h">Bản đồ sao <span className="card-sub">bầu trời lúc bạn sinh</span></h3>
-        <Wheel chart={w} selected={sel} onSelect={setSel} showConstruction={expert && build} glyphs={glyphs} />
+        <Wheel chart={w} selected={cur.id} onSelect={setSel} showConstruction={expert && build} glyphs={glyphs} />
+        <p className="chart-cap">Bấm vào một hành tinh để xem chi tiết</p>
         <div className="legend legend-pills wheel-legend" style={{ justifyContent: 'center', marginTop: 8 }} aria-label="Màu các cung theo nguyên tố"><span className="legend-title"><span className="long">Màu cung theo nguyên tố:</span><span className="short">Nguyên tố:</span></span>{ELEMENT_NAME.map((n, i) => <span key={n} style={{ '--c': ELEMENT_FILL[i] } as CSSProperties}><i className="dot" />{n}</span>)}</div>
         {expert && <div className="chart-tools">
           <label className="switch"><input type="checkbox" checked={glyphsOn} onChange={(e) => setGlyphs(e.target.checked)} />Ký hiệu và độ trên vòng (☉ 0°16′)</label>
@@ -266,21 +288,29 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
         </ExpertOptions>
         <GuideBox id="western" {...GUIDES.western} />
       </div>
+      <div className="synth-read" ref={readRef}>
+      {phone && (
+        <nav className="theme-sticky" aria-label="Chọn hành tinh hoặc điểm">
+          <ul className="theme-list" ref={barRef}>
+            {points.map((p) => <li key={p.id}><button type="button" aria-pressed={p.id === cur.id} onClick={() => pick(p.id, false)}><span className="glyph" aria-hidden="true">{p.glyph}</span>{p.name}</button></li>)}
+          </ul>
+        </nav>
+      )}
       <section className="panel">
-        {selName && <header className="panel-head"><h2>{selName}</h2></header>}
+        <header className="panel-head"><h2>{cur.name}</h2><p className="lead">ở {cur.sign}{cur.house ? `, nhà ${cur.house}` : ''}. Bấm một hành tinh trên vòng sao hoặc trong bảng để xem điểm khác.</p></header>
         {w.warnings.map((x) => <p key={x.code} className="callout warn">{x.message}</p>)}
         <section className="card" aria-labelledby="pos-h">
-        <h3 className="card-title" id="pos-h">Vị trí các hành tinh <span className="card-sub">bấm một dòng để xem riêng hành tinh đó</span></h3>
+        <h3 className="card-title" id="pos-h">Vị trí các hành tinh <span className="card-sub">bấm một dòng để xem luận giải của điểm đó</span></h3>
         <table className="data">
           <thead><tr><th>Điểm</th><th>Cung</th><th className="num">Độ</th><th className="num">Nhà</th>{expert && <th>Vị thế</th>}</tr></thead>
           <tbody>
             {w.positions.filter((p) => p.body !== 'MeanNode').map((p) => (
-              <tr key={p.body} aria-selected={sel === p.body} onClick={() => setSel(sel === p.body ? null : p.body)} style={{ cursor: 'pointer', background: sel === p.body ? 'var(--bronze-soft)' : undefined }}>
+              <tr key={p.body} aria-selected={cur.id === p.body} onClick={() => pick(p.body)} style={{ cursor: 'pointer', background: cur.id === p.body ? 'var(--bronze-soft)' : undefined }}>
                 <td><span className="glyph" aria-hidden="true">{GLYPH[p.body]}</span>{p.name}{p.retrograde && !p.body.includes('Node') ? ' (nghịch hành)' : ''}</td><td>{p.signName}</td><td className="num">{fmtDeg(p.lon)}</td><td className="num">{p.house ?? '—'}</td>{expert && <td className={p.dignity ? 'dig' : 'hint'}>{p.dignity ?? '—'}</td>}
               </tr>
             ))}
-            {w.angles && <><tr><td>Cung Mọc (ASC)</td><td>{SIGN(w.angles.asc)}</td><td className="num">{fmtDeg(w.angles.asc)}</td><td className="num">1</td>{expert && <td />}</tr>
-              <tr><td>Thiên đỉnh (MC)</td><td>{SIGN(w.angles.mc)}</td><td className="num">{fmtDeg(w.angles.mc)}</td><td className="num">10</td>{expert && <td />}</tr></>}
+            {w.angles && <><tr aria-selected={cur.id === 'ASC'} onClick={() => pick('ASC')} style={{ cursor: 'pointer', background: cur.id === 'ASC' ? 'var(--bronze-soft)' : undefined }}><td>Cung Mọc (ASC)</td><td>{SIGN(w.angles.asc)}</td><td className="num">{fmtDeg(w.angles.asc)}</td><td className="num">1</td>{expert && <td />}</tr>
+              <tr aria-selected={cur.id === 'MC'} onClick={() => pick('MC')} style={{ cursor: 'pointer', background: cur.id === 'MC' ? 'var(--bronze-soft)' : undefined }}><td>Thiên đỉnh (MC)</td><td>{SIGN(w.angles.mc)}</td><td className="num">{fmtDeg(w.angles.mc)}</td><td className="num">10</td>{expert && <td />}</tr></>}
           </tbody>
         </table>
         </section>
@@ -295,6 +325,7 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
         </>}
         <HowBox lines={[...w.method, `Thời điểm UTC: ${result.moment.utc.replace('T', ' ').slice(0, 16)} (${result.moment.zone}).`]} />
       </section>
+      </div>
     </div>
   );
 }
@@ -474,6 +505,7 @@ function BaziTab({ result }: { result: ComputeResult }) {
       <section className="panel">
         <header className="panel-head"><h2>Nhật chủ {b.dayMaster.stem} {b.dayMaster.element}</h2><p className="lead">Nhật chủ {b.strength.verdict}. Hành gợi ý để cân bằng: {b.usefulElements.elements.join(', ')}.</p></header>
         <PillarCard chart={b} k={pil} detail={expert} />
+        {(result.baziPillars[pil] ?? []).length > 0 && <Readings items={result.baziPillars[pil]!} />}
         <section className="card bz-elements" aria-labelledby="bz-el-h">
           <h3 className="card-title" id="bz-el-h">Ngũ hành trong lá số</h3>
           <div className="bz-el-body">
@@ -598,11 +630,11 @@ function MatrixTab({ result }: { result: ComputeResult }) {
   const m = result.matrix;
   const [ages, setAges] = useState(true);
   const expert = useExpert();
-  // A zone or line chosen on the chart (or the strip) lights up there and narrows the readings to it.
-  const [zone, setZone] = useState<string | null>(null);
+  // One zone or line is always chosen (Chân dung first): it lights up on the chart and only its readings show.
+  const [zone, setZone] = useState<string>(MATRIX_ZONES[0]!.id);
   const { phone, readRef, barRef, reveal } = usePinnedStrip(zone);
-  const pickZone = (z: string | null, fromChart = true) => { setZone(z); reveal(fromChart); };
-  const shown = zone ? MATRIX_ZONES.filter((z) => z.id === zone) : MATRIX_ZONES;
+  const pickZone = (z: string | null, fromChart = true) => { if (z) { setZone(z); reveal(fromChart); } };
+  const shown = MATRIX_ZONES.filter((z) => z.id === zone);
   const tail = m.karmicTail;
   const rows: [string, { value: number | string; steps: string }][] = [['A · ngày', m.A], ['B · tháng', m.B], ['C · năm', m.C], ['D · đáy', m.D], ['E · trung tâm', m.E],
     ['Đuôi nghiệp (D · D+(D+E) · D+E)', { value: tail.map((x) => x.value).join(' · '), steps: `${tail[1].steps}; ${tail[2].steps}` }],
@@ -630,7 +662,6 @@ function MatrixTab({ result }: { result: ComputeResult }) {
       {phone && (
         <nav className="theme-sticky" aria-label="Chọn vùng">
           <ul className="theme-list" ref={barRef}>
-            <li><button type="button" aria-pressed={zone === null} onClick={() => pickZone(null, false)}>Tất cả</button></li>
             {MATRIX_ZONES.map((z) => <li key={z.id}><button type="button" aria-pressed={zone === z.id} onClick={() => pickZone(z.id, false)}>{z.title}</button></li>)}
           </ul>
         </nav>
@@ -643,6 +674,8 @@ function MatrixTab({ result }: { result: ComputeResult }) {
               <p className="lead">{z.about}</p>
             </header>
             <Readings items={result.matrixZones[z.id] ?? []} />
+            {/* the three purposes are drawn from the portrait points, so they read with the portrait */}
+            {z.id === MATRIX_ZONES[0]!.id && <><h3 className="section-title">Mục đích</h3><Readings items={result.readings.filter((r) => r.system === 'matrix' && r.requestedKey.endsWith('.purpose'))} /></>}
             {z.id === 'duoi-nghiep' && expert && (() => {
               const t = m.karmicTail.map((x) => x.value) as [number, number, number], mine = karmicLessonsFor(t), kt = karmicTailOf(t);
               return (
@@ -675,8 +708,8 @@ function MatrixTab({ result }: { result: ComputeResult }) {
             })()}
           </section>
         ))}
-        {zone ? <p><button type="button" className="linklike" onClick={() => pickZone(null, false)}>Xem tất cả các vùng</button></p>
-          : <><h3 className="section-title">Mục đích</h3><Readings items={result.readings.filter((r) => r.system === 'matrix' && r.requestedKey.endsWith('.purpose'))} /></>}
+        <h3 className="section-title">Năm đang xem</h3>
+        <Readings items={result.readings.filter((r) => r.system === 'matrix' && r.requestedKey.endsWith('.year'))} />
         {expert && <>
         <h3 className="section-title">Dữ liệu chuyên sâu</h3>
         <section className="card"><h3 className="card-title">Các điểm trên ma trận</h3>

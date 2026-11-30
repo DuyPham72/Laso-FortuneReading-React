@@ -117,9 +117,9 @@ Reference charts were fetched with made-up birth dates only (`tools/reference-ch
 
 | Check | Result |
 |---|---|
-| Unit, golden and property tests | 651 passing |
-| End-to-end tests (desktop + phone, real CSP, offline) | 33 passing |
-| Reading coverage | 1,370 / 1,370 possible results have their own text |
+| Unit, golden and property tests | 920 passing |
+| End-to-end tests (desktop + phone, real CSP, offline) | 37 passing |
+| Reading coverage | 1,639 / 1,639 possible results have their own text |
 | Tử Vi vs tuvi.cohoc.net | 40 / 40 charts match on every star position |
 | Thần số học vs hand-worked worksheets | 3 / 3 people match on all 7 numbers |
 | Ma Trận Định Mệnh vs bandosao.me | 13 / 13 charts match on every point |

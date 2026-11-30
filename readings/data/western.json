@@ -285,20 +285,6 @@
   {
    "system": "western",
    "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
-   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
-   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
-   "status": "draft",
-   "id": "western._fallback",
-   "key": "western._fallback",
-   "title": "{value}",
-   "summary": "Chưa có luận giải riêng cho mục này.",
-   "detail": "Phần luận giải chi tiết đang được soạn.",
-   "tone": "neutral",
-   "labels": []
-  },
-  {
-   "system": "western",
-   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
    "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
    "status": "draft",
    "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây, đối chiếu với chiemtinhlaso.com và tài liệu \"Chiêm tinh học nội môn\"; diễn đạt mới",
@@ -1315,6 +1301,3204 @@
     "sensitive",
     "intuitive"
    ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.aries",
+   "key": "western.planet.jupiter.aries",
+   "title": "Sao Mộc ở Bạch Dương",
+   "summary": "Bạn lớn lên nhờ dám bắt đầu và tự mở đường.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Cơ hội thường đến khi bạn chủ động đi trước, thử điều chưa ai làm. Điều nên tập: hoàn thành việc đã khởi động trước khi lao vào việc mới.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "adventurous",
+    "leader"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.taurus",
+   "key": "western.planet.jupiter.taurus",
+   "title": "Sao Mộc ở Kim Ngưu",
+   "summary": "Bạn phát triển vững chắc nhờ kiên nhẫn và tích luỹ từng chút.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Sự đủ đầy đến từ bền bỉ, biết tận hưởng điều tốt đẹp và xây nền móng chắc. Điều nên tập: rộng rãi với người khác và cởi mở với cái mới.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "practical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.gemini",
+   "key": "western.planet.jupiter.gemini",
+   "title": "Sao Mộc ở Song Tử",
+   "summary": "Cơ hội của bạn đến từ học hỏi, trò chuyện và kết nối.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Bạn tò mò, ham đọc, giỏi truyền đạt; mỗi cuộc gặp gỡ có thể mở ra một cánh cửa. Điều nên tập: đi sâu vào vài lĩnh vực thay vì biết mỗi thứ một chút.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.cancer",
+   "key": "western.planet.jupiter.cancer",
+   "title": "Sao Mộc ở Cự Giải",
+   "summary": "Bạn nở rộ khi được chăm lo và mang lại sự ấm áp cho người khác.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Đây là cung Vượng của Sao Mộc: lòng tốt, gia đình và cảm giác thuộc về là nguồn thuận lợi lớn. Điều nên tập: chăm lo cho mình như cách bạn chăm lo người khác.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.leo",
+   "key": "western.planet.jupiter.leo",
+   "title": "Sao Mộc ở Sư Tử",
+   "summary": "Bạn phát triển khi dám toả sáng và truyền cảm hứng.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Bạn hào phóng, nhiệt tình, có khiếu dẫn dắt và đứng trước đám đông. Điều nên tập: để người khác cùng toả sáng bên cạnh bạn.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "leader",
+    "creative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.virgo",
+   "key": "western.planet.jupiter.virgo",
+   "title": "Sao Mộc ở Xử Nữ",
+   "summary": "Bạn tiến bộ nhờ sự chỉn chu và tinh thần giúp đỡ thiết thực.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Cơ hội đến khi bạn làm tốt từng chi tiết, cải tiến cách làm và hỗ trợ người khác. Điều nên tập: chấp nhận rằng đủ tốt cũng là tốt.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "practical",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.libra",
+   "key": "western.planet.jupiter.libra",
+   "title": "Sao Mộc ở Thiên Bình",
+   "summary": "Thuận lợi của bạn đến qua các mối quan hệ và sự hợp tác.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Bạn công bằng, tinh tế, có gu thẩm mỹ và giỏi kết nối mọi người. Điều nên tập: tự đưa ra quyết định thay vì chờ mọi người đồng thuận.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.scorpio",
+   "key": "western.planet.jupiter.scorpio",
+   "title": "Sao Mộc ở Bọ Cạp",
+   "summary": "Bạn trưởng thành nhờ đi sâu vào bản chất và dám thay đổi.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Bạn hợp nghiên cứu, thấu hiểu tâm lý và biến khó khăn thành sức mạnh. Điều nên tập: tin người hơn và chia sẻ quyền quyết định.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "analytical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.sagittarius",
+   "key": "western.planet.jupiter.sagittarius",
+   "title": "Sao Mộc ở Nhân Mã",
+   "summary": "Bạn lớn lên qua đi xa, học rộng và tìm ý nghĩa sống.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Đây là cung Miếu của Sao Mộc: lạc quan, ham khám phá, thích triết lý và chia sẻ hiểu biết. Điều nên tập: giữ lời hứa và để ý những chi tiết nhỏ.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "learning",
+    "idealistic",
+    "free"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.capricorn",
+   "key": "western.planet.jupiter.capricorn",
+   "title": "Sao Mộc ở Ma Kết",
+   "summary": "Bạn thành công chậm mà chắc nhờ kỷ luật và trách nhiệm.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Ở Ma Kết, Sao Mộc dè dặt hơn: cơ hội đến khi bạn kiên trì xây dựng có kế hoạch, thành quả thường đến muộn nhưng bền. Điều nên tập: cho phép mình vui và tin vào điều tốt đẹp.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "ambitious",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.aquarius",
+   "key": "western.planet.jupiter.aquarius",
+   "title": "Sao Mộc ở Bảo Bình",
+   "summary": "Bạn phát triển khi đóng góp cho cộng đồng và nghĩ khác lối mòn.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Thuận lợi đến từ ý tưởng đổi mới, tình bạn và những lý tưởng chung. Điều nên tập: đưa ý tưởng lớn về những bước cụ thể.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "idealistic",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.jupiter.pisces",
+   "key": "western.planet.jupiter.pisces",
+   "title": "Sao Mộc ở Song Ngư",
+   "summary": "Thuận lợi của bạn đến từ lòng trắc ẩn và trí tưởng tượng.",
+   "detail": "Sao Mộc cho biết bạn mở rộng và gặp thuận lợi theo cách nào. Bạn giàu cảm thông, hợp nghệ thuật và đời sống tinh thần, giúp đỡ không tính toán. Điều nên tập: đặt ranh giới để lòng tốt không bị lợi dụng.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.aries",
+   "key": "western.planet.saturn.aries",
+   "title": "Sao Thổ ở Bạch Dương",
+   "summary": "Bạn học cách hành động có kế hoạch thay vì bốc đồng.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Ở Bạch Dương, Sao Thổ khiến bạn có lúc ngập ngừng khi cần tự khẳng định, có lúc lại nôn nóng; theo thời gian bạn rèn được sự can đảm có kỷ luật. Bài học là tự tin dẫn dắt mà vẫn kiên nhẫn.",
+   "tone": "challenge",
+   "labels": [
+    "disciplined",
+    "independent"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.taurus",
+   "key": "western.planet.saturn.taurus",
+   "title": "Sao Thổ ở Kim Ngưu",
+   "summary": "Bạn xây dựng sự an toàn từng bước, chậm mà chắc.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Bạn coi trọng sự ổn định và có thể hay lo về nguồn lực. Bài học là tin vào giá trị của bản thân, không chỉ vào những gì mình có.",
+   "tone": "neutral",
+   "labels": [
+    "steady",
+    "practical",
+    "cautious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.gemini",
+   "key": "western.planet.saturn.gemini",
+   "title": "Sao Thổ ở Song Tử",
+   "summary": "Bạn rèn được tư duy mạch lạc và lời nói có trọng lượng.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Có thể bạn từng thấy mình chưa đủ hiểu biết, nên học rất nghiêm túc. Bài học là tin vào tiếng nói của mình và tập trung vào điều cốt lõi.",
+   "tone": "neutral",
+   "labels": [
+    "analytical",
+    "learning",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.cancer",
+   "key": "western.planet.saturn.cancer",
+   "title": "Sao Thổ ở Cự Giải",
+   "summary": "Bạn học cách mở lòng và chăm lo mà không gồng gánh.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Cảm xúc thường được giữ kín, và bạn có thể sớm phải nhận trách nhiệm trong gia đình. Bài học là cho phép mình được nhận sự chăm sóc.",
+   "tone": "challenge",
+   "labels": [
+    "responsible",
+    "reserved",
+    "caring"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.leo",
+   "key": "western.planet.saturn.leo",
+   "title": "Sao Thổ ở Sư Tử",
+   "summary": "Bạn học cách toả sáng mà không cần ai công nhận.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Có lúc bạn ngại thể hiện vì sợ không được đánh giá cao. Bài học là sáng tạo vì niềm vui, không vì lời khen.",
+   "tone": "challenge",
+   "labels": [
+    "creative",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.virgo",
+   "key": "western.planet.saturn.virgo",
+   "title": "Sao Thổ ở Xử Nữ",
+   "summary": "Bạn có tinh thần trách nhiệm và sự chính xác đáng tin cậy.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Bạn làm việc kỹ và hay tự đặt chuẩn rất cao. Bài học là bớt khắt khe với bản thân và người khác.",
+   "tone": "neutral",
+   "labels": [
+    "analytical",
+    "disciplined",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.libra",
+   "key": "western.planet.saturn.libra",
+   "title": "Sao Thổ ở Thiên Bình",
+   "summary": "Bạn coi trọng cam kết và sự công bằng trong quan hệ.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Đây là cung Vượng của Sao Thổ: quan hệ được xây trên trách nhiệm, và bạn có óc công tâm. Bài học là chọn người đồng hành vì sự tương hợp thật, không vì nghĩa vụ.",
+   "tone": "neutral",
+   "labels": [
+    "responsible",
+    "harmonious",
+    "cooperative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.scorpio",
+   "key": "western.planet.saturn.scorpio",
+   "title": "Sao Thổ ở Bọ Cạp",
+   "summary": "Bạn có nội lực sâu và khả năng vượt qua thử thách.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Bạn kín đáo, giữ cảm xúc chặt và rất bền bỉ khi gặp khó. Bài học là tin tưởng và buông bớt nhu cầu kiểm soát.",
+   "tone": "neutral",
+   "labels": [
+    "reserved",
+    "steady",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.sagittarius",
+   "key": "western.planet.saturn.sagittarius",
+   "title": "Sao Thổ ở Nhân Mã",
+   "summary": "Bạn xây niềm tin và hiểu biết bằng trải nghiệm thật.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Bạn nghiêm túc với học vấn và triết lý sống, không dễ tin điều chưa kiểm chứng. Bài học là giữ niềm tin rộng mở mà không giáo điều.",
+   "tone": "neutral",
+   "labels": [
+    "learning",
+    "responsible",
+    "cautious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.capricorn",
+   "key": "western.planet.saturn.capricorn",
+   "title": "Sao Thổ ở Ma Kết",
+   "summary": "Bạn có chí lớn, kiên trì và biết xây dựng lâu dài.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Đây là cung Miếu của Sao Thổ: kỷ luật đến tự nhiên, bạn có tham vọng và nhận trách nhiệm sớm. Bài học là cân bằng thành tựu với niềm vui và các mối quan hệ.",
+   "tone": "neutral",
+   "labels": [
+    "ambitious",
+    "disciplined",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.aquarius",
+   "key": "western.planet.saturn.aquarius",
+   "title": "Sao Thổ ở Bảo Bình",
+   "summary": "Bạn biến ý tưởng mới thành cấu trúc có ích cho nhiều người.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Bạn có tư duy hệ thống và tinh thần trách nhiệm với cộng đồng. Bài học là hoà nhập mà vẫn giữ cá tính.",
+   "tone": "neutral",
+   "labels": [
+    "analytical",
+    "idealistic",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.planet.saturn.pisces",
+   "key": "western.planet.saturn.pisces",
+   "title": "Sao Thổ ở Song Ngư",
+   "summary": "Bạn học cách đặt hình hài cho ước mơ và cảm xúc.",
+   "detail": "Sao Thổ cho biết nơi bạn cần kỷ luật và trưởng thành; những gì nó mang lại đến chậm nhưng bền. Bạn nhạy cảm, đôi khi thấy thế giới quá ồn ào; bạn làm tốt nhất khi kỷ luật hoá trực giác và nghệ thuật. Bài học là đặt ranh giới và giữ nhịp sống đều đặn.",
+   "tone": "neutral",
+   "labels": [
+    "sensitive",
+    "intuitive",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.aries",
+   "key": "western.outer.uranus.aries",
+   "title": "Sao Thiên Vương ở Bạch Dương",
+   "summary": "Dấu ấn thế hệ: tinh thần tiên phong, muốn tự do hành động và phá lối cũ.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Bạch Dương, thế hệ của bạn mang dấu ấn tinh thần tiên phong, muốn tự do hành động và phá lối cũ. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.taurus",
+   "key": "western.outer.uranus.taurus",
+   "title": "Sao Thiên Vương ở Kim Ngưu",
+   "summary": "Dấu ấn thế hệ: đổi mới cách làm ra và dùng của cải, đề cao giá trị bền vững.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Kim Ngưu, thế hệ của bạn mang dấu ấn đổi mới cách làm ra và dùng của cải, đề cao giá trị bền vững. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.gemini",
+   "key": "western.outer.uranus.gemini",
+   "title": "Sao Thiên Vương ở Song Tử",
+   "summary": "Dấu ấn thế hệ: đổi mới cách giao tiếp, học tập và truyền thông tin.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Song Tử, thế hệ của bạn mang dấu ấn đổi mới cách giao tiếp, học tập và truyền thông tin. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.cancer",
+   "key": "western.outer.uranus.cancer",
+   "title": "Sao Thiên Vương ở Cự Giải",
+   "summary": "Dấu ấn thế hệ: đổi mới quan niệm về gia đình và mái ấm.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Cự Giải, thế hệ của bạn mang dấu ấn đổi mới quan niệm về gia đình và mái ấm. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.leo",
+   "key": "western.outer.uranus.leo",
+   "title": "Sao Thiên Vương ở Sư Tử",
+   "summary": "Dấu ấn thế hệ: đổi mới cách thể hiện bản thân và sáng tạo.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Sư Tử, thế hệ của bạn mang dấu ấn đổi mới cách thể hiện bản thân và sáng tạo. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.virgo",
+   "key": "western.outer.uranus.virgo",
+   "title": "Sao Thiên Vương ở Xử Nữ",
+   "summary": "Dấu ấn thế hệ: đổi mới công việc, kỹ thuật và thói quen hằng ngày.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Xử Nữ, thế hệ của bạn mang dấu ấn đổi mới công việc, kỹ thuật và thói quen hằng ngày. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.libra",
+   "key": "western.outer.uranus.libra",
+   "title": "Sao Thiên Vương ở Thiên Bình",
+   "summary": "Dấu ấn thế hệ: đổi mới quan niệm về hôn nhân và sự bình đẳng trong quan hệ.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Thiên Bình, thế hệ của bạn mang dấu ấn đổi mới quan niệm về hôn nhân và sự bình đẳng trong quan hệ. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.scorpio",
+   "key": "western.outer.uranus.scorpio",
+   "title": "Sao Thiên Vương ở Bọ Cạp",
+   "summary": "Dấu ấn thế hệ: dám chạm vào điều cấm kỵ, muốn thay đổi tận gốc.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Bọ Cạp, thế hệ của bạn mang dấu ấn dám chạm vào điều cấm kỵ, muốn thay đổi tận gốc. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.sagittarius",
+   "key": "western.outer.uranus.sagittarius",
+   "title": "Sao Thiên Vương ở Nhân Mã",
+   "summary": "Dấu ấn thế hệ: đổi mới giáo dục, du lịch và niềm tin.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Nhân Mã, thế hệ của bạn mang dấu ấn đổi mới giáo dục, du lịch và niềm tin. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.capricorn",
+   "key": "western.outer.uranus.capricorn",
+   "title": "Sao Thiên Vương ở Ma Kết",
+   "summary": "Dấu ấn thế hệ: đổi mới các tổ chức và cách làm việc.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Ma Kết, thế hệ của bạn mang dấu ấn đổi mới các tổ chức và cách làm việc. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.aquarius",
+   "key": "western.outer.uranus.aquarius",
+   "title": "Sao Thiên Vương ở Bảo Bình",
+   "summary": "Dấu ấn thế hệ: đề cao công nghệ, mạng lưới và lý tưởng nhân đạo.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Bảo Bình, thế hệ của bạn mang dấu ấn đề cao công nghệ, mạng lưới và lý tưởng nhân đạo. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.uranus.pisces",
+   "key": "western.outer.uranus.pisces",
+   "title": "Sao Thiên Vương ở Song Ngư",
+   "summary": "Dấu ấn thế hệ: đổi mới nghệ thuật, đời sống tinh thần và lòng trắc ẩn.",
+   "detail": "Sao Thiên Vương nói về đổi mới, bất ngờ và tự do. Nó ở mỗi cung khoảng 7 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Song Ngư, thế hệ của bạn mang dấu ấn đổi mới nghệ thuật, đời sống tinh thần và lòng trắc ẩn. Điều nên tập: thay đổi có chủ đích, không chỉ để phá vỡ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.aries",
+   "key": "western.outer.neptune.aries",
+   "title": "Sao Hải Vương ở Bạch Dương",
+   "summary": "Dấu ấn thế hệ: lý tưởng về lòng can đảm và những khởi đầu mới.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Bạch Dương, thế hệ của bạn mang dấu ấn lý tưởng về lòng can đảm và những khởi đầu mới. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.taurus",
+   "key": "western.outer.neptune.taurus",
+   "title": "Sao Hải Vương ở Kim Ngưu",
+   "summary": "Dấu ấn thế hệ: ước mơ về vẻ đẹp tự nhiên và sự đủ đầy.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Kim Ngưu, thế hệ của bạn mang dấu ấn ước mơ về vẻ đẹp tự nhiên và sự đủ đầy. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.gemini",
+   "key": "western.outer.neptune.gemini",
+   "title": "Sao Hải Vương ở Song Tử",
+   "summary": "Dấu ấn thế hệ: trí tưởng tượng trong ngôn từ và thông tin.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Song Tử, thế hệ của bạn mang dấu ấn trí tưởng tượng trong ngôn từ và thông tin. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.cancer",
+   "key": "western.outer.neptune.cancer",
+   "title": "Sao Hải Vương ở Cự Giải",
+   "summary": "Dấu ấn thế hệ: lý tưởng hoá gia đình và quê hương.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Cự Giải, thế hệ của bạn mang dấu ấn lý tưởng hoá gia đình và quê hương. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.leo",
+   "key": "western.outer.neptune.leo",
+   "title": "Sao Hải Vương ở Sư Tử",
+   "summary": "Dấu ấn thế hệ: mơ mộng về sân khấu, điện ảnh và sự lãng mạn.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Sư Tử, thế hệ của bạn mang dấu ấn mơ mộng về sân khấu, điện ảnh và sự lãng mạn. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.virgo",
+   "key": "western.outer.neptune.virgo",
+   "title": "Sao Hải Vương ở Xử Nữ",
+   "summary": "Dấu ấn thế hệ: lý tưởng phục vụ và chữa lành.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Xử Nữ, thế hệ của bạn mang dấu ấn lý tưởng phục vụ và chữa lành. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.libra",
+   "key": "western.outer.neptune.libra",
+   "title": "Sao Hải Vương ở Thiên Bình",
+   "summary": "Dấu ấn thế hệ: lý tưởng về tình yêu, hoà bình và cái đẹp.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Thiên Bình, thế hệ của bạn mang dấu ấn lý tưởng về tình yêu, hoà bình và cái đẹp. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.scorpio",
+   "key": "western.outer.neptune.scorpio",
+   "title": "Sao Hải Vương ở Bọ Cạp",
+   "summary": "Dấu ấn thế hệ: khám phá chiều sâu tâm lý và những điều huyền bí.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Bọ Cạp, thế hệ của bạn mang dấu ấn khám phá chiều sâu tâm lý và những điều huyền bí. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.sagittarius",
+   "key": "western.outer.neptune.sagittarius",
+   "title": "Sao Hải Vương ở Nhân Mã",
+   "summary": "Dấu ấn thế hệ: khát khao tự do, đi xa và đời sống tâm linh.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Nhân Mã, thế hệ của bạn mang dấu ấn khát khao tự do, đi xa và đời sống tâm linh. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.capricorn",
+   "key": "western.outer.neptune.capricorn",
+   "title": "Sao Hải Vương ở Ma Kết",
+   "summary": "Dấu ấn thế hệ: lý tưởng hoá thành tựu và trật tự xã hội.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Ma Kết, thế hệ của bạn mang dấu ấn lý tưởng hoá thành tựu và trật tự xã hội. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.aquarius",
+   "key": "western.outer.neptune.aquarius",
+   "title": "Sao Hải Vương ở Bảo Bình",
+   "summary": "Dấu ấn thế hệ: ước mơ về một cộng đồng kết nối toàn cầu.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Bảo Bình, thế hệ của bạn mang dấu ấn ước mơ về một cộng đồng kết nối toàn cầu. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.neptune.pisces",
+   "key": "western.outer.neptune.pisces",
+   "title": "Sao Hải Vương ở Song Ngư",
+   "summary": "Dấu ấn thế hệ: lòng trắc ẩn, nghệ thuật và tâm linh, nơi Hải Vương mạnh nhất.",
+   "detail": "Sao Hải Vương nói về ước mơ, lý tưởng và trí tưởng tượng. Nó ở mỗi cung khoảng 14 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Song Ngư, thế hệ của bạn mang dấu ấn lòng trắc ẩn, nghệ thuật và tâm linh, nơi Hải Vương mạnh nhất. Điều nên tập: giữ ước mơ mà vẫn nhìn rõ thực tế.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.aries",
+   "key": "western.outer.pluto.aries",
+   "title": "Sao Diêm Vương ở Bạch Dương",
+   "summary": "Dấu ấn thế hệ: biến đổi qua tinh thần tự chủ.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Bạch Dương, thế hệ của bạn mang dấu ấn biến đổi qua tinh thần tự chủ. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.taurus",
+   "key": "western.outer.pluto.taurus",
+   "title": "Sao Diêm Vương ở Kim Ngưu",
+   "summary": "Dấu ấn thế hệ: biến đổi quan niệm về tài nguyên và giá trị.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Kim Ngưu, thế hệ của bạn mang dấu ấn biến đổi quan niệm về tài nguyên và giá trị. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.gemini",
+   "key": "western.outer.pluto.gemini",
+   "title": "Sao Diêm Vương ở Song Tử",
+   "summary": "Dấu ấn thế hệ: biến đổi cách suy nghĩ và truyền tin.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Song Tử, thế hệ của bạn mang dấu ấn biến đổi cách suy nghĩ và truyền tin. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.cancer",
+   "key": "western.outer.pluto.cancer",
+   "title": "Sao Diêm Vương ở Cự Giải",
+   "summary": "Dấu ấn thế hệ: biến đổi cấu trúc gia đình và quê hương.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Cự Giải, thế hệ của bạn mang dấu ấn biến đổi cấu trúc gia đình và quê hương. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.leo",
+   "key": "western.outer.pluto.leo",
+   "title": "Sao Diêm Vương ở Sư Tử",
+   "summary": "Dấu ấn thế hệ: biến đổi cách thể hiện cá nhân và quyền tự khẳng định.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Sư Tử, thế hệ của bạn mang dấu ấn biến đổi cách thể hiện cá nhân và quyền tự khẳng định. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.virgo",
+   "key": "western.outer.pluto.virgo",
+   "title": "Sao Diêm Vương ở Xử Nữ",
+   "summary": "Dấu ấn thế hệ: biến đổi công việc, kỹ thuật và lối sống.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Xử Nữ, thế hệ của bạn mang dấu ấn biến đổi công việc, kỹ thuật và lối sống. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.libra",
+   "key": "western.outer.pluto.libra",
+   "title": "Sao Diêm Vương ở Thiên Bình",
+   "summary": "Dấu ấn thế hệ: biến đổi các mối quan hệ và quan niệm công bằng.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Thiên Bình, thế hệ của bạn mang dấu ấn biến đổi các mối quan hệ và quan niệm công bằng. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.scorpio",
+   "key": "western.outer.pluto.scorpio",
+   "title": "Sao Diêm Vương ở Bọ Cạp",
+   "summary": "Dấu ấn thế hệ: đối diện quyền lực, chiều sâu và sự tái sinh.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Bọ Cạp, thế hệ của bạn mang dấu ấn đối diện quyền lực, chiều sâu và sự tái sinh. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.sagittarius",
+   "key": "western.outer.pluto.sagittarius",
+   "title": "Sao Diêm Vương ở Nhân Mã",
+   "summary": "Dấu ấn thế hệ: biến đổi niềm tin, giáo dục và sự giao lưu toàn cầu.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Nhân Mã, thế hệ của bạn mang dấu ấn biến đổi niềm tin, giáo dục và sự giao lưu toàn cầu. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.capricorn",
+   "key": "western.outer.pluto.capricorn",
+   "title": "Sao Diêm Vương ở Ma Kết",
+   "summary": "Dấu ấn thế hệ: biến đổi các cấu trúc quyền lực và thể chế.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Ma Kết, thế hệ của bạn mang dấu ấn biến đổi các cấu trúc quyền lực và thể chế. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.aquarius",
+   "key": "western.outer.pluto.aquarius",
+   "title": "Sao Diêm Vương ở Bảo Bình",
+   "summary": "Dấu ấn thế hệ: biến đổi cộng đồng và công nghệ.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Bảo Bình, thế hệ của bạn mang dấu ấn biến đổi cộng đồng và công nghệ. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.outer.pluto.pisces",
+   "key": "western.outer.pluto.pisces",
+   "title": "Sao Diêm Vương ở Song Ngư",
+   "summary": "Dấu ấn thế hệ: biến đổi đời sống tâm linh và nghệ thuật.",
+   "detail": "Sao Diêm Vương nói về biến đổi sâu sắc và sức mạnh tái tạo. Nó ở mỗi cung từ 12 đến 30 năm, nên những người sinh cùng giai đoạn với bạn đều có chung vị trí này; nó mô tả không khí của cả thế hệ hơn là riêng bạn. Ở Song Ngư, thế hệ của bạn mang dấu ấn biến đổi đời sống tâm linh và nghệ thuật. Điều nên tập: dùng sức mạnh để làm mới, không để kiểm soát.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.aries",
+   "key": "western.node.aries",
+   "title": "Bắc Giao Điểm ở Bạch Dương",
+   "summary": "Hướng bạn được mời lớn lên: tự quyết và dám đứng riêng.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Bạch Dương, bạn lớn lên qua tự quyết và dám đứng riêng. Vùng quen thuộc (Nam Giao Điểm ở Thiên Bình) là chiều lòng người khác, chờ người khác quyết: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: nói rõ \"tôi muốn\" khi cần.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.taurus",
+   "key": "western.node.taurus",
+   "title": "Bắc Giao Điểm ở Kim Ngưu",
+   "summary": "Hướng bạn được mời lớn lên: sống giản dị, ổn định và tin vào giá trị của mình.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Kim Ngưu, bạn lớn lên qua sống giản dị, ổn định và tin vào giá trị của mình. Vùng quen thuộc (Nam Giao Điểm ở Bọ Cạp) là kịch tính, kiểm soát và sống trong khủng hoảng: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: tận hưởng sự bình yên.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "practical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.gemini",
+   "key": "western.node.gemini",
+   "title": "Bắc Giao Điểm ở Song Tử",
+   "summary": "Hướng bạn được mời lớn lên: lắng nghe, tò mò và đặt câu hỏi.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Song Tử, bạn lớn lên qua lắng nghe, tò mò và đặt câu hỏi. Vùng quen thuộc (Nam Giao Điểm ở Nhân Mã) là tin chắc mình đúng và giảng giải cho người khác: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: hỏi trước khi kết luận.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.cancer",
+   "key": "western.node.cancer",
+   "title": "Bắc Giao Điểm ở Cự Giải",
+   "summary": "Hướng bạn được mời lớn lên: cảm xúc, gia đình và sự chăm lo.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Cự Giải, bạn lớn lên qua cảm xúc, gia đình và sự chăm lo. Vùng quen thuộc (Nam Giao Điểm ở Ma Kết) là chạy theo thành tích, giữ vẻ cứng rắn: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: dành thời gian thật cho người thân.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.leo",
+   "key": "western.node.leo",
+   "title": "Bắc Giao Điểm ở Sư Tử",
+   "summary": "Hướng bạn được mời lớn lên: thể hiện cá tính, sáng tạo và dẫn dắt bằng trái tim.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Sư Tử, bạn lớn lên qua thể hiện cá tính, sáng tạo và dẫn dắt bằng trái tim. Vùng quen thuộc (Nam Giao Điểm ở Bảo Bình) là hoà lẫn trong đám đông, đứng ngoài quan sát: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: dám đứng ra nhận ánh đèn.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "creative",
+    "leader"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.virgo",
+   "key": "western.node.virgo",
+   "title": "Bắc Giao Điểm ở Xử Nữ",
+   "summary": "Hướng bạn được mời lớn lên: nề nếp, tổ chức và giúp đỡ thiết thực.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Xử Nữ, bạn lớn lên qua nề nếp, tổ chức và giúp đỡ thiết thực. Vùng quen thuộc (Nam Giao Điểm ở Song Ngư) là mơ màng, né tránh và hy sinh mơ hồ: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: biến ý định thành lịch làm việc cụ thể.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.libra",
+   "key": "western.node.libra",
+   "title": "Bắc Giao Điểm ở Thiên Bình",
+   "summary": "Hướng bạn được mời lớn lên: hợp tác và lắng nghe nhu cầu của người khác.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Thiên Bình, bạn lớn lên qua hợp tác và lắng nghe nhu cầu của người khác. Vùng quen thuộc (Nam Giao Điểm ở Bạch Dương) là tự làm một mình và nóng vội: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: hỏi ý người cùng đi trước khi quyết.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.scorpio",
+   "key": "western.node.scorpio",
+   "title": "Bắc Giao Điểm ở Bọ Cạp",
+   "summary": "Hướng bạn được mời lớn lên: chia sẻ, tin tưởng sâu và dám thay đổi.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Bọ Cạp, bạn lớn lên qua chia sẻ, tin tưởng sâu và dám thay đổi. Vùng quen thuộc (Nam Giao Điểm ở Kim Ngưu) là bám vào sự ổn định và những gì mình sở hữu: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: buông những thứ đã cũ.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.sagittarius",
+   "key": "western.node.sagittarius",
+   "title": "Bắc Giao Điểm ở Nhân Mã",
+   "summary": "Hướng bạn được mời lớn lên: tìm ý nghĩa, niềm tin và bức tranh lớn.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Nhân Mã, bạn lớn lên qua tìm ý nghĩa, niềm tin và bức tranh lớn. Vùng quen thuộc (Nam Giao Điểm ở Song Tử) là thu thập thông tin vụn và dễ phân tâm: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: chọn một hướng và tin vào nó.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "adventurous",
+    "learning"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.capricorn",
+   "key": "western.node.capricorn",
+   "title": "Bắc Giao Điểm ở Ma Kết",
+   "summary": "Hướng bạn được mời lớn lên: trách nhiệm, mục tiêu và sự trưởng thành.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Ma Kết, bạn lớn lên qua trách nhiệm, mục tiêu và sự trưởng thành. Vùng quen thuộc (Nam Giao Điểm ở Cự Giải) là dựa dẫm và để cảm xúc dẫn đường: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: đặt mục tiêu dài hạn và tự gánh vác.",
+   "tone": "supportive",
+   "labels": [
+    "responsible",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.aquarius",
+   "key": "western.node.aquarius",
+   "title": "Bắc Giao Điểm ở Bảo Bình",
+   "summary": "Hướng bạn được mời lớn lên: cộng đồng, tình bạn và lý tưởng chung.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Bảo Bình, bạn lớn lên qua cộng đồng, tình bạn và lý tưởng chung. Vùng quen thuộc (Nam Giao Điểm ở Sư Tử) là cần được chú ý và đặt cái tôi lên trước: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: góp sức cho việc chung mà không cần ghi công.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.node.pisces",
+   "key": "western.node.pisces",
+   "title": "Bắc Giao Điểm ở Song Ngư",
+   "summary": "Hướng bạn được mời lớn lên: tin tưởng, buông bỏ và lòng trắc ẩn.",
+   "detail": "Bắc Giao Điểm chỉ hướng phát triển trong đời bạn; Nam Giao Điểm luôn ở cung đối diện, là vùng quen thuộc và dễ dãi. Với Bắc Giao Điểm ở Song Ngư, bạn lớn lên qua tin tưởng, buông bỏ và lòng trắc ẩn. Vùng quen thuộc (Nam Giao Điểm ở Xử Nữ) là kiểm soát chi tiết, lo lắng và phê phán: đó là năng khiếu sẵn có, nhưng ở mãi trong đó sẽ thấy bế tắc. Điều nên tập: cho phép mọi việc không hoàn hảo.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "caring"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.aries",
+   "key": "western.mc.aries",
+   "title": "Thiên đỉnh (MC) ở Bạch Dương",
+   "summary": "Bạn hợp con đường tự lập, được đi đầu và khởi xướng.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Bạch Dương: bạn hợp con đường tự lập, được đi đầu và khởi xướng. Điều nên tập: kiên nhẫn với những tiến trình dài.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.taurus",
+   "key": "western.mc.taurus",
+   "title": "Thiên đỉnh (MC) ở Kim Ngưu",
+   "summary": "Bạn hợp công việc ổn định, tạo ra giá trị hữu hình hoặc gắn với cái đẹp.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Kim Ngưu: bạn hợp công việc ổn định, tạo ra giá trị hữu hình hoặc gắn với cái đẹp. Điều nên tập: dám thay đổi khi môi trường đã chật.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.gemini",
+   "key": "western.mc.gemini",
+   "title": "Thiên đỉnh (MC) ở Song Tử",
+   "summary": "Bạn hợp công việc giao tiếp, viết, dạy học và kết nối.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Song Tử: bạn hợp công việc giao tiếp, viết, dạy học và kết nối. Điều nên tập: theo đuổi một hướng đủ lâu để thành chuyên gia.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "learning"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.cancer",
+   "key": "western.mc.cancer",
+   "title": "Thiên đỉnh (MC) ở Cự Giải",
+   "summary": "Bạn hợp công việc chăm sóc, giáo dục và nuôi dưỡng con người.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Cự Giải: bạn hợp công việc chăm sóc, giáo dục và nuôi dưỡng con người. Điều nên tập: tách cảm xúc cá nhân khỏi lời góp ý trong công việc.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.leo",
+   "key": "western.mc.leo",
+   "title": "Thiên đỉnh (MC) ở Sư Tử",
+   "summary": "Bạn hợp những vai trò được nhìn thấy: dẫn dắt, sáng tạo, biểu diễn.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Sư Tử: bạn hợp những vai trò được nhìn thấy: dẫn dắt, sáng tạo, biểu diễn. Điều nên tập: đón nhận góp ý như một phần của sân khấu.",
+   "tone": "supportive",
+   "labels": [
+    "leader",
+    "creative",
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.virgo",
+   "key": "western.mc.virgo",
+   "title": "Thiên đỉnh (MC) ở Xử Nữ",
+   "summary": "Bạn được biết đến nhờ sự tận tâm, chính xác và tay nghề.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Xử Nữ: bạn được biết đến nhờ sự tận tâm, chính xác và tay nghề. Điều nên tập: nhận phần ghi công xứng đáng với công sức.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.libra",
+   "key": "western.mc.libra",
+   "title": "Thiên đỉnh (MC) ở Thiên Bình",
+   "summary": "Bạn hợp công việc cần sự tinh tế: đàm phán, thẩm mỹ hoặc công bằng.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Thiên Bình: bạn hợp công việc cần sự tinh tế: đàm phán, thẩm mỹ hoặc công bằng. Điều nên tập: quyết đoán khi phải chọn giữa các bên.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "cooperative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.scorpio",
+   "key": "western.mc.scorpio",
+   "title": "Thiên đỉnh (MC) ở Bọ Cạp",
+   "summary": "Bạn hợp công việc đi sâu: nghiên cứu, tâm lý, quản lý nguồn lực.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Bọ Cạp: bạn hợp công việc đi sâu: nghiên cứu, tâm lý, quản lý nguồn lực. Điều nên tập: chia sẻ quyền điều hành với cộng sự.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "analytical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.sagittarius",
+   "key": "western.mc.sagittarius",
+   "title": "Thiên đỉnh (MC) ở Nhân Mã",
+   "summary": "Bạn hợp công việc mở rộng tầm nhìn: giáo dục, du lịch, xuất bản, quốc tế.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Nhân Mã: bạn hợp công việc mở rộng tầm nhìn: giáo dục, du lịch, xuất bản, quốc tế. Điều nên tập: theo sát chi tiết của dự án đến cùng.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "learning"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.capricorn",
+   "key": "western.mc.capricorn",
+   "title": "Thiên đỉnh (MC) ở Ma Kết",
+   "summary": "Bạn có chí tiến thủ rõ, hợp vai trò quản lý và xây dựng lâu dài.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Ma Kết: bạn có chí tiến thủ rõ, hợp vai trò quản lý và xây dựng lâu dài. Điều nên tập: dành chỗ cho đời sống riêng bên cạnh sự nghiệp.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "disciplined",
+    "leader"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.aquarius",
+   "key": "western.mc.aquarius",
+   "title": "Thiên đỉnh (MC) ở Bảo Bình",
+   "summary": "Bạn hợp công việc đổi mới, công nghệ hoặc vì lợi ích cộng đồng.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Bảo Bình: bạn hợp công việc đổi mới, công nghệ hoặc vì lợi ích cộng đồng. Điều nên tập: kiên trì với những bước nhỏ của ý tưởng lớn.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.mc.pisces",
+   "key": "western.mc.pisces",
+   "title": "Thiên đỉnh (MC) ở Song Ngư",
+   "summary": "Bạn hợp công việc nghệ thuật, chữa lành hoặc truyền cảm hứng.",
+   "detail": "Thiên đỉnh (MC) là điểm cao nhất của lá số, cho biết hướng sự nghiệp và hình ảnh xã hội bạn hướng tới. Với MC ở Song Ngư: bạn hợp công việc nghệ thuật, chữa lành hoặc truyền cảm hứng. Điều nên tập: đặt mục tiêu rõ ràng cho những ước mơ nghề nghiệp.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "intuitive",
+    "caring"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.aries",
+   "key": "western.lilith.aries",
+   "title": "Lilith ở Bạch Dương",
+   "summary": "Phần bản năng bạn từng phải kìm lại: sự tự khẳng định và cơn giận chính đáng.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Bạch Dương, đó là sự tự khẳng định và cơn giận chính đáng. Điều nên tập: nói thẳng nhu cầu một cách bình tĩnh.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.taurus",
+   "key": "western.lilith.taurus",
+   "title": "Lilith ở Kim Ngưu",
+   "summary": "Phần bản năng bạn từng phải kìm lại: nhu cầu hưởng thụ và sự thoải mái của cơ thể.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Kim Ngưu, đó là nhu cầu hưởng thụ và sự thoải mái của cơ thể. Điều nên tập: cho phép mình tận hưởng mà không thấy có lỗi.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.gemini",
+   "key": "western.lilith.gemini",
+   "title": "Lilith ở Song Tử",
+   "summary": "Phần bản năng bạn từng phải kìm lại: tiếng nói riêng và quyền nghĩ khác số đông.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Song Tử, đó là tiếng nói riêng và quyền nghĩ khác số đông. Điều nên tập: nói điều mình nghĩ một cách tôn trọng.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.cancer",
+   "key": "western.lilith.cancer",
+   "title": "Lilith ở Cự Giải",
+   "summary": "Phần bản năng bạn từng phải kìm lại: nhu cầu được chăm sóc và sự mềm yếu.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Cự Giải, đó là nhu cầu được chăm sóc và sự mềm yếu. Điều nên tập: nhờ giúp đỡ khi cần.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.leo",
+   "key": "western.lilith.leo",
+   "title": "Lilith ở Sư Tử",
+   "summary": "Phần bản năng bạn từng phải kìm lại: mong muốn được nhìn thấy và tự hào về bản thân.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Sư Tử, đó là mong muốn được nhìn thấy và tự hào về bản thân. Điều nên tập: nhận lời khen mà không né tránh.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.virgo",
+   "key": "western.lilith.virgo",
+   "title": "Lilith ở Xử Nữ",
+   "summary": "Phần bản năng bạn từng phải kìm lại: sự không hoàn hảo và nhu cầu nghỉ ngơi.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Xử Nữ, đó là sự không hoàn hảo và nhu cầu nghỉ ngơi. Điều nên tập: làm vừa đủ và nghỉ khi mệt.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.libra",
+   "key": "western.lilith.libra",
+   "title": "Lilith ở Thiên Bình",
+   "summary": "Phần bản năng bạn từng phải kìm lại: quyền nói \"không\" trong các mối quan hệ.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Thiên Bình, đó là quyền nói \"không\" trong các mối quan hệ. Điều nên tập: giữ quan điểm khi khác ý người thân.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.scorpio",
+   "key": "western.lilith.scorpio",
+   "title": "Lilith ở Bọ Cạp",
+   "summary": "Phần bản năng bạn từng phải kìm lại: cảm xúc mãnh liệt và chiều sâu nội tâm.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Bọ Cạp, đó là cảm xúc mãnh liệt và chiều sâu nội tâm. Điều nên tập: gọi tên cảm xúc thay vì nén lại.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.sagittarius",
+   "key": "western.lilith.sagittarius",
+   "title": "Lilith ở Nhân Mã",
+   "summary": "Phần bản năng bạn từng phải kìm lại: niềm tin riêng và khát khao tự do.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Nhân Mã, đó là niềm tin riêng và khát khao tự do. Điều nên tập: sống theo giá trị của mình mà không cần ai cho phép.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.capricorn",
+   "key": "western.lilith.capricorn",
+   "title": "Lilith ở Ma Kết",
+   "summary": "Phần bản năng bạn từng phải kìm lại: tham vọng và mong muốn có tiếng nói, vị trí.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Ma Kết, đó là tham vọng và mong muốn có tiếng nói, vị trí. Điều nên tập: theo đuổi mục tiêu mà không xin lỗi vì nó.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.aquarius",
+   "key": "western.lilith.aquarius",
+   "title": "Lilith ở Bảo Bình",
+   "summary": "Phần bản năng bạn từng phải kìm lại: sự khác biệt và quyền không giống ai.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Bảo Bình, đó là sự khác biệt và quyền không giống ai. Điều nên tập: thuộc về một nhóm mà vẫn giữ cá tính.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.lilith.pisces",
+   "key": "western.lilith.pisces",
+   "title": "Lilith ở Song Ngư",
+   "summary": "Phần bản năng bạn từng phải kìm lại: trực giác, sự nhạy cảm và thế giới tưởng tượng.",
+   "detail": "Lilith (Trăng Đen) là một điểm tính toán trên quỹ đạo Mặt Trăng, không phải thiên thể; mỗi trường phái hiểu nó hơi khác nhau. Cách hiểu phổ biến: nó chỉ phần bản năng ta từng được dặn phải giấu đi. Ở Song Ngư, đó là trực giác, sự nhạy cảm và thế giới tưởng tượng. Điều nên tập: tin vào cảm nhận của mình, kèm ranh giới rõ.",
+   "tone": "neutral",
+   "labels": []
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.1",
+   "key": "western.house.sun.1",
+   "title": "Mặt Trời ở nhà 1",
+   "summary": "Bạn có cá tính rõ, dễ được chú ý ngay từ lần gặp đầu.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 1 là bản thân, ngoại hình và cách bạn bắt đầu mọi việc. Bạn có cá tính rõ, dễ được chú ý ngay từ lần gặp đầu. Điều nên tập: lắng nghe trước khi dẫn dắt.",
+   "tone": "supportive",
+   "labels": [
+    "leader",
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.2",
+   "key": "western.house.sun.2",
+   "title": "Mặt Trời ở nhà 2",
+   "summary": "Bạn tìm thấy chính mình qua việc xây dựng giá trị và tài năng riêng.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 2 là giá trị bản thân, tài năng và cách bạn tạo ra nguồn lực. Bạn tìm thấy chính mình qua việc xây dựng giá trị và tài năng riêng. Điều nên tập: đánh giá bản thân bằng con người, không bằng tài sản.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.3",
+   "key": "western.house.sun.3",
+   "title": "Mặt Trời ở nhà 3",
+   "summary": "Bạn toả sáng qua lời nói, chữ viết và sự ham học.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 3 là giao tiếp, học tập, anh chị em và môi trường quanh bạn. Bạn toả sáng qua lời nói, chữ viết và sự ham học. Điều nên tập: nói ít đi một chút để nghe nhiều hơn.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "learning"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.4",
+   "key": "western.house.sun.4",
+   "title": "Mặt Trời ở nhà 4",
+   "summary": "Gia đình và mái ấm là trung tâm cuộc sống của bạn.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 4 là gia đình, gốc rễ và mái ấm. Gia đình và mái ấm là trung tâm cuộc sống của bạn. Điều nên tập: xây dựng bản sắc riêng ngoài vai trò trong gia đình.",
+   "tone": "supportive",
+   "labels": [
+    "caring"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.5",
+   "key": "western.house.sun.5",
+   "title": "Mặt Trời ở nhà 5",
+   "summary": "Bạn sống trọn nhất khi được sáng tạo, vui chơi và yêu thương.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 5 là sáng tạo, niềm vui, tình yêu lãng mạn và con trẻ. Bạn sống trọn nhất khi được sáng tạo, vui chơi và yêu thương. Điều nên tập: hoàn thành dự án, không chỉ khởi đầu chúng.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.6",
+   "key": "western.house.sun.6",
+   "title": "Mặt Trời ở nhà 6",
+   "summary": "Bạn khẳng định mình qua công việc tận tụy và sự hữu ích.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 6 là công việc hằng ngày, thói quen và sự giúp đỡ. Bạn khẳng định mình qua công việc tận tụy và sự hữu ích. Điều nên tập: nghỉ ngơi mà không thấy có lỗi.",
+   "tone": "supportive",
+   "labels": [
+    "responsible",
+    "practical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.7",
+   "key": "western.house.sun.7",
+   "title": "Mặt Trời ở nhà 7",
+   "summary": "Bạn hiểu mình rõ nhất qua các mối quan hệ gần gũi.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 7 là đối tác, hôn nhân và những mối quan hệ một với một. Bạn hiểu mình rõ nhất qua các mối quan hệ gần gũi. Điều nên tập: giữ bản sắc riêng trong khi hợp tác.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.8",
+   "key": "western.house.sun.8",
+   "title": "Mặt Trời ở nhà 8",
+   "summary": "Bạn có chiều sâu, bị cuốn hút bởi những điều ẩn dưới bề mặt.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 8 là sự gắn bó sâu sắc, nguồn lực chung và sự thay đổi bên trong. Bạn có chiều sâu, bị cuốn hút bởi những điều ẩn dưới bề mặt. Điều nên tập: chia sẻ điều thầm kín với người đáng tin.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "reserved"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.9",
+   "key": "western.house.sun.9",
+   "title": "Mặt Trời ở nhà 9",
+   "summary": "Bạn lớn lên qua đi xa, học cao và tìm ý nghĩa.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 9 là học vấn cao, đi xa, niềm tin và triết lý sống. Bạn lớn lên qua đi xa, học cao và tìm ý nghĩa. Điều nên tập: biến hiểu biết thành hành động cụ thể.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "learning",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.10",
+   "key": "western.house.sun.10",
+   "title": "Mặt Trời ở nhà 10",
+   "summary": "Sự nghiệp và thành tựu là nơi bạn muốn được ghi nhận.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 10 là sự nghiệp, danh tiếng và vai trò xã hội. Sự nghiệp và thành tựu là nơi bạn muốn được ghi nhận. Điều nên tập: dành chỗ cho đời sống riêng bên cạnh công việc.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "leader"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.11",
+   "key": "western.house.sun.11",
+   "title": "Mặt Trời ở nhà 11",
+   "summary": "Bạn toả sáng giữa bạn bè và những nhóm cùng chí hướng.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 11 là bạn bè, cộng đồng và ước mơ dài hạn. Bạn toả sáng giữa bạn bè và những nhóm cùng chí hướng. Điều nên tập: nhận vai trò dẫn dắt khi nhóm cần.",
+   "tone": "supportive",
+   "labels": [
+    "sociable",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.sun.12",
+   "key": "western.house.sun.12",
+   "title": "Mặt Trời ở nhà 12",
+   "summary": "Bạn sống nội tâm, mạnh nhất khi làm việc lặng lẽ phía sau.",
+   "detail": "Mặt Trời trong một nhà cho biết lĩnh vực bạn muốn toả sáng nhất. Nhà 12 là thế giới nội tâm, sự tĩnh lặng và những gì diễn ra phía sau hậu trường. Bạn sống nội tâm, mạnh nhất khi làm việc lặng lẽ phía sau. Điều nên tập: cho người khác thấy năng lực thật của bạn.",
+   "tone": "supportive",
+   "labels": [
+    "reserved",
+    "intuitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.1",
+   "key": "western.house.moon.1",
+   "title": "Mặt Trăng ở nhà 1",
+   "summary": "Cảm xúc của bạn hiện rõ trên gương mặt và cách cư xử.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 1 là bản thân, ngoại hình và cách bạn bắt đầu mọi việc. Cảm xúc của bạn hiện rõ trên gương mặt và cách cư xử. Điều nên tập: cho mình một khoảng lặng trước khi phản ứng.",
+   "tone": "supportive",
+   "labels": [
+    "sensitive",
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.2",
+   "key": "western.house.moon.2",
+   "title": "Mặt Trăng ở nhà 2",
+   "summary": "Bạn thấy yên lòng khi có nền tảng vật chất ổn định.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 2 là giá trị bản thân, tài năng và cách bạn tạo ra nguồn lực. Bạn thấy yên lòng khi có nền tảng vật chất ổn định. Điều nên tập: tìm sự an toàn ở bên trong, không chỉ ở những gì mình có.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "cautious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.3",
+   "key": "western.house.moon.3",
+   "title": "Mặt Trăng ở nhà 3",
+   "summary": "Bạn cần được trò chuyện để hiểu cảm xúc của mình.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 3 là giao tiếp, học tập, anh chị em và môi trường quanh bạn. Bạn cần được trò chuyện để hiểu cảm xúc của mình. Điều nên tập: viết ra cảm xúc khi chúng rối.",
+   "tone": "supportive",
+   "labels": [
+    "sociable",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.4",
+   "key": "western.house.moon.4",
+   "title": "Mặt Trăng ở nhà 4",
+   "summary": "Mái ấm là chỗ dựa tinh thần quan trọng nhất của bạn.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 4 là gia đình, gốc rễ và mái ấm. Mái ấm là chỗ dựa tinh thần quan trọng nhất của bạn. Điều nên tập: tạo cảm giác như ở nhà ở bất cứ nơi đâu bạn sống.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.5",
+   "key": "western.house.moon.5",
+   "title": "Mặt Trăng ở nhà 5",
+   "summary": "Bạn vui nhất khi được chơi, sáng tạo và ở cạnh trẻ nhỏ.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 5 là sáng tạo, niềm vui, tình yêu lãng mạn và con trẻ. Bạn vui nhất khi được chơi, sáng tạo và ở cạnh trẻ nhỏ. Điều nên tập: giữ niềm vui cả khi không ai khen.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.6",
+   "key": "western.house.moon.6",
+   "title": "Mặt Trăng ở nhà 6",
+   "summary": "Bạn thấy an tâm khi việc hằng ngày có nề nếp.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 6 là công việc hằng ngày, thói quen và sự giúp đỡ. Bạn thấy an tâm khi việc hằng ngày có nề nếp. Điều nên tập: linh hoạt khi kế hoạch thay đổi.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.7",
+   "key": "western.house.moon.7",
+   "title": "Mặt Trăng ở nhà 7",
+   "summary": "Bạn cần một người đồng hành để thấy cân bằng.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 7 là đối tác, hôn nhân và những mối quan hệ một với một. Bạn cần một người đồng hành để thấy cân bằng. Điều nên tập: tự an ủi mình trước khi tìm đến người khác.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.8",
+   "key": "western.house.moon.8",
+   "title": "Mặt Trăng ở nhà 8",
+   "summary": "Cảm xúc của bạn sâu, cần sự gắn bó thật lòng.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 8 là sự gắn bó sâu sắc, nguồn lực chung và sự thay đổi bên trong. Cảm xúc của bạn sâu, cần sự gắn bó thật lòng. Điều nên tập: tin tưởng từng bước thay vì giữ mọi thứ trong lòng.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "reserved"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.9",
+   "key": "western.house.moon.9",
+   "title": "Mặt Trăng ở nhà 9",
+   "summary": "Tâm hồn bạn khao khát chân trời mới và ý nghĩa sống.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 9 là học vấn cao, đi xa, niềm tin và triết lý sống. Tâm hồn bạn khao khát chân trời mới và ý nghĩa sống. Điều nên tập: tìm sự bình yên ngay nơi mình đang ở.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.10",
+   "key": "western.house.moon.10",
+   "title": "Mặt Trăng ở nhà 10",
+   "summary": "Cảm xúc của bạn gắn với vai trò xã hội và hình ảnh trước mọi người.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 10 là sự nghiệp, danh tiếng và vai trò xã hội. Cảm xúc của bạn gắn với vai trò xã hội và hình ảnh trước mọi người. Điều nên tập: tách giá trị bản thân khỏi lời đánh giá của người khác.",
+   "tone": "supportive",
+   "labels": [
+    "responsible",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.11",
+   "key": "western.house.moon.11",
+   "title": "Mặt Trăng ở nhà 11",
+   "summary": "Bạn thấy an toàn khi có bạn bè và cộng đồng bên cạnh.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 11 là bạn bè, cộng đồng và ước mơ dài hạn. Bạn thấy an toàn khi có bạn bè và cộng đồng bên cạnh. Điều nên tập: dành thời gian cho cảm xúc của riêng mình.",
+   "tone": "supportive",
+   "labels": [
+    "sociable",
+    "caring"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.moon.12",
+   "key": "western.house.moon.12",
+   "title": "Mặt Trăng ở nhà 12",
+   "summary": "Bạn có thế giới nội tâm phong phú, cần thời gian ở một mình.",
+   "detail": "Mặt Trăng trong một nhà cho biết nơi bạn cần cảm giác an toàn và dễ xúc động. Nhà 12 là thế giới nội tâm, sự tĩnh lặng và những gì diễn ra phía sau hậu trường. Bạn có thế giới nội tâm phong phú, cần thời gian ở một mình. Điều nên tập: nói ra nhu cầu thay vì chờ người khác đoán.",
+   "tone": "supportive",
+   "labels": [
+    "reserved",
+    "intuitive",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.1",
+   "key": "western.house.mercury.1",
+   "title": "Sao Thủy ở nhà 1",
+   "summary": "Bạn nhanh nhạy, hoạt ngôn, nghĩ gì dễ thể hiện ra ngay.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 1 là bản thân, ngoại hình và cách bạn bắt đầu mọi việc. Bạn nhanh nhạy, hoạt ngôn, nghĩ gì dễ thể hiện ra ngay. Điều nên tập: dừng lại một nhịp trước khi nói.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "learning"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.2",
+   "key": "western.house.mercury.2",
+   "title": "Sao Thủy ở nhà 2",
+   "summary": "Bạn suy nghĩ thực tế, giỏi đánh giá giá trị và nguồn lực.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 2 là giá trị bản thân, tài năng và cách bạn tạo ra nguồn lực. Bạn suy nghĩ thực tế, giỏi đánh giá giá trị và nguồn lực. Điều nên tập: cởi mở với ý tưởng chưa có lợi ích ngay.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "analytical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.3",
+   "key": "western.house.mercury.3",
+   "title": "Sao Thủy ở nhà 3",
+   "summary": "Bạn có trí óc lanh lợi, thích đọc, viết và trao đổi.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 3 là giao tiếp, học tập, anh chị em và môi trường quanh bạn. Bạn có trí óc lanh lợi, thích đọc, viết và trao đổi. Điều nên tập: đi sâu vào một chủ đề thay vì lướt qua nhiều.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.4",
+   "key": "western.house.mercury.4",
+   "title": "Sao Thủy ở nhà 4",
+   "summary": "Bạn hay nghĩ về gia đình, ký ức và cội nguồn.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 4 là gia đình, gốc rễ và mái ấm. Bạn hay nghĩ về gia đình, ký ức và cội nguồn. Điều nên tập: nói ra suy nghĩ với người thân thay vì giữ trong lòng.",
+   "tone": "supportive",
+   "labels": [
+    "reserved",
+    "caring"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.5",
+   "key": "western.house.mercury.5",
+   "title": "Sao Thủy ở nhà 5",
+   "summary": "Bạn có lối nghĩ sáng tạo, hài hước, giỏi kể chuyện.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 5 là sáng tạo, niềm vui, tình yêu lãng mạn và con trẻ. Bạn có lối nghĩ sáng tạo, hài hước, giỏi kể chuyện. Điều nên tập: biến ý tưởng vui thành sản phẩm thật.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.6",
+   "key": "western.house.mercury.6",
+   "title": "Sao Thủy ở nhà 6",
+   "summary": "Bạn giỏi phân tích, sắp xếp và giải quyết vấn đề thực tế.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 6 là công việc hằng ngày, thói quen và sự giúp đỡ. Bạn giỏi phân tích, sắp xếp và giải quyết vấn đề thực tế. Điều nên tập: đừng để những lo lắng nhỏ chiếm hết tâm trí.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "practical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.7",
+   "key": "western.house.mercury.7",
+   "title": "Sao Thủy ở nhà 7",
+   "summary": "Bạn suy nghĩ rõ nhất khi được trao đổi với người khác.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 7 là đối tác, hôn nhân và những mối quan hệ một với một. Bạn suy nghĩ rõ nhất khi được trao đổi với người khác. Điều nên tập: tin vào kết luận của chính mình.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.8",
+   "key": "western.house.mercury.8",
+   "title": "Sao Thủy ở nhà 8",
+   "summary": "Bạn có trí óc sâu sắc, thích nghiên cứu và tìm hiểu điều bí ẩn.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 8 là sự gắn bó sâu sắc, nguồn lực chung và sự thay đổi bên trong. Bạn có trí óc sâu sắc, thích nghiên cứu và tìm hiểu điều bí ẩn. Điều nên tập: chia sẻ điều mình phát hiện thay vì giữ kín.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "intuitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.9",
+   "key": "western.house.mercury.9",
+   "title": "Sao Thủy ở nhà 9",
+   "summary": "Bạn thích ý tưởng lớn, triết lý, ngoại ngữ và học ở xa.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 9 là học vấn cao, đi xa, niềm tin và triết lý sống. Bạn thích ý tưởng lớn, triết lý, ngoại ngữ và học ở xa. Điều nên tập: kiểm chứng chi tiết trước khi khẳng định.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.10",
+   "key": "western.house.mercury.10",
+   "title": "Sao Thủy ở nhà 10",
+   "summary": "Tư duy và khả năng truyền đạt là điểm mạnh trong sự nghiệp của bạn.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 10 là sự nghiệp, danh tiếng và vai trò xã hội. Tư duy và khả năng truyền đạt là điểm mạnh trong sự nghiệp của bạn. Điều nên tập: nói rõ điều mình làm được, khiêm tốn mà không giấu.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.11",
+   "key": "western.house.mercury.11",
+   "title": "Sao Thủy ở nhà 11",
+   "summary": "Bạn có nhiều ý tưởng cho cộng đồng, thích trao đổi trong nhóm.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 11 là bạn bè, cộng đồng và ước mơ dài hạn. Bạn có nhiều ý tưởng cho cộng đồng, thích trao đổi trong nhóm. Điều nên tập: biến bàn luận thành kế hoạch hành động.",
+   "tone": "supportive",
+   "labels": [
+    "sociable",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mercury.12",
+   "key": "western.house.mercury.12",
+   "title": "Sao Thủy ở nhà 12",
+   "summary": "Bạn suy nghĩ nhiều trong lặng lẽ, trực giác tốt.",
+   "detail": "Sao Thủy trong một nhà cho biết lĩnh vực bạn hay suy nghĩ và nói đến nhiều nhất. Nhà 12 là thế giới nội tâm, sự tĩnh lặng và những gì diễn ra phía sau hậu trường. Bạn suy nghĩ nhiều trong lặng lẽ, trực giác tốt. Điều nên tập: ghi lại ý tưởng để chúng không trôi đi.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "reserved"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.1",
+   "key": "western.house.venus.1",
+   "title": "Sao Kim ở nhà 1",
+   "summary": "Bạn có nét duyên tự nhiên, dễ được yêu mến.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 1 là bản thân, ngoại hình và cách bạn bắt đầu mọi việc. Bạn có nét duyên tự nhiên, dễ được yêu mến. Điều nên tập: để người khác quý bạn vì con người thật, không chỉ vì vẻ ngoài.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.2",
+   "key": "western.house.venus.2",
+   "title": "Sao Kim ở nhà 2",
+   "summary": "Bạn trân trọng cái đẹp, sự thoải mái và những giá trị bền lâu.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 2 là giá trị bản thân, tài năng và cách bạn tạo ra nguồn lực. Bạn trân trọng cái đẹp, sự thoải mái và những giá trị bền lâu. Điều nên tập: chi tiêu theo giá trị thật thay vì cảm hứng.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.3",
+   "key": "western.house.venus.3",
+   "title": "Sao Kim ở nhà 3",
+   "summary": "Lời nói của bạn nhẹ nhàng, dễ tạo thiện cảm.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 3 là giao tiếp, học tập, anh chị em và môi trường quanh bạn. Lời nói của bạn nhẹ nhàng, dễ tạo thiện cảm. Điều nên tập: nói thật cả khi điều đó không dễ nghe.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.4",
+   "key": "western.house.venus.4",
+   "title": "Sao Kim ở nhà 4",
+   "summary": "Bạn yêu một mái ấm đẹp, êm và gắn bó với người thân.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 4 là gia đình, gốc rễ và mái ấm. Bạn yêu một mái ấm đẹp, êm và gắn bó với người thân. Điều nên tập: mở lòng với người ngoài vòng gia đình.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.5",
+   "key": "western.house.venus.5",
+   "title": "Sao Kim ở nhà 5",
+   "summary": "Bạn yêu lãng mạn, giàu cảm hứng nghệ thuật và niềm vui.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 5 là sáng tạo, niềm vui, tình yêu lãng mạn và con trẻ. Bạn yêu lãng mạn, giàu cảm hứng nghệ thuật và niềm vui. Điều nên tập: giữ sự lãng mạn trong những việc nhỏ hằng ngày.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.6",
+   "key": "western.house.venus.6",
+   "title": "Sao Kim ở nhà 6",
+   "summary": "Bạn tạo không khí dễ chịu nơi làm việc, thích công việc gọn gàng và đẹp.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 6 là công việc hằng ngày, thói quen và sự giúp đỡ. Bạn tạo không khí dễ chịu nơi làm việc, thích công việc gọn gàng và đẹp. Điều nên tập: nói ra khi khối lượng việc quá sức.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "practical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.7",
+   "key": "western.house.venus.7",
+   "title": "Sao Kim ở nhà 7",
+   "summary": "Quan hệ đối tác và hôn nhân là nơi bạn thấy hạnh phúc nhất.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 7 là đối tác, hôn nhân và những mối quan hệ một với một. Quan hệ đối tác và hôn nhân là nơi bạn thấy hạnh phúc nhất. Điều nên tập: giữ sở thích và bạn bè riêng trong một mối quan hệ.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.8",
+   "key": "western.house.venus.8",
+   "title": "Sao Kim ở nhà 8",
+   "summary": "Bạn yêu sâu, cần sự gắn bó trọn vẹn và tin tưởng.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 8 là sự gắn bó sâu sắc, nguồn lực chung và sự thay đổi bên trong. Bạn yêu sâu, cần sự gắn bó trọn vẹn và tin tưởng. Điều nên tập: cho người kia không gian riêng.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.9",
+   "key": "western.house.venus.9",
+   "title": "Sao Kim ở nhà 9",
+   "summary": "Bạn bị cuốn hút bởi văn hoá xa, người khác biệt và những chuyến đi.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 9 là học vấn cao, đi xa, niềm tin và triết lý sống. Bạn bị cuốn hút bởi văn hoá xa, người khác biệt và những chuyến đi. Điều nên tập: trân trọng cả những người ở gần bên.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.10",
+   "key": "western.house.venus.10",
+   "title": "Sao Kim ở nhà 10",
+   "summary": "Bạn hợp công việc gắn với cái đẹp, ngoại giao hoặc con người.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 10 là sự nghiệp, danh tiếng và vai trò xã hội. Bạn hợp công việc gắn với cái đẹp, ngoại giao hoặc con người. Điều nên tập: để người khác quý bạn nhờ năng lực, không chỉ nhờ sự dễ mến.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.11",
+   "key": "western.house.venus.11",
+   "title": "Sao Kim ở nhà 11",
+   "summary": "Bạn có nhiều bạn tốt, tình bạn mang lại nhiều niềm vui.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 11 là bạn bè, cộng đồng và ước mơ dài hạn. Bạn có nhiều bạn tốt, tình bạn mang lại nhiều niềm vui. Điều nên tập: dành thời gian sâu cho vài người bạn thân.",
+   "tone": "supportive",
+   "labels": [
+    "sociable",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.venus.12",
+   "key": "western.house.venus.12",
+   "title": "Sao Kim ở nhà 12",
+   "summary": "Bạn yêu thầm lặng, giàu lòng trắc ẩn.",
+   "detail": "Sao Kim trong một nhà cho biết nơi bạn tìm thấy niềm vui, cái đẹp và sự hoà hợp. Nhà 12 là thế giới nội tâm, sự tĩnh lặng và những gì diễn ra phía sau hậu trường. Bạn yêu thầm lặng, giàu lòng trắc ẩn. Điều nên tập: nói ra tình cảm thay vì chỉ giữ trong lòng.",
+   "tone": "supportive",
+   "labels": [
+    "sensitive",
+    "reserved"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.1",
+   "key": "western.house.mars.1",
+   "title": "Sao Hỏa ở nhà 1",
+   "summary": "Bạn hành động nhanh, thẳng thắn, đầy năng lượng.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 1 là bản thân, ngoại hình và cách bạn bắt đầu mọi việc. Bạn hành động nhanh, thẳng thắn, đầy năng lượng. Điều nên tập: đếm đến mười trước khi phản ứng.",
+   "tone": "supportive",
+   "labels": [
+    "independent",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.2",
+   "key": "western.house.mars.2",
+   "title": "Sao Hỏa ở nhà 2",
+   "summary": "Bạn làm việc chăm chỉ để tạo ra nguồn lực của riêng mình.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 2 là giá trị bản thân, tài năng và cách bạn tạo ra nguồn lực. Bạn làm việc chăm chỉ để tạo ra nguồn lực của riêng mình. Điều nên tập: kiên nhẫn với kết quả lâu dài.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "practical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.3",
+   "key": "western.house.mars.3",
+   "title": "Sao Hỏa ở nhà 3",
+   "summary": "Bạn tranh luận sắc bén, nghĩ nhanh, nói nhanh.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 3 là giao tiếp, học tập, anh chị em và môi trường quanh bạn. Bạn tranh luận sắc bén, nghĩ nhanh, nói nhanh. Điều nên tập: tranh luận để hiểu nhau, không để thắng.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "independent"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.4",
+   "key": "western.house.mars.4",
+   "title": "Sao Hỏa ở nhà 4",
+   "summary": "Năng lượng của bạn dồn vào gia đình và nơi ở.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 4 là gia đình, gốc rễ và mái ấm. Năng lượng của bạn dồn vào gia đình và nơi ở. Điều nên tập: giải quyết căng thẳng trong nhà bằng đối thoại bình tĩnh.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.5",
+   "key": "western.house.mars.5",
+   "title": "Sao Hỏa ở nhà 5",
+   "summary": "Bạn đam mê, thích thử thách, thể thao và sáng tạo táo bạo.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 5 là sáng tạo, niềm vui, tình yêu lãng mạn và con trẻ. Bạn đam mê, thích thử thách, thể thao và sáng tạo táo bạo. Điều nên tập: chơi hết mình mà vẫn biết giới hạn.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "creative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.6",
+   "key": "western.house.mars.6",
+   "title": "Sao Hỏa ở nhà 6",
+   "summary": "Bạn làm việc hăng say, hiệu quả, thích giải quyết việc ngay.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 6 là công việc hằng ngày, thói quen và sự giúp đỡ. Bạn làm việc hăng say, hiệu quả, thích giải quyết việc ngay. Điều nên tập: nghỉ đúng lúc để giữ sức bền.",
+   "tone": "supportive",
+   "labels": [
+    "responsible",
+    "practical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.7",
+   "key": "western.house.mars.7",
+   "title": "Sao Hỏa ở nhà 7",
+   "summary": "Bạn thích người đồng hành mạnh mẽ, quan hệ có lúc sôi nổi.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 7 là đối tác, hôn nhân và những mối quan hệ một với một. Bạn thích người đồng hành mạnh mẽ, quan hệ có lúc sôi nổi. Điều nên tập: biến khác biệt thành sự hợp sức.",
+   "tone": "supportive",
+   "labels": [
+    "cooperative",
+    "independent"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.8",
+   "key": "western.house.mars.8",
+   "title": "Sao Hỏa ở nhà 8",
+   "summary": "Bạn có ý chí mạnh, dám đối diện chuyện khó và thay đổi sâu.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 8 là sự gắn bó sâu sắc, nguồn lực chung và sự thay đổi bên trong. Bạn có ý chí mạnh, dám đối diện chuyện khó và thay đổi sâu. Điều nên tập: dùng sức mạnh để bảo vệ, không để kiểm soát.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "intuitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.9",
+   "key": "western.house.mars.9",
+   "title": "Sao Hỏa ở nhà 9",
+   "summary": "Bạn hăng hái theo đuổi niềm tin, thích phiêu lưu và học hỏi.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 9 là học vấn cao, đi xa, niềm tin và triết lý sống. Bạn hăng hái theo đuổi niềm tin, thích phiêu lưu và học hỏi. Điều nên tập: tôn trọng niềm tin khác với mình.",
+   "tone": "supportive",
+   "labels": [
+    "adventurous",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.10",
+   "key": "western.house.mars.10",
+   "title": "Sao Hỏa ở nhà 10",
+   "summary": "Bạn có tham vọng sự nghiệp mạnh, muốn tự mình lên đến đỉnh.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 10 là sự nghiệp, danh tiếng và vai trò xã hội. Bạn có tham vọng sự nghiệp mạnh, muốn tự mình lên đến đỉnh. Điều nên tập: hợp tác với cấp trên thay vì đối đầu.",
+   "tone": "supportive",
+   "labels": [
+    "ambitious",
+    "leader"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.11",
+   "key": "western.house.mars.11",
+   "title": "Sao Hỏa ở nhà 11",
+   "summary": "Bạn hăng hái vì mục tiêu chung, dễ đứng ra dẫn dắt nhóm.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 11 là bạn bè, cộng đồng và ước mơ dài hạn. Bạn hăng hái vì mục tiêu chung, dễ đứng ra dẫn dắt nhóm. Điều nên tập: lắng nghe ý kiến trái chiều trong nhóm.",
+   "tone": "supportive",
+   "labels": [
+    "leader",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.house.mars.12",
+   "key": "western.house.mars.12",
+   "title": "Sao Hỏa ở nhà 12",
+   "summary": "Bạn hành động lặng lẽ, có sức mạnh tiềm ẩn.",
+   "detail": "Sao Hỏa trong một nhà cho biết nơi bạn dồn năng lượng và dễ nóng lên nhất. Nhà 12 là thế giới nội tâm, sự tĩnh lặng và những gì diễn ra phía sau hậu trường. Bạn hành động lặng lẽ, có sức mạnh tiềm ẩn. Điều nên tập: nói rõ khi mình không đồng ý thay vì im lặng.",
+   "tone": "supportive",
+   "labels": [
+    "reserved",
+    "intuitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.moon.conjunction",
+   "key": "western.aspect.sun.moon.conjunction",
+   "title": "Mặt Trời hợp Mặt Trăng",
+   "summary": "Ý muốn và cảm xúc của bạn thường cùng một hướng.",
+   "detail": "Góc hợp (0°) hoà hai năng lượng làm một, mạnh lên cả điểm tốt lẫn điểm khó. Ở đây là Mặt Trời (ý chí, bản thân) và Mặt Trăng (cảm xúc, nhu cầu). Ý muốn và cảm xúc của bạn thường cùng một hướng. Điều nên tập: nhìn thêm từ góc của người khác.",
+   "tone": "neutral",
+   "labels": [
+    "independent",
+    "steady"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.moon.opposition",
+   "key": "western.aspect.sun.moon.opposition",
+   "title": "Mặt Trời đối Mặt Trăng",
+   "summary": "Bạn hay giằng co giữa điều mình muốn và điều mình cần.",
+   "detail": "Góc đối (180°) đặt hai năng lượng ở hai đầu; bạn trưởng thành khi cân bằng được chúng. Ở đây là Mặt Trời (ý chí, bản thân) và Mặt Trăng (cảm xúc, nhu cầu). Bạn hay giằng co giữa điều mình muốn và điều mình cần. Điều nên tập: cho cả lý trí và cảm xúc cùng có tiếng nói.",
+   "tone": "challenge",
+   "labels": [
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.moon.trine",
+   "key": "western.aspect.sun.moon.trine",
+   "title": "Mặt Trời tam hợp Mặt Trăng",
+   "summary": "Bạn khá hài hoà bên trong, dễ thấy thoải mái với chính mình.",
+   "detail": "Góc tam hợp (120°) cho hai năng lượng chảy thuận, đến tự nhiên như một năng khiếu. Ở đây là Mặt Trời (ý chí, bản thân) và Mặt Trăng (cảm xúc, nhu cầu). Bạn khá hài hoà bên trong, dễ thấy thoải mái với chính mình. Điều nên tập: dùng sự bình ổn đó để thử thách bản thân nhiều hơn.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "steady"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.moon.square",
+   "key": "western.aspect.sun.moon.square",
+   "title": "Mặt Trời vuông Mặt Trăng",
+   "summary": "Bên trong bạn có lực kéo giữa mục tiêu và nhu cầu cảm xúc, và đó cũng là động lực.",
+   "detail": "Góc vuông (90°) tạo căng thẳng giữa hai năng lượng; chính nó thúc bạn hành động và lớn lên. Ở đây là Mặt Trời (ý chí, bản thân) và Mặt Trăng (cảm xúc, nhu cầu). Bên trong bạn có lực kéo giữa mục tiêu và nhu cầu cảm xúc, và đó cũng là động lực. Điều nên tập: nghỉ ngơi đúng lúc thay vì gồng lên.",
+   "tone": "challenge",
+   "labels": [
+    "ambitious",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.moon.sextile",
+   "key": "western.aspect.sun.moon.sextile",
+   "title": "Mặt Trời lục hợp Mặt Trăng",
+   "summary": "Bạn dễ phối hợp lý trí và cảm xúc khi chủ động.",
+   "detail": "Góc lục hợp (60°) mở ra cơ hội giữa hai năng lượng khi bạn chủ động dùng nó. Ở đây là Mặt Trời (ý chí, bản thân) và Mặt Trăng (cảm xúc, nhu cầu). Bạn dễ phối hợp lý trí và cảm xúc khi chủ động. Điều nên tập: lắng nghe cảm xúc như một nguồn thông tin.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.mercury.conjunction",
+   "key": "western.aspect.sun.mercury.conjunction",
+   "title": "Mặt Trời hợp Sao Thủy",
+   "summary": "Suy nghĩ của bạn gắn chặt với bản sắc, bạn nói điều mình tin.",
+   "detail": "Góc hợp (0°) hoà hai năng lượng làm một, mạnh lên cả điểm tốt lẫn điểm khó. Ở đây là Mặt Trời (ý chí, bản thân) và Sao Thủy (suy nghĩ, lời nói). Suy nghĩ của bạn gắn chặt với bản sắc, bạn nói điều mình tin. Điều nên tập: nghe ý kiến trái chiều mà không thấy bị công kích.",
+   "tone": "neutral",
+   "labels": [
+    "expressive",
+    "analytical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.venus.conjunction",
+   "key": "western.aspect.sun.venus.conjunction",
+   "title": "Mặt Trời hợp Sao Kim",
+   "summary": "Bạn có sự duyên dáng tự nhiên và yêu cái đẹp.",
+   "detail": "Góc hợp (0°) hoà hai năng lượng làm một, mạnh lên cả điểm tốt lẫn điểm khó. Ở đây là Mặt Trời (ý chí, bản thân) và Sao Kim (tình cảm, cái đẹp). Bạn có sự duyên dáng tự nhiên và yêu cái đẹp. Điều nên tập: dám nói \"không\" dù sợ mất lòng.",
+   "tone": "neutral",
+   "labels": [
+    "harmonious",
+    "creative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.mars.conjunction",
+   "key": "western.aspect.sun.mars.conjunction",
+   "title": "Mặt Trời hợp Sao Hỏa",
+   "summary": "Bạn nhiều năng lượng, dám làm và thích cạnh tranh.",
+   "detail": "Góc hợp (0°) hoà hai năng lượng làm một, mạnh lên cả điểm tốt lẫn điểm khó. Ở đây là Mặt Trời (ý chí, bản thân) và Sao Hỏa (hành động, ý chí). Bạn nhiều năng lượng, dám làm và thích cạnh tranh. Điều nên tập: dùng năng lượng cho mục tiêu thay vì cho tranh cãi.",
+   "tone": "neutral",
+   "labels": [
+    "independent",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.mars.opposition",
+   "key": "western.aspect.sun.mars.opposition",
+   "title": "Mặt Trời đối Sao Hỏa",
+   "summary": "Bạn hay gặp người hoặc tình huống thử thách ý chí của mình.",
+   "detail": "Góc đối (180°) đặt hai năng lượng ở hai đầu; bạn trưởng thành khi cân bằng được chúng. Ở đây là Mặt Trời (ý chí, bản thân) và Sao Hỏa (hành động, ý chí). Bạn hay gặp người hoặc tình huống thử thách ý chí của mình. Điều nên tập: xem đối thủ như người giúp bạn mạnh hơn.",
+   "tone": "challenge",
+   "labels": [
+    "independent"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.mars.trine",
+   "key": "western.aspect.sun.mars.trine",
+   "title": "Mặt Trời tam hợp Sao Hỏa",
+   "summary": "Bạn hành động tự tin, bền sức và làm việc hiệu quả.",
+   "detail": "Góc tam hợp (120°) cho hai năng lượng chảy thuận, đến tự nhiên như một năng khiếu. Ở đây là Mặt Trời (ý chí, bản thân) và Sao Hỏa (hành động, ý chí). Bạn hành động tự tin, bền sức và làm việc hiệu quả. Điều nên tập: đặt mục tiêu đủ lớn để không thấy nhàm.",
+   "tone": "supportive",
+   "labels": [
+    "leader",
+    "ambitious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.mars.square",
+   "key": "western.aspect.sun.mars.square",
+   "title": "Mặt Trời vuông Sao Hỏa",
+   "summary": "Bạn có động lực mạnh nhưng dễ nôn nóng.",
+   "detail": "Góc vuông (90°) tạo căng thẳng giữa hai năng lượng; chính nó thúc bạn hành động và lớn lên. Ở đây là Mặt Trời (ý chí, bản thân) và Sao Hỏa (hành động, ý chí). Bạn có động lực mạnh nhưng dễ nôn nóng. Điều nên tập: chuyển sự bực bội thành vận động hoặc công việc.",
+   "tone": "challenge",
+   "labels": [
+    "ambitious",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.sun.mars.sextile",
+   "key": "western.aspect.sun.mars.sextile",
+   "title": "Mặt Trời lục hợp Sao Hỏa",
+   "summary": "Bạn biết nắm cơ hội và hành động đúng lúc.",
+   "detail": "Góc lục hợp (60°) mở ra cơ hội giữa hai năng lượng khi bạn chủ động dùng nó. Ở đây là Mặt Trời (ý chí, bản thân) và Sao Hỏa (hành động, ý chí). Bạn biết nắm cơ hội và hành động đúng lúc. Điều nên tập: bắt tay vào việc ngay khi thấy cơ hội.",
+   "tone": "supportive",
+   "labels": [
+    "leader"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.mercury.conjunction",
+   "key": "western.aspect.moon.mercury.conjunction",
+   "title": "Mặt Trăng hợp Sao Thủy",
+   "summary": "Bạn nghĩ bằng cảm xúc và nói ra cảm xúc khá dễ.",
+   "detail": "Góc hợp (0°) hoà hai năng lượng làm một, mạnh lên cả điểm tốt lẫn điểm khó. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Thủy (suy nghĩ, lời nói). Bạn nghĩ bằng cảm xúc và nói ra cảm xúc khá dễ. Điều nên tập: tách sự việc khỏi cảm xúc khi cần quyết định.",
+   "tone": "neutral",
+   "labels": [
+    "expressive",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.mercury.opposition",
+   "key": "western.aspect.moon.mercury.opposition",
+   "title": "Mặt Trăng đối Sao Thủy",
+   "summary": "Lý trí và cảm xúc của bạn đôi khi nói hai điều khác nhau.",
+   "detail": "Góc đối (180°) đặt hai năng lượng ở hai đầu; bạn trưởng thành khi cân bằng được chúng. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Thủy (suy nghĩ, lời nói). Lý trí và cảm xúc của bạn đôi khi nói hai điều khác nhau. Điều nên tập: cho cả hai thời gian trước khi chọn.",
+   "tone": "challenge",
+   "labels": [
+    "sensitive",
+    "analytical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.mercury.trine",
+   "key": "western.aspect.moon.mercury.trine",
+   "title": "Mặt Trăng tam hợp Sao Thủy",
+   "summary": "Bạn hiểu và diễn đạt cảm xúc mạch lạc, dễ đồng cảm.",
+   "detail": "Góc tam hợp (120°) cho hai năng lượng chảy thuận, đến tự nhiên như một năng khiếu. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Thủy (suy nghĩ, lời nói). Bạn hiểu và diễn đạt cảm xúc mạch lạc, dễ đồng cảm. Điều nên tập: dùng khả năng này để lắng nghe và hoà giải.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.mercury.square",
+   "key": "western.aspect.moon.mercury.square",
+   "title": "Mặt Trăng vuông Sao Thủy",
+   "summary": "Bạn hay suy nghĩ nhiều khi cảm xúc dâng lên.",
+   "detail": "Góc vuông (90°) tạo căng thẳng giữa hai năng lượng; chính nó thúc bạn hành động và lớn lên. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Thủy (suy nghĩ, lời nói). Bạn hay suy nghĩ nhiều khi cảm xúc dâng lên. Điều nên tập: viết ra hoặc vận động cho đầu óc nhẹ đi.",
+   "tone": "challenge",
+   "labels": [
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.mercury.sextile",
+   "key": "western.aspect.moon.mercury.sextile",
+   "title": "Mặt Trăng lục hợp Sao Thủy",
+   "summary": "Bạn có trí nhớ cảm xúc tốt và lời nói ân cần.",
+   "detail": "Góc lục hợp (60°) mở ra cơ hội giữa hai năng lượng khi bạn chủ động dùng nó. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Thủy (suy nghĩ, lời nói). Bạn có trí nhớ cảm xúc tốt và lời nói ân cần. Điều nên tập: chủ động hỏi han những người quanh mình.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.venus.conjunction",
+   "key": "western.aspect.moon.venus.conjunction",
+   "title": "Mặt Trăng hợp Sao Kim",
+   "summary": "Bạn dịu dàng, giàu tình cảm và cần sự hài hoà.",
+   "detail": "Góc hợp (0°) hoà hai năng lượng làm một, mạnh lên cả điểm tốt lẫn điểm khó. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Kim (tình cảm, cái đẹp). Bạn dịu dàng, giàu tình cảm và cần sự hài hoà. Điều nên tập: nói ra điều chưa vừa ý thay vì nhịn.",
+   "tone": "neutral",
+   "labels": [
+    "caring",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.venus.opposition",
+   "key": "western.aspect.moon.venus.opposition",
+   "title": "Mặt Trăng đối Sao Kim",
+   "summary": "Bạn có lúc giằng co giữa nhu cầu được chăm sóc và mong muốn làm vừa lòng người khác.",
+   "detail": "Góc đối (180°) đặt hai năng lượng ở hai đầu; bạn trưởng thành khi cân bằng được chúng. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Kim (tình cảm, cái đẹp). Bạn có lúc giằng co giữa nhu cầu được chăm sóc và mong muốn làm vừa lòng người khác. Điều nên tập: chăm lo nhu cầu của mình trước.",
+   "tone": "challenge",
+   "labels": [
+    "sensitive",
+    "cooperative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.venus.trine",
+   "key": "western.aspect.moon.venus.trine",
+   "title": "Mặt Trăng tam hợp Sao Kim",
+   "summary": "Bạn dễ mến, ấm áp, biết tạo không khí dễ chịu.",
+   "detail": "Góc tam hợp (120°) cho hai năng lượng chảy thuận, đến tự nhiên như một năng khiếu. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Kim (tình cảm, cái đẹp). Bạn dễ mến, ấm áp, biết tạo không khí dễ chịu. Điều nên tập: dùng sự ấm áp đó để kết nối sâu hơn.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.venus.square",
+   "key": "western.aspect.moon.venus.square",
+   "title": "Mặt Trăng vuông Sao Kim",
+   "summary": "Khi buồn, bạn dễ tìm niềm vui ở bên ngoài để quên đi.",
+   "detail": "Góc vuông (90°) tạo căng thẳng giữa hai năng lượng; chính nó thúc bạn hành động và lớn lên. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Kim (tình cảm, cái đẹp). Khi buồn, bạn dễ tìm niềm vui ở bên ngoài để quên đi. Điều nên tập: tìm những cách tự an ủi lành mạnh.",
+   "tone": "challenge",
+   "labels": [
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.venus.sextile",
+   "key": "western.aspect.moon.venus.sextile",
+   "title": "Mặt Trăng lục hợp Sao Kim",
+   "summary": "Bạn biết cách làm người khác thấy thoải mái.",
+   "detail": "Góc lục hợp (60°) mở ra cơ hội giữa hai năng lượng khi bạn chủ động dùng nó. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Kim (tình cảm, cái đẹp). Bạn biết cách làm người khác thấy thoải mái. Điều nên tập: chủ động hẹn gặp những người bạn quý.",
+   "tone": "supportive",
+   "labels": [
+    "sociable",
+    "caring"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.mars.conjunction",
+   "key": "western.aspect.moon.mars.conjunction",
+   "title": "Mặt Trăng hợp Sao Hỏa",
+   "summary": "Cảm xúc của bạn mạnh và bộc lộ nhanh.",
+   "detail": "Góc hợp (0°) hoà hai năng lượng làm một, mạnh lên cả điểm tốt lẫn điểm khó. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Hỏa (hành động, ý chí). Cảm xúc của bạn mạnh và bộc lộ nhanh. Điều nên tập: đếm đến mười khi nóng giận.",
+   "tone": "neutral",
+   "labels": [
+    "expressive",
+    "independent"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.mars.opposition",
+   "key": "western.aspect.moon.mars.opposition",
+   "title": "Mặt Trăng đối Sao Hỏa",
+   "summary": "Bạn hay phản ứng mạnh khi cảm xúc bị thách thức.",
+   "detail": "Góc đối (180°) đặt hai năng lượng ở hai đầu; bạn trưởng thành khi cân bằng được chúng. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Hỏa (hành động, ý chí). Bạn hay phản ứng mạnh khi cảm xúc bị thách thức. Điều nên tập: nói điều mình cần thay vì phản công.",
+   "tone": "challenge",
+   "labels": [
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.mars.trine",
+   "key": "western.aspect.moon.mars.trine",
+   "title": "Mặt Trăng tam hợp Sao Hỏa",
+   "summary": "Bạn can đảm về cảm xúc, dám bảo vệ người mình thương.",
+   "detail": "Góc tam hợp (120°) cho hai năng lượng chảy thuận, đến tự nhiên như một năng khiếu. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Hỏa (hành động, ý chí). Bạn can đảm về cảm xúc, dám bảo vệ người mình thương. Điều nên tập: dùng sự dũng cảm đó cho những cuộc trò chuyện khó.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.mars.square",
+   "key": "western.aspect.moon.mars.square",
+   "title": "Mặt Trăng vuông Sao Hỏa",
+   "summary": "Bạn dễ nóng lên khi cảm xúc bị chạm, nhưng cũng rất kiên cường.",
+   "detail": "Góc vuông (90°) tạo căng thẳng giữa hai năng lượng; chính nó thúc bạn hành động và lớn lên. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Hỏa (hành động, ý chí). Bạn dễ nóng lên khi cảm xúc bị chạm, nhưng cũng rất kiên cường. Điều nên tập: chuyển năng lượng cảm xúc thành vận động.",
+   "tone": "challenge",
+   "labels": [
+    "steady",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.moon.mars.sextile",
+   "key": "western.aspect.moon.mars.sextile",
+   "title": "Mặt Trăng lục hợp Sao Hỏa",
+   "summary": "Bạn biết biến cảm xúc thành hành động có ích.",
+   "detail": "Góc lục hợp (60°) mở ra cơ hội giữa hai năng lượng khi bạn chủ động dùng nó. Ở đây là Mặt Trăng (cảm xúc, nhu cầu) và Sao Hỏa (hành động, ý chí). Bạn biết biến cảm xúc thành hành động có ích. Điều nên tập: ra tay khi thấy người khác cần giúp.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "practical"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.mercury.venus.conjunction",
+   "key": "western.aspect.mercury.venus.conjunction",
+   "title": "Sao Thủy hợp Sao Kim",
+   "summary": "Bạn nói năng duyên dáng, có khiếu ngôn từ và nghệ thuật.",
+   "detail": "Góc hợp (0°) hoà hai năng lượng làm một, mạnh lên cả điểm tốt lẫn điểm khó. Ở đây là Sao Thủy (suy nghĩ, lời nói) và Sao Kim (tình cảm, cái đẹp). Bạn nói năng duyên dáng, có khiếu ngôn từ và nghệ thuật. Điều nên tập: nói thật dù điều đó khó nghe.",
+   "tone": "neutral",
+   "labels": [
+    "expressive",
+    "creative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.mercury.venus.sextile",
+   "key": "western.aspect.mercury.venus.sextile",
+   "title": "Sao Thủy lục hợp Sao Kim",
+   "summary": "Bạn giỏi ngoại giao, biết chọn lời hợp lòng người.",
+   "detail": "Góc lục hợp (60°) mở ra cơ hội giữa hai năng lượng khi bạn chủ động dùng nó. Ở đây là Sao Thủy (suy nghĩ, lời nói) và Sao Kim (tình cảm, cái đẹp). Bạn giỏi ngoại giao, biết chọn lời hợp lòng người. Điều nên tập: dùng lời nói để kết nối và hoà giải.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "sociable"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.mercury.mars.conjunction",
+   "key": "western.aspect.mercury.mars.conjunction",
+   "title": "Sao Thủy hợp Sao Hỏa",
+   "summary": "Bạn nghĩ nhanh, nói thẳng, thích tranh luận.",
+   "detail": "Góc hợp (0°) hoà hai năng lượng làm một, mạnh lên cả điểm tốt lẫn điểm khó. Ở đây là Sao Thủy (suy nghĩ, lời nói) và Sao Hỏa (hành động, ý chí). Bạn nghĩ nhanh, nói thẳng, thích tranh luận. Điều nên tập: nghe hết ý người khác trước khi phản bác.",
+   "tone": "neutral",
+   "labels": [
+    "expressive",
+    "independent"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.mercury.mars.opposition",
+   "key": "western.aspect.mercury.mars.opposition",
+   "title": "Sao Thủy đối Sao Hỏa",
+   "summary": "Bạn hay vướng tranh luận gay gắt với người khác quan điểm.",
+   "detail": "Góc đối (180°) đặt hai năng lượng ở hai đầu; bạn trưởng thành khi cân bằng được chúng. Ở đây là Sao Thủy (suy nghĩ, lời nói) và Sao Hỏa (hành động, ý chí). Bạn hay vướng tranh luận gay gắt với người khác quan điểm. Điều nên tập: tìm điểm chung trước điểm khác.",
+   "tone": "challenge",
+   "labels": [
+    "independent"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.mercury.mars.trine",
+   "key": "western.aspect.mercury.mars.trine",
+   "title": "Sao Thủy tam hợp Sao Hỏa",
+   "summary": "Tư duy của bạn sắc bén, quyết đoán và hiệu quả.",
+   "detail": "Góc tam hợp (120°) cho hai năng lượng chảy thuận, đến tự nhiên như một năng khiếu. Ở đây là Sao Thủy (suy nghĩ, lời nói) và Sao Hỏa (hành động, ý chí). Tư duy của bạn sắc bén, quyết đoán và hiệu quả. Điều nên tập: dùng sự sắc bén để giải quyết vấn đề chung.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "leader"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.mercury.mars.square",
+   "key": "western.aspect.mercury.mars.square",
+   "title": "Sao Thủy vuông Sao Hỏa",
+   "summary": "Lời nói của bạn có thể sắc hơn bạn nghĩ.",
+   "detail": "Góc vuông (90°) tạo căng thẳng giữa hai năng lượng; chính nó thúc bạn hành động và lớn lên. Ở đây là Sao Thủy (suy nghĩ, lời nói) và Sao Hỏa (hành động, ý chí). Lời nói của bạn có thể sắc hơn bạn nghĩ. Điều nên tập: dừng một nhịp trước khi trả lời lúc căng thẳng.",
+   "tone": "challenge",
+   "labels": [
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.mercury.mars.sextile",
+   "key": "western.aspect.mercury.mars.sextile",
+   "title": "Sao Thủy lục hợp Sao Hỏa",
+   "summary": "Bạn biết nói đúng lúc và giỏi thuyết phục.",
+   "detail": "Góc lục hợp (60°) mở ra cơ hội giữa hai năng lượng khi bạn chủ động dùng nó. Ở đây là Sao Thủy (suy nghĩ, lời nói) và Sao Hỏa (hành động, ý chí). Bạn biết nói đúng lúc và giỏi thuyết phục. Điều nên tập: chủ động trình bày ý tưởng của mình.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "leader"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.venus.mars.conjunction",
+   "key": "western.aspect.venus.mars.conjunction",
+   "title": "Sao Kim hợp Sao Hỏa",
+   "summary": "Bạn có sức hút mạnh, đam mê và lãng mạn.",
+   "detail": "Góc hợp (0°) hoà hai năng lượng làm một, mạnh lên cả điểm tốt lẫn điểm khó. Ở đây là Sao Kim (tình cảm, cái đẹp) và Sao Hỏa (hành động, ý chí). Bạn có sức hút mạnh, đam mê và lãng mạn. Điều nên tập: để tình cảm lớn lên từ từ.",
+   "tone": "neutral",
+   "labels": [
+    "expressive",
+    "creative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.venus.mars.opposition",
+   "key": "western.aspect.venus.mars.opposition",
+   "title": "Sao Kim đối Sao Hỏa",
+   "summary": "Bạn bị cuốn hút bởi người khác biệt; quan hệ có lúc nồng nhiệt, có lúc căng.",
+   "detail": "Góc đối (180°) đặt hai năng lượng ở hai đầu; bạn trưởng thành khi cân bằng được chúng. Ở đây là Sao Kim (tình cảm, cái đẹp) và Sao Hỏa (hành động, ý chí). Bạn bị cuốn hút bởi người khác biệt; quan hệ có lúc nồng nhiệt, có lúc căng. Điều nên tập: cân bằng giữa cho và nhận.",
+   "tone": "challenge",
+   "labels": [
+    "cooperative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.venus.mars.trine",
+   "key": "western.aspect.venus.mars.trine",
+   "title": "Sao Kim tam hợp Sao Hỏa",
+   "summary": "Bạn hài hoà giữa dịu dàng và chủ động trong tình cảm.",
+   "detail": "Góc tam hợp (120°) cho hai năng lượng chảy thuận, đến tự nhiên như một năng khiếu. Ở đây là Sao Kim (tình cảm, cái đẹp) và Sao Hỏa (hành động, ý chí). Bạn hài hoà giữa dịu dàng và chủ động trong tình cảm. Điều nên tập: dùng sự hài hoà đó cho cả những dự án sáng tạo.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "creative"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.venus.mars.square",
+   "key": "western.aspect.venus.mars.square",
+   "title": "Sao Kim vuông Sao Hỏa",
+   "summary": "Đam mê của bạn mạnh, nhưng nhu cầu tình cảm và mong muốn đôi khi trái nhau.",
+   "detail": "Góc vuông (90°) tạo căng thẳng giữa hai năng lượng; chính nó thúc bạn hành động và lớn lên. Ở đây là Sao Kim (tình cảm, cái đẹp) và Sao Hỏa (hành động, ý chí). Đam mê của bạn mạnh, nhưng nhu cầu tình cảm và mong muốn đôi khi trái nhau. Điều nên tập: nói rõ mong đợi với người mình thương.",
+   "tone": "challenge",
+   "labels": [
+    "expressive"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của chiêm tinh phương Tây hiện đại, đối chiếu Cafe Astrology, Astrostyle, Almanac; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western.aspect.venus.mars.sextile",
+   "key": "western.aspect.venus.mars.sextile",
+   "title": "Sao Kim lục hợp Sao Hỏa",
+   "summary": "Bạn thể hiện tình cảm tự nhiên, dễ tạo kết nối.",
+   "detail": "Góc lục hợp (60°) mở ra cơ hội giữa hai năng lượng khi bạn chủ động dùng nó. Ở đây là Sao Kim (tình cảm, cái đẹp) và Sao Hỏa (hành động, ý chí). Bạn thể hiện tình cảm tự nhiên, dễ tạo kết nối. Điều nên tập: chủ động cho người khác thấy sự quan tâm.",
+   "tone": "supportive",
+   "labels": [
+    "sociable",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "western",
+   "school": "Chiêm tinh phương Tây hiện đại (hoàng đạo nhiệt đới)",
+   "source": "Ý nghĩa phổ thông của 12 cung hoàng đạo và 4 nguyên tố; diễn đạt mới",
+   "license_note": "Viết mới cho Laso, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "western._fallback",
+   "key": "western._fallback",
+   "title": "{value}",
+   "summary": "Chưa có luận giải riêng cho mục này.",
+   "detail": "Phần luận giải chi tiết đang được soạn.",
+   "tone": "neutral",
+   "labels": []
   }
  ]
 }
