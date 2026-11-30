@@ -11,7 +11,7 @@ import { Pillars, ElementRing, ElementLegend, LuckBand, Relations, PillarCard, t
 import { NumberDrum, BirthGrid, MatrixStar, CHAKRA } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
 import { GUIDES } from '../services/guides';
-import { MATRIX_ZONES } from '@laso/readings/rules';
+import { MATRIX_ZONES, KARMIC_LESSONS, karmicLessonsFor } from '@laso/readings/rules';
 
 /** True on phone-width screens; follows rotation and resizing. */
 function usePhone() {
@@ -643,6 +643,23 @@ function MatrixTab({ result }: { result: ComputeResult }) {
               <p className="lead">{z.about}</p>
             </header>
             <Readings items={result.matrixZones[z.id] ?? []} />
+            {z.id === 'duoi-nghiep' && expert && (() => {
+              const t = m.karmicTail.map((x) => x.value) as [number, number, number], mine = karmicLessonsFor(t);
+              return (
+                <section className="card karmic" aria-labelledby="karmic-h">
+                  <h3 className="card-title" id="karmic-h">Vì sao linh hồn bạn chọn cuộc sống này? <span className="card-sub">bốn bài học linh hồn</span></h3>
+                  <p className="card-lead">Đuôi nghiệp của bạn: <b>{t.join('-')}</b>{mine.length ? <> · thuộc nhóm {mine.map((x) => <b key={x.lesson}>{x.lesson} ({x.name})</b>).reduce<ReactNode[]>((acc, el, i) => (i ? [...acc, ', ', el] : [el]), [])}</> : ' · không nằm trong các đuôi nghiệp tiêu biểu dưới đây'}.</p>
+                  {KARMIC_LESSONS.map((l) => (
+                    <div key={l.title} className={`karmic-lesson${mine.some((x) => x.lesson === l.title) ? ' on' : ''}`}>
+                      <h4>{l.title}</h4>
+                      <p>{l.text}</p>
+                      <p className="karmic-tails">{l.tails.map(([tt, name]) => <span key={tt} className={mine.some((x) => x.tail === tt) ? 'on' : ''}>{tt} {name}</span>)}</p>
+                    </div>
+                  ))}
+                  <p className="hint">Đây là cách diễn giải của phương pháp gốc về tiền kiếp, để tham khảo và chiêm nghiệm, không phải điều đã định sẵn.</p>
+                </section>
+              );
+            })()}
           </section>
         ))}
         {zone ? <p><button type="button" className="linklike" onClick={() => pickZone(null, false)}>Xem tất cả các vùng</button></p>

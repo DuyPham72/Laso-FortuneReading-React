@@ -208,7 +208,8 @@ export function allPossibleKeys(): Record<SystemId, string[]> {
 
 // --- Destiny Matrix zones and lines ------------------------------------------------------------------
 /** A point of the chart, by id (shared with the chart so a zone lights its own points). */
-export type MatrixPointId = 'A' | 'a2' | 'a1' | 'B' | 'b2' | 'b1' | 'E' | 'C' | 'c2' | 'c1' | 'D' | 'd2' | 'd1' | 'growth' | 'heart' | 'loveNow';
+export type MatrixPointId = 'A' | 'a2' | 'a1' | 'B' | 'b2' | 'b1' | 'E' | 'C' | 'c2' | 'c1' | 'D' | 'd2' | 'd1' | 'growth' | 'heart' | 'loveNow'
+  | 'F' | 'F2' | 'F1' | 'G' | 'G2' | 'G1' | 'H' | 'H2' | 'H1' | 'I' | 'I2' | 'I1';
 export const MATRIX_POINT_VALUE: Record<MatrixPointId, (r: MatrixResult) => number> = {
   A: (r) => r.A.value, a2: (r) => r.arms.a2.value, a1: (r) => r.arms.a1.value,
   B: (r) => r.B.value, b2: (r) => r.arms.b2.value, b1: (r) => r.arms.b1.value,
@@ -216,6 +217,10 @@ export const MATRIX_POINT_VALUE: Record<MatrixPointId, (r: MatrixResult) => numb
   C: (r) => r.C.value, c2: (r) => r.arms.c2.value, c1: (r) => r.arms.c1.value,
   D: (r) => r.D.value, d2: (r) => r.arms.d2.value, d1: (r) => r.arms.d1.value,
   growth: (r) => r.money.growth.value, heart: (r) => r.money.block.value, loveNow: (r) => r.love.present.value,
+  F: (r) => r.F.value, F2: (r) => r.ancestors.F2.value, F1: (r) => r.ancestors.F1.value,
+  G: (r) => r.G.value, G2: (r) => r.ancestors.G2.value, G1: (r) => r.ancestors.G1.value,
+  H: (r) => r.H.value, H2: (r) => r.ancestors.H2.value, H1: (r) => r.ancestors.H1.value,
+  I: (r) => r.I.value, I2: (r) => r.ancestors.I2.value, I1: (r) => r.ancestors.I1.value,
 };
 export interface MatrixZone { id: string; title: string; about: string; theme: Theme; points: [MatrixPointId, string, string?][] }
 /** The seven zones and lines, each point with the colour name shown on the chart and what it speaks to. The optional
@@ -247,7 +252,31 @@ export const MATRIX_ZONES: MatrixZone[] = [
     ['heart', 'Số đầu (nối đường tài chính và đường tình duyên): cân bằng giữa tiền bạc và tình yêu'],
     ['loveNow', 'Số ở giữa (dưới trái tim): người bạn đời tương lai, phẩm chất của người hợp với bạn'],
     ['d1', 'Số màu cam: bước vào mối quan hệ, cách thoát khỏi những mối quan hệ lặp lại một kiểu']] },
+  { id: 'dong-nam', title: 'Dòng nam', about: 'Hình ảnh người cha, người thân nam giới và kiểu đàn ông bạn hay gặp trong các mối quan hệ.', theme: 'family', points: [
+    ['F', 'Phía trên dòng nam: người cha, người chồng, bạn bè nam giới bạn gặp; phẩm chất và tài năng thừa hưởng từ cha (số ở góc)'], ['F2', 'Phía trên dòng nam: người cha, người chồng, bạn bè nam giới bạn gặp; phẩm chất và tài năng thừa hưởng từ cha'], ['F1', 'Phía trên dòng nam: người cha, người chồng, bạn bè nam giới bạn gặp; phẩm chất và tài năng thừa hưởng từ cha'],
+    ['H', 'Phía dưới dòng nam: nỗi đau, tổn thương hay vấn đề trong gia đình đến từ phía người cha, điều cần hoà giải (số ở góc)'], ['H2', 'Phía dưới dòng nam: nỗi đau, tổn thương hay vấn đề trong gia đình đến từ phía người cha, điều cần hoà giải'], ['H1', 'Phía dưới dòng nam: nỗi đau, tổn thương hay vấn đề trong gia đình đến từ phía người cha, điều cần hoà giải']] },
+  { id: 'dong-nu', title: 'Dòng nữ', about: 'Hình ảnh người mẹ, người thân nữ giới và kiểu phụ nữ bạn hay gặp trong các mối quan hệ.', theme: 'family', points: [
+    ['G', 'Phía trên dòng nữ: người mẹ, người vợ, bạn bè nữ giới bạn gặp; phẩm chất và tài năng thừa hưởng từ mẹ (số ở góc)'], ['G2', 'Phía trên dòng nữ: người mẹ, người vợ, bạn bè nữ giới bạn gặp; phẩm chất và tài năng thừa hưởng từ mẹ'], ['G1', 'Phía trên dòng nữ: người mẹ, người vợ, bạn bè nữ giới bạn gặp; phẩm chất và tài năng thừa hưởng từ mẹ'],
+    ['I', 'Phía dưới dòng nữ: nỗi đau, tổn thương hay vấn đề trong gia đình đến từ phía người mẹ, điều cần hoà giải (số ở góc)'], ['I2', 'Phía dưới dòng nữ: nỗi đau, tổn thương hay vấn đề trong gia đình đến từ phía người mẹ, điều cần hoà giải'], ['I1', 'Phía dưới dòng nữ: nỗi đau, tổn thương hay vấn đề trong gia đình đến từ phía người mẹ, điều cần hoà giải']] },
 ];
+
+/** "Vì sao linh hồn bạn chọn cuộc sống này?": the four soul lessons of the karmic tail, with the tails each is known
+ *  for (written outer to inner or inner to outer; matched both ways). Shown in the expert view. */
+export const KARMIC_LESSONS: { title: string; text: string; tails: [string, string][] }[] = [
+  { title: 'Quốc gia', text: 'Linh hồn chọn đất nước để học nhanh các bài học của mình và để mọi nghiệp quả có chỗ bộc lộ. Nhiều người tin rằng những linh hồn “già” ưu tiên những nơi khó sống để học bài học cao hơn. Các đuôi nghiệp dưới đây thường gắn với tuổi thơ trong hoàn cảnh nhiều thử thách.',
+    tails: [['13-7-21', 'sự huỷ diệt'], ['7-19-12', 'người chiến binh'], ['21-3-9', 'người giám thị (chính trị)']] },
+  { title: 'Gia đình', text: 'Người thân là những bạn đồng hành, dạy bạn các bài học chính và giúp bạn nâng tầm ý thức. Các đuôi nghiệp dưới đây thường mang bài học hàn gắn với người trong dòng họ, những tổn thương từng xảy ra giữa bạn và họ.',
+    tails: [['20-5-15', 'nổi loạn'], ['20-8-6', 'thất vọng gia tộc'], ['8-5-15', 'phản bội gia đình']] },
+  { title: 'Đối tác (bạn bè, người xung quanh, bạn đời)', text: 'Đây là phần nghiệp phức tạp: đối tác phản chiếu điều mà linh hồn bạn chưa giải quyết. Bạn sẽ còn gặp những người giống nhau, những tình huống giống nhau, cho tới khi học được bài học của riêng mình. Các đuôi nghiệp dưới đây nói về nghiệp quả giữa những mối nhân duyên.',
+    tails: [['6-6-18', 'ma thuật tình yêu'], ['8-5-15', 'sự phản bội gia đình'], ['6-15-18', 'pháp sư hắc ám'], ['6-9-15', 'đam mê, cổ tích']] },
+  { title: 'Vẻ bề ngoài, hình tượng bản thân', text: 'Linh hồn chọn ngoại hình làm bài học cho lần tái sinh này. Một ngoại hình không nổi bật thúc đẩy người đó tìm cách thể hiện bản thân và hiểu rõ chính mình.',
+    tails: [['17-5-6', 'kiêu ngạo'], ['17-11-6', 'mất tài năng'], ['9-9-18', 'kiến thức bí mật']] },
+];
+/** The lessons whose tail list contains this tail (given outer to inner: D, D+(D+E), D+E). */
+export function karmicLessonsFor(tail: [number, number, number]) {
+  const a = tail.join('-'), b = [...tail].reverse().join('-');
+  return KARMIC_LESSONS.flatMap((l) => l.tails.filter(([t]) => t === a || t === b).map(([t, name]) => ({ lesson: l.title, tail: t, name })));
+}
 /** Requests for one zone: the energy of each point, its role as the context line. */
 export function matrixZoneRequests(r: MatrixResult, z: MatrixZone): Request[] {
   return z.points.map(([id, role, pos]) => {

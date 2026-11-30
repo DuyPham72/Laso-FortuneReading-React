@@ -63,13 +63,16 @@ const band = (u: Pt, w: Pt, h: number): Pt[] => {
   const dx = w.x - u.x, dy = w.y - u.y, l = Math.hypot(dx, dy) || 1, nx = (-dy / l) * h, ny = (dx / l) * h;
   return [{ x: u.x + nx, y: u.y + ny }, { x: w.x + nx, y: w.y + ny }, { x: w.x - nx, y: w.y - ny }, { x: u.x - nx, y: u.y - ny }];
 };
-/** The segment each zone or line covers: the four arms from their inner point to the corner, the two halves of the
- *  diagonal. `hit` trims the line segments so their hit bands leave the arm points to the arms. */
-const ZONE_SEG: Record<string, (at: (d: number, f?: number) => Pt, along: (t: number, off?: number) => Pt, hit?: boolean) => [Pt, Pt]> = {
-  'chan-dung': (at) => [at(270, 0.6), at(270, 1.04)], 'tai-nang': (at) => [at(0, 0.6), at(0, 1.04)],
-  'vat-chat': (at) => [at(90, 0.6), at(90, 1.04)], 'duoi-nghiep': (at) => [at(180, 0.6), at(180, 1.04)],
-  'tai-chinh': (_, along, hit) => [along(hit ? 0.54 : 0.5), along(hit ? 0.88 : 1)],
-  'tinh-duyen': (_, along, hit) => [along(hit ? 0.12 : 0), along(hit ? 0.46 : 0.5)],
+/** The segments each zone or line covers: the four arms from their inner point to the corner, the two halves of the
+ *  diagonal, the two outer ends of each generation line. `hit` trims the diagonal so its bands leave the arm points
+ *  to the arms. */
+const ZONE_SEG: Record<string, (at: (d: number, f?: number) => Pt, along: (t: number, off?: number) => Pt, hit?: boolean) => [Pt, Pt][]> = {
+  'chan-dung': (at) => [[at(270, 0.6), at(270, 1.04)]], 'tai-nang': (at) => [[at(0, 0.6), at(0, 1.04)]],
+  'vat-chat': (at) => [[at(90, 0.6), at(90, 1.04)]], 'duoi-nghiep': (at) => [[at(180, 0.6), at(180, 1.04)]],
+  'tai-chinh': (_, along, hit) => [[along(hit ? 0.54 : 0.5), along(hit ? 0.88 : 1)]],
+  'tinh-duyen': (_, along, hit) => [[along(hit ? 0.12 : 0), along(hit ? 0.46 : 0.5)]],
+  'dong-nam': (at) => [[at(315, 0.6), at(315, 1.04)], [at(135, 0.6), at(135, 1.04)]],
+  'dong-nu': (at) => [[at(45, 0.6), at(45, 1.04)], [at(225, 0.6), at(225, 1.04)]],
 };
 
 /** Chakra colours, crown to root (Sahasrara … Muladhara), as CSS tokens. */
@@ -102,7 +105,8 @@ export function MatrixStar({ r, showAges, zone = null, onZone }: { r: MatrixResu
     [0, 0.8, a.b2, CHAKRA[1], 'b2'], [0, 0.66, a.b1, CHAKRA[2], 'b1'], [0, 0.38, a.b3, CHAKRA[3], 'b3'],
     [90, 0.8, a.c2, undefined, 'c2'], [90, 0.66, a.c1, CHAKRA[5], 'c1'], [180, 0.8, a.d2, undefined, 'd2'], [180, 0.66, a.d1, CHAKRA[5], 'd1'],
   ];
-  const MAIN_ID: Record<number, string> = { 270: 'A', 0: 'B', 90: 'C', 180: 'D' };
+  const MAIN_ID: Record<number, string> = { 270: 'A', 0: 'B', 90: 'C', 180: 'D', 315: 'F', 45: 'G', 135: 'H', 225: 'I' };
+  const CORNER_ID: Record<number, string> = { 315: 'F', 45: 'G', 135: 'H', 225: 'I' };
   const anc: [number, { value: number }, { value: number }][] = [[315, g.F1, g.F2], [45, g.G1, g.G2], [135, g.H1, g.H2], [225, g.I1, g.I2]];
   const d1 = at(180, 0.66), c1 = at(90, 0.66);
   // a point on the love/money diagonal; `off` moves it toward the centre side
@@ -137,8 +141,7 @@ export function MatrixStar({ r, showAges, zone = null, onZone }: { r: MatrixResu
       {/* the chosen zone or line, traced in the accent under its points */}
       {zone && (() => {
         const seg = ZONE_SEG[zone]; if (!seg) return null;
-        const [u, w] = seg(at, along);
-        return <line x1={u.x} y1={u.y} x2={w.x} y2={w.y} stroke="var(--bronze)" strokeWidth={7} strokeLinecap="round" opacity={0.55} />;
+        return seg(at, along).map(([u, w], i) => <line key={i} x1={u.x} y1={u.y} x2={w.x} y2={w.y} stroke="var(--bronze)" strokeWidth={7} strokeLinecap="round" opacity={0.55} />);
       })()}
       {dot(along(0.25), r.love.present.value, 17, 'var(--bronze)', 15, undefined, undefined, 'loveNow')}
       {dot(along(0.5), r.money.block.value, 17, 'var(--bronze)', 15, undefined, undefined, 'heart')}
@@ -171,7 +174,7 @@ export function MatrixStar({ r, showAges, zone = null, onZone }: { r: MatrixResu
       </g>
       {/* points on the arms, ancestral points, the two points beside the centre */}
       {arm.map(([d, f, p, ch, id], i) => dot(at(d, f), p.value, f === 0.38 ? 17 : 19, 'var(--line-strong)', 16, `arm${i}`, ch, id))}
-      {anc.map(([d, x1, x2]) => <g key={d}>{dot(at(d, 0.7), x1.value, 17, 'var(--line-strong)', 15)}{dot(at(d, 0.83), x2.value, 18, 'var(--line-strong)', 15)}</g>)}
+      {anc.map(([d, x1, x2]) => <g key={d}>{dot(at(d, 0.7), x1.value, 17, 'var(--line-strong)', 15, undefined, undefined, `${CORNER_ID[d]}1`)}{dot(at(d, 0.83), x2.value, 18, 'var(--line-strong)', 15, undefined, undefined, `${CORNER_ID[d]}2`)}</g>)}
       {dot(at(90, 0.27), r.nearCentre[0].value, 17, 'var(--line-strong)', 15)}
       {dot(at(90, 0.39), r.nearCentre[1].value, 17, 'var(--line-strong)', 15)}
       {/* main points and corners */}
@@ -194,7 +197,7 @@ export function MatrixStar({ r, showAges, zone = null, onZone }: { r: MatrixResu
       {onZone && MATRIX_ZONES.map((z) => {
         const seg = ZONE_SEG[z.id];
         const on = zone === z.id, pick = () => onZone(on ? null : z.id);
-        const shape = seg ? (() => { const [u, w] = seg(at, along, true); return <polygon points={band(u, w, 30).map(xy).join(' ')} className="mx-hit" />; })()
+        const shape = seg ? seg(at, along, true).map(([u, w], i) => <polygon key={i} points={band(u, w, 30).map(xy).join(' ')} className="mx-hit" />)
           : <circle cx={C} cy={C} r={42} className="mx-hit" />;
         return (
           <g key={z.id} role="button" tabIndex={0} aria-pressed={on} aria-label={`${z.title}: ${on ? 'bỏ chọn' : 'xem luận giải'}`} className={`mx-zone${on ? ' on' : ''}`}
