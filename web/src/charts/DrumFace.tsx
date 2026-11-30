@@ -46,10 +46,9 @@ export function DrumFace({ themes, selected, onSelect, centre, centreSub, showLa
               const p0 = polar(C, C, R_IN, ang), p1 = polar(C, C, R_OUT, ang);
               return (
                 <g key={c.label}>
-                  {/* ink on a pale casing: it stays readable over the bronze cells it crosses, in both themes */}
-                  <line x1={p0.x} y1={p0.y} x2={p1.x} y2={p1.y} stroke="var(--surface)" strokeWidth={4.5} strokeLinecap="round" opacity={0.75} />
-                  <line x1={p0.x} y1={p0.y} x2={p1.x} y2={p1.y} stroke="var(--ink)" strokeWidth={1.8} strokeLinecap="round" opacity={0.85} />
-                  {c.systems.map((s) => { const { r0, r1 } = ringOf(s); const p = polar(C, C, (r0 + r1) / 2, ang); return <circle key={s} cx={p.x} cy={p.y} r={4.5} fill="var(--ink)" stroke="var(--surface)" strokeWidth={1.5} />; })}
+                  {/* white in light mode, black in dark mode: the surface colour, set against the bronze cells */}
+                  <line x1={p0.x} y1={p0.y} x2={p1.x} y2={p1.y} stroke="var(--surface)" strokeWidth={2.2} strokeLinecap="round" />
+                  {c.systems.map((s) => { const { r0, r1 } = ringOf(s); const p = polar(C, C, (r0 + r1) / 2, ang); return <circle key={s} cx={p.x} cy={p.y} r={4.5} fill="var(--surface)" stroke="var(--ink)" strokeWidth={1.2} />; })}
                 </g>
               );
             })}

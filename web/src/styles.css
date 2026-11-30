@@ -408,8 +408,8 @@ table.data.age-cycle th, table.data.age-cycle td { padding: 6px 4px; }
 .drum-key > span { display: inline-flex; align-items: center; gap: 6px; }
 .key-cell { width: 12px; height: 12px; border-radius: 2px; background: var(--bronze); display: inline-block; margin-right: -4px; }
 .key-agree { position: relative; width: 18px; height: 12px; display: inline-block; }
-.key-agree::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 2px solid var(--ink); transform: translateY(-50%); }
-.key-agree::after { content: ''; position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 1.5px var(--surface); transform: translate(-50%, -50%); }
+.key-agree::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 2px solid var(--surface); box-shadow: 0 0 0 0.5px var(--line-strong); transform: translateY(-50%); }
+.key-agree::after { content: ''; position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; border-radius: 50%; background: var(--surface); box-shadow: 0 0 0 1.2px var(--ink); transform: translate(-50%, -50%); }
 .key-count { color: var(--bronze); font-weight: 700; }
 
 /* "Cùng hướng ở 9 chủ đề": every theme's agreements at once; the selected theme's row is lit. */
