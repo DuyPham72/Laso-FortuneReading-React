@@ -5,7 +5,7 @@ import { destinyMatrix, type MatrixResult } from '@laso/engines/matrix';
 import { bazi, type BaziResult } from '@laso/engines/bazi';
 import { westernChart, type WesternResult, type WesternOptions } from '@laso/engines/western';
 import { tuvi, type TuviResult, type TuviOptions } from '@laso/engines/tuvi';
-import { read, synthesize, numerologyRequests, matrixRequests, matrixZoneRequests, MATRIX_ZONES, baziRequests, baziPillarRequests, matrixYearRequests, westernRequests, westernMoreRequests, tuviRequests, type Reading, type ThemeSynthesis } from '@laso/readings';
+import { read, synthesize, numerologyRequests, matrixRequests, matrixZoneRequests, MATRIX_ZONES, baziRequests, baziPillarRequests, numerologyGridRequests, matrixYearRequests, westernRequests, westernMoreRequests, tuviRequests, type Reading, type ThemeSynthesis } from '@laso/readings';
 
 export interface ComputeRequest {
   input: BirthInput;
@@ -30,6 +30,8 @@ export interface ComputeResult {
   westernMore: Reading[];
   /** Bát Tự: the reading of each pillar's ten god (year, month, hour), shown with the chosen pillar. */
   baziPillars: Record<string, Reading[]>;
+  /** Thần số học: arrows and repeated numbers of each chart (ngày sinh, tên, tổng hợp), shown under the chart chosen. */
+  numerologyGrids: Record<'birth' | 'name' | 'combined', Reading[]> | null;
   synthesis: ThemeSynthesis[];
 }
 export type WorkerReply = { ok: true; result: ComputeResult } | { ok: false; error: string };
@@ -60,7 +62,7 @@ function compute(req: ComputeRequest): ComputeResult {
   const seen = new Set(readings.map((r) => r.requestedKey));
   const extra = [...westernMore, ...Object.values(baziPillars).flat(), ...Object.values(matrixZones).flat()]
     .filter((r) => r.entry.labels.length && !seen.has(r.requestedKey) && seen.add(r.requestedKey));
-  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, matrixZones, westernMore, baziPillars, synthesis: synthesize([...readings, ...extra]) };
+  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, matrixZones, westernMore, baziPillars, numerologyGrids: num ? { birth: read(numerologyGridRequests(num, 'birth')), name: read(numerologyGridRequests(num, 'name')), combined: read(numerologyGridRequests(num, 'combined')) } : null, synthesis: synthesize([...readings, ...extra]) };
 }
 
 self.onmessage = (e: MessageEvent<ComputeRequest>) => {

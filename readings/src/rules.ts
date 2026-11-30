@@ -100,6 +100,23 @@ export function matrixRequests(r: MatrixResult): Request[] {
   });
 }
 
+/** What one of the three charts (ngày sinh, tên, tổng hợp) shows: its arrows, then how often each number appears
+ *  (1, 2, 3, or 4+ times), read in the Thần số học tab under the chart chosen there. */
+export const NUM_GRIDS = { birth: 'biểu đồ ngày sinh', name: 'biểu đồ tên', combined: 'biểu đồ tổng hợp' } as const;
+export function numerologyGridRequests(r: NumerologyResult, which: keyof typeof NUM_GRIDS): Request[] {
+  const chart = which === 'birth' ? r.chart : which === 'name' ? r.nameChart : r.combinedChart;
+  const arrows = which === 'birth' ? r.arrows : which === 'name' ? r.nameArrows : r.combinedArrows;
+  const out: Request[] = arrows.map((a) => {
+    const [kind, digits] = a.split(':') as [string, string];
+    return { system: 'numerology', key: `numerology.arrow.${kind}.${digits}`, themes: ['mind'], context: `trên ${NUM_GRIDS[which]}`, vars: { value: digits, label: 'Mũi tên' } };
+  });
+  for (let d = 1; d <= 9; d++) {
+    const c = chart[d] ?? 0;
+    if (c) out.push({ system: 'numerology', key: `numerology.grid.${d}.${Math.min(c, 4)}`, themes: ['core'], context: `${c > 4 ? `${d}×${c}` : String(d).repeat(c)} trên ${NUM_GRIDS[which]}`, vars: {} });
+  }
+  return out;
+}
+
 export function baziRequests(r: BaziResult): Request[] {
   const s = r.pillars.day.stem;
   const out: Request[] = [
@@ -242,6 +259,7 @@ export function allPossibleKeys(): Record<SystemId, string[]> {
   for (const v of [13, 14, 16, 19]) k.numerology.push(`numerology.karmic_debt.${v}`);
   for (let v = 1; v <= 9; v++) k.numerology.push(`numerology.personal_year.${v}`);
   for (const kind of ['full', 'empty']) for (const a of ARROWS) k.numerology.push(`numerology.arrow.${kind}.${a}`);
+  for (let d = 1; d <= 9; d++) for (let c = 1; c <= 4; c++) k.numerology.push(`numerology.grid.${d}.${c}`);
   for (const v of [1, 2, 3, 4, 5, 6, 7, 8, 9, 11]) k.numerology.push(`numerology.pinnacle.${v}`);
   for (let v = 0; v <= 8; v++) k.numerology.push(`numerology.challenge.${v}`);
   for (let v = 1; v <= 9; v++) k.numerology.push(`numerology.lesson.${v}`, `numerology.passion.${v}`, `numerology.balance.${v}`);

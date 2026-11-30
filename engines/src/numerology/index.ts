@@ -71,6 +71,7 @@ export const NumerologyResult = z.object({
   /** Biểu đồ tổng hợp (birth + name) and the arrows read on it. */
   combinedChart: z.record(z.string(), z.number().int()),
   combinedArrows: z.array(z.string()),
+  nameArrows: z.array(z.string()),
   /** Four pinnacles (đỉnh cao) and four challenges (thử thách), with their age spans (to: null = rest of life). */
   pinnacles: z.array(z.object({ value: z.number().int(), display: z.string(), from: z.number().int(), to: z.number().int().nullable(), steps: z.string() })),
   challenges: z.array(z.object({ value: z.number().int(), from: z.number().int(), to: z.number().int().nullable(), steps: z.string() })),
@@ -183,7 +184,7 @@ export function numerology(raw: NumerologyInput): NumerologyResult {
     }
     return out;
   };
-  const arrows = arrowsOf(chart), combinedArrows = arrowsOf(combinedChart);
+  const arrows = arrowsOf(chart), combinedArrows = arrowsOf(combinedChart), nameArrows = arrowsOf(nameChart);
 
   // Pinnacles and challenges from month, day and year each reduced to one digit. The first pinnacle ends at
   // 36 minus the (one-digit) life path; each later one lasts nine years, the last for the rest of life.
@@ -207,7 +208,7 @@ export function numerology(raw: NumerologyInput): NumerologyResult {
 
   return NumerologyResult.parse({
     system: 'pythagorean', normalizedName: name, ...numbers, personalYear,
-    ...(personalMonth ? { personalMonth } : {}), karmicDebts, chart, arrows, nameChart, combinedChart, combinedArrows,
+    ...(personalMonth ? { personalMonth } : {}), karmicDebts, chart, arrows, nameChart, combinedChart, combinedArrows, nameArrows,
     pinnacles, challenges, karmicLessons, hiddenPassion, balance, bridges, age: input.forYear - b.y, options: o,
   });
 }

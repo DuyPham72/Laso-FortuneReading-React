@@ -6,6 +6,7 @@ export type ReadingMark =
   | { kind: 'num' | 'glyph'; badge: string; mark: string }
   | { kind: 'icon'; badge: string; mark: string } // Picto names
   | { kind: 'tarot'; energy: number }
+  | { kind: 'arrow'; digits: number[]; empty: boolean } // a line across the 3×3 chart, where it really runs
   | { kind: 'logo' };
 
 const T = '︎'; // text presentation: phones would otherwise draw ♀ ♈ as emoji
@@ -32,7 +33,8 @@ export function readingMark(key: string): ReadingMark {
   const p = key.split('.');
   switch (p[0]) {
     case 'numerology': {
-      if (p[1] === 'arrow') return { kind: 'num', badge: '↗', mark: p[3]?.replace(/-/g, '') ?? '' };
+      if (p[1] === 'arrow') return { kind: 'arrow', digits: (p[3] ?? '').split('-').map(Number), empty: p[2] === 'empty' };
+      if (p[1] === 'grid') { const d = p[2]!, c = Number(p[3]); return { kind: 'num', badge: d, mark: d.repeat(c) }; }
       const v = p[2];
       return v && /^\d+$/.test(v) ? { kind: 'num', badge: v, mark: v } : LOGO;
     }

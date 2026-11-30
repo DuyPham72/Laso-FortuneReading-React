@@ -160,20 +160,6 @@
    "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
    "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
    "status": "draft",
-   "id": "numerology._fallback",
-   "key": "numerology._fallback",
-   "title": "{label} {value}",
-   "summary": "Chưa có luận giải riêng cho {label} {value}.",
-   "detail": "Phần luận giải chi tiết đang được soạn. Bạn có thể xem cách tính trong hộp “Cách tính”.",
-   "tone": "neutral",
-   "labels": []
-  },
-  {
-   "system": "numerology",
-   "school": "Pythagoras",
-   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
-   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
-   "status": "draft",
    "id": "numerology.karmic_debt.13",
    "key": "numerology.karmic_debt.13",
    "title": "Số nợ nghiệp 13: bài học về sự bền bỉ",
@@ -2630,6 +2616,627 @@
    "labels": [
     "idealistic"
    ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.1.1",
+   "key": "numerology.grid.1.1",
+   "title": "Số 1 xuất hiện một lần: tự thể hiện",
+   "summary": "Bạn hiểu mình nhưng đôi khi khó nói ra điều mình cảm thấy.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 1 nói về tự thể hiện; ở đây nó xuất hiện một lần. Bạn hiểu mình nhưng đôi khi khó nói ra điều mình cảm thấy. Điều nên tập: tập gọi tên cảm xúc bằng lời, dù chỉ một câu ngắn.",
+   "tone": "supportive",
+   "labels": [
+    "reserved"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.1.2",
+   "key": "numerology.grid.1.2",
+   "title": "Số 1 xuất hiện hai lần: tự thể hiện",
+   "summary": "Bạn thể hiện bản thân cân bằng, nói vừa đủ và dễ được hiểu.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 1 nói về tự thể hiện; ở đây nó xuất hiện hai lần. Bạn thể hiện bản thân cân bằng, nói vừa đủ và dễ được hiểu. Điều nên tập: giữ sự cân bằng đó cả khi áp lực.",
+   "tone": "supportive",
+   "labels": [
+    "harmonious",
+    "expressive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.1.3",
+   "key": "numerology.grid.1.3",
+   "title": "Số 1 xuất hiện ba lần: tự thể hiện",
+   "summary": "Bạn nói nhiều, hoạt bát, thích là người lên tiếng trước.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 1 nói về tự thể hiện; ở đây nó xuất hiện ba lần. Bạn nói nhiều, hoạt bát, thích là người lên tiếng trước. Điều nên tập: lắng nghe trọn vẹn trước khi trả lời.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "sociable"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.1.4",
+   "key": "numerology.grid.1.4",
+   "title": "Số 1 xuất hiện bốn lần trở lên: tự thể hiện",
+   "summary": "Bạn có rất nhiều điều muốn nói, nhưng người khác đôi khi khó theo kịp.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 1 nói về tự thể hiện; ở đây nó xuất hiện bốn lần trở lên. Bạn có rất nhiều điều muốn nói, nhưng người khác đôi khi khó theo kịp. Điều nên tập: nói chậm lại và chọn điều quan trọng nhất.",
+   "tone": "supportive",
+   "labels": [
+    "expressive",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.2.1",
+   "key": "numerology.grid.2.1",
+   "title": "Số 2 xuất hiện một lần: trực giác và sự nhạy cảm",
+   "summary": "Bạn có trực giác, cảm nhận được bầu không khí quanh mình.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 2 nói về trực giác và sự nhạy cảm; ở đây nó xuất hiện một lần. Bạn có trực giác, cảm nhận được bầu không khí quanh mình. Điều nên tập: tin vào cảm nhận đầu tiên của mình.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.2.2",
+   "key": "numerology.grid.2.2",
+   "title": "Số 2 xuất hiện hai lần: trực giác và sự nhạy cảm",
+   "summary": "Trực giác của bạn khá nhạy, bạn đọc người khác tốt.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 2 nói về trực giác và sự nhạy cảm; ở đây nó xuất hiện hai lần. Trực giác của bạn khá nhạy, bạn đọc người khác tốt. Điều nên tập: dùng khả năng ấy để thấu hiểu, không để lo lắng thay người khác.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.2.3",
+   "key": "numerology.grid.2.3",
+   "title": "Số 2 xuất hiện ba lần: trực giác và sự nhạy cảm",
+   "summary": "Bạn rất nhạy cảm, dễ bị ảnh hưởng bởi cảm xúc của người xung quanh.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 2 nói về trực giác và sự nhạy cảm; ở đây nó xuất hiện ba lần. Bạn rất nhạy cảm, dễ bị ảnh hưởng bởi cảm xúc của người xung quanh. Điều nên tập: tạo cho mình những khoảng yên tĩnh để lấy lại cân bằng.",
+   "tone": "supportive",
+   "labels": [
+    "sensitive",
+    "intuitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.2.4",
+   "key": "numerology.grid.2.4",
+   "title": "Số 2 xuất hiện bốn lần trở lên: trực giác và sự nhạy cảm",
+   "summary": "Bạn cảm nhận mọi thứ rất mạnh, đôi khi đến mức mệt mỏi.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 2 nói về trực giác và sự nhạy cảm; ở đây nó xuất hiện bốn lần trở lên. Bạn cảm nhận mọi thứ rất mạnh, đôi khi đến mức mệt mỏi. Điều nên tập: đặt ranh giới với những điều làm bạn quá tải.",
+   "tone": "supportive",
+   "labels": [
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.3.1",
+   "key": "numerology.grid.3.1",
+   "title": "Số 3 xuất hiện một lần: tư duy và trí nhớ",
+   "summary": "Bạn có trí nhớ tốt và đầu óc sáng tạo.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 3 nói về tư duy và trí nhớ; ở đây nó xuất hiện một lần. Bạn có trí nhớ tốt và đầu óc sáng tạo. Điều nên tập: ghi lại ý tưởng để biến chúng thành việc cụ thể.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "learning"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.3.2",
+   "key": "numerology.grid.3.2",
+   "title": "Số 3 xuất hiện hai lần: tư duy và trí nhớ",
+   "summary": "Bạn suy nghĩ nhanh, giàu ý tưởng và thích phân tích.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 3 nói về tư duy và trí nhớ; ở đây nó xuất hiện hai lần. Bạn suy nghĩ nhanh, giàu ý tưởng và thích phân tích. Điều nên tập: chia sẻ ý tưởng thay vì chỉ giữ trong đầu.",
+   "tone": "supportive",
+   "labels": [
+    "analytical",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.3.3",
+   "key": "numerology.grid.3.3",
+   "title": "Số 3 xuất hiện ba lần: tư duy và trí nhớ",
+   "summary": "Bạn có trí tưởng tượng phong phú, đôi khi nghĩ nhiều hơn làm.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 3 nói về tư duy và trí nhớ; ở đây nó xuất hiện ba lần. Bạn có trí tưởng tượng phong phú, đôi khi nghĩ nhiều hơn làm. Điều nên tập: chọn một ý tưởng và theo nó đến cùng.",
+   "tone": "supportive",
+   "labels": [
+    "creative",
+    "idealistic"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.3.4",
+   "key": "numerology.grid.3.4",
+   "title": "Số 3 xuất hiện bốn lần trở lên: tư duy và trí nhớ",
+   "summary": "Đầu óc bạn luôn bận rộn với ý nghĩ, khó dừng lại.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 3 nói về tư duy và trí nhớ; ở đây nó xuất hiện bốn lần trở lên. Đầu óc bạn luôn bận rộn với ý nghĩ, khó dừng lại. Điều nên tập: vận động hoặc viết ra để tâm trí được nghỉ.",
+   "tone": "supportive",
+   "labels": [
+    "analytical"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.4.1",
+   "key": "numerology.grid.4.1",
+   "title": "Số 4 xuất hiện một lần: tính thực tế và sự ngăn nắp",
+   "summary": "Bạn thực tế, làm việc có kế hoạch và khéo tay.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 4 nói về tính thực tế và sự ngăn nắp; ở đây nó xuất hiện một lần. Bạn thực tế, làm việc có kế hoạch và khéo tay. Điều nên tập: linh hoạt khi kế hoạch thay đổi.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.4.2",
+   "key": "numerology.grid.4.2",
+   "title": "Số 4 xuất hiện hai lần: tính thực tế và sự ngăn nắp",
+   "summary": "Bạn rất ngăn nắp, chăm chỉ và đáng tin cậy.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 4 nói về tính thực tế và sự ngăn nắp; ở đây nó xuất hiện hai lần. Bạn rất ngăn nắp, chăm chỉ và đáng tin cậy. Điều nên tập: cho phép mình nghỉ ngơi khi đã làm đủ.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.4.3",
+   "key": "numerology.grid.4.3",
+   "title": "Số 4 xuất hiện ba lần: tính thực tế và sự ngăn nắp",
+   "summary": "Bạn coi trọng vật chất và trật tự, có thể hơi cứng nhắc.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 4 nói về tính thực tế và sự ngăn nắp; ở đây nó xuất hiện ba lần. Bạn coi trọng vật chất và trật tự, có thể hơi cứng nhắc. Điều nên tập: thử những cách làm mới thay vì chỉ một lối quen.",
+   "tone": "supportive",
+   "labels": [
+    "practical",
+    "cautious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.4.4",
+   "key": "numerology.grid.4.4",
+   "title": "Số 4 xuất hiện bốn lần trở lên: tính thực tế và sự ngăn nắp",
+   "summary": "Bạn sống rất có nguyên tắc, mọi việc phải theo thứ tự.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 4 nói về tính thực tế và sự ngăn nắp; ở đây nó xuất hiện bốn lần trở lên. Bạn sống rất có nguyên tắc, mọi việc phải theo thứ tự. Điều nên tập: chừa chỗ cho điều bất ngờ và niềm vui.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "cautious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.5.1",
+   "key": "numerology.grid.5.1",
+   "title": "Số 5 xuất hiện một lần: cảm xúc và tự do",
+   "summary": "Bạn có cảm xúc ổn định và biết thể hiện chúng đúng lúc.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 5 nói về cảm xúc và tự do; ở đây nó xuất hiện một lần. Bạn có cảm xúc ổn định và biết thể hiện chúng đúng lúc. Điều nên tập: giữ sự cân bằng đó khi có thay đổi lớn.",
+   "tone": "supportive",
+   "labels": [
+    "steady",
+    "harmonious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.5.2",
+   "key": "numerology.grid.5.2",
+   "title": "Số 5 xuất hiện hai lần: cảm xúc và tự do",
+   "summary": "Bạn đầy nhiệt huyết, quyết đoán và thích tự do.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 5 nói về cảm xúc và tự do; ở đây nó xuất hiện hai lần. Bạn đầy nhiệt huyết, quyết đoán và thích tự do. Điều nên tập: kiên nhẫn với những việc cần thời gian.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "adventurous"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.5.3",
+   "key": "numerology.grid.5.3",
+   "title": "Số 5 xuất hiện ba lần: cảm xúc và tự do",
+   "summary": "Cảm xúc của bạn mạnh, bạn hành động nhanh theo cảm hứng.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 5 nói về cảm xúc và tự do; ở đây nó xuất hiện ba lần. Cảm xúc của bạn mạnh, bạn hành động nhanh theo cảm hứng. Điều nên tập: đếm đến mười trước khi quyết định lúc nóng giận.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "expressive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.5.4",
+   "key": "numerology.grid.5.4",
+   "title": "Số 5 xuất hiện bốn lần trở lên: cảm xúc và tự do",
+   "summary": "Bạn rất mạnh mẽ và khao khát tự do, khó chịu khi bị gò bó.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 5 nói về cảm xúc và tự do; ở đây nó xuất hiện bốn lần trở lên. Bạn rất mạnh mẽ và khao khát tự do, khó chịu khi bị gò bó. Điều nên tập: chọn những cam kết thật sự quan trọng với mình.",
+   "tone": "supportive",
+   "labels": [
+    "free",
+    "independent"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.6.1",
+   "key": "numerology.grid.6.1",
+   "title": "Số 6 xuất hiện một lần: sự sáng tạo và chăm lo",
+   "summary": "Bạn yêu gia đình, thích chăm lo và có óc sáng tạo.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 6 nói về sự sáng tạo và chăm lo; ở đây nó xuất hiện một lần. Bạn yêu gia đình, thích chăm lo và có óc sáng tạo. Điều nên tập: chăm lo cho mình như cách bạn chăm lo người khác.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "creative"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.6.2",
+   "key": "numerology.grid.6.2",
+   "title": "Số 6 xuất hiện hai lần: sự sáng tạo và chăm lo",
+   "summary": "Bạn rất quan tâm đến tổ ấm, đôi khi hay lo lắng.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 6 nói về sự sáng tạo và chăm lo; ở đây nó xuất hiện hai lần. Bạn rất quan tâm đến tổ ấm, đôi khi hay lo lắng. Điều nên tập: tin rằng người thân cũng tự lo được cho họ.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "sensitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.6.3",
+   "key": "numerology.grid.6.3",
+   "title": "Số 6 xuất hiện ba lần: sự sáng tạo và chăm lo",
+   "summary": "Bạn đặt nặng trách nhiệm với gia đình và dễ lo nghĩ.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 6 nói về sự sáng tạo và chăm lo; ở đây nó xuất hiện ba lần. Bạn đặt nặng trách nhiệm với gia đình và dễ lo nghĩ. Điều nên tập: chia sẻ gánh nặng thay vì ôm hết vào mình.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.6.4",
+   "key": "numerology.grid.6.4",
+   "title": "Số 6 xuất hiện bốn lần trở lên: sự sáng tạo và chăm lo",
+   "summary": "Bạn rất cầu toàn trong chuyện nhà cửa, người thân.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 6 nói về sự sáng tạo và chăm lo; ở đây nó xuất hiện bốn lần trở lên. Bạn rất cầu toàn trong chuyện nhà cửa, người thân. Điều nên tập: chấp nhận rằng mọi thứ không cần hoàn hảo.",
+   "tone": "supportive",
+   "labels": [
+    "caring",
+    "responsible"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.7.1",
+   "key": "numerology.grid.7.1",
+   "title": "Số 7 xuất hiện một lần: bài học qua trải nghiệm",
+   "summary": "Bạn học được nhiều nhất qua chính trải nghiệm của mình.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 7 nói về bài học qua trải nghiệm; ở đây nó xuất hiện một lần. Bạn học được nhiều nhất qua chính trải nghiệm của mình. Điều nên tập: nhìn lại mỗi trải nghiệm để rút ra một bài học.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "reflect"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.7.2",
+   "key": "numerology.grid.7.2",
+   "title": "Số 7 xuất hiện hai lần: bài học qua trải nghiệm",
+   "summary": "Bạn trưởng thành qua những lần vấp và đứng dậy, hiểu đời sâu hơn tuổi.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 7 nói về bài học qua trải nghiệm; ở đây nó xuất hiện hai lần. Bạn trưởng thành qua những lần vấp và đứng dậy, hiểu đời sâu hơn tuổi. Điều nên tập: chia sẻ điều mình học được để nó nhẹ đi.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "intuitive"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.7.3",
+   "key": "numerology.grid.7.3",
+   "title": "Số 7 xuất hiện ba lần: bài học qua trải nghiệm",
+   "summary": "Đời bạn có nhiều bài học lớn, và bạn học chúng rất sâu.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 7 nói về bài học qua trải nghiệm; ở đây nó xuất hiện ba lần. Đời bạn có nhiều bài học lớn, và bạn học chúng rất sâu. Điều nên tập: tìm người đồng hành thay vì một mình vượt qua.",
+   "tone": "supportive",
+   "labels": [
+    "learning",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.7.4",
+   "key": "numerology.grid.7.4",
+   "title": "Số 7 xuất hiện bốn lần trở lên: bài học qua trải nghiệm",
+   "summary": "Bạn được rèn qua rất nhiều trải nghiệm, nên có chiều sâu hiếm có.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 7 nói về bài học qua trải nghiệm; ở đây nó xuất hiện bốn lần trở lên. Bạn được rèn qua rất nhiều trải nghiệm, nên có chiều sâu hiếm có. Điều nên tập: cho phép mình nghỉ ngơi và đón nhận sự giúp đỡ.",
+   "tone": "supportive",
+   "labels": [
+    "intuitive",
+    "steady"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.8.1",
+   "key": "numerology.grid.8.1",
+   "title": "Số 8 xuất hiện một lần: sự tỉ mỉ và trách nhiệm",
+   "summary": "Bạn tỉ mỉ, để ý chi tiết và làm việc có trách nhiệm.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 8 nói về sự tỉ mỉ và trách nhiệm; ở đây nó xuất hiện một lần. Bạn tỉ mỉ, để ý chi tiết và làm việc có trách nhiệm. Điều nên tập: nhìn cả bức tranh lớn, không chỉ từng chi tiết.",
+   "tone": "supportive",
+   "labels": [
+    "responsible",
+    "analytical"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.8.2",
+   "key": "numerology.grid.8.2",
+   "title": "Số 8 xuất hiện hai lần: sự tỉ mỉ và trách nhiệm",
+   "summary": "Bạn rất chu đáo, cẩn thận và đáng tin trong công việc.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 8 nói về sự tỉ mỉ và trách nhiệm; ở đây nó xuất hiện hai lần. Bạn rất chu đáo, cẩn thận và đáng tin trong công việc. Điều nên tập: bớt khắt khe với lỗi nhỏ của mình và người khác.",
+   "tone": "supportive",
+   "labels": [
+    "responsible",
+    "disciplined"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.8.3",
+   "key": "numerology.grid.8.3",
+   "title": "Số 8 xuất hiện ba lần: sự tỉ mỉ và trách nhiệm",
+   "summary": "Bạn cẩn thận đến mức đôi khi lo lắng về những điều nhỏ.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 8 nói về sự tỉ mỉ và trách nhiệm; ở đây nó xuất hiện ba lần. Bạn cẩn thận đến mức đôi khi lo lắng về những điều nhỏ. Điều nên tập: phân biệt việc cần hoàn hảo và việc chỉ cần đủ tốt.",
+   "tone": "supportive",
+   "labels": [
+    "cautious",
+    "responsible"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.8.4",
+   "key": "numerology.grid.8.4",
+   "title": "Số 8 xuất hiện bốn lần trở lên: sự tỉ mỉ và trách nhiệm",
+   "summary": "Bạn rất cầu toàn và đòi hỏi cao ở bản thân.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 8 nói về sự tỉ mỉ và trách nhiệm; ở đây nó xuất hiện bốn lần trở lên. Bạn rất cầu toàn và đòi hỏi cao ở bản thân. Điều nên tập: ghi nhận những gì mình đã làm tốt.",
+   "tone": "supportive",
+   "labels": [
+    "disciplined",
+    "cautious"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.9.1",
+   "key": "numerology.grid.9.1",
+   "title": "Số 9 xuất hiện một lần: lý tưởng và trí tuệ",
+   "summary": "Bạn có lý tưởng, có hoài bão và trách nhiệm với cộng đồng.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 9 nói về lý tưởng và trí tuệ; ở đây nó xuất hiện một lần. Bạn có lý tưởng, có hoài bão và trách nhiệm với cộng đồng. Điều nên tập: biến lý tưởng thành những bước nhỏ.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "responsible"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.9.2",
+   "key": "numerology.grid.9.2",
+   "title": "Số 9 xuất hiện hai lần: lý tưởng và trí tuệ",
+   "summary": "Bạn thông minh, có hoài bão lớn và hay phân tích người khác.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 9 nói về lý tưởng và trí tuệ; ở đây nó xuất hiện hai lần. Bạn thông minh, có hoài bão lớn và hay phân tích người khác. Điều nên tập: đánh giá người khác nhẹ nhàng hơn.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "analytical"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.9.3",
+   "key": "numerology.grid.9.3",
+   "title": "Số 9 xuất hiện ba lần: lý tưởng và trí tuệ",
+   "summary": "Bạn rất lý tưởng, đôi khi thấy thế giới chưa như mình mong.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 9 nói về lý tưởng và trí tuệ; ở đây nó xuất hiện ba lần. Bạn rất lý tưởng, đôi khi thấy thế giới chưa như mình mong. Điều nên tập: nhìn thấy điều tốt ngay trong những gì đang có.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Ý nghĩa số lần xuất hiện của các con số trên biểu đồ ngày sinh theo hệ Pythagoras phổ biến ở Việt Nam (tham khảo ý chung của David A. Phillips); diễn đạt mới",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology.grid.9.4",
+   "key": "numerology.grid.9.4",
+   "title": "Số 9 xuất hiện bốn lần trở lên: lý tưởng và trí tuệ",
+   "summary": "Bạn sống nhiều trong thế giới lý tưởng và suy nghĩ của mình.",
+   "detail": "Trên biểu đồ, mỗi ô là một con số, và số lần nó lặp lại cho biết nét đó mạnh tới đâu. Số 9 nói về lý tưởng và trí tuệ; ở đây nó xuất hiện bốn lần trở lên. Bạn sống nhiều trong thế giới lý tưởng và suy nghĩ của mình. Điều nên tập: kết nối với đời sống thường ngày và những người gần bên.",
+   "tone": "supportive",
+   "labels": [
+    "idealistic",
+    "reflect"
+   ]
+  },
+  {
+   "system": "numerology",
+   "school": "Pythagoras",
+   "source": "Tổng hợp từ hiểu biết phổ thông về thần số học Pythagoras; không trích từ sách có bản quyền",
+   "license_note": "Viết mới cho NurtuRealm, giấy phép CC BY-NC 4.0",
+   "status": "draft",
+   "id": "numerology._fallback",
+   "key": "numerology._fallback",
+   "title": "{label} {value}",
+   "summary": "Chưa có luận giải riêng cho {label} {value}.",
+   "detail": "Phần luận giải chi tiết đang được soạn. Bạn có thể xem cách tính trong hộp “Cách tính”.",
+   "tone": "neutral",
+   "labels": []
   }
  ]
 }

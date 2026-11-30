@@ -634,9 +634,9 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
         <h3 className="section-title">Số nợ nghiệp</h3>
         {n.karmicDebts.length ? <Readings items={result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith('Số nợ nghiệp'))} />
           : <p className="hint">Không có số nợ nghiệp (13, 14, 16, 19) trong các chỉ số chính.</p>}
-        <h3 className="section-title">Mũi tên</h3>
-        <p className="hint" style={{ marginTop: -6, marginBottom: 10 }}>Đọc trên biểu đồ ngày sinh; mũi tên ghi “biểu đồ tổng hợp” là mũi tên được tên bù đủ.</p>
-        <Readings items={result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith('Mũi tên'))} />
+        <h3 className="section-title">{GRID_LABEL[grid]}</h3>
+        <p className="hint" style={{ marginTop: -6, marginBottom: 10 }}>Mũi tên và số lần mỗi con số xuất hiện trên {GRID_LABEL[grid].toLowerCase()}; chọn biểu đồ khác ở thẻ biểu đồ.</p>
+        <Readings items={result.numerologyGrids?.[grid] ?? []} />
         <HowBox lines={[`Tên đã chuẩn hoá: ${n.normalizedName} (bỏ dấu, đ → d).`, `Đường đời: ${n.options.lifePath === 'sum-all' ? 'cộng tất cả chữ số' : 'rút gọn ngày, tháng, năm rồi cộng'}.`, `Chữ Y: ${n.options.y === 'auto' ? 'nguyên âm khi phần tên không có nguyên âm nào khác (LÝ), ngược lại là phụ âm (NGUYỄN)' : n.options.y === 'vowel' ? 'luôn là nguyên âm, như trong tiếng Việt (DUY, NGUYỄN, THÙY)' : 'luôn là phụ âm'}. Giữ số Master 11/22/33 ở tổng cuối: ${n.options.keepMasters ? 'có' : 'không'}.`, 'Số từ tên: mỗi phần của tên rút về một chữ số rồi mới cộng các phần.', 'Số nợ nghiệp: 13, 14, 16, 19, ghi dạng 19/1.', 'Biểu đồ tên: mỗi chữ cái của tên đặt vào ô của giá trị nó (A=1 … I=9, J=1 …); biểu đồ tổng hợp = ngày sinh + tên.', 'Đỉnh cao: tháng, ngày, năm sinh mỗi phần rút về một chữ số; đỉnh 1 = tháng + ngày, đỉnh 2 = ngày + năm, đỉnh 3 = đỉnh 1 + đỉnh 2, đỉnh 4 = tháng + năm. Đỉnh 1 kết thúc ở tuổi 36 trừ Đường đời (một chữ số), mỗi đỉnh sau dài 9 năm. Thử thách: cùng các cặp nhưng lấy hiệu.', 'Số cân bằng: tổng các chữ cái đầu của họ tên. Đam mê ẩn: chữ số xuất hiện nhiều nhất trong tên. Năm cá nhân đổi vào 1/1; tháng cá nhân = năm cá nhân + tháng.']} />
       </section>
       </div>

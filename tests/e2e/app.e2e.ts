@@ -145,7 +145,8 @@ test('Thần số học: chart switch, pinnacles, Đường đời method', asyn
   await page.addInitScript(() => localStorage.setItem('laso:mode', 'expert'));
   await page.goto(`/?tab=numerology${shareHash(SAMPLE)}`);
   await page.getByText('Tên', { exact: true }).click();
-  await expect(page.getByRole('heading', { name: 'Biểu đồ tên' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Biểu đồ tên' })).toHaveCount(2); // the chart card and its readings
+  await expect(page.locator('.ctx-term', { hasText: 'trên biểu đồ tên' }).first()).toBeVisible();
   await expect(page.locator('.pin-table tr.now')).toHaveCount(1);
   await expect(page.getByRole('heading', { name: /Số Đường đời 33\/6/ })).toBeVisible(); // 2+1+0+3+1+9+9+8 = 33
   await page.getByText('Tuỳ chọn cho người đã biết').click();

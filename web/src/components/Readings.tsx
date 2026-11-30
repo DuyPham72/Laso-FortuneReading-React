@@ -31,8 +31,22 @@ export function termLine(title: string, context: string) {
 }
 
 // matrix energies: the Rider–Waite card itself behind the reading (1909, public domain; energy 22 = the Fool)
-const markBig = (m: ReadingMark) => (m.kind === 'tarot' ? <img src={`/tarot/e${m.energy}.webp`} alt="" loading="lazy" decoding="async" /> : m.kind === 'icon' && hasPicto(m.mark) ? <Picto name={m.mark} /> : m.kind === 'num' || m.kind === 'glyph' ? m.mark : <DrumMark detail="medium" />);
-const markSmall = (m: ReadingMark) => (m.kind === 'tarot' ? <TarotIcon energy={m.energy} framed={false} /> : m.kind === 'icon' && hasPicto(m.badge) ? <Picto name={m.badge} /> : m.kind === 'num' || m.kind === 'glyph' ? m.badge : <DrumMark detail="small" />);
+const markBig = (m: ReadingMark) => (m.kind === 'arrow' ? <ArrowGlyph {...m} /> : m.kind === 'tarot' ? <img src={`/tarot/e${m.energy}.webp`} alt="" loading="lazy" decoding="async" /> : m.kind === 'icon' && hasPicto(m.mark) ? <Picto name={m.mark} /> : m.kind === 'num' || m.kind === 'glyph' ? m.mark : <DrumMark detail="medium" />);
+const markSmall = (m: ReadingMark) => (m.kind === 'arrow' ? <ArrowGlyph {...m} /> : m.kind === 'tarot' ? <TarotIcon energy={m.energy} framed={false} /> : m.kind === 'icon' && hasPicto(m.badge) ? <Picto name={m.badge} /> : m.kind === 'num' || m.kind === 'glyph' ? m.badge : <DrumMark detail="small" />);
+
+/** A Thần số học arrow drawn on the 3×3 chart as the app lays it out (3 6 9 / 2 5 8 / 1 4 7): the three cells it
+ *  joins, the line through them pointing from the first number to the last; dashed when the arrow is empty. */
+function ArrowGlyph({ digits, empty }: { digits: number[]; empty: boolean }) {
+  const at = (d: number) => ({ x: 5 + Math.floor((d - 1) / 3) * 7, y: 19 - ((d - 1) % 3) * 7 });
+  const a = at(digits[0]!), b = at(digits[2]!), l = Math.hypot(b.x - a.x, b.y - a.y) || 1, ux = (b.x - a.x) / l, uy = (b.y - a.y) / l;
+  const tip = { x: b.x + ux * 2.6, y: b.y + uy * 2.6 }, head = (s: number) => `${tip.x - ux * 3.4 + s * uy * 2.4},${tip.y - uy * 3.4 - s * ux * 2.4}`;
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((d) => { const p = at(d), on = digits.includes(d); return <circle key={d} cx={p.x} cy={p.y} r={on ? 1.7 : 1} fill={on && !empty ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth={on ? 1 : 0.7} opacity={on ? 1 : 0.45} />; })}
+      <path d={`M${a.x - ux * 1.5} ${a.y - uy * 1.5}L${tip.x} ${tip.y}M${head(1)}L${tip.x} ${tip.y}L${head(-1)}`} fill="none" stroke="currentColor" strokeWidth={1.4} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={empty ? '2 1.6' : undefined} />
+    </svg>
+  );
+}
 
 /** A small sprout: "something to grow". Drawn, one stroke weight. */
 const Sprout = () => (
