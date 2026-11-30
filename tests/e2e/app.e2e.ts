@@ -263,3 +263,15 @@ test('Bát Tự: each pillar has its reading; Ma Trận shows the year viewed', 
   await expect(page.getByRole('heading', { name: 'Năm đang xem' })).toBeVisible();
   await expect(page.locator('.ctx-term', { hasText: /^Năm nay: năng lượng/ })).toHaveCount(1);
 });
+
+test('birth data is deleted on its own 15 minutes after it was entered', async ({ page }) => {
+  await page.clock.install();
+  await page.goto(`/${shareHash(SAMPLE)}`);
+  await expect(page.getByRole('tab', { name: 'Tổng hợp' })).toBeVisible();
+  await page.evaluate(() => localStorage.setItem('laso:last-input', JSON.stringify({ savedAt: Date.now(), input: {} })));
+  await page.clock.fastForward('15:01');
+  await expect(page.getByRole('heading', { name: 'Lập lá số' })).toBeVisible();
+  await expect(page.getByRole('status')).toContainText('tự xoá');
+  expect(await page.evaluate(() => localStorage.getItem('laso:last-input'))).toBeNull();
+  expect(page.url()).not.toContain('#b=');
+});

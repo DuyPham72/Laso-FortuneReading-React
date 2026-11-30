@@ -53,7 +53,14 @@ function compute(req: ComputeRequest): ComputeResult {
   ];
   const readings = read(requests);
   const matrixZones = Object.fromEntries(MATRIX_ZONES.map((z) => [z.id, read(matrixZoneRequests(mat, z))]));
-  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, matrixZones, westernMore: read(westernMoreRequests(we)), baziPillars: Object.fromEntries(Object.entries(baziPillarRequests(bz)).map(([k, v]) => [k, read(v)])), synthesis: synthesize(readings) };
+  const westernMore = read(westernMoreRequests(we));
+  const baziPillars = Object.fromEntries(Object.entries(baziPillarRequests(bz)).map(([k, v]) => [k, read(v)]));
+  // The drum reads every reading the tabs show. Agreement counts systems, not readings, so a system with more readings
+  // cannot agree with itself; label-less readings (generational planets, Lilith) say nothing to compare and stay out.
+  const seen = new Set(readings.map((r) => r.requestedKey));
+  const extra = [...westernMore, ...Object.values(baziPillars).flat(), ...Object.values(matrixZones).flat()]
+    .filter((r) => r.entry.labels.length && !seen.has(r.requestedKey) && seen.add(r.requestedKey));
+  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, matrixZones, westernMore, baziPillars, synthesis: synthesize([...readings, ...extra]) };
 }
 
 self.onmessage = (e: MessageEvent<ComputeRequest>) => {

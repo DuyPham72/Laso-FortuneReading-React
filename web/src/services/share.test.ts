@@ -20,3 +20,21 @@ describe('share link', () => {
     expect(() => normalizeBirth(bad)).toThrow(BirthInputError);
   });
 });
+
+describe('stored input expires after 15 minutes', () => {
+  const mem = new Map<string, string>();
+  globalThis.localStorage ??= { getItem: (k: string) => mem.get(k) ?? null, setItem: (k: string, v: string) => void mem.set(k, v), removeItem: (k: string) => void mem.delete(k), clear: () => mem.clear(), key: () => null, get length() { return mem.size; } } as Storage;
+  it('is kept for 15 minutes and deleted after', async () => {
+    const { saveLast, loadLast, DATA_TTL_MS } = await import('./storage');
+    saveLast(input, 1_000);
+    expect(loadLast(1_000 + DATA_TTL_MS - 1)).toEqual(input);
+    expect(loadLast(1_000 + DATA_TTL_MS)).toBeNull();
+    expect(localStorage.getItem('laso:last-input')).toBeNull();
+  });
+  it('an old record without a timestamp is deleted', async () => {
+    const { loadLast } = await import('./storage');
+    localStorage.setItem('laso:last-input', JSON.stringify(input));
+    expect(loadLast()).toBeNull();
+    expect(localStorage.getItem('laso:last-input')).toBeNull();
+  });
+});
