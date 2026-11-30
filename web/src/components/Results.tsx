@@ -226,7 +226,7 @@ function Synthesis({ result }: { result: ComputeResult }) {
       <section className="panel" aria-live="polite">
         <header className="panel-head">
           <h2>{THEMES[sel]}</h2>
-          <p className="lead">Năm hệ thống nói gì về chủ đề này. Trên mặt trống, mỗi vòng là một hệ thống (ngoài cùng là Tử Vi).</p>
+          <p className="lead">{THEME_ABOUT[sel]}</p>
         </header>
         {!items.length && <p className="hint">Chưa hệ thống nào có luận giải cho chủ đề này.</p>}
         <Readings items={items} showSystem />
@@ -250,6 +250,29 @@ function westernOf(point: string) {
   return (k: string) => (own ? k.startsWith(`western.${own}.`) : new RegExp(`^western\.(planet|outer)\.${b}\.|^western\.house\.${b}\.|^western\.aspect\.(.+\.)?${b}\.`).test(k))
     || (point === 'Sun' && k.startsWith('western.element.'));
 }
+
+/** One line on what each drum theme covers. */
+const THEME_ABOUT: Record<Theme, string> = {
+  core: 'Con người bạn ở tầng sâu nhất: tính khí, động lực và cách bạn tự nhìn mình.',
+  emotion: 'Cách bạn cảm nhận, phản ứng và cần được an ủi.',
+  mind: 'Cách bạn suy nghĩ, học hỏi và nói ra điều mình nghĩ.',
+  career: 'Cách bạn làm việc, theo đuổi mục tiêu và vai trò bạn hợp.',
+  money: 'Cách bạn tạo ra, giữ và dùng nguồn lực.',
+  relationships: 'Cách bạn yêu thương, kết nối và đi cùng người khác.',
+  family: 'Gốc rễ, mái ấm và những người thân thiết nhất.',
+  growth: 'Những bài học và thử thách giúp bạn lớn lên.',
+  now: 'Không khí của năm đang xem và giai đoạn bạn đang đi qua.',
+};
+/** One line on what each point of the Western chart stands for. */
+const POINT_ABOUT: Record<string, string> = {
+  Sun: 'Mặt Trời là con người cốt lõi và ý chí sống của bạn.', Moon: 'Mặt Trăng là cảm xúc, nhu cầu được an toàn và thói quen.',
+  Mercury: 'Sao Thủy là cách bạn nghĩ, học và trò chuyện.', Venus: 'Sao Kim là cách bạn yêu thương, kết bạn và cảm nhận cái đẹp.',
+  Mars: 'Sao Hỏa là cách bạn hành động, theo đuổi và tự vệ.', Jupiter: 'Sao Mộc là nơi bạn mở rộng, lạc quan và gặp thuận lợi.',
+  Saturn: 'Sao Thổ là kỷ luật, trách nhiệm và những bài học đến chậm mà bền.', Uranus: 'Sao Thiên Vương là đổi mới và tự do, chung cho cả một thế hệ.',
+  Neptune: 'Sao Hải Vương là ước mơ và trí tưởng tượng, chung cho cả một thế hệ.', Pluto: 'Sao Diêm Vương là biến đổi sâu, chung cho cả một thế hệ.',
+  TrueNode: 'Bắc Giao Điểm chỉ hướng bạn được mời lớn lên trong đời.', MeanLilith: 'Lilith là phần bản năng bạn từng phải giấu đi.',
+  ASC: 'Cung Mọc là ấn tượng đầu tiên bạn tạo ra và cách bạn bắt đầu mọi việc.', MC: 'Thiên đỉnh là hướng sự nghiệp và hình ảnh xã hội bạn hướng tới.',
+};
 
 function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartOptions; onOpts: (o: ChartOptions) => void }) {
   const w = result.western;
@@ -297,7 +320,7 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
         </nav>
       )}
       <section className="panel">
-        <header className="panel-head"><h2>{cur.name}</h2><p className="lead">ở {cur.sign}{cur.house ? `, nhà ${cur.house}` : ''}. Bấm một hành tinh trên vòng sao hoặc trong bảng để xem điểm khác.</p></header>
+        <header className="panel-head"><h2>{cur.name}</h2><p className="lead">{POINT_ABOUT[cur.id] ?? ''} Ở {cur.sign}{cur.house ? `, nhà ${cur.house}` : ''}.</p></header>
         {w.warnings.map((x) => <p key={x.code} className="callout warn">{x.message}</p>)}
         <section className="card" aria-labelledby="pos-h">
         <h3 className="card-title" id="pos-h">Vị trí các hành tinh <span className="card-sub">bấm một dòng để xem luận giải của điểm đó</span></h3>
