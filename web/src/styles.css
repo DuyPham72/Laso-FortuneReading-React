@@ -671,3 +671,5 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 :root[data-theme="dark"] .reading.mk-tarot .reading-mark { opacity: 0.1; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .reading.mk-tarot .reading-mark { opacity: 0.1; } }
 @media (max-width: 640px) { .reading.mk-tarot .reading-mark { width: 80px; } }
+/* the takeaway lets the reading's mark show through: a translucent tint, held by a bronze rule on its left */
+.reading .takeaway { background: color-mix(in srgb, var(--tint-strong) 50%, transparent); box-shadow: inset 2px 0 0 color-mix(in srgb, var(--bronze) 55%, transparent); }
