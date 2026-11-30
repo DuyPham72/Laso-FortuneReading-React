@@ -217,6 +217,12 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
 
+## Rider–Waite tarot images
+
+The 22 major arcana in `web/public/tarot/` are the Rider–Waite deck drawn by Pamela Colman Smith (published 1909,
+artist died 1951), from the scans on Wikimedia Commons (https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck).
+They are in the public domain; resized and converted to WebP for Laso.
+
 ## GeoNames
 
 Place names and coordinates used by `engines/src/time/places.ts` come from GeoNames (<https://www.geonames.org>),

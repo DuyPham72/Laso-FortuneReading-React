@@ -666,6 +666,8 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 @media (max-width: 640px) { .reading.mk-icon .reading-mark { width: 110px; height: 110px; } }
 /* matrix energies: a small tarot card as the badge, a large one behind the card */
 .reading.mk-tarot .reading-badge svg { width: 24px; height: 24px; }
-.reading.mk-tarot .reading-mark { width: 110px; height: 165px; right: 14px; top: 14px; bottom: auto; opacity: 0.1; }
-.reading.mk-tarot .reading-mark svg { width: 100%; height: 100%; color: var(--bronze); font-family: var(--font); font-weight: 600; }
-@media (max-width: 640px) { .reading.mk-tarot .reading-mark { width: 80px; height: 120px; } }
+.reading.mk-tarot .reading-mark { width: 110px; right: 14px; top: 14px; bottom: auto; opacity: 0.14; filter: sepia(0.7) saturate(0.8); }
+.reading.mk-tarot .reading-mark img { display: block; width: 100%; height: auto; border-radius: 6px; }
+:root[data-theme="dark"] .reading.mk-tarot .reading-mark { opacity: 0.1; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .reading.mk-tarot .reading-mark { opacity: 0.1; } }
+@media (max-width: 640px) { .reading.mk-tarot .reading-mark { width: 80px; } }

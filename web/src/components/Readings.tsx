@@ -30,7 +30,8 @@ export function termLine(title: string, context: string) {
   return `${title} · ${context}`;
 }
 
-const markBig = (m: ReadingMark) => (m.kind === 'tarot' ? <TarotIcon energy={m.energy} /> : m.kind === 'icon' && hasPicto(m.mark) ? <Picto name={m.mark} /> : m.kind === 'num' || m.kind === 'glyph' ? m.mark : <DrumMark detail="medium" />);
+// matrix energies: the Rider–Waite card itself behind the reading (1909, public domain; energy 22 = the Fool)
+const markBig = (m: ReadingMark) => (m.kind === 'tarot' ? <img src={`/tarot/e${m.energy}.webp`} alt="" loading="lazy" decoding="async" /> : m.kind === 'icon' && hasPicto(m.mark) ? <Picto name={m.mark} /> : m.kind === 'num' || m.kind === 'glyph' ? m.mark : <DrumMark detail="medium" />);
 const markSmall = (m: ReadingMark) => (m.kind === 'tarot' ? <TarotIcon energy={m.energy} framed={false} /> : m.kind === 'icon' && hasPicto(m.badge) ? <Picto name={m.badge} /> : m.kind === 'num' || m.kind === 'glyph' ? m.badge : <DrumMark detail="small" />);
 
 /** A small sprout: "something to grow". Drawn, one stroke weight. */
