@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode, type Ref } from 'react';
 import { SYNTHESIS_NOTE, THEMES, type Theme } from '@laso/readings/vocab';
 import type { ComputeResult } from '../services/compute.worker';
+import { DrumMark } from '../charts/DrumMark';
 import { SYSTEM_META, SYSTEM_ABOUT, TABS, RING_ORDER, fmtDeg, type TabId } from '../services/systems';
 import { DrumFace, THEME_SHORT } from '../charts/DrumFace';
 import { TuviBoard, EL_VAR, BRIGHT, isHoa } from '../charts/TuviBoard';
@@ -717,6 +718,8 @@ function MatrixTab({ result }: { result: ComputeResult }) {
                 <section className="card karmic" aria-labelledby="karmic-h">
                   <h3 className="card-title" id="karmic-h">Vì sao linh hồn bạn chọn cuộc sống này? <span className="card-sub">bốn bài học linh hồn</span></h3>
                   <p className="card-lead">Đuôi nghiệp của bạn (ghi từ số đáy D vào trong): <b>{t.join('-')}</b>{mine.length ? <> · thuộc nhóm {mine.map((x) => <b key={x.lesson}>{x.lesson} ({x.name})</b>).reduce<ReactNode[]>((acc, el, i) => (i ? [...acc, ', ', el] : [el]), [])}</> : ' · không nằm trong các đuôi nghiệp tiêu biểu dưới đây'}.</p>
+                  {/* the note sits above the lessons so each lesson, and the card, ends on its tails */}
+                  <p className="laso-note"><DrumMark detail="small" className="laso-note-mark" /><span><b>Laso nhắn:</b> “Đây là cách hiểu về tiền kiếp của phương pháp gốc, để chiêm nghiệm, không phải điều đã định sẵn.”</span></p>
                   {KARMIC_LESSONS.map((l) => (
                     <div key={l.title} className={`karmic-lesson${mine.some((x) => x.lesson === l.title) ? ' on' : ''}`}>
                       <h4>{l.title}</h4>
@@ -724,7 +727,6 @@ function MatrixTab({ result }: { result: ComputeResult }) {
                       <p className="karmic-tails">{l.tails.map(([tt, name]) => <span key={tt} className={mine.some((x) => x.tail === tt) ? 'on' : ''}>{tt} {name}</span>)}</p>
                     </div>
                   ))}
-                  <p className="hint">Đây là cách diễn giải của phương pháp gốc về tiền kiếp, để tham khảo và chiêm nghiệm, không phải điều đã định sẵn.</p>
                 </section>
                 </>
               );

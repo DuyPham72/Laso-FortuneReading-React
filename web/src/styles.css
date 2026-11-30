@@ -679,3 +679,7 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 .wheel-pt:hover .focus-ring, .wheel-pt:focus-visible .focus-ring { stroke: var(--bronze); stroke-width: 1.5; stroke-dasharray: 3 3; }
 .wheel-pt[aria-pressed="true"] .focus-ring { stroke: var(--bronze); stroke-width: 1.5; stroke-dasharray: none; }
 .wheel-pt:hover .wheel-label { fill: var(--bronze); }
+/* a note from Laso itself (not part of the reading): the drum mark, a label, the words in quotes */
+.laso-note { display: flex; gap: 8px; align-items: flex-start; margin: 6px 0 10px; font-size: 13px; line-height: 1.5; color: var(--muted); font-style: italic; }
+.laso-note b { font-style: normal; color: var(--ink); font-weight: 650; }
+.laso-note-mark { flex: none; width: 18px; height: 18px; margin-top: 1px; color: var(--bronze); }
