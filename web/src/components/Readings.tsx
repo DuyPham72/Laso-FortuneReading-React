@@ -49,7 +49,7 @@ export function Readings({ items, showSystem = false }: { items: Reading[]; show
             <div className="ctx">{showSystem && <span className="ctx-sys">{SYSTEM_META[r.system].label}</span>}<span className="ctx-term">{term}</span></div>
             {r.fallback ? <p className="pending">Phần luận giải chi tiết đang được soạn.</p> : (
               <>
-                {takeaway && <p className="takeaway"><Sprout /><span><b>Gợi ý cho bạn</b>{takeaway}</span></p>}
+                {takeaway && <p className="takeaway"><Sprout /><span><b>Lời khuyên</b>{takeaway}</span></p>}
                 {explain && (
                   <details className="reading-more">
                     <summary>Giải thích</summary>
