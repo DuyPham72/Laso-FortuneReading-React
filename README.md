@@ -186,7 +186,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/numerology.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Bản đồ sao: one point at a time (sign, house, aspects), and Thần số học</i></p>
+<p align="center"><i>Bản đồ sao: one point at a time, here the Moon in its sign, house and aspects; and Thần số học</i></p>
 
 <p align="center">
   <img src="demo/matrix.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
@@ -194,7 +194,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/bazi.png" width="400" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Ma Trận Định Mệnh: one zone lit, Rider–Waite card behind each energy; Bát Tự: each pillar with its own reading</i></p>
+<p align="center"><i>Ma Trận Định Mệnh: one zone lit, Rider–Waite card behind each energy; Bát Tự: the month pillar and its own reading</i></p>
 
 <p align="center">
   <img src="demo/phone-overview.png" height="600" style="border-radius:12px; border:1px solid #ddd;" />
@@ -202,7 +202,7 @@ npm run dev          # http://localhost:5173
   <img src="demo/phone-tuvi.png" height="600" style="border-radius:12px; border:1px solid #ddd;" />
 </p>
 
-<p align="center"><i>Phone, dark theme: warm graphite surfaces, bronze for heads and accents, a pinned strip to pick what to read</i></p>
+<p align="center"><i>Phone, dark theme: warm graphite surfaces, bronze accents, the pinned strip of choices above the readings</i></p>
 
 ---
 
