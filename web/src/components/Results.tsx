@@ -557,7 +557,16 @@ function BaziTab({ result }: { result: ComputeResult }) {
 function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult; onEdit: () => void; opts: ChartOptions; onOpts: (o: ChartOptions) => void }) {
   const n = result.numerology;
   const [sel, setSel] = useState('lifePath');
-  const [grid, setGrid] = useState<'birth' | 'name' | 'combined'>('birth');
+  const [grid, setGridRaw] = useState<'birth' | 'name' | 'combined'>('birth');
+  // a cell of the 3×3 chart narrows its readings to that number and the arrows through it; tap again for all
+  const [cell, setCell] = useState<number | null>(null);
+  const gridRef = useRef<HTMLHeadingElement>(null);
+  const setGrid = (g: typeof grid) => { setGridRaw(g); setCell(null); };
+  const pickCell = (d: number) => {
+    setCell((c) => (c === d ? null : d));
+    const el = gridRef.current;
+    if (el && (el.getBoundingClientRect().top > innerHeight - 120 || el.getBoundingClientRect().top < 0)) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
   const { phone, readRef, barRef, reveal } = usePinnedStrip(sel);
   const pick = (k: string, fromChart = true) => { setSel(k); reveal(fromChart); };
   const expert = useExpert();
@@ -584,7 +593,8 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
         <div className="seg bgrid-seg" role="radiogroup" aria-label="Chọn biểu đồ">
           {(['birth', 'name', 'combined'] as const).map((g) => <label key={g}><input type="radio" name="bgrid" checked={grid === g} onChange={() => setGrid(g)} />{GRID_SHORT[g]}</label>)}
         </div>
-        <BirthGrid chart={grid === 'birth' ? n.chart : grid === 'name' ? n.nameChart : n.combinedChart} label={GRID_LABEL[grid]} source={GRID_SOURCE[grid]} />
+        <BirthGrid chart={grid === 'birth' ? n.chart : grid === 'name' ? n.nameChart : n.combinedChart} label={GRID_LABEL[grid]} source={GRID_SOURCE[grid]} selected={cell} onPick={pickCell} />
+        <p className="chart-cap">Bấm vào một ô để xem ý nghĩa con số và các mũi tên đi qua nó</p>
         </section>
         <ExpertOptions current={`Đường đời ${opts.numLifePath === 'sum-all' ? 'cộng tất cả chữ số' : 'rút gọn từng phần'} · chữ Y ${Y_LABEL[opts.numY]}`}>
           <label>Đường đời{' '}<select value={opts.numLifePath} onChange={(e) => onOpts({ ...opts, numLifePath: e.target.value as ChartOptions['numLifePath'] })} style={{ width: 'auto', minHeight: 34 }}><option value="sum-all">Cộng tất cả chữ số</option><option value="reduce-parts">Rút gọn ngày, tháng, năm rồi cộng</option></select></label>
@@ -634,9 +644,15 @@ function NumerologyTab({ result, onEdit, opts, onOpts }: { result: ComputeResult
         <h3 className="section-title">Số nợ nghiệp</h3>
         {n.karmicDebts.length ? <Readings items={result.readings.filter((r) => r.system === 'numerology' && r.context.startsWith('Số nợ nghiệp'))} />
           : <p className="hint">Không có số nợ nghiệp (13, 14, 16, 19) trong các chỉ số chính.</p>}
-        <h3 className="section-title">{GRID_LABEL[grid]}</h3>
-        <p className="hint" style={{ marginTop: -6, marginBottom: 10 }}>Mũi tên và số lần mỗi con số xuất hiện trên {GRID_LABEL[grid].toLowerCase()}; chọn biểu đồ khác ở thẻ biểu đồ.</p>
-        <Readings items={result.numerologyGrids?.[grid] ?? []} />
+        <h3 className="section-title" ref={gridRef}>{GRID_LABEL[grid]}{cell ? ` · ô ${cell}` : ''}</h3>
+        {(() => {
+          const all = result.numerologyGrids?.[grid] ?? [];
+          const shown = cell ? all.filter((r) => r.requestedKey.startsWith(`numerology.grid.${cell}.`) || (r.requestedKey.startsWith('numerology.arrow.') && r.requestedKey.split('.')[3]!.split('-').includes(String(cell)))) : all;
+          return <>
+            <p className="hint" style={{ marginTop: -6, marginBottom: 10 }}>{cell ? <>Số {cell} và các mũi tên đi qua ô này. <button type="button" className="linklike" onClick={() => setCell(null)}>Xem cả biểu đồ</button></> : <>Mũi tên và số lần mỗi con số xuất hiện trên {GRID_LABEL[grid].toLowerCase()}; bấm một ô trên lưới để xem riêng.</>}</p>
+            {shown.length ? <Readings items={shown} /> : <p className="hint">Ô {cell} trống và không có mũi tên nào đi qua.</p>}
+          </>;
+        })()}
         <HowBox lines={[`Tên đã chuẩn hoá: ${n.normalizedName} (bỏ dấu, đ → d).`, `Đường đời: ${n.options.lifePath === 'sum-all' ? 'cộng tất cả chữ số' : 'rút gọn ngày, tháng, năm rồi cộng'}.`, `Chữ Y: ${n.options.y === 'auto' ? 'nguyên âm khi phần tên không có nguyên âm nào khác (LÝ), ngược lại là phụ âm (NGUYỄN)' : n.options.y === 'vowel' ? 'luôn là nguyên âm, như trong tiếng Việt (DUY, NGUYỄN, THÙY)' : 'luôn là phụ âm'}. Giữ số Master 11/22/33 ở tổng cuối: ${n.options.keepMasters ? 'có' : 'không'}.`, 'Số từ tên: mỗi phần của tên rút về một chữ số rồi mới cộng các phần.', 'Số nợ nghiệp: 13, 14, 16, 19, ghi dạng 19/1.', 'Biểu đồ tên: mỗi chữ cái của tên đặt vào ô của giá trị nó (A=1 … I=9, J=1 …); biểu đồ tổng hợp = ngày sinh + tên.', 'Đỉnh cao: tháng, ngày, năm sinh mỗi phần rút về một chữ số; đỉnh 1 = tháng + ngày, đỉnh 2 = ngày + năm, đỉnh 3 = đỉnh 1 + đỉnh 2, đỉnh 4 = tháng + năm. Đỉnh 1 kết thúc ở tuổi 36 trừ Đường đời (một chữ số), mỗi đỉnh sau dài 9 năm. Thử thách: cùng các cặp nhưng lấy hiệu.', 'Số cân bằng: tổng các chữ cái đầu của họ tên. Đam mê ẩn: chữ số xuất hiện nhiều nhất trong tên. Năm cá nhân đổi vào 1/1; tháng cá nhân = năm cá nhân + tháng.']} />
       </section>
       </div>

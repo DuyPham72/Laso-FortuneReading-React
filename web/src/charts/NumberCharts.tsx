@@ -1,3 +1,4 @@
+import type React from 'react';
 import type { NumerologyResult } from '@laso/engines/numerology';
 import type { MatrixResult } from '@laso/engines/matrix';
 import { polar } from './drum';
@@ -40,7 +41,8 @@ export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; sel
 
 /** Pythagoras 3×3 birth chart (3-6-9 / 2-5-8 / 1-4-7), arrows listed below it. */
 /** Lo Shu grid (3 6 9 / 2 5 8 / 1 4 7) for one chart: the birth date, the name, or both combined. */
-export function BirthGrid({ chart, label, source }: { chart: Record<string, number>; label: string; source: string }) {
+/** With `onPick`, every cell is a button: hover lights it, the chosen one stays lit (its number and the arrows through it). */
+export function BirthGrid({ chart, label, source, selected = null, onPick }: { chart: Record<string, number>; label: string; source: string; selected?: number | null; onPick?: (d: number) => void }) {
   const rows = [[3, 6, 9], [2, 5, 8], [1, 4, 7]];
   return (
     <>
@@ -49,7 +51,9 @@ export function BirthGrid({ chart, label, source }: { chart: Record<string, numb
           const c = chart[n] ?? 0;
           // Up to four repeats are written out (5555); more become 5×7 so the cell stays readable.
           const text = c > 4 ? `${n}×${c}` : String(n).repeat(c);
-          return <div role="cell" key={n} className={c ? (text.length > 3 ? 'has long' : 'has') : ''} aria-label={`Số ${n}: ${c} lần`}>{c ? text : n}</div>;
+          const cls = `${c ? (text.length > 3 ? 'has long' : 'has') : ''}${onPick ? ' pick' : ''}${selected === n ? ' on' : ''}`;
+          const act = onPick ? { tabIndex: 0, 'aria-pressed': selected === n, onClick: () => onPick(n), onKeyDown: (e: React.KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onPick(n); } } } : {};
+          return <div role={onPick ? 'button' : 'cell'} key={n} className={cls} aria-label={`Số ${n}: ${c} lần`} {...act}>{c ? text : n}</div>;
         })}</div>)}
       </div>
       <p className="bgrid-key" aria-hidden="true"><span><i className="k-has" />có trong {source}</span><span><i className="k-none" />còn thiếu</span></p>
