@@ -628,3 +628,6 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 .karmic-tails { display: flex; flex-wrap: wrap; gap: 6px; }
 .karmic-tails span { font-size: 12.5px; padding: 2px 10px; border-radius: 20px; background: var(--surface-2); color: var(--ink); }
 .karmic-tails span.on { background: var(--bronze); color: var(--bronze-ink); font-weight: 600; }
+.ktail { display: grid; gap: 4px; margin: 0 0 6px; }
+.ktail dt { font-size: 13px; font-weight: 700; color: var(--bronze); margin-top: 6px; }
+.ktail dd { margin: 0; font-size: 14.5px; line-height: 1.55; }

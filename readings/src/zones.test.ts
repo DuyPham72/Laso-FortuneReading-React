@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import { destinyMatrix } from '@laso/engines/matrix';
-import { MATRIX_ZONES, matrixZoneRequests, MATRIX_POINT_VALUE, karmicLessonsFor, KARMIC_LESSONS } from './rules.js';
+import { MATRIX_ZONES, matrixZoneRequests, MATRIX_POINT_VALUE, karmicLessonsFor, KARMIC_LESSONS, KARMIC_TAILS, karmicTailOf } from './rules.js';
 import { read } from './index.js';
 
 it('every matrix zone point reads its own energy text, the two lines share the heart point', () => {
@@ -31,4 +31,10 @@ it('every listed tail is one of the 26 known tails, written from D inwards', () 
 it('the karmic tail of 19/4/1979 is 4-16-12 from D, 12-16-4 as sources write it', () => {
   const r = destinyMatrix({ birth: { y: 1979, m: 4, d: 19 } });
   expect(r.karmicTail.map((x) => x.value)).toEqual([4, 16, 12]);
+});
+
+it('all 26 karmic tails have their text, and a chart finds its own', () => {
+  expect(Object.keys(KARMIC_TAILS).sort()).toEqual([...KNOWN_TAILS].sort());
+  expect(karmicTailOf(destinyMatrix({ birth: { y: 1998, m: 3, d: 21 } }).karmicTail.map((x) => x.value) as [number, number, number])!.name).toBe('Ma thuật tình yêu');
+  expect(karmicTailOf([4, 16, 12])!.name).toBe('Hoàng đế');
 });

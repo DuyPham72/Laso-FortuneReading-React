@@ -11,7 +11,7 @@ import { Pillars, ElementRing, ElementLegend, LuckBand, Relations, PillarCard, t
 import { NumberDrum, BirthGrid, MatrixStar, CHAKRA } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
 import { GUIDES } from '../services/guides';
-import { MATRIX_ZONES, KARMIC_LESSONS, karmicLessonsFor } from '@laso/readings/rules';
+import { MATRIX_ZONES, KARMIC_LESSONS, karmicLessonsFor, karmicTailOf } from '@laso/readings/rules';
 
 /** True on phone-width screens; follows rotation and resizing. */
 function usePhone() {
@@ -644,8 +644,20 @@ function MatrixTab({ result }: { result: ComputeResult }) {
             </header>
             <Readings items={result.matrixZones[z.id] ?? []} />
             {z.id === 'duoi-nghiep' && expert && (() => {
-              const t = m.karmicTail.map((x) => x.value) as [number, number, number], mine = karmicLessonsFor(t);
+              const t = m.karmicTail.map((x) => x.value) as [number, number, number], mine = karmicLessonsFor(t), kt = karmicTailOf(t);
               return (
+                <>
+                {kt && (
+                  <section className="card karmic" aria-labelledby="ktail-h">
+                    <h3 className="card-title" id="ktail-h">Đuôi nghiệp {t.join('-')}: {kt.name}</h3>
+                    <dl className="ktail">
+                      <dt>Kiếp trước (nguyên nhân)</dt><dd>{kt.past}</dd>
+                      <dt>Hiện đời (biểu hiện)</dt><dd>{kt.present}</dd>
+                      <dt>Bài học nghiệp (cách hoá giải)</dt><dd>{kt.lesson}</dd>
+                    </dl>
+                    {t.join('-') === '10-13-3' && <p className="hint">Nếu bạn đang có những lúc thấy quá nặng nề, hãy nói chuyện với người thân hoặc một chuyên gia tâm lý. Bạn không phải mang một mình.</p>}
+                  </section>
+                )}
                 <section className="card karmic" aria-labelledby="karmic-h">
                   <h3 className="card-title" id="karmic-h">Vì sao linh hồn bạn chọn cuộc sống này? <span className="card-sub">bốn bài học linh hồn</span></h3>
                   <p className="card-lead">Đuôi nghiệp của bạn (ghi từ số đáy D vào trong): <b>{t.join('-')}</b>{mine.length ? <> · thuộc nhóm {mine.map((x) => <b key={x.lesson}>{x.lesson} ({x.name})</b>).reduce<ReactNode[]>((acc, el, i) => (i ? [...acc, ', ', el] : [el]), [])}</> : ' · không nằm trong các đuôi nghiệp tiêu biểu dưới đây'}.</p>
@@ -658,6 +670,7 @@ function MatrixTab({ result }: { result: ComputeResult }) {
                   ))}
                   <p className="hint">Đây là cách diễn giải của phương pháp gốc về tiền kiếp, để tham khảo và chiêm nghiệm, không phải điều đã định sẵn.</p>
                 </section>
+                </>
               );
             })()}
           </section>
