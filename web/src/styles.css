@@ -631,3 +631,41 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
 .ktail { display: grid; gap: 4px; margin: 0 0 6px; }
 .ktail dt { font-size: 13px; font-weight: 700; color: var(--bronze); margin-top: 6px; }
 .ktail dd { margin: 0; font-size: 14.5px; line-height: 1.55; }
+
+/* Readings: each card carries its own symbol (number, planet and sign glyphs, Hán characters, or the drum mark), a
+   badge beside the heading and a large faint mark behind the text, so a long list does not read as one block. */
+.reading { position: relative; overflow: hidden; isolation: isolate; }
+.reading > *:not(.reading-mark) { position: relative; }
+.reading-mark { position: absolute; right: -6px; bottom: -28px; z-index: -1; font-size: 150px; line-height: 1; font-weight: 800; letter-spacing: -0.04em;
+  color: var(--bronze); opacity: 0.07; pointer-events: none; user-select: none; white-space: nowrap; font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', 'Noto Sans Symbols 2', var(--font); }
+.reading.mk-glyph .reading-mark { font-size: 170px; bottom: -40px; font-weight: 400; }
+.reading.mk-logo .reading-mark { width: 170px; height: 170px; right: -30px; bottom: -40px; }
+.reading.mk-logo .reading-mark svg { width: 100%; height: 100%; color: var(--bronze); }
+.reading h3 { align-items: center; gap: 12px; }
+.reading-badge { flex: none; display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--bronze-soft); color: var(--bronze);
+  font-size: 17px; font-weight: 800; line-height: 1; font-family: 'Segoe UI Symbol', 'Noto Sans Symbols', var(--font); }
+.reading.mk-glyph .reading-badge { font-size: 20px; font-weight: 400; }
+.reading.mk-logo .reading-badge svg { width: 24px; height: 24px; color: var(--bronze); }
+.reading .ctx { margin-left: 50px; }
+.reading .takeaway, .reading .reading-more, .reading .reading-labels, .reading .pending { margin-left: 50px; }
+/* the first reading of a list leads: a larger heading and mark */
+.reading.first h3 { font-size: 20px; }
+.reading.first .reading-badge { width: 44px; height: 44px; font-size: 20px; }
+.reading.first .reading-mark { opacity: 0.09; }
+@media (max-width: 640px) {
+  .reading .ctx, .reading .takeaway, .reading .reading-more, .reading .reading-labels, .reading .pending { margin-left: 0; }
+  .reading-badge { width: 32px; height: 32px; font-size: 15px; }
+  .reading.first .reading-badge { width: 36px; height: 36px; }
+  .reading-mark { font-size: 110px; }
+}
+/* icons as reading symbols */
+.reading.mk-icon .reading-mark { width: 150px; height: 150px; right: -14px; bottom: -26px; }
+.reading.mk-icon .reading-mark svg, .reading.mk-logo .reading-mark svg { width: 100%; height: 100%; color: var(--bronze); }
+.reading.mk-icon .reading-mark svg path { stroke-width: 1.2; }
+.reading.mk-icon .reading-badge svg { width: 22px; height: 22px; }
+@media (max-width: 640px) { .reading.mk-icon .reading-mark { width: 110px; height: 110px; } }
+/* matrix energies: a small tarot card as the badge, a large one behind the card */
+.reading.mk-tarot .reading-badge svg { width: 24px; height: 24px; }
+.reading.mk-tarot .reading-mark { width: 110px; height: 165px; right: 14px; top: 14px; bottom: auto; opacity: 0.1; }
+.reading.mk-tarot .reading-mark svg { width: 100%; height: 100%; color: var(--bronze); font-family: var(--font); font-weight: 600; }
+@media (max-width: 640px) { .reading.mk-tarot .reading-mark { width: 80px; height: 120px; } }

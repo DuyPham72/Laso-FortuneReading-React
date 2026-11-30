@@ -2,6 +2,10 @@ import type { CSSProperties } from 'react';
 import { LABELS } from '@laso/readings/vocab';
 import type { Reading } from '@laso/readings';
 import { SYSTEM_META } from '../services/systems';
+import { readingMark, type ReadingMark } from '../services/readingMark';
+import { Picto, hasPicto } from './Pictos';
+import { TarotIcon } from './TarotIcon';
+import { DrumMark } from '../charts/DrumMark';
 
 // The practical sentence of a reading ("Điều nên tập: …", "Bài học là …") is lifted out as its takeaway.
 const TAKEAWAY = /(?:Điều nên (?:tập|làm|nhớ)\s*:\s*|Bài học (?:xuyên suốt |lớn |thường )?là\s+)([^.]*\.)/;
@@ -26,6 +30,9 @@ export function termLine(title: string, context: string) {
   return `${title} · ${context}`;
 }
 
+const markBig = (m: ReadingMark) => (m.kind === 'tarot' ? <TarotIcon energy={m.energy} /> : m.kind === 'icon' && hasPicto(m.mark) ? <Picto name={m.mark} /> : m.kind === 'num' || m.kind === 'glyph' ? m.mark : <DrumMark detail="medium" />);
+const markSmall = (m: ReadingMark) => (m.kind === 'tarot' ? <TarotIcon energy={m.energy} framed={false} /> : m.kind === 'icon' && hasPicto(m.badge) ? <Picto name={m.badge} /> : m.kind === 'num' || m.kind === 'glyph' ? m.badge : <DrumMark detail="small" />);
+
 /** A small sprout: "something to grow". Drawn, one stroke weight. */
 const Sprout = () => (
   <svg className="takeaway-icon" viewBox="0 0 20 20" aria-hidden="true">
@@ -43,9 +50,12 @@ export function Readings({ items, showSystem = false }: { items: Reading[]; show
       {items.map((r, i) => {
         const { explain, takeaway } = splitDetail(r.detail);
         const term = termLine(r.title, r.context);
+        const mk = readingMark(r.requestedKey);
         return (
-          <li className="reading" key={`${r.requestedKey}-${i}`} style={{ '--sys': SYSTEM_META[r.system].color } as CSSProperties}>
-            <h3><span className="dot" aria-hidden="true" />{r.summary}</h3>
+          <li className={`reading mk-${mk.kind}${i === 0 ? ' first' : ''}`} key={`${r.requestedKey}-${i}`} style={{ '--sys': SYSTEM_META[r.system].color } as CSSProperties}>
+            {/* the reading's symbol: a large faint mark behind the card, a small badge beside the heading */}
+            <span className="reading-mark" aria-hidden="true">{markBig(mk)}</span>
+            <h3><span className="reading-badge" aria-hidden="true">{markSmall(mk)}</span><span>{r.summary}</span></h3>
             <div className="ctx">{showSystem && <span className="ctx-sys">{SYSTEM_META[r.system].label}</span>}<span className="ctx-term">{term}</span></div>
             {r.fallback ? <p className="pending">Phần luận giải chi tiết đang được soạn.</p> : (
               <>
@@ -58,7 +68,7 @@ export function Readings({ items, showSystem = false }: { items: Reading[]; show
                 )}
               </>
             )}
-            {r.entry.labels.length > 0 && (
+            {showSystem && r.entry.labels.length > 0 && (
               <div className="reading-labels">{r.entry.labels.map((l) => <span className="label" key={l}>{LABELS[l]}</span>)}</div>
             )}
           </li>
