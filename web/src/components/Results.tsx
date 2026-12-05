@@ -1,4 +1,4 @@
-import { t as tr, LANG, label, themeTitle, body, signName, sign, el, bright, palace, dignity } from '../services/i18n';
+import { t as tr, LANG, label, themeTitle, body, signName, sign, el, bright, palace, dignity, ganzhi, stemName, starName, engineLine, branchName, sumText, zoneName } from '../services/i18n';
 import { createContext, useContext, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode, type Ref } from 'react';
 import { SYNTHESIS_NOTE, THEMES, type Theme } from '@laso/readings/vocab';
 import type { ComputeResult } from '../services/compute.worker';
@@ -6,14 +6,19 @@ import { DrumMark } from '../charts/DrumMark';
 import { SYSTEM_META, SYSTEM_ABOUT, TABS, RING_ORDER, fmtDeg, type TabId } from '../services/systems';
 import { DrumFace, THEME_SHORT } from '../charts/DrumFace';
 import { TuviBoard, EL_VAR, BRIGHT, isHoa } from '../charts/TuviBoard';
-import { TUVI_GLOSSARY, starPlain } from '@laso/readings/glossary';
+import { TUVI_GLOSSARY as GLOSS_VI, TUVI_GLOSSARY_EN, starPlain } from '@laso/readings/glossary';
+const TUVI_GLOSSARY = LANG === 'en' ? TUVI_GLOSSARY_EN : GLOSS_VI;
 import { Wheel, ELEMENT_FILL, ELEMENT_NAME, GLYPH } from '../charts/Wheel';
 import { AspectGrid, Balance, HouseRulers } from '../charts/AspectGrid';
 import { Pillars, ElementRing, ElementLegend, LuckBand, Relations, PillarCard, type PillarKey } from '../charts/BaziChart';
 import { NumberDrum, BirthGrid, MatrixStar, CHAKRA } from '../charts/NumberCharts';
 import { Readings, HowBox } from './Readings';
 import { GUIDES } from '../services/guides';
-import { MATRIX_ZONES, KARMIC_LESSONS, karmicLessonsFor, karmicTailOf } from '@laso/readings/rules';
+import { MATRIX_ZONES, KARMIC_LESSONS, KARMIC_TAILS, KARMIC_LESSONS_EN, KARMIC_TAILS_EN, ZONE_EN, karmicLessonsFor, karmicTailOf } from '@laso/readings/rules';
+// Matrix zone and karmic texts in the chosen language (the English sets mirror the Vietnamese ones key for key, lesson for lesson).
+const zoneText = (z: { id: string; title: string; about: string }) => (LANG === 'en' && ZONE_EN[z.id]) || z;
+const tailText = (kt: ReturnType<typeof karmicTailOf>) => kt && LANG === 'en' ? KARMIC_TAILS_EN[Object.keys(KARMIC_TAILS).find((k) => KARMIC_TAILS[k] === kt)!] ?? kt : kt;
+const lessonText = (title: string) => { const i = KARMIC_LESSONS.findIndex((l) => l.title === title); return LANG === 'en' ? KARMIC_LESSONS_EN[i] : undefined; };
 
 /** True on phone-width screens; follows rotation and resizing. */
 function usePhone() {
@@ -168,7 +173,7 @@ export function Results({ result, tab, onTab, opts, onOpts, onEdit }: Props) {
       </nav>
       <main className="page"><div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
         <ViewBar tab={tab} expert={expert} setExpert={setExpert} opts={opts} onOpts={onOpts} birthYear={result.moment.civil.y} />
-        {result.moment.warnings.filter((w) => w.code !== 'time.unknown').map((w) => <p key={w.code} className="callout warn" role="note">{w.message}</p>)}
+        {result.moment.warnings.filter((w) => w.code !== 'time.unknown').map((w) => <p key={w.code} className="callout warn" role="note">{engineLine(w.message)}</p>)}
         {tab === 'tong-hop' && <Synthesis result={result} />}
         {tab === 'western' && <WesternTab result={result} opts={opts} onOpts={onOpts} />}
         {tab === 'tuvi' && <TuviTab result={result} opts={opts} onOpts={onOpts} />}
@@ -232,7 +237,7 @@ function Synthesis({ result }: { result: ComputeResult }) {
         </header>
         {!items.length && <p className="hint">{tr('Chưa hệ thống nào có luận giải cho chủ đề này.', 'No system has a reading for this theme yet.')}</p>}
         <Readings items={items} showSystem />
-        <p className="hint" style={{ marginTop: 16 }}>{SYNTHESIS_NOTE}</p>
+        <p className="hint" style={{ marginTop: 16 }}>{tr(SYNTHESIS_NOTE, 'When several systems “agree”, that does not prove a statement is true: they all start from the same birth date, and many general descriptions fit almost everyone (the Barnum or Forer effect). Take this as an idea to think about.')}</p>
       </section>
       </div>
     </div>
@@ -323,7 +328,7 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
       )}
       <section className="panel">
         <header className="panel-head"><h2>{cur.name}</h2><p className="lead">{POINT_ABOUT[cur.id] ?? ''} {tr('Ở', 'In')} {cur.sign}{cur.house ? `, ${tr('nhà', 'house')} ${cur.house}` : ''}.</p></header>
-        {w.warnings.map((x) => <p key={x.code} className="callout warn">{x.message}</p>)}
+        {w.warnings.map((x) => <p key={x.code} className="callout warn">{engineLine(x.message)}</p>)}
         <section className="card" aria-labelledby="pos-h">
         <h3 className="card-title" id="pos-h">{tr('Vị trí các hành tinh', 'Planet positions')} <span className="card-sub">{tr('bấm một dòng để xem luận giải của điểm đó', 'press a row for that point’s readings')}</span></h3>
         <table className="data">
@@ -348,7 +353,7 @@ function WesternTab({ result, opts, onOpts }: { result: ComputeResult; opts: Cha
         <section className="card"><h3 className="card-title">{tr('Cân bằng nguyên tố và tính chất', 'Balance of elements and modalities')}</h3><Balance chart={w} />
           <p className="hint" style={{ marginTop: 8 }}>{tr('Đếm mười hành tinh theo cung chúng đứng. Vị thế: Miếu (hành tinh ở cung nó cai quản), Vượng (cung nó phát huy tốt), Tù và Hãm (hai cung đối diện, nơi nó khó thể hiện).', 'The ten planets counted by the sign they stand in. Dignity: domicile (the planet in the sign it rules), exaltation (where it does well), detriment and fall (the opposite signs, where it struggles).')}</p></section>
         </>}
-        <HowBox lines={[...w.method, `${tr('Thời điểm UTC', 'UTC time')}: ${result.moment.utc.replace('T', ' ').slice(0, 16)} (${result.moment.zone}).`]} />
+        <HowBox lines={[...w.method.map(engineLine), `${tr('Thời điểm UTC', 'UTC time')}: ${result.moment.utc.replace('T', ' ').slice(0, 16)} (${zoneName(result.moment.zone)}).`]} />
       </section>
       </div>
     </div>
@@ -378,9 +383,9 @@ function StarList({ title, stars }: { title: string; stars: Star[] }) {
       <ul>
         {stars.map((s) => (
           <li key={s.key}>
-            <b style={isHoa(s.key) ? { color: 'var(--bronze)' } : { color: EL_VAR[s.element] }}>{s.name}</b>
+            <b style={isHoa(s.key) ? { color: 'var(--bronze)' } : { color: EL_VAR[s.element] }}>{starName(s.name)}</b>
             <span className="hint"> · {el(s.element)}{s.brightness ? ` · ${bright(BRIGHT[s.brightness]!)}` : ''}</span>
-            <span className="star-plain">{starPlain(s.key, s.kind)}{s.brightness ? tr(` Độ sáng ${TUVI_GLOSSARY.brightness[s.brightness]}.`, ` Brightness: ${bright(BRIGHT[s.brightness]!)}.`) : ''}</span>
+            <span className="star-plain">{starPlain(s.key, s.kind, TUVI_GLOSSARY)}{s.brightness ? tr(` Độ sáng ${TUVI_GLOSSARY.brightness[s.brightness]}.`, ` Brightness: ${bright(BRIGHT[s.brightness]!)}.`) : ''}</span>
           </li>
         ))}
       </ul>
@@ -416,9 +421,9 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
     <div className="split">
       <div className="chart-col">
         <section className="card" aria-labelledby="board-h">
-        <h3 className="card-title" id="board-h">{tr('Lá số', 'Chart')} <span className="card-sub">{tr('12 cung', '12 palaces')} · {tr(t.cuc.name, `${el(t.cuc.element)} bureau ${t.cuc.number}`)}</span></h3>
+        <h3 className="card-title" id="board-h">{tr('Lá số', 'Chart')} <span className="card-sub">{tr('12 cung', '12 palaces')} · {tr(t.cuc.name, `Cuc: ${el(t.cuc.element)} ${t.cuc.number}`)}</span></h3>
         <TuviBoard chart={t} selected={pal.branch} onSelect={pick} showAnnual={annual} hint={tr('Bấm vào một cung để xem chi tiết', 'Press a palace for details')} />
-        {expert && t.annual && <div className="chart-tools"><label className="switch"><input type="checkbox" checked={annualOn} onChange={(e) => setAnnual(e.target.checked)} />{tr('Hiện lưu niên năm', 'Show the annual chart of')} {t.annual.year} ({t.annual.canChi}){tr(': đại hạn, tiểu hạn, lưu sao, Lưu Tứ Hóa', ': 10-year and yearly palaces, annual stars and transformations')}</label></div>}
+        {expert && t.annual && <div className="chart-tools"><label className="switch"><input type="checkbox" checked={annualOn} onChange={(e) => setAnnual(e.target.checked)} />{tr('Hiện lưu niên năm', 'Show the annual chart of')} {t.annual.year} ({ganzhi(t.annual.canChi)}){tr(': đại hạn, tiểu hạn, lưu sao, Lưu Tứ Hóa', ': 10-year and yearly palaces, annual stars and transformations')}</label></div>}
         {!result.moment.timeKnown && <><p className="hint" style={{ marginTop: 12 }}>{tr(`Không rõ giờ sinh: đang xem giờ ${t.hour}. Chọn giờ khác:`, `Birth time unknown: showing the ${t.hour} hour. Choose another:`)}</p>{hourPicker}</>}
         </section>
         <ExpertOptions current={`${tr('Tứ Hóa', 'Transformations')} ${TUHOA_LABEL[opts.tuHoa]} · Khôi Việt ${KHOIVIET_LABEL[opts.khoiViet]}${t.lunar.leap ? ` · ${tr('tháng nhuận', 'leap month')} ${opts.leapMonth === 'same' ? tr('như tháng thường', 'as a normal month') : tr('chia ở ngày 16', 'split at day 16')}` : ''}`}>
@@ -441,12 +446,12 @@ function TuviTab({ result, opts, onOpts }: { result: ComputeResult; opts: ChartO
       )}
       <section className="panel">
         <header className="panel-head">
-          <h2><span className="tv-chip big-chip">{palace(pal.name)}</span> <span className="h-sub">{tr('cung', 'palace')} {pal.stem} {pal.branchName}</span></h2>
+          <h2><span className="tv-chip big-chip">{palace(pal.name)}</span> <span className="h-sub">{tr(`cung ${pal.stem} ${pal.branchName}`, ganzhi(`${pal.stem} ${pal.branchName}`))}</span></h2>
           <p className="lead">{info.plain}</p>
         </header>
         {t.annual && <p className="callout annual-callout"><b>{tr('Năm', 'Year')} {t.annual.year}</b> ({t.annual.age} {tr('tuổi', 'years old')}): {tr('đại hạn tại cung', '10-year period in')} {palace(t.palaces[t.annual.daiHanPalace]?.name ?? '')}, {tr('tiểu hạn tại cung', 'this year in')} {palace(t.palaces[t.annual.tieuHanPalace]!.name)}.</p>}
         <PalaceBody result={result} pal={pal} />
-        <HowBox lines={t.method} />
+        <HowBox lines={t.method.map(engineLine)} />
       </section>
       </div>
     </div>
@@ -462,14 +467,14 @@ function PalaceBody({ result, pal }: { result: ComputeResult; pal: Palace }) {
   return (
     <>
       <section className="card" aria-label={tr(`Thông tin cung ${pal.name}`, `About the ${palace(pal.name)} palace`)}>
-      <h3 className="card-title">{tr('Thông tin cung', 'About this palace')} <span className="card-sub">{tr('cung', 'palace')} {pal.stem} {pal.branchName}</span></h3>
+      <h3 className="card-title">{tr('Thông tin cung', 'About this palace')} <span className="card-sub">{tr(`cung ${pal.stem} ${pal.branchName}`, ganzhi(`${pal.stem} ${pal.branchName}`))}</span></h3>
       <p className="palace-detail">{info.detail}</p>
       <dl className="facts">
         <dt>{tr('Ngũ hành của cung', 'Element of the palace')}</dt><dd><i className="dot" style={{ background: EL_VAR[pal.element] }} aria-hidden="true" /> {el(pal.element)} · {pal.yang ? tr('dương', 'yang') : tr('âm', 'yin')}</dd>
         <dt>{tr('So với Bản mệnh', 'Against the birth element')} ({el(t.banMenh.element)})</dt><dd>{REL_TEXT[pal.menhRelation](t.banMenh.element, pal.element)}</dd>
-        <dt>{tr('Chính tinh', 'Major stars')}</dt><dd>{pal.majorStars.map((s) => s.name).join(', ') || tr('Vô chính diệu', 'No major star')}</dd>
+        <dt>{tr('Chính tinh', 'Major stars')}</dt><dd>{pal.majorStars.map((s) => starName(s.name)).join(', ') || tr('Vô chính diệu', 'No major star')}</dd>
         <dt>{tr('Đại hạn', '10-year period')}</dt><dd>{pal.daiHan}–{pal.daiHan + 9} {tr('tuổi', 'years old')}</dd>
-        <dt>{tr('Tiểu hạn rơi vào cung này', 'Years that fall here')}</dt><dd>{tr('năm', 'year of')} {pal.tieuHan}</dd>
+        <dt>{tr('Tiểu hạn rơi vào cung này', 'Years that fall here')}</dt><dd>{tr(`năm ${pal.tieuHan}`, `${branchName(pal.tieuHan)} years`)}</dd>
       </dl>
       </section>
 
@@ -483,7 +488,7 @@ function PalaceBody({ result, pal }: { result: ComputeResult; pal: Palace }) {
       {pal.majorStars.length === 0 && <p className="hint">{TUVI_GLOSSARY.terms.find((x) => x.id === 'vo_chinh_dieu')!.plain}</p>}
       <StarList title={tr('Sao hỗ trợ', 'Helpful stars')} stars={pal.stars.filter((s) => s.kind < 10)} />
       <StarList title={tr('Sao thử thách', 'Challenging stars')} stars={pal.stars.filter((s) => s.kind >= 10)} />
-      {(pal.tuan || pal.triet) && <p className="hint" style={{ marginTop: 8 }}><b>{[pal.tuan && 'Tuần', pal.triet && 'Triệt'].filter(Boolean).join(tr(' và ', ' and '))}:</b> {TUVI_GLOSSARY.terms.find((x) => x.id === 'tuan_triet')!.plain}</p>}
+      {(pal.tuan || pal.triet) && <p className="hint" style={{ marginTop: 8 }}><b>{[pal.tuan && tr('Tuần', 'Pause'), pal.triet && tr('Triệt', 'Cut')].filter(Boolean).join(tr(' và ', ' and '))}:</b> {TUVI_GLOSSARY.terms.find((x) => x.id === 'tuan_triet')!.plain}</p>}
       </section>
     </>
   );
@@ -522,12 +527,12 @@ function BaziTab({ result }: { result: ComputeResult }) {
       {phone && (
         <nav className="theme-sticky" aria-label={tr('Chọn trụ', 'Choose a pillar')}>
           <ul className="theme-list" ref={barRef}>
-            {(['year', 'month', 'day', 'hour'] as const).filter((k) => b.pillars[k]).map((k) => <li key={k}><button type="button" aria-pressed={k === pil} onClick={() => pickPillar(k, false)}>{tr(`Trụ ${PILLAR_VI[k]}`, `${PILLAR_VI[k][0]!.toUpperCase()}${PILLAR_VI[k].slice(1)}`)} {b.pillars[k]!.name}</button></li>)}
+            {(['year', 'month', 'day', 'hour'] as const).filter((k) => b.pillars[k]).map((k) => <li key={k}><button type="button" aria-pressed={k === pil} onClick={() => pickPillar(k, false)}>{tr(`Trụ ${PILLAR_VI[k]} ${b.pillars[k]!.name}`, `${PILLAR_VI[k][0]!.toUpperCase()}${PILLAR_VI[k].slice(1)}: ${ganzhi(b.pillars[k]!.name)}`)}</button></li>)}
           </ul>
         </nav>
       )}
       <section className="panel">
-        <header className="panel-head"><h2>{tr('Nhật chủ', 'Day master')} {b.dayMaster.stem} {el(b.dayMaster.element)}</h2><p className="lead">{tr(`Nhật chủ ${b.strength.verdict}.`, `The day master is ${b.strength.verdict === 'vượng' ? 'strong' : 'weak'}.`)} {tr('Hành gợi ý để cân bằng:', 'Elements that would balance it:')} {b.usefulElements.elements.map(el).join(', ')}.</p></header>
+        <header className="panel-head"><h2>{tr(`Nhật chủ ${b.dayMaster.stem} ${b.dayMaster.element}`, `Day master: ${stemName(b.dayMaster.stem)}`)}</h2><p className="lead">{tr(`Nhật chủ ${b.strength.verdict}.`, `The day master is ${b.strength.verdict === 'vượng' ? 'strong' : 'weak'}.`)} {tr('Hành gợi ý để cân bằng:', 'Elements that would balance it:')} {b.usefulElements.elements.map(el).join(', ')}.</p></header>
         <PillarCard chart={b} k={pil} detail={expert} />
         {(result.baziPillars[pil] ?? []).length > 0 && <Readings items={result.baziPillars[pil]!} />}
         <section className="card bz-elements" aria-labelledby="bz-el-h">
@@ -547,7 +552,7 @@ function BaziTab({ result }: { result: ComputeResult }) {
         <p className="hint" style={{ marginTop: -6, marginBottom: 10 }}>{tr('Quan hệ giữa can và chi của bốn trụ. Hợp là hai chữ gắn kết, có thể hóa thành một hành; xung, hình, hại, phá là hai chữ va chạm, làm nhau yếu đi.', 'Relations between the stems and branches of the four pillars. A combination binds two characters, sometimes into one element; clashes, punishments, harms and breaks set two against each other and weaken both.')}</p>
         <Relations chart={b} />
         </>}
-        <HowBox lines={b.method} />
+        <HowBox lines={b.method.map(engineLine)} />
       </section>
       </div>
     </div>
@@ -709,7 +714,7 @@ function MatrixTab({ result }: { result: ComputeResult }) {
       {phone && (
         <nav className="theme-sticky" aria-label={tr('Chọn vùng', 'Choose a zone')}>
           <ul className="theme-list" ref={barRef}>
-            {MATRIX_ZONES.map((z) => <li key={z.id}><button type="button" aria-pressed={zone === z.id} onClick={() => pickZone(z.id, false)}>{z.title}</button></li>)}
+            {MATRIX_ZONES.map((z) => <li key={z.id}><button type="button" aria-pressed={zone === z.id} onClick={() => pickZone(z.id, false)}>{zoneText(z).title}</button></li>)}
           </ul>
         </nav>
       )}
@@ -717,14 +722,14 @@ function MatrixTab({ result }: { result: ComputeResult }) {
         {shown.map((z) => (
           <section key={z.id} className="mx-zone-read" aria-labelledby={`mz-${z.id}`}>
             <header className="panel-head">
-              <h2 id={`mz-${z.id}`}>{z.title}</h2>
-              <p className="lead">{z.about}</p>
+              <h2 id={`mz-${z.id}`}>{zoneText(z).title}</h2>
+              <p className="lead">{zoneText(z).about}</p>
             </header>
             <Readings items={result.matrixZones[z.id] ?? []} />
             {/* the three purposes are drawn from the portrait points, so they read with the portrait */}
             {z.id === MATRIX_ZONES[0]!.id && <><h3 className="section-title">{tr('Mục đích', 'Purposes')}</h3><Readings items={result.readings.filter((r) => r.system === 'matrix' && r.requestedKey.endsWith('.purpose'))} /></>}
             {z.id === 'duoi-nghiep' && expert && (() => {
-              const t = m.karmicTail.map((x) => x.value) as [number, number, number], mine = karmicLessonsFor(t), kt = karmicTailOf(t);
+              const t = m.karmicTail.map((x) => x.value) as [number, number, number], mine = karmicLessonsFor(t).map((x) => { const en = lessonText(x.lesson); return en ? { ...x, lesson: en.title, name: en.names[x.tail] ?? x.name, vi: x.lesson } : { ...x, vi: x.lesson }; }), kt = tailText(karmicTailOf(t));
               return (
                 <>
                 {kt && (
@@ -744,10 +749,10 @@ function MatrixTab({ result }: { result: ComputeResult }) {
                   {/* the note sits above the lessons so each lesson, and the card, ends on its tails */}
                   <p className="laso-note"><DrumMark detail="small" className="laso-note-mark" /><span><b>{tr('NurtuRealm nhắn:', 'A note from NurtuRealm:')}</b> {tr('“Đây là cách hiểu về tiền kiếp của phương pháp gốc, để chiêm nghiệm, không phải điều đã định sẵn.”', '“This is how the original method reads past lives: something to reflect on, not something already decided.”')}</span></p>
                   {KARMIC_LESSONS.map((l) => (
-                    <div key={l.title} className={`karmic-lesson${mine.some((x) => x.lesson === l.title) ? ' on' : ''}`}>
-                      <h4>{l.title}</h4>
-                      <p>{l.text}</p>
-                      <p className="karmic-tails">{l.tails.map(([tt, name]) => <span key={tt} className={mine.some((x) => x.tail === tt) ? 'on' : ''}>{tt} {name}</span>)}</p>
+                    <div key={l.title} className={`karmic-lesson${mine.some((x) => x.vi === l.title) ? ' on' : ''}`}>
+                      <h4>{lessonText(l.title)?.title ?? l.title}</h4>
+                      <p>{lessonText(l.title)?.text ?? l.text}</p>
+                      <p className="karmic-tails">{l.tails.map(([tt, name]) => <span key={tt} className={mine.some((x) => x.tail === tt) ? 'on' : ''}>{tt} {lessonText(l.title)?.names[tt] ?? name}</span>)}</p>
                     </div>
                   ))}
                 </section>
@@ -761,11 +766,11 @@ function MatrixTab({ result }: { result: ComputeResult }) {
         {expert && <>
         <h3 className="section-title">{tr('Dữ liệu chuyên sâu', 'In-depth data')}</h3>
         <section className="card"><h3 className="card-title">{tr('Các điểm trên ma trận', 'Points of the matrix')}</h3>
-        <table className="data"><thead><tr><th scope="col">{tr('Điểm', 'Point')}</th><th scope="col" className="num">{tr('Năng lượng', 'Energy')}</th><th scope="col">{tr('Cách cộng', 'Sum')}</th></tr></thead><tbody>{rows.map(([k, p]) => <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint">{p.steps}</td></tr>)}</tbody></table></section>
+        <table className="data"><thead><tr><th scope="col">{tr('Điểm', 'Point')}</th><th scope="col" className="num">{tr('Năng lượng', 'Energy')}</th><th scope="col">{tr('Cách cộng', 'Sum')}</th></tr></thead><tbody>{rows.map(([k, p]) => <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint">{sumText(p.steps)}</td></tr>)}</tbody></table></section>
         <section className="card"><h3 className="card-title">{tr('Đường tình cảm và đường tài chính', 'Love line and money line')}</h3>
         <table className="data"><thead><tr><th scope="col">{tr('Điểm', 'Point')}</th><th scope="col" className="num">{tr('Năng lượng', 'Energy')}</th><th scope="col">{tr('Cách cộng', 'Sum')}</th></tr></thead><tbody>
           {([[tr('Tình cảm · quá khứ', 'Love · past'), m.love.past], [tr('Tình cảm · hiện tại', 'Love · present'), m.love.present], [tr('Tình cảm · tương lai', 'Love · future'), m.love.future], [tr('Tài chính · gốc', 'Money · root'), m.money.base], [tr('Tài chính · kênh', 'Money · channel'), m.money.channel], [tr('Tài chính · dòng chảy', 'Money · flow'), m.money.flow], [tr('Tài chính · điểm nghẽn', 'Money · block'), m.money.block], [tr('Tài chính · phát triển', 'Money · growth'), m.money.growth]] as const).map(([k, p]) =>
-            <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint">{p.steps}</td></tr>)}
+            <tr key={k}><th scope="row" style={{ fontWeight: 500, color: 'var(--ink)', fontSize: 14 }}>{k}</th><td className="num"><b>{p.value}</b></td><td className="hint">{sumText(p.steps)}</td></tr>)}
         </tbody></table></section>
         <section className="card"><h3 className="card-title">{tr('Chu kỳ tuổi', 'Age cycle')}</h3>
         <table className="data age-cycle"><thead><tr><th scope="col">{tr('Tuổi', 'Age')}</th>{['+0', '+1¼', '+2½', '+3¾', '+5', '+6¼', '+7½', '+8¾'].map((h) => <th key={h} scope="col" className="num">{h}</th>)}</tr></thead><tbody>

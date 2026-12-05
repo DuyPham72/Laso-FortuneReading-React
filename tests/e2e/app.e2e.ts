@@ -1,7 +1,11 @@
 import { test, expect, type Page } from '@playwright/test';
 
 const SAMPLE = { date: { kind: 'solar', y: 1998, m: 3, d: 21 }, time: { h: 9, mi: 30 }, gender: 'female', name: 'Nguyễn Văn An', place: { name: 'Hà Nội', lat: 21.025, lon: 105.841, country: 'VN' } };
-const shareHash = (input: object) => `#b=${Buffer.from(JSON.stringify(input)).toString('base64url')}`;
+/** Opens the app with a birth already saved on this device, the way a returning visitor sees it. */
+async function open(page: Page, path = '/', input: object = SAMPLE) {
+  await page.addInitScript((v) => { localStorage.setItem('laso:last-input', v); sessionStorage.setItem('laso:resume', '1'); }, JSON.stringify(input));
+  await page.goto(path);
+}
 
 /** Fails the test on any CSP violation or page error, and on any request leaving the origin. */
 function guard(page: Page) {
@@ -43,7 +47,7 @@ test('validation names the problem', async ({ page }) => {
 
 test('tabs, keyboard and the Tử Vi board', async ({ page }) => {
   const problems = guard(page);
-  await page.goto(`/${shareHash(SAMPLE)}`);
+  await open(page);
   await page.getByRole('tab', { name: 'Tử Vi' }).click();
   await expect(page.locator('.tv-cuc')).toHaveText('Thủy nhị cục');
   await page.getByRole('button', { name: /^Quan lộc\s/ }).click();
@@ -54,29 +58,13 @@ test('tabs, keyboard and the Tử Vi board', async ({ page }) => {
   expect(problems).toEqual([]);
 });
 
-test('share link opens results; summary image downloads', async ({ page }) => {
-  const problems = guard(page);
-  await page.goto(`/${shareHash(SAMPLE)}`);
-  await expect(page.getByText('Nguyễn Văn An')).toBeVisible();
-  await page.getByRole('button', { name: 'Chia sẻ' }).click();
-  await expect(page.getByText(/chứa ngày giờ sinh/)).toBeVisible();
-  const download = page.waitForEvent('download');
-  await page.getByRole('button', { name: /Tải ảnh tóm tắt/ }).click();
-  const file = await download;
-  expect(file.suggestedFilename()).toBe('laso-19980321.png');
-  const path = await file.path();
-  const { statSync } = await import('node:fs');
-  expect(statSync(path).size).toBeGreaterThan(20_000);
-  expect(problems).toEqual([]);
-});
-
-test('a tampered share link is refused, not crashed', async ({ page }) => {
-  await page.goto(`/${shareHash({ ...SAMPLE, place: { ...SAMPLE.place, lat: 999 } })}`);
+test('a tampered saved record is refused, not crashed', async ({ page }) => {
+  await open(page, '/', { ...SAMPLE, place: { ...SAMPLE.place, lat: 999 } });
   await expect(page.getByRole('heading', { name: 'Không lập được lá số' })).toBeVisible();
 });
 
 test('Xoá dữ liệu của tôi clears what was stored', async ({ page }) => {
-  await page.goto(`/${shareHash(SAMPLE)}`);
+  await open(page);
   await page.evaluate(() => localStorage.setItem('laso:last-input', '{"x":1}'));
   await page.getByRole('button', { name: 'Xoá dữ liệu của tôi' }).click();
   expect(await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('laso:')))).toEqual([]);
@@ -98,7 +86,7 @@ test('security headers are served', async ({ request }) => {
 });
 
 test('works offline after the first visit', async ({ page, context }) => {
-  await page.goto(`/${shareHash(SAMPLE)}`);
+  await open(page);
   await expect(page.getByRole('heading', { name: 'Tính cách cốt lõi' })).toBeVisible();
   await page.evaluate(async () => { await navigator.serviceWorker.ready; });
   await page.reload(); // second load goes through the service worker and fills the cache
@@ -110,7 +98,7 @@ test('works offline after the first visit', async ({ page, context }) => {
 
 test('Cơ bản / Chuyên sâu: expert parts hidden by default, shown on demand, remembered', async ({ page }) => {
   const problems = guard(page);
-  await page.goto(`/?tab=western${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=western');
   await expect(page.getByText(/Bản đồ sao:/).first()).toBeVisible(); // one-line introduction
   await expect(page.getByRole('heading', { name: 'Bảng góc chiếu' })).toHaveCount(0);
   await expect(page.getByRole('checkbox', { name: /Ký hiệu và độ/ })).toHaveCount(0);
@@ -127,7 +115,7 @@ test('Cơ bản / Chuyên sâu: expert parts hidden by default, shown on demand,
 test('Tử Vi lưu niên and the year picker', async ({ page }) => {
   const problems = guard(page);
   await page.addInitScript(() => localStorage.setItem('laso:mode', 'expert'));
-  await page.goto(`/?tab=tuvi${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=tuvi');
   const year = new Date().getFullYear();
   await expect(page.locator('.tv-luu')).toHaveCount(0);
   await page.getByRole('checkbox', { name: /Hiện lưu niên/ }).check();
@@ -143,7 +131,7 @@ test('Tử Vi lưu niên and the year picker', async ({ page }) => {
 test('Thần số học: chart switch, pinnacles, Đường đời method', async ({ page }) => {
   const problems = guard(page);
   await page.addInitScript(() => localStorage.setItem('laso:mode', 'expert'));
-  await page.goto(`/?tab=numerology${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=numerology');
   await page.getByText('Tên', { exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Biểu đồ tên' }).first()).toBeVisible(); // phones show one heading, desktop two
   await expect(page.locator('.ctx-term', { hasText: 'trên biểu đồ tên' }).first()).toBeVisible();
@@ -162,7 +150,7 @@ test('Thần số học: chart switch, pinnacles, Đường đời method', asyn
 
 test('Bát Tự relations and Ma Trận tables only in the expert view; form explains the systems', async ({ page }) => {
   const problems = guard(page);
-  await page.goto(`/?tab=bazi${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=bazi');
   await expect(page.getByRole('heading', { name: 'Hợp, xung trong lá số' })).toHaveCount(0);
   await page.getByText('Chuyên sâu', { exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Hợp, xung trong lá số' })).toBeVisible();
@@ -171,18 +159,20 @@ test('Bát Tự relations and Ma Trận tables only in the expert view; form exp
   await expect(page.getByRole('heading', { name: 'Các điểm trên ma trận' })).toBeVisible();
   await page.getByText('Cơ bản', { exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Các điểm trên ma trận' })).toHaveCount(0);
-  await page.goto('/');
-  await page.evaluate(() => localStorage.clear());
-  await page.goto('/');
-  await expect(page.getByText('Năm hệ thống này là gì?')).toBeVisible();
   expect(problems).toEqual([]);
+  const form = await page.context().newPage(); // a first visit: nothing saved, so the form shows
+  await form.evaluate(() => localStorage.clear()).catch(() => {});
+  await form.goto('/');
+  await form.evaluate(() => localStorage.clear());
+  await form.goto('/');
+  await expect(form.getByText('Năm hệ thống này là gì?')).toBeVisible();
 });
 
 test('phone: guides start folded; Tử Vi palace names pinned while reading, a tap on the board jumps to the palace', async ({ page }) => {
   test.skip((page.viewportSize()?.width ?? 1000) > 640, 'phone layout only');
   const problems = guard(page);
   await page.addInitScript(() => localStorage.setItem('laso:tuvi-guide', 'open')); // an "open" remembered from an older version
-  await page.goto(`/?tab=tuvi${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=tuvi');
   await expect(page.locator('details.guide')).not.toHaveAttribute('open', '');
   const bar = page.locator('.theme-sticky');
   await expect(bar.getByRole('button')).toHaveCount(12);
@@ -200,7 +190,7 @@ test('phone: guides start folded; Tử Vi palace names pinned while reading, a t
 test('phone: Tổng hợp theme chips stay pinned while reading and jump to the new theme', async ({ page }) => {
   test.skip((page.viewportSize()?.width ?? 1000) > 640, 'phone layout only');
   const problems = guard(page);
-  await page.goto(`/${shareHash(SAMPLE)}`);
+  await open(page);
   await page.evaluate(() => scrollTo(0, 2200));
   const bar = page.locator('.theme-sticky');
   await expect(bar).toBeInViewport();
@@ -212,7 +202,7 @@ test('phone: Tổng hợp theme chips stay pinned while reading and jump to the 
 test('phone: Thần số học number names pinned while reading', async ({ page }) => {
   test.skip((page.viewportSize()?.width ?? 1000) > 640, 'phone layout only');
   const problems = guard(page);
-  await page.goto(`/?tab=numerology${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=numerology');
   const bar = page.locator('.theme-sticky');
   await expect(bar.getByRole('button')).toHaveCount(8);
   await page.evaluate(() => scrollBy(0, 2500));
@@ -224,7 +214,7 @@ test('phone: Thần số học number names pinned while reading', async ({ page
 
 test('Bát Tự: a pillar is a button; its card explains it', async ({ page }) => {
   const problems = guard(page);
-  await page.goto(`/?tab=bazi${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=bazi');
   await expect(page.getByRole('heading', { name: /^Trụ ngày /, level: 3 })).toBeVisible(); // the day pillar by default
   await page.getByRole('button', { name: 'Năm', exact: true }).click();
   await expect(page.getByRole('heading', { name: /^Trụ năm /, level: 3 })).toBeInViewport();
@@ -234,7 +224,7 @@ test('Bát Tự: a pillar is a button; its card explains it', async ({ page }) =
 
 test('Ma Trận: one zone at a time; a zone on the chart lights up and its readings show', async ({ page }) => {
   const problems = guard(page);
-  await page.goto(`/?tab=matrix${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=matrix');
   await expect(page.locator('.mx-zone-read')).toHaveCount(1);
   await expect(page.getByRole('heading', { name: 'Vùng chân dung', level: 2 })).toBeVisible();
   await page.locator('.mx-zone').filter({ hasText: 'Đường tình duyên' }).click();
@@ -246,7 +236,7 @@ test('Ma Trận: one zone at a time; a zone on the chart lights up and its readi
 });
 
 test('Bản đồ sao: one point at a time; every point has its readings', async ({ page }) => {
-  await page.goto(`/?tab=western${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=western');
   await expect(page.locator('.panel-head h2')).toHaveText('Mặt Trời');
   await expect(page.locator('.reading .pending')).toHaveCount(0);
   const rows = page.locator('table.data tbody tr[aria-selected]');
@@ -260,12 +250,12 @@ test('Bản đồ sao: one point at a time; every point has its readings', async
 });
 
 test('Bát Tự: each pillar has its reading; Ma Trận shows the year viewed', async ({ page }) => {
-  await page.goto(`/?tab=bazi${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=bazi');
   for (const col of ['Năm', 'Tháng', 'Giờ']) {
     await page.locator('thead .pl-col', { hasText: col }).click();
     await expect(page.locator('.pl-card + .readings li.reading')).toHaveCount(1);
   }
-  await page.goto(`/?tab=matrix${shareHash(SAMPLE)}`);
+  await open(page, '/?tab=matrix');
   await expect(page.getByRole('heading', { name: 'Năm đang xem' })).toBeVisible();
   await expect(page.locator('.ctx-term', { hasText: /^Năm nay: năng lượng/ })).toHaveCount(1);
 });

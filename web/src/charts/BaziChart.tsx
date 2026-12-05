@@ -1,4 +1,4 @@
-import { t, LANG, el as elName, tenGod, tenGodShort, stage, relation } from '../services/i18n';
+import { t, LANG, el as elName, tenGod, tenGodShort, stage, relation, stemName, branchName, ganzhi, ganzhiFull, nayin, relText } from '../services/i18n';
 import { useState } from 'react';
 import type { BaziResult, Pillar } from '@laso/engines/bazi';
 import { bandPath } from './drum';
@@ -16,7 +16,7 @@ export function Pillars({ chart, showHan, detail = true, selected, onSelect }: {
   const cell = (p: Pillar | null, part: 'stem' | 'branch') => {
     if (!p) return <span className="hint">—</span>;
     const [vi, han] = part === 'stem' ? [p.name.split(' ')[0], p.han[0]] : [p.name.split(' ')[1], p.han[1]];
-    return <><span className="pl-big">{vi}</span>{showHan && <span className="han pl-han">{han}</span>}</>;
+    return <>{LANG === 'en' ? <><span className="pl-big pl-big-en">{part === 'stem' ? stemName(vi!) : branchName(vi!)}</span></> : <span className="pl-big">{vi}</span>}{showHan && <span className="han pl-han">{han}</span>}</>;
   };
   return (
     <table className="pillars">
@@ -29,11 +29,11 @@ export function Pillars({ chart, showHan, detail = true, selected, onSelect }: {
         <tr><th scope="row">{t('Thập thần', 'Ten god')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? (p.tenGod ? tenGod(p.tenGod) : t('Nhật chủ', 'Day master')) : '—'}</td>; })}</tr>
         <tr className="pl-row"><th scope="row">{t('Thiên can', 'Stem')}</th>{COLS.map(([k]) => <td key={k} {...cellProps(k)} {...(k === 'day' ? { 'data-dm': '' } : {})}>{cell(chart.pillars[k], 'stem')}</td>)}</tr>
         <tr className="pl-row"><th scope="row">{t('Địa chi', 'Branch')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{cell(p, 'branch')}{detail && p?.void && <span className="pl-void">{t('không vong', 'void')}</span>}</td>; })}</tr>
-        {detail && <><tr><th scope="row">{t('Tàng can', 'Hidden stems')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? p.hidden.map((h) => <div key={h.stem}>{h.stem} <span className="hint" title={tenGod(h.tenGod)}>{tenGodShort(h.tenGod)}</span></div>) : '—'}</td>; })}</tr>
-        <tr><th scope="row">{t('Nạp âm', 'Na Yin')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? p.nayin : '—'}</td>; })}</tr>
+        {detail && <><tr><th scope="row">{t('Tàng can', 'Hidden stems')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? p.hidden.map((h) => <div key={h.stem}>{stemName(h.stem)} <span className="hint" title={tenGod(h.tenGod)}>{tenGodShort(h.tenGod)}</span></div>) : '—'}</td>; })}</tr>
+        <tr><th scope="row">{t('Nạp âm', 'Element image')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? nayin(p.nayin) : '—'}</td>; })}</tr>
         <tr><th scope="row">{t('Trường sinh', 'Life stage')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? stage(p.lifeStage) : '—'}</td>; })}</tr></>}
       </tbody>
-      {detail && <caption className="pl-caption">{t('Trường sinh: trạng thái của Nhật chủ trên chi của từng trụ. Không vong (theo trụ ngày):', 'Life stage: the state of the day master on each pillar’s branch. Void branches (from the day pillar):')} {chart.voidBranches.join(', ')}.{LANG === 'en' && ' Hidden stems: F Friend, RW Rob Wealth, EG Eating God, HO Hurting Officer, IW/DW Indirect/Direct Wealth, 7K Seven Killings, DO Direct Officer, IR/DR Indirect/Direct Resource.'}</caption>}
+      {detail && <caption className="pl-caption">{t('Trường sinh: trạng thái của Nhật chủ trên chi của từng trụ. Không vong (theo trụ ngày):', 'Life stage: the state of the day master on each pillar’s branch. Void branches (from the day pillar):')} {chart.voidBranches.map(branchName).join(', ')}.{LANG === 'en' && ' Hidden stems: F Friend, RW Rob Wealth, EG Eating God, HO Hurting Officer, IW/DW Indirect/Direct Wealth, 7K Seven Killings, DO Direct Officer, IR/DR Indirect/Direct Resource.'}</caption>}
     </table>
   );
 }
@@ -48,7 +48,7 @@ export function Relations({ chart }: { chart: BaziResult }) {
       {list.map((r, i) => (
         <li key={i} className={r.tone === 'hợp' ? 'hop' : 'xung'}>
           <b>{relation(r.kind)}</b>
-          <span>{r.text}</span>
+          <span>{relText(r.text)}</span>
           <span className="bz-rel-p">{t('trụ', 'pillars:')} {r.pillars.map((p) => PILLAR_VI[p]).join(', ')}</span>
         </li>
       ))}
@@ -69,7 +69,7 @@ export function ElementRing({ chart }: { chart: BaziResult }) {
         </g>;
       })}
       {/* the day master's stem; its element and role are spelled out in the heading above */}
-      <text x={C} y={C + 14} textAnchor="middle" fontSize={40} fontWeight={800} className="svg-text">{chart.dayMaster.stem}</text>
+      <text x={C} y={C + 14} textAnchor="middle" fontSize={t('40', '24')} fontWeight={800} className="svg-text">{stemName(chart.dayMaster.stem)}</text>
     </svg>
   );
 }
@@ -91,7 +91,7 @@ export function LuckBand({ chart, age }: { chart: BaziResult; age: number }) {
       {chart.luck.periods.slice(0, 9).map((p, i) => {
         const next = chart.luck.periods[i + 1]?.startAge ?? p.startAge + 10;
         const now = age >= p.startAge && age < next;
-        return <li key={i} className={now ? 'now' : ''} aria-current={now ? 'step' : undefined}><b>{p.name}</b><span>{Math.floor(p.startAge)}–{Math.floor(next) - 1} {t('tuổi', 'yrs')}</span><span className="hint">{p.startYear}</span></li>;
+        return <li key={i} className={now ? 'now' : ''} aria-current={now ? 'step' : undefined}><b>{ganzhi(p.name)}</b><span>{Math.floor(p.startAge)}–{Math.floor(next) - 1} {t('tuổi', 'yrs')}</span><span className="hint">{p.startYear}</span></li>;
       })}
     </ol>
   );
@@ -135,20 +135,20 @@ export function PillarCard({ chart, k, detail }: { chart: BaziResult; k: PillarK
   const rel = chart.relations.filter((r) => r.pillars.includes(k));
   return (
     <section className="card pl-card" aria-live="polite">
-      <h3 className="card-title"><span className="pl-tag">{title}</span> {p.name}</h3>
+      <h3 className="card-title"><span className="pl-tag">{title}</span> {ganzhiFull(p.name)}</h3>
       <p className="pl-about">{about}</p>
       <dl className="facts">
-        <dt>{t('Thiên can', 'Stem')}</dt><dd>{stem} · {EL[Math.floor(p.stem / 2)]} {yy(p.stem)}</dd>
+        <dt>{t('Thiên can', 'Stem')}</dt><dd>{t(`${stem} · ${EL[Math.floor(p.stem / 2)]} ${yy(p.stem)}`, stemName(stem!))}</dd>
         <dt>{k === 'day' ? t('Vai trò', 'Role') : t('Thập thần', 'Ten god')}</dt><dd>{p.tenGod ? <>{tenGod(p.tenGod)}: {TEN_GOD_PLAIN[p.tenGod]}</> : t('Nhật chủ, đại diện cho chính bạn', 'Day master: it stands for you')}</dd>
-        <dt>{t('Địa chi', 'Branch')}</dt><dd>{branch} ({t('con ', '')}{ZODIAC[p.branch]}) · {EL[BRANCH_EL[p.branch]!]} {yy(p.branch)}</dd>
+        <dt>{t('Địa chi', 'Branch')}</dt><dd>{t(`${branch} (con ${ZODIAC[p.branch]})`, `${ZODIAC[p.branch]}`)} · {EL[BRANCH_EL[p.branch]!]} {yy(p.branch)}</dd>
         {detail && <>
-          <dt>{t('Tàng can', 'Hidden stems')}</dt><dd>{p.hidden.map((h) => `${h.stem} (${tenGod(h.tenGod)})`).join(', ')}</dd>
-          <dt>{t('Nạp âm', 'Na Yin')}</dt><dd>{p.nayin}</dd>
+          <dt>{t('Tàng can', 'Hidden stems')}</dt><dd>{p.hidden.map((h) => `${stemName(h.stem)} (${tenGod(h.tenGod)})`).join(', ')}</dd>
+          <dt>{t('Nạp âm', 'Element image')}</dt><dd>{nayin(p.nayin)}</dd>
           <dt>{t('Trường sinh', 'Life stage')}</dt><dd>{stage(p.lifeStage)}: {STAGE_PLAIN[p.lifeStage]}</dd>
           {p.void && <><dt>{t('Không vong', 'Void')}</dt><dd>{t(`chi ${branch} rơi vào không vong`, `the ${branch} branch is void`)}</dd></>}
         </>}
       </dl>
-      {detail && rel.length > 0 && <ul className="bz-rel pl-rel">{rel.map((r, i) => <li key={i} className={r.tone === 'hợp' ? 'hop' : 'xung'}><b>{relation(r.kind)}</b><span>{r.text}</span></li>)}</ul>}
+      {detail && rel.length > 0 && <ul className="bz-rel pl-rel">{rel.map((r, i) => <li key={i} className={r.tone === 'hợp' ? 'hop' : 'xung'}><b>{relation(r.kind)}</b><span>{relText(r.text)}</span></li>)}</ul>}
     </section>
   );
 }

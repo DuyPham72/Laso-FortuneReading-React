@@ -1,4 +1,4 @@
-import { t, el, el as elName, palace, bright, relation } from '../services/i18n';
+import { t, el, el as elName, palace, bright, relation, branchName, ganzhi, starName, nayin } from '../services/i18n';
 import type { TuviResult } from '@laso/engines/tuvi';
 import { DrumMark } from './DrumMark';
 
@@ -9,6 +9,7 @@ const CELL: Record<number, [number, number]> = {
 export const BRIGHT: Record<string, string> = { M: 'miếu', V: 'vượng', 'Đ': 'đắc', B: 'bình', H: 'hãm' };
 /** Ngũ hành colour token for an element name. */
 export const EL_VAR: Record<string, string> = { Kim: 'var(--el-kim)', Mộc: 'var(--el-moc)', Thủy: 'var(--el-thuy)', Hỏa: 'var(--el-hoa)', Thổ: 'var(--el-tho)' };
+const HOA_EN: Record<string, string> = { Lộc: 'Luck', Quyền: 'Power', Khoa: 'Fame', Kỵ: 'Snag' };
 export const isHoa = (key: string) => /^Hoa(Loc|Quyen|Khoa|Ky)$/.test(key);
 
 interface Props { chart: TuviResult; selected: number; onSelect: (branch: number) => void; showAnnual?: boolean; hint?: string }
@@ -27,8 +28,8 @@ function annualTags(chart: TuviResult, branch: number): string[] {
   return [
     ...(a.daiHanPalace === branch ? [t('Đại hạn', '10-year')] : []),
     ...(a.tieuHanPalace === branch ? [t('Tiểu hạn', 'Year')] : []),
-    ...a.stars.filter((x) => x.palace === branch).map((x) => x.name.replace('Lưu ', 'L.')),
-    ...a.tuHoa.filter((x) => x.palace === branch).map((x) => `L.Hóa ${x.hoa}`),
+    ...a.stars.filter((x) => x.palace === branch).map((x) => t(x.name.replace('Lưu ', 'L.'), starName(x.name))),
+    ...a.tuHoa.filter((x) => x.palace === branch).map((x) => t(`L.Hóa ${x.hoa}`, `Y. ${HOA_EN[x.hoa] ?? x.hoa}`)),
   ];
 }
 
@@ -51,19 +52,19 @@ export function TuviBoard({ chart, selected, onSelect, showAnnual = false, hint 
               aria-pressed={on} onClick={() => onSelect(p.branch)}>
               <span className="tv-head">
                 <b className={`tv-chip${menh ? ' menh' : ''}`}>{palace(p.name)}{p.isBody ? ` · ${palace('Thân')}` : ''}</b>
-                <span className="tv-branch">{p.stem} {p.branchName} <i className="dot" style={{ background: EL_VAR[p.element] }} aria-hidden="true" /><span className="visually-hidden">{t('hành', 'element')} {el(p.element)}</span></span>
+                <span className="tv-branch">{t(`${p.stem} ${p.branchName}`, branchName(p.branchName))} <i className="dot" style={{ background: EL_VAR[p.element] }} aria-hidden="true" /><span className="visually-hidden">{t('hành', 'element')} {el(p.element)}</span></span>
               </span>
               <span className="tv-major">
                 {p.majorStars.length ? p.majorStars.map((s) => (
-                  <span key={s.key} style={{ color: EL_VAR[s.element] }}>{s.name}{s.brightness ? <small> {bright(BRIGHT[s.brightness]!)}</small> : null}</span>
+                  <span key={s.key} style={{ color: EL_VAR[s.element] }}>{starName(s.name)}{s.brightness ? <small> {bright(BRIGHT[s.brightness]!)}</small> : null}</span>
                 )) : <span className="tv-empty">{t('Vô chính diệu', 'No major star')}</span>}
               </span>
               <span className="tv-minor">
-                <span>{good.map((s) => <span key={s.key} className={isHoa(s.key) ? 'hoa' : ''} style={starStyle(s.key, s.element)}>{s.name}</span>)}</span>
-                <span className="bad">{bad.map((s) => <span key={s.key} className={isHoa(s.key) ? 'hoa' : ''} style={starStyle(s.key, s.element)}>{s.name}</span>)}</span>
+                <span>{good.map((s) => <span key={s.key} className={isHoa(s.key) ? 'hoa' : ''} style={starStyle(s.key, s.element)}>{starName(s.name)}</span>)}</span>
+                <span className="bad">{bad.map((s) => <span key={s.key} className={isHoa(s.key) ? 'hoa' : ''} style={starStyle(s.key, s.element)}>{starName(s.name)}</span>)}</span>
               </span>
               {showAnnual && (() => { const tags = annualTags(chart, p.branch); return tags.length ? <span className="tv-luu">{tags.map((x) => <b key={x}>{x}</b>)}</span> : null; })()}
-              <span className="tv-foot"><span>{p.tuan ? 'Tuần ' : ''}{p.triet ? 'Triệt' : ''}</span><span aria-label={t(`Đại hạn ${p.daiHan} đến ${p.daiHan + 9} tuổi`, `10-year period, age ${p.daiHan} to ${p.daiHan + 9}`)}>{p.daiHan}–{p.daiHan + 9}</span></span>
+              <span className="tv-foot"><span>{p.tuan ? t('Tuần ', 'Pause ') : ''}{p.triet ? t('Triệt', 'Cut') : ''}</span><span aria-label={t(`Đại hạn ${p.daiHan} đến ${p.daiHan + 9} tuổi`, `10-year period, age ${p.daiHan} to ${p.daiHan + 9}`)}>{p.daiHan}–{p.daiHan + 9}</span></span>
             </button>
           );
         })}
@@ -75,16 +76,16 @@ export function TuviBoard({ chart, selected, onSelect, showAnnual = false, hint 
           </svg>
           <div className="tv-info">
             <DrumMark detail="small" className="tv-sun" />
-            <div className="tv-cuc">{t(chart.cuc.name, `${el(chart.cuc.element)} bureau ${chart.cuc.number}`)}</div>
-            <div className="tv-sub">{chart.yearCanChi} · {t('tháng', 'month')} {chart.lunar.month}{chart.lunar.leap ? t(' nhuận', ' leap') : ''} · {t('ngày', 'day')} {chart.lunar.day} · {t('giờ', 'hour')} {chart.hour}</div>
+            <div className="tv-cuc">{t(chart.cuc.name, `Cuc: ${el(chart.cuc.element)} ${chart.cuc.number}`)}</div>
+            <div className="tv-sub">{ganzhi(chart.yearCanChi)} · {t('tháng', 'month')} {chart.lunar.month}{chart.lunar.leap ? t(' nhuận', ' leap') : ''} · {t('ngày', 'day')} {chart.lunar.day} · {t(`giờ ${chart.hour}`, `hour of the ${branchName(chart.hour)}`)}</div>
             <dl className="tv-facts">
-              <dt>{t('Mệnh', 'Self')}</dt><dd>{chart.palaces[chart.menhPalace]!.branchName}</dd>
-              <dt>{t('Thân', 'Body')}</dt><dd>{chart.palaces[chart.thanPalace]!.branchName}</dd>
-              <dt>{t('Bản mệnh', 'Birth element')}</dt><dd><i className="dot" style={{ background: EL_VAR[chart.banMenh.element] }} aria-hidden="true" />{chart.banMenh.name}</dd>
-              <dt>{t('Cục', 'Bureau')}</dt><dd><i className="dot" style={{ background: EL_VAR[chart.cuc.element] }} aria-hidden="true" />{t(`hành ${chart.cuc.element}`, el(chart.cuc.element))}</dd>
+              <dt>{t('Mệnh', 'Self')}</dt><dd>{branchName(chart.palaces[chart.menhPalace]!.branchName)}</dd>
+              <dt>{t('Thân', 'Body')}</dt><dd>{branchName(chart.palaces[chart.thanPalace]!.branchName)}</dd>
+              <dt>{t('Bản mệnh', 'Birth element')}</dt><dd><i className="dot" style={{ background: EL_VAR[chart.banMenh.element] }} aria-hidden="true" />{nayin(chart.banMenh.name)}</dd>
+              <dt>{t('Cục', 'Cuc')}</dt><dd><i className="dot" style={{ background: EL_VAR[chart.cuc.element] }} aria-hidden="true" />{t(`hành ${chart.cuc.element}`, el(chart.cuc.element))}</dd>
               <dt>{t('Âm dương', 'Yin-yang')}</dt><dd>{t(chart.amDuongMenh, chart.amDuongMenh === 'thuận lý' ? 'in harmony' : 'against the flow')}</dd>
-              <dt>{t('Mệnh chủ', 'Self ruler')}</dt><dd>{chart.menhChu}</dd>
-              <dt>{t('Thân chủ', 'Body ruler')}</dt><dd>{chart.thanChu}</dd>
+              <dt>{t('Mệnh chủ', 'Self ruler')}</dt><dd>{starName(chart.menhChu)}</dd>
+              <dt>{t('Thân chủ', 'Body ruler')}</dt><dd>{starName(chart.thanChu)}</dd>
             </dl>
             <div className="tv-sub">{relation(chart.cucMenhRelation)}</div>
           </div>
@@ -96,8 +97,8 @@ export function TuviBoard({ chart, selected, onSelect, showAnnual = false, hint 
         {Object.entries(EL_VAR).map(([el, v]) => <span key={el}><i className="dot" style={{ background: v }} />{elName(el)}</span>)}
         <span><b className="tv-chip">{t('Tên cung', 'Palace')}</b>{t('lĩnh vực', 'area of life')}</span>
         <span><b className="tv-age">15–24</b>{t('tuổi của đại hạn 10 năm', 'ages of the 10-year period')}</span>
-        <span><b className="tv-age">Mậu Dần</b>{t('can chi của cung', 'stem and branch of the palace')}</span>
-        {showAnnual && chart.annual && <span><b className="tv-luu-key">L.</b>{t('lưu niên năm', 'annual stars of')} {chart.annual.year} ({chart.annual.canChi})</span>}
+        <span><b className="tv-age">{t('Mậu Dần', 'Tiger')}</b>{t('can chi của cung', 'animal sign of the palace')}</span>
+        {showAnnual && chart.annual && <span><b className="tv-luu-key">{t('L.', 'Y.')}</b>{t('lưu niên năm', 'annual stars of')} {chart.annual.year} ({ganzhi(chart.annual.canChi)})</span>}
         <span style={{ color: 'var(--bronze)', fontWeight: 600 }}>{t('Tứ Hóa', 'Four Transformations')}</span>
         <span><i className="tv-key-tri" aria-hidden="true" />{t('tam hợp, xung chiếu', 'trine and opposite palaces')}</span>
       </div>

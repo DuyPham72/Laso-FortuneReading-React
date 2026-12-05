@@ -724,3 +724,9 @@ table.pillars td[data-dm] .pl-big { color: var(--bronze); }
   table.pillars th, table.pillars td { padding-left: 3px; padding-right: 3px; }
   table.pillars tbody th { width: 19%; }
 }
+/* English pillar cells: the English stem or animal, the original name small under it */
+.pl-big-en { font-size: 17px; line-height: 1.2; }
+@media (max-width: 640px) { .pl-big-en { font-size: 14px; white-space: normal; } }
+/* English star names are longer: one column of minor stars so none is cut off */
+html[lang="en"] .tv-minor { grid-template-columns: 1fr; gap: 0; }
+html[lang="en"] .tv-minor .bad { text-align: left; }

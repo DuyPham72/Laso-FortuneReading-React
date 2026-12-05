@@ -4,9 +4,8 @@ import { BirthForm } from './components/BirthForm';
 import { Results, ResultsSkeleton, type ChartOptions } from './components/Results';
 import { MethodPage, ReliabilityPage } from './pages/Pages';
 import { useCompute } from './services/useCompute';
-import { loadLast, saveLast, clearAll, encodeShare, decodeShare } from './services/storage';
+import { loadLast, saveLast, clearAll } from './services/storage';
 import { DrumMark } from './charts/DrumMark';
-import { downloadSummary } from './services/shareImage';
 import { TABS, type TabId } from './services/systems';
 import { t, t as tr, LANG, setLang, resumeAfterSwitch } from './services/i18n';
 
@@ -15,14 +14,12 @@ const routeOf = (p: string): Route => (p.startsWith('/phuong-phap') ? 'phuong-ph
 
 export function App() {
   const [route, setRoute] = useState<Route>(routeOf(location.pathname));
-  const [input, setInput] = useState<BirthInput | null>(() => (decodeShare(location.hash) as BirthInput | null) ?? (resumeAfterSwitch() ? loadLast() : null));
+  const [input, setInput] = useState<BirthInput | null>(() => (resumeAfterSwitch() ? loadLast() : null));
   const [editing, setEditing] = useState(input === null);
   const [tab, setTabState] = useState<TabId>(() => { const t = new URLSearchParams(location.search).get('tab'); return (TABS.some((x) => x.id === t) ? t : 'tong-hop') as TabId; });
   const setTab = (t: TabId) => { setTabState(t); const u = new URL(location.href); if (t === 'tong-hop') u.searchParams.delete('tab'); else u.searchParams.set('tab', t); history.replaceState(null, '', u); };
   const [opts, setOpts] = useState<ChartOptions>({ houseSystem: 'placidus', tuHoa: 'vietnam', khoiViet: 'verse', leapMonth: 'same', numLifePath: 'sum-all', numY: 'vowel', year: new Date().getFullYear() });
-  const [share, setShare] = useState<string | null>(null);
   const [formKey, setFormKey] = useState(0);
-  const [copied, setCopied] = useState(false);
 
   useEffect(() => { const f = () => setRoute(routeOf(location.pathname)); addEventListener('popstate', f); return () => removeEventListener('popstate', f); }, []);
   const nav = (r: Route) => { history.pushState(null, '', r === 'app' ? '/' : `/${r}`); setRoute(r); scrollTo(0, 0); };
@@ -34,8 +31,8 @@ export function App() {
   } : null), [input, editing, opts]);
   const state = useCompute(req);
 
-  const submit = (i: BirthInput) => { saveLast(i); setInput(i); setEditing(false); setShare(null); if (location.hash) history.replaceState(null, '', location.pathname); scrollTo(0, 0); };
-  const clear = () => { clearAll(); setFormKey((k) => k + 1); setInput(null); setEditing(true); setShare(null); history.replaceState(null, '', location.pathname); };
+  const submit = (i: BirthInput) => { saveLast(i); setInput(i); setEditing(false); scrollTo(0, 0); };
+  const clear = () => { clearAll(); setFormKey((k) => k + 1); setInput(null); setEditing(true); };
 
   const r = state.status === 'done' ? state.result : null;
   const m = r?.moment;
@@ -56,28 +53,12 @@ export function App() {
             </div>
           )}
           <div className="top-actions">
-            {route === 'app' && !editing && input && <>
-              <button type="button" className="btn on-shell" onClick={() => setEditing(true)}>{t('Sửa thông tin', 'Edit')}</button>
-              <button type="button" className="btn on-shell" onClick={() => { setShare(share ? null : `${location.origin}/${encodeShare(input)}`); setCopied(false); }} aria-expanded={!!share}>{t('Chia sẻ', 'Share')}</button>
-            </>}
+            {route === 'app' && !editing && input && <button type="button" className="btn on-shell" onClick={() => setEditing(true)}>{t('Sửa thông tin', 'Edit')}</button>}
             <button type="button" className="btn on-shell lang-btn" onClick={() => setLang(LANG === 'vi' ? 'en' : 'vi')} aria-label={t('Chuyển sang tiếng Anh', 'Switch to Vietnamese')} title={t('English', 'Tiếng Việt')}>{LANG === 'vi' ? 'EN' : 'VI'}</button>
             <ThemeToggle />
           </div>
         </div>
       </header>
-      {share && (
-        <div className="page" style={{ paddingBottom: 0 }}>
-          <div className="callout warn" role="region" aria-label={t('Chia sẻ', 'Share')}>
-            <p><b>{t(`Liên kết và ảnh tóm tắt đều chứa ngày giờ sinh${input?.name ? ' và họ tên' : ''} của bạn.`, `The link and the summary image both contain your birth date and time${input?.name ? ' and your name' : ''}.`)}</b> {t('Dữ liệu nằm sau dấu # nên không đi qua máy chủ, nhưng ai có liên kết hoặc ảnh đều xem được.', 'The data sits after the # so it never reaches a server, but anyone with the link or the image can see it.')}</p>
-            <div style={{ display: 'flex', gap: 8, marginTop: 8, flexWrap: 'wrap' }}>
-              <input type="text" readOnly value={share} aria-label={t('Liên kết chia sẻ', 'Share link')} onFocus={(e) => e.target.select()} style={{ flex: '1 1 320px' }} />
-              <button type="button" className="btn primary" onClick={() => navigator.clipboard.writeText(share).then(() => setCopied(true), () => setCopied(false))}>{copied ? t('Đã sao chép', 'Copied') : t('Sao chép liên kết', 'Copy link')}</button>
-              {r && <button type="button" className="btn" onClick={() => { void downloadSummary(r); }}>{t('Tải ảnh tóm tắt (PNG)', 'Download summary (PNG)')}</button>}
-            </div>
-          </div>
-        </div>
-      )}
-
       {route === 'phuong-phap' && <MethodPage />}
       {route === 'do-tin-cay' && <ReliabilityPage />}
       {route === 'app' && (editing || !input

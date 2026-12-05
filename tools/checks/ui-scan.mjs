@@ -1,10 +1,17 @@
 // Dev-only: scans every tab (desktop/phone, light/dark, two people, basic and expert view) for console errors, horizontal scroll,
 // placeholder/NaN text, clipped text and WCAG AA contrast. Usage: npm run build && npm run preview, then node tools/checks/ui-scan.mjs
+// Add --en to scan the English mode, which also lists Vietnamese words left in the page (names and a few kept terms aside).
 import { chromium } from '@playwright/test';
 const b = await chromium.launch();
 const issues = [];
-const TABS = ['Tổng hợp', 'Tử Vi', 'Bản đồ sao', 'Thần số học', 'Ma Trận Định Mệnh', 'Bát Tự'];
+const EN = process.argv.includes('--en');
+const L = EN
+  ? { url: '/?lang=en', name: 'Full birth name', d: 'Day', m: 'Month', y: 'Year', t: 'Birth time', place: 'Birthplace', hints: 'Birthplace suggestions', go: /^Draw (the|your) chart$/, expert: 'In depth', tabs: ['Overview', 'Purple Star', 'Natal Chart', 'Numerology', 'Destiny Matrix', 'BaZi'], g: { Nữ: 'Female', Nam: 'Male' }, layers: [/Show the year|annual/i, /glyph|Symbols/i, /Chinese|Han/i] }
+  : { url: '/', name: 'Họ tên khai sinh', d: 'Ngày', m: 'Tháng', y: 'Năm', t: 'Giờ sinh', place: 'Nơi sinh', hints: 'Gợi ý nơi sinh', go: 'Lập lá số', expert: 'Chuyên sâu', tabs: ['Tổng hợp', 'Tử Vi', 'Bản đồ sao', 'Thần số học', 'Ma Trận Định Mệnh', 'Bát Tự'], g: { Nữ: 'Nữ', Nam: 'Nam' }, layers: [/Hiện lưu niên/, /Ký hiệu và độ/, /Hiện chữ Hán/] };
+const TABS = L.tabs;
 const people = [['Lý Xuân An', '1', '6', '2006', '10:00', 'Nữ'], ['Nguyễn Văn An', '21', '3', '1998', '09:30', 'Nam']];
+// Vietnamese words the English mode keeps on purpose: people and places, the system names and sources.
+const KEEP = /^(Lý|Xuân|Nguyễn|Văn|Hà|Nội|Tử|Vi|Thiên|Lương|Khôi|Việt|Nam|Bát|Tự|Mậu|Giáp|Canh|ngưu|dương|Tân|phùng|Mã|Hổ|Nhật|Vũ|Âm|Đồng|Nhâm|Lương|Phụ|Phủ|Thần|số|học|Ma|Trận|Định|Mệnh|Hán|đ|NGUYỄN|THÙY)$/; // the last three: the numerology examples of Vietnamese letters
 for (const [vpName, vp] of [['desk', { width: 1440, height: 900 }], ['phone', { width: 390, height: 844 }]]) {
   for (const scheme of ['light', 'dark']) {
     for (const [name, d, m, y, t, g] of people) for (const mode of ['basic', 'expert']) {
@@ -12,17 +19,17 @@ for (const [vpName, vp] of [['desk', { width: 1440, height: 900 }], ['phone', { 
       const tag = `${vpName}/${scheme}/${name}/${mode}`;
       p.on('console', (msg) => { if (msg.type() === 'error' || msg.type() === 'warning') issues.push(`${tag} console ${msg.type()}: ${msg.text()}`); });
       p.on('pageerror', (e) => issues.push(`${tag} pageerror: ${e.message}`));
-      await p.goto('http://localhost:4173/'); await p.evaluate(() => localStorage.clear()); await p.goto('http://localhost:4173/');
-      await p.getByLabel('Họ tên khai sinh').fill(name);
-      await p.getByLabel('Ngày', { exact: true }).fill(d); await p.getByLabel('Tháng', { exact: true }).fill(m); await p.getByLabel('Năm', { exact: true }).fill(y);
-      await p.getByLabel('Giờ sinh', { exact: true }).fill(t); await p.getByText(g, { exact: true }).click();
-      await p.getByRole('combobox', { name: 'Nơi sinh' }).fill('ha noi'); await p.getByRole('listbox', { name: 'Gợi ý nơi sinh' }).getByRole('option').first().click();
-      await p.getByRole('button', { name: 'Lập lá số' }).click(); await p.locator('svg.chart-svg').first().waitFor();
-      if (mode === 'expert') await p.getByText('Chuyên sâu', { exact: true }).click();
+      await p.goto('http://localhost:4173/'); await p.evaluate(() => localStorage.clear()); await p.goto('http://localhost:4173' + L.url);
+      await p.getByLabel(L.name).fill(name);
+      await p.getByLabel(L.d, { exact: true }).fill(d); await p.getByLabel(L.m, { exact: true }).fill(m); await p.getByLabel(L.y, { exact: true }).fill(y);
+      await p.getByLabel(L.t, { exact: true }).fill(t); await p.getByText(L.g[g], { exact: true }).click();
+      await p.getByRole('combobox', { name: L.place }).fill('ha noi'); await p.getByRole('listbox', { name: L.hints }).getByRole('option').first().click();
+      await p.getByRole('button', { name: L.go }).first().click(); await p.locator('svg.chart-svg').first().waitFor();
+      if (mode === 'expert') await p.getByText(L.expert, { exact: true }).click();
       for (const tab of TABS) {
         await p.getByRole('tab', { name: new RegExp(tab) }).first().click(); await p.waitForTimeout(250);
         // expert view: switch on the optional layers too (lưu niên, glyph labels, Hán characters)
-        if (mode === 'expert') for (const box of [/Hiện lưu niên/, /Ký hiệu và độ/, /Hiện chữ Hán/]) { const c = p.getByRole('checkbox', { name: box }); if (await c.count()) await c.check(); }
+        if (mode === 'expert') for (const box of L.layers) { const c = p.getByRole('checkbox', { name: box }); if (await c.count()) await c.check(); }
         // open all disclosures so hidden text is checked too
         await p.evaluate(() => document.querySelectorAll('details').forEach((x) => (x.open = true)));
         const r = await p.evaluate(() => {
@@ -54,6 +61,10 @@ for (const [vpName, vp] of [['desk', { width: 1440, height: 900 }], ['phone', { 
           return out.slice(0, 15);
         });
         for (const x of r) issues.push(`${tag} [${tab}] ${x}`);
+        if (EN) {
+          const left = [...new Set((await p.evaluate(() => document.querySelector('main')?.innerText ?? '')).match(/\p{L}*[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹàáèéìíòóùúýÀÁĂÂĐÊÔƠƯ]\p{L}*/giu) ?? [])].filter((w) => !KEEP.test(w));
+          if (left.length) issues.push(`${tag} [${tab}] Vietnamese left: ${left.slice(0, 25).join(' ')}`);
+        }
       }
       await p.close();
     }

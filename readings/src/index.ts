@@ -1,6 +1,6 @@
 // Knowledge base: entries, key resolution, readings and the cross-system synthesis.
 import { KbFile, LABELS, OPPOSITES, SYSTEMS, THEMES, type KbEntry, type Label, type Reading, type SystemId, type Theme } from './schema.js';
-import { type Request } from './rules.js';
+import { type Request, NUM_EN } from './rules.js';
 import numerology from '../data/numerology.json' with { type: 'json' };
 import matrix from '../data/matrix.json' with { type: 'json' };
 import bazi from '../data/bazi.json' with { type: 'json' };
@@ -37,9 +37,14 @@ const VAR_EN: Record<string, string> = {
   Mộc: 'Wood', Hỏa: 'Fire', Hoả: 'Fire', Thổ: 'Earth', Kim: 'Metal', Thủy: 'Water', Thuỷ: 'Water', 'Mộc, Hỏa': 'Wood, Fire',
   Mệnh: 'Self', 'Phụ mẫu': 'Parents', 'Phúc đức': 'Fortune', 'Điền trạch': 'Property', 'Quan lộc': 'Career', 'Nô bộc': 'Friends', 'Thiên di': 'Travel',
   'Tật ách': 'Health', 'Tài bạch': 'Wealth', 'Tử tức': 'Children', 'Phu thê': 'Spouse', 'Huynh đệ': 'Siblings',
+  // Tử Vi areas ({area}), split on ", " like every value
+  'bản thân': 'yourself', 'công việc': 'work', 'sự nghiệp': 'career', 'tiền bạc': 'money', 'tình cảm': 'love', 'hôn nhân': 'marriage', 'cha mẹ': 'parents',
+  'người bề trên': 'people above you', 'đời sống tinh thần': 'your inner life', 'dòng họ': 'family roots', 'anh chị em': 'brothers and sisters', 'bạn thân': 'close friends',
+  'nhà cửa': 'home', 'nơi ở': 'where you live', 'bạn bè': 'friends', 'đồng nghiệp': 'colleagues', 'giao tiếp': 'meeting people', 'môi trường bên ngoài': 'the outside world',
+  'con cái': 'children', 'sự sáng tạo': 'creativity',
   vượng: 'strong', nhược: 'weak', 'Mũi tên': 'Arrow',
 };
-const enVars = (vars: Record<string, string | number>) => Object.fromEntries(Object.entries(vars).map(([k, v]) => [k, typeof v === 'number' ? v : String(v).split(', ').map((x) => VAR_EN[x] ?? x).join(', ')]));
+const enVars = (vars: Record<string, string | number>) => Object.fromEntries(Object.entries(vars).map(([k, v]) => [k, typeof v === 'number' ? v : NUM_EN[String(v)] ?? String(v).split(', ').map((x) => VAR_EN[x] ?? x).join(', ')]));
 
 export function read(requests: Request[], lang: 'vi' | 'en' = 'vi'): Reading[] {
   return requests.map((r) => {

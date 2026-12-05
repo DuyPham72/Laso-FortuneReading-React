@@ -12,14 +12,3 @@ export function saveLast(input: BirthInput) {
 export function clearAll() {
   try { for (const k of Object.keys(localStorage)) if (k.startsWith('laso:')) localStorage.removeItem(k); } catch { /* nothing stored */ }
 }
-
-// Share links carry the input in the URL fragment (#…), which browsers never send to a server.
-const b64url = (s: string) => btoa(String.fromCharCode(...new TextEncoder().encode(s))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-const unb64url = (s: string) => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0)));
-export const encodeShare = (input: BirthInput) => `#b=${b64url(JSON.stringify(input))}`;
-/** Returns the raw decoded object; it is validated by normalizeBirth in the worker. */
-export function decodeShare(hash: string): unknown {
-  const m = /^#b=([A-Za-z0-9_-]{1,4000})$/.exec(hash);
-  if (!m) return null;
-  try { return JSON.parse(unb64url(m[1]!)); } catch { return null; }
-}

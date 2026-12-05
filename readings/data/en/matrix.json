@@ -1,1 +1,227 @@
-{}
+{
+ "matrix.energy.1": {
+  "title": "Energy 1: The Magician",
+  "summary": "You know how to get started and turn ideas into real work.",
+  "detail": "Number 1 is about taking the first step, being skilful and trusting what you can do. Try this: win people over by being honest and finishing what you start."
+ },
+ "matrix.energy.2": {
+  "title": "Energy 2: The High Priestess",
+  "summary": "You have good intuition and like to watch and think in quiet.",
+  "detail": "Number 2 is about listening and inner knowing. You may need time alone to recharge. Try this: trust what you feel and share it with others."
+ },
+ "matrix.energy.3": {
+  "title": "Energy 3: The Empress",
+  "summary": "You are warm, creative and good at caring for others.",
+  "detail": "Number 3 is about beauty, plenty and looking after people. You usually make the places you live in feel nice. Try this: let others care for you too, not only give."
+ },
+ "matrix.energy.4": {
+  "title": "Energy 4: The Emperor",
+  "summary": "You are disciplined, responsible and good at organising.",
+  "detail": "Number 4 is about putting things in order, protecting others and keeping promises. Try this: lead people by trusting them, not by controlling them."
+ },
+ "matrix.energy.5": {
+  "title": "Energy 5: The Hierophant",
+  "summary": "You love to learn and to teach, and you value tradition.",
+  "detail": "Number 5 is about being a teacher or adviser. People often come to you for advice. Try this: stay open to ways of thinking that differ from yours."
+ },
+ "matrix.energy.6": {
+  "title": "Energy 6: The Lovers",
+  "summary": "You decide with your heart and value your relationships.",
+  "detail": "Number 6 is about harmony, beauty and choices based on what matters to you. Try this: make clear choices and stand by them."
+ },
+ "matrix.energy.7": {
+  "title": "Energy 7: The Chariot",
+  "summary": "You have the will to move forward and you focus well on your goals.",
+  "detail": "Number 7 is about taking action, moving and winning. Try this: know when to stop and check that you are going the right way."
+ },
+ "matrix.energy.8": {
+  "title": "Energy 8: Justice",
+  "summary": "You care about fairness and clear rules, and you think about what happens next.",
+  "detail": "Number 8 is about owning what you do and wanting things to be open and fair. Try this: balance clear thinking with kindness."
+ },
+ "matrix.energy.9": {
+  "title": "Energy 9: The Hermit",
+  "summary": "You are deep and like to understand yourself and learn a subject well.",
+  "detail": "Number 9 is about reflection and knowledge. You usually like to go deep into one field. Try this: share what you know instead of staying alone for too long."
+ },
+ "matrix.energy.10": {
+  "title": "Energy 10: The Wheel",
+  "summary": "You are flexible and good at catching the right moment.",
+  "detail": "Number 10 reminds you that every part of life changes, with ups and downs. Try this: adapt to change and be patient with your own pace."
+ },
+ "matrix.energy.11": {
+  "title": "Energy 11: Strength",
+  "summary": "You have willpower and stamina, and a quiet kind of strength.",
+  "detail": "Number 11 is about getting through hard times with patience and self-control. Try this: use your strength gently."
+ },
+ "matrix.energy.12": {
+  "title": "Energy 12: The Hanged Man",
+  "summary": "You see things differently and know how to wait.",
+  "detail": "Number 12 is about looking at things from a new side, sometimes by pausing. Try this: do not give up too much of yourself for others."
+ },
+ "matrix.energy.13": {
+  "title": "Energy 13: Change",
+  "summary": "You can close an old chapter and start a new one.",
+  "detail": "Number 13 is about change and making yourself new. It is not a bad sign. Try this: dare to let go of what no longer fits you."
+ },
+ "matrix.energy.14": {
+  "title": "Energy 14: Temperance",
+  "summary": "You keep balance, live in moderation and help people make peace.",
+  "detail": "Number 14 is about bringing opposites together and not going too far. Try this: be patient, because good things take time."
+ },
+ "matrix.energy.15": {
+  "title": "Energy 15: Temptation",
+  "summary": "You are attractive and full of passion.",
+  "detail": "Number 15 is about attraction and the ties we make for ourselves. Try this: notice which habits help you and which hold you back."
+ },
+ "matrix.energy.16": {
+  "title": "Energy 16: The Tower",
+  "summary": "You grow through sudden changes.",
+  "detail": "Number 16 is about the moment the truth comes out and the chance to rebuild on firmer ground. Try this: welcome change instead of holding on."
+ },
+ "matrix.energy.17": {
+  "title": "Energy 17: The Star",
+  "summary": "You are hopeful, talented and inspire others easily.",
+  "detail": "Number 17 is about hope and creativity. People usually feel happier around you. Try this: believe in your own worth."
+ },
+ "matrix.energy.18": {
+  "title": "Energy 18: The Moon",
+  "summary": "You have a rich imagination, deep feelings and good intuition.",
+  "detail": "Number 18 is about a rich inner world, sometimes with worries that are hard to name. Try this: tell real feelings apart from fears."
+ },
+ "matrix.energy.19": {
+  "title": "Energy 19: The Sun",
+  "summary": "You are cheerful, clear and full of life.",
+  "detail": "Number 19 is about warmth, openness and success through honesty. Try this: help others without needing praise."
+ },
+ "matrix.energy.20": {
+  "title": "Energy 20: Awakening",
+  "summary": "You can look back at yourself, and you are close to your family.",
+  "detail": "Number 20 is about judging yourself fairly, forgiving and moving into a new stage. Try this: listen to what really matters to you."
+ },
+ "matrix.energy.21": {
+  "title": "Energy 21: The World",
+  "summary": "You see the big picture and connect with many people.",
+  "detail": "Number 21 is about wholeness, travel and learning from many cultures. Try this: finish what you have started."
+ },
+ "matrix.energy.22": {
+  "title": "Energy 22: The Fool",
+  "summary": "You are free, open-hearted and brave enough to start new things.",
+  "detail": "Number 22 is about curiosity and being ready to try. Try this: stay clear-headed while you chase freedom."
+ },
+ "matrix.energy.1.year": {
+  "title": "This year: energy 1 (The Magician)",
+  "summary": "A year of beginnings: good for starting a project and using your skills.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 1, the card The Magician. A year of beginnings: good for starting a project and using your skills. Try this: start with one small but real step. This is something to reflect on."
+ },
+ "matrix.energy.2.year": {
+  "title": "This year: energy 2 (The High Priestess)",
+  "summary": "A year of listening within: your intuition is clear; good for learning and watching.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 2, the card The High Priestess. A year of listening within: your intuition is clear; good for learning and watching. Try this: take some quiet time every day. This is something to reflect on."
+ },
+ "matrix.energy.3.year": {
+  "title": "This year: energy 3 (The Empress)",
+  "summary": "A year of growth: good for caring, creating and enjoying beautiful things.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 3, the card The Empress. A year of growth: good for caring, creating and enjoying beautiful things. Try this: look after what you are growing. This is something to reflect on."
+ },
+ "matrix.energy.4.year": {
+  "title": "This year: energy 4 (The Emperor)",
+  "summary": "A year of building order: good for making plans and taking on responsibility.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 4, the card The Emperor. A year of building order: good for making plans and taking on responsibility. Try this: give your goals a clear structure. This is something to reflect on."
+ },
+ "matrix.energy.5.year": {
+  "title": "This year: energy 5 (The Hierophant)",
+  "summary": "A year of learning and teaching: good for finding a teacher or sharing what you know.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 5, the card The Hierophant. A year of learning and teaching: good for finding a teacher or sharing what you know. Try this: study one thing you care about in an orderly way. This is something to reflect on."
+ },
+ "matrix.energy.6.year": {
+  "title": "This year: energy 6 (The Lovers)",
+  "summary": "A year of choices: relationships and decisions from the heart come to the front.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 6, the card The Lovers. A year of choices: relationships and decisions from the heart come to the front. Try this: choose clearly and stand by your choice. This is something to reflect on."
+ },
+ "matrix.energy.7.year": {
+  "title": "This year: energy 7 (The Chariot)",
+  "summary": "A year of moving forward: lots of movement and travel, and getting past obstacles.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 7, the card The Chariot. A year of moving forward: lots of movement and travel, and getting past obstacles. Try this: keep your direction and control your speed. This is something to reflect on."
+ },
+ "matrix.energy.8.year": {
+  "title": "This year: energy 8 (Justice)",
+  "summary": "A year of balance: what you have done is looked at fairly.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 8, the card Justice. A year of balance: what you have done is looked at fairly. Try this: make your agreements clear and keep your word. This is something to reflect on."
+ },
+ "matrix.energy.9.year": {
+  "title": "This year: energy 9 (The Hermit)",
+  "summary": "A year of reflection: good for going deep, studying one subject and slowing down.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 9, the card The Hermit. A year of reflection: good for going deep, studying one subject and slowing down. Try this: give yourself time alone on purpose. This is something to reflect on."
+ },
+ "matrix.energy.10.year": {
+  "title": "This year: energy 10 (The Wheel)",
+  "summary": "A year of turning: things change and new chances open up.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 10, the card The Wheel. A year of turning: things change and new chances open up. Try this: stay flexible and take a chance when it comes. This is something to reflect on."
+ },
+ "matrix.energy.11.year": {
+  "title": "This year: energy 11 (Strength)",
+  "summary": "A year of inner strength: get through hard times with patience and gentleness.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 11, the card Strength. A year of inner strength: get through hard times with patience and gentleness. Try this: be patient with yourself and others. This is something to reflect on."
+ },
+ "matrix.energy.12.year": {
+  "title": "This year: energy 12 (The Hanged Man)",
+  "summary": "A year of pausing: look at things from another side before you act.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 12, the card The Hanged Man. A year of pausing: look at things from another side before you act. Try this: accept waiting and change your point of view. This is something to reflect on."
+ },
+ "matrix.energy.13.year": {
+  "title": "This year: energy 13 (Change)",
+  "summary": "A year of closing and renewing: let go of the old to make room for the new.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 13, the card Change. A year of closing and renewing: let go of the old to make room for the new. Try this: clear out habits that no longer fit. This is something to reflect on."
+ },
+ "matrix.energy.14.year": {
+  "title": "This year: energy 14 (Temperance)",
+  "summary": "A year of balance: good for balancing work, rest and relationships.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 14, the card Temperance. A year of balance: good for balancing work, rest and relationships. Try this: do enough, not too much. This is something to reflect on."
+ },
+ "matrix.energy.15.year": {
+  "title": "This year: energy 15 (Temptation)",
+  "summary": "A year of seeing what ties you down: notice what is holding you back.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 15, the card Temptation. A year of seeing what ties you down: notice what is holding you back. Try this: stay clear-headed about temptations and habits. This is something to reflect on."
+ },
+ "matrix.energy.16.year": {
+  "title": "This year: energy 16 (The Tower)",
+  "summary": "A year of sudden change: what is not solid gets replaced.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 16, the card The Tower. A year of sudden change: what is not solid gets replaced. Try this: see change as a chance to rebuild more firmly. This is something to reflect on."
+ },
+ "matrix.energy.17.year": {
+  "title": "This year: energy 17 (The Star)",
+  "summary": "A year of hope: inspiration comes back; good for following a dream.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 17, the card The Star. A year of hope: inspiration comes back; good for following a dream. Try this: set one goal you truly want. This is something to reflect on."
+ },
+ "matrix.energy.18.year": {
+  "title": "This year: energy 18 (The Moon)",
+  "summary": "A year of intuition and feelings: many things are unclear; listen to yourself.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 18, the card The Moon. A year of intuition and feelings: many things are unclear; listen to yourself. Try this: check before you believe, and trust what you feel. This is something to reflect on."
+ },
+ "matrix.energy.19.year": {
+  "title": "This year: energy 19 (The Sun)",
+  "summary": "A year of joy and success: you are easily noticed; good for shining.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 19, the card The Sun. A year of joy and success: you are easily noticed; good for shining. Try this: share your joy and results with others. This is something to reflect on."
+ },
+ "matrix.energy.20.year": {
+  "title": "This year: energy 20 (Awakening)",
+  "summary": "A year of waking up: look back at the road behind you and answer a new call.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 20, the card Awakening. A year of waking up: look back at the road behind you and answer a new call. Try this: sum up what you learned and choose your next step. This is something to reflect on."
+ },
+ "matrix.energy.21.year": {
+  "title": "This year: energy 21 (The World)",
+  "summary": "A year of completion: one cycle ends and your view grows wider.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 21, the card The World. A year of completion: one cycle ends and your view grows wider. Try this: finish the things you have started. This is something to reflect on."
+ },
+ "matrix.energy.22.year": {
+  "title": "This year: energy 22 (The Fool)",
+  "summary": "A year of freedom and experience: good for trying new things with an open mind.",
+  "detail": "The age ring around the matrix gives each stage of life (about 1¼ years) an energy. The stage you are in has energy 22, the card The Fool. A year of freedom and experience: good for trying new things with an open mind. Try this: dare to try, but watch your step. This is something to reflect on."
+ },
+ "matrix._fallback": {
+  "title": "{label}: energy {value}",
+  "summary": "No specific reading for this position yet.",
+  "detail": "The full reading is being written."
+ }
+}

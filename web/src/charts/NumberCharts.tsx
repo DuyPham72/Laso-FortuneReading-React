@@ -1,9 +1,9 @@
-import { t } from '../services/i18n';
+import { t, LANG } from '../services/i18n';
 import type React from 'react';
 import type { NumerologyResult } from '@laso/engines/numerology';
 import type { MatrixResult } from '@laso/engines/matrix';
 import { polar } from './drum';
-import { MATRIX_ZONES } from '@laso/readings/rules';
+import { MATRIX_ZONES, ZONE_EN } from '@laso/readings/rules';
 
 /** Core numbers on a drum: Đường đời at the sun, the others around it. */
 export function NumberDrum({ r, selected, onSelect }: { r: NumerologyResult; selected: string; onSelect: (k: string) => void }) {
@@ -205,9 +205,9 @@ export function MatrixStar({ r, showAges, zone = null, onZone }: { r: MatrixResu
         const shape = seg ? seg(at, along, true).map(([u, w], i) => <polygon key={i} points={band(u, w, 30).map(xy).join(' ')} className="mx-hit" />)
           : <circle cx={C} cy={C} r={42} className="mx-hit" />;
         return (
-          <g key={z.id} role="button" tabIndex={0} aria-pressed={on} aria-label={`${z.title}: ${on ? t('bỏ chọn', 'deselect') : t('xem luận giải', 'show the reading')}`} className={`mx-zone${on ? ' on' : ''}`}
+          <g key={z.id} role="button" tabIndex={0} aria-pressed={on} aria-label={`${(LANG === 'en' && ZONE_EN[z.id]?.title) || z.title}: ${on ? t('bỏ chọn', 'deselect') : t('xem luận giải', 'show the reading')}`} className={`mx-zone${on ? ' on' : ''}`}
             onClick={pick} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } }}>
-            <title>{`${z.title}: ${t('bấm để xem chi tiết', 'press for details')}`}</title>
+            <title>{`${(LANG === 'en' && ZONE_EN[z.id]?.title) || z.title}: ${t('bấm để xem chi tiết', 'press for details')}`}</title>
             {shape}
           </g>
         );

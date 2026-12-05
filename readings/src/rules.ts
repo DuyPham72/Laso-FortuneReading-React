@@ -1,6 +1,7 @@
 // Rule layer: engine results → reading requests (deterministic). Also enumerates every key a rule can
 // emit, which the coverage test uses.
 import { ZONE_EN } from './matrix-en.js';
+import { starEn } from './glossary.js';
 import type { NumerologyResult } from '@laso/engines/numerology';
 import type { MatrixResult } from '@laso/engines/matrix';
 import type { BaziResult } from '@laso/engines/bazi';
@@ -48,7 +49,11 @@ const BODY_EN: Record<string, string> = { Sun: 'Sun', Moon: 'Moon', Mercury: 'Me
 const EL_EN: Record<string, string> = { Mộc: 'Wood', Hỏa: 'Fire', Thổ: 'Earth', Kim: 'Metal', Thủy: 'Water' };
 const PALACE_EN: Record<string, string> = { Mệnh: 'Self', 'Phụ mẫu': 'Parents', 'Phúc đức': 'Fortune', 'Điền trạch': 'Property', 'Quan lộc': 'Career', 'Nô bộc': 'Friends', 'Thiên di': 'Travel', 'Tật ách': 'Health', 'Tài bạch': 'Wealth', 'Tử tức': 'Children', 'Phu thê': 'Spouse', 'Huynh đệ': 'Siblings' };
 const GOD_EN: Record<string, string> = { 'Tỷ Kiên': 'Friend', 'Kiếp Tài': 'Rob Wealth', 'Thực Thần': 'Eating God', 'Thương Quan': 'Hurting Officer', 'Thiên Tài': 'Indirect Wealth', 'Chính Tài': 'Direct Wealth', 'Thất Sát': 'Seven Killings', 'Chính Quan': 'Direct Officer', 'Thiên Ấn': 'Indirect Resource', 'Chính Ấn': 'Direct Resource' };
-const NUM_EN: Record<string, string> = { 'Số Đường đời': 'Life path', 'Số Sứ mệnh': 'Expression', 'Số Nhân cách': 'Personality', 'Số Linh hồn': 'Soul urge', 'Số Thái độ': 'Attitude', 'Số Ngày sinh': 'Birthday', 'Số Trưởng thành': 'Maturity', 'Năm cá nhân': 'Personal year' };
+const STEM_EN = ['Yang Wood', 'Yin Wood', 'Yang Fire', 'Yin Fire', 'Yang Earth', 'Yin Earth', 'Yang Metal', 'Yin Metal', 'Yang Water', 'Yin Water'];
+const BRANCH_EN: Record<string, string> = { Tý: 'Rat', Sửu: 'Ox', Dần: 'Tiger', Mão: 'Cat', Thìn: 'Dragon', Tỵ: 'Snake', Ngọ: 'Horse', Mùi: 'Goat', Thân: 'Monkey', Dậu: 'Rooster', Tuất: 'Dog', Hợi: 'Pig' };
+const gzEn = (vi: string) => { const [s, b] = vi.split(' '); const i = STEM_VI.indexOf(s!); return `${i >= 0 ? STEM_EN[i] : s} ${BRANCH_EN[b!] ?? b ?? ''}`.trim(); };
+export const NUM_EN: Record<string, string> = {
+  'Đam mê ẩn': 'Hidden passion', 'Đỉnh cao': 'Pinnacle', 'Mũi tên': 'Arrow', 'Số cân bằng': 'Balance number', 'Số thiếu': 'Missing number', 'Thử thách': 'Challenge', 'Số Đường đời': 'Life path', 'Số Sứ mệnh': 'Expression', 'Số Nhân cách': 'Personality', 'Số Linh hồn': 'Soul urge', 'Số Thái độ': 'Attitude', 'Số Ngày sinh': 'Birthday', 'Số Trưởng thành': 'Maturity', 'Năm cá nhân': 'Personal year' };
 
 // --- requests --------------------------------------------------------------------------------
 export function numerologyRequests(r: NumerologyResult): Request[] {
@@ -131,7 +136,7 @@ export function numerologyGridRequests(r: NumerologyResult, which: keyof typeof 
 export function baziRequests(r: BaziResult): Request[] {
   const s = r.pillars.day.stem;
   const out: Request[] = [
-    { system: 'bazi', key: `bazi.day_master.${STEM_SLUG[s]}`, themes: ['core'], context: `Nhật chủ ${STEM_VI[s]} (${r.dayMaster.element})`, contextEn: `Day master ${STEM_VI[s]} (${EL_EN[r.dayMaster.element] ?? r.dayMaster.element})`, vars: { value: STEM_VI[s]! } },
+    { system: 'bazi', key: `bazi.day_master.${STEM_SLUG[s]}`, themes: ['core'], context: `Nhật chủ ${STEM_VI[s]} (${r.dayMaster.element})`, contextEn: `Day master ${STEM_EN[s]}`, vars: { value: STEM_VI[s]! } },
     { system: 'bazi', key: `bazi.strength.${r.strength.verdict === 'vượng' ? 'vuong' : 'nhuoc'}`, themes: ['growth'], context: `Nhật chủ ${r.strength.verdict}`, contextEn: `Day master ${r.strength.verdict === 'vượng' ? 'strong' : 'weak'}`, vars: { value: r.strength.verdict, elements: r.usefulElements.elements.join(', ') } },
   ];
   for (const [el, count] of Object.entries(r.elements))
@@ -139,13 +144,13 @@ export function baziRequests(r: BaziResult): Request[] {
   if (r.annual) {
     const stem = (((r.annual.year - 4) % 10) + 10) % 10;
     const god = tenGodName(s, stem);
-    out.push({ system: 'bazi', key: `bazi.annual.ten_god.${TEN_GOD_SLUG[god]}`, themes: ['now'], context: `Năm ${r.annual.name}: ${god}`, contextEn: `Year ${r.annual.name}: ${GOD_EN[god] ?? god}`, vars: { value: god, year: r.annual.year } });
+    out.push({ system: 'bazi', key: `bazi.annual.ten_god.${TEN_GOD_SLUG[god]}`, themes: ['now'], context: `Năm ${r.annual.name}: ${god}`, contextEn: `${r.annual.year} (${gzEn(r.annual.name)}): ${GOD_EN[god] ?? god}`, vars: { value: god, year: r.annual.year } });
     // the luck pillar running in the year viewed
     const run = [...r.luck.periods].reverse().find((p) => p.startYear <= r.annual!.year);
     const ls = run ? STEM_VI.indexOf(run.name.split(' ')[0]!) : -1;
     if (run && ls >= 0) {
       const lg = tenGodName(s, ls);
-      out.push({ system: 'bazi', key: `bazi.luck.ten_god.${TEN_GOD_SLUG[lg]}`, themes: ['now'], context: `Đại vận ${run.name} (từ ${Math.floor(run.startAge)} tuổi): ${lg}`, contextEn: `Luck pillar ${run.name} (from age ${Math.floor(run.startAge)}): ${GOD_EN[lg] ?? lg}`, vars: { value: lg } });
+      out.push({ system: 'bazi', key: `bazi.luck.ten_god.${TEN_GOD_SLUG[lg]}`, themes: ['now'], context: `Đại vận ${run.name} (từ ${Math.floor(run.startAge)} tuổi): ${lg}`, contextEn: `10-year period ${gzEn(run.name)} (from age ${Math.floor(run.startAge)}): ${GOD_EN[lg] ?? lg}`, vars: { value: lg } });
     }
   }
   return out;
@@ -156,7 +161,7 @@ export function baziPillarRequests(r: BaziResult): Record<string, Request[]> {
   const out: Record<string, Request[]> = {};
   for (const k of ['year', 'month', 'hour'] as const) {
     const p = r.pillars[k], slug = p?.tenGod ? TEN_GOD_SLUG[p.tenGod] : undefined;
-    out[k] = p && slug ? [{ system: 'bazi', key: `bazi.pillar.${k}.${slug}`, themes: ['core'], context: `Trụ ${{ year: 'năm', month: 'tháng', hour: 'giờ' }[k]} ${p.name}: ${p.tenGod}`, contextEn: `${{ year: 'Year', month: 'Month', hour: 'Hour' }[k]} pillar ${p.name}: ${GOD_EN[p.tenGod!] ?? p.tenGod}`, vars: {} }] : [];
+    out[k] = p && slug ? [{ system: 'bazi', key: `bazi.pillar.${k}.${slug}`, themes: ['core'], context: `Trụ ${{ year: 'năm', month: 'tháng', hour: 'giờ' }[k]} ${p.name}: ${p.tenGod}`, contextEn: `${{ year: 'Year', month: 'Month', hour: 'Hour' }[k]} pillar ${gzEn(p.name)}: ${GOD_EN[p.tenGod!] ?? p.tenGod}`, vars: {} }] : [];
   }
   return out;
 }
@@ -231,13 +236,13 @@ export function tuviRequests(r: TuviResult): Request[] {
     const slug = PALACE_SLUG[p.name]!, theme = TUVI_PALACES[slug];
     if (!theme) continue;
     if (!p.majorStars.length) {
-      out.push({ system: 'tuvi', key: `tuvi.palace.${slug}.empty`, themes: [theme], context: `Cung ${p.name} (${p.branchName}) vô chính diệu`, contextEn: `${PALACE_EN[p.name] ?? p.name} palace (${p.branchName}): no major star`, vars: { palace: p.name } });
+      out.push({ system: 'tuvi', key: `tuvi.palace.${slug}.empty`, themes: [theme], context: `Cung ${p.name} (${p.branchName}) vô chính diệu`, contextEn: `${PALACE_EN[p.name] ?? p.name} palace (${BRANCH_EN[p.branchName] ?? p.branchName}): no main star`, vars: { palace: p.name } });
       continue;
     }
     for (const s of p.majorStars)
       out.push({
         system: 'tuvi', key: `tuvi.star.${snake(s.key)}.${slug}${s.brightness ? `.${BRIGHT_SLUG[s.brightness]}` : ''}`, themes: [theme],
-        context: `${s.name} ${s.brightness ? `(${BRIGHT_VI[s.brightness]}) ` : ''}tại cung ${p.name}`, contextEn: `${s.name} ${s.brightness ? `(${BRIGHT_EN[s.brightness]}) ` : ''}in the ${PALACE_EN[p.name] ?? p.name} palace`, vars: { star: s.name, palace: p.name },
+        context: `${s.name} ${s.brightness ? `(${BRIGHT_VI[s.brightness]}) ` : ''}tại cung ${p.name}`, contextEn: `${starEn(s.name)} ${s.brightness ? `(${BRIGHT_EN[s.brightness]}) ` : ''}in the ${PALACE_EN[p.name] ?? p.name} palace`, vars: { star: s.name, palace: p.name },
       });
   }
   // Ngũ hành: Bản mệnh element vs each read palace's element; âm dương of year vs Mệnh palace.

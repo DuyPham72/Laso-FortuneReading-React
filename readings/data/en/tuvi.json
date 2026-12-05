@@ -1,1 +1,292 @@
-{}
+{
+ "tuvi.star.tu_vi": {
+  "title": "The Emperor star in the {palace} palace",
+  "summary": "You have self-respect, you are responsible, and you like to organise and lead.",
+  "detail": "The star Emperor is one of the 14 main stars, the most important stars in a Purple Star chart. It is seen as the leading star, a symbol of the leader. You usually want to take charge and carry the load. Try this: listen to others and do not take on everything yourself. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.liem_trinh": {
+  "title": "The Integrity star in the {palace} palace",
+  "summary": "You have your own principles, a lot of drive and a strong character.",
+  "detail": "The star Integrity is one of the 14 main stars, the most important stars in a Purple Star chart. It is linked to honesty and a wish to keep improving. You usually hold your views very clearly. Try this: be softer when others think differently from you. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.thien_dong": {
+  "title": "The Joy star in the {palace} palace",
+  "summary": "You are kind, easy to be with, and you like comfort.",
+  "detail": "The star Joy is one of the 14 main stars, the most important stars in a Purple Star chart. It is seen as a star of blessings and joy. You are usually hopeful and friendly. Try this: take more action toward your own goals. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.vu_khuc": {
+  "title": "The Wealth Star star in the {palace} palace",
+  "summary": "You are decisive and practical, and good with money.",
+  "detail": "The star Wealth Star is one of the 14 main stars, the most important stars in a Purple Star chart. It is seen as the star of money. You are usually firm and good at business. Try this: show your feelings more to the people close to you. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.thai_duong": {
+  "title": "The Sun star in the {palace} palace",
+  "summary": "You are keen and generous, and you like to help the group.",
+  "detail": "The star Sun is one of the 14 main stars, the most important stars in a Purple Star chart. It stands for the sun: bright, warm and wanting to shine on everyone. Try this: save some energy for yourself; do not give until you are worn out. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.thien_co": {
+  "title": "The Strategist star in the {palace} palace",
+  "summary": "You are quick, flexible, and you like to plan and improve things.",
+  "detail": "The star Strategist is one of the 14 main stars, the most important stars in a Purple Star chart. It is linked to a fast mind and good planning. Try this: worry less and trust the decisions you have made. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.thien_phu": {
+  "title": "The Treasury star in the {palace} palace",
+  "summary": "You are steady and careful, and you know how to keep and save.",
+  "detail": "The star Treasury is one of the 14 main stars, the most important stars in a Purple Star chart. It is like a treasure house: calm, generous and good at managing. Try this: dare to change when it is needed. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.thai_am": {
+  "title": "The Moon star in the {palace} palace",
+  "summary": "You are gentle, sensitive, caring and imaginative.",
+  "detail": "The star Moon is one of the 14 main stars, the most important stars in a Purple Star chart. It stands for the moon: quiet, soft and full of feeling. Try this: say what you want. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.tham_lang": {
+  "title": "The Greedy Wolf star in the {palace} palace",
+  "summary": "You have many talents, you love new experiences, and you are good with people.",
+  "detail": "The star Greedy Wolf is one of the 14 main stars, the most important stars in a Purple Star chart. It is linked to charm and many interests. You usually fit into new places quickly. Try this: choose what you really want to go after. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.cu_mon": {
+  "title": "The Giant Gate star in the {palace} palace",
+  "summary": "You speak well, argue well and like to ask questions.",
+  "detail": "The star Giant Gate is one of the 14 main stars, the most important stars in a Purple Star chart. It is linked to analysis and debate. Try this: choose gentle words to avoid misunderstandings. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.thien_tuong": {
+  "title": "The Minister star in the {palace} palace",
+  "summary": "You are fair, ready to help and polite.",
+  "detail": "The star Minister is one of the 14 main stars, the most important stars in a Purple Star chart. It is linked to honesty and being someone others can count on. Try this: put yourself first at the right times. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.thien_luong": {
+  "title": "The Elder star in the {palace} palace",
+  "summary": "You protect others and have principles, like a teacher.",
+  "detail": "The star Elder is one of the 14 main stars, the most important stars in a Purple Star chart. It is linked to kindness, wisdom and a wish to protect. Try this: let others grow by themselves instead of doing things for them. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.that_sat": {
+  "title": "The Seven Killings star in the {palace} palace",
+  "summary": "You are brave, independent and decisive.",
+  "detail": "The star Seven Killings is one of the 14 main stars, the most important stars in a Purple Star chart. It is linked to a strong will and the courage to face challenges. Try this: think carefully before you act and pace your strength. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.pha_quan": {
+  "title": "The Army Breaker star in the {palace} palace",
+  "summary": "You like change and dare to drop the old to make something new.",
+  "detail": "The star Army Breaker is one of the 14 main stars, the most important stars in a Purple Star chart. It is linked to a pioneering spirit and not being afraid of change. Try this: finish one thing before starting the next. Its meaning gets clearer when you read it with its palace and the stars around it."
+ },
+ "tuvi.star.tu_vi.menh": {
+  "title": "The Emperor star in the Self palace",
+  "summary": "You have strong self-respect, you want to run your own life, and you look after your family.",
+  "detail": "The Self palace is about who you are. When the Emperor star, the leading star of the 14 main stars, sits here, you are usually calm and responsible. Try this: aim for good, not perfect, and ask others for help."
+ },
+ "tuvi.palace.menh.empty": {
+  "title": "No main star in the Self palace",
+  "summary": "You are flexible and adapt easily; the people and places around you shape you a lot.",
+  "detail": "The Self palace is about who you are. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Travel, which is about how you go out into the world palace. So you usually change with your situation and learn quickly from the people around you."
+ },
+ "tuvi.palace.quan_loc.empty": {
+  "title": "No main star in the Career palace",
+  "summary": "Your work path is flexible and can go in many directions.",
+  "detail": "The Career palace is about work. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Spouse palace. You can usually adapt to many kinds of work. Try this: stay with one direction long enough to build real skill."
+ },
+ "tuvi.palace.tai_bach.empty": {
+  "title": "No main star in the Wealth palace",
+  "summary": "How you earn and keep money changes with your situation.",
+  "detail": "The Wealth palace is about money. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Fortune palace. Your money habits are shaped a lot by what is around you. NurtuRealm does not give financial advice."
+ },
+ "tuvi.palace.phu_the.empty": {
+  "title": "No main star in the Spouse palace",
+  "summary": "Your love life is shaped a lot by experience.",
+  "detail": "The Spouse palace is about love and marriage. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Career palace. How you love depends a lot on your partner and your situation. A chart does not decide your love life."
+ },
+ "tuvi.palace.phu_mau.empty": {
+  "title": "No main star in the Parents palace",
+  "summary": "Your relationships with parents and bosses vary from person to person.",
+  "detail": "The Parents palace is about parents and people above you. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Health palace. You learn different things from each teacher and each boss at different times."
+ },
+ "tuvi.palace.phuc_duc.empty": {
+  "title": "No main star in the Fortune palace",
+  "summary": "You have many ways to find joy and peace.",
+  "detail": "The Fortune palace is about your inner life. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Wealth palace. Your joy comes from many places, and you choose how to look after your inner life."
+ },
+ "tuvi.palace.huynh_de.empty": {
+  "title": "No main star in the Siblings palace",
+  "summary": "Your bond with siblings and close friends depends on how each side looks after it.",
+  "detail": "The Siblings palace is about brothers, sisters and close friends. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Friends palace. Closeness with people your own age depends a lot on both sides caring for each other."
+ },
+ "tuvi.palace.dien_trach.empty": {
+  "title": "No main star in the Property palace",
+  "summary": "You adapt easily to many different homes.",
+  "detail": "The Property palace is about your home. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Children palace. For you, the feeling of “home” is something you make yourself, not tied to one fixed place."
+ },
+ "tuvi.palace.no_boc.empty": {
+  "title": "No main star in the Friends palace",
+  "summary": "Your circle of friends and colleagues is varied and changes with your setting.",
+  "detail": "The Friends palace is about friends and colleagues. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Siblings palace. You can choose for yourself the people you want to keep close for a long time."
+ },
+ "tuvi.palace.thien_di.empty": {
+  "title": "No main star in the Travel palace",
+  "summary": "How you fit in outside is closely tied to who you really are.",
+  "detail": "The Travel palace is about how you go out into the world. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Self palace. Because it borrows the stars of the Self palace, the way others see you is close to who you are inside."
+ },
+ "tuvi.palace.tu_tuc.empty": {
+  "title": "No main star in the Children palace",
+  "summary": "Your story with children, students and creative work depends on your situation.",
+  "detail": "The Children palace is about children and creativity. This palace has no main star (it is called “empty”). Then Purple Star readers usually borrow the main stars of the opposite palace, here the Property palace. How you raise and guide others is shaped by experience. A chart does not decide anything about children."
+ },
+ "tuvi.element.relation.hoa": {
+  "title": "The {palace} palace shares your element",
+  "summary": "This part of life ({area}) fits your nature.",
+  "detail": "In the five elements (Metal, Wood, Water, Fire, Earth), each palace has an element, and you have a “birth element” from your birth year. The {palace} palace is {palaceElement}, the same as your birth element, {menhElement}. The same element usually means harmony: this part of life easily feels familiar to you."
+ },
+ "tuvi.element.relation.menh_sinh_cung": {
+  "title": "You feed the {palace} palace",
+  "summary": "You put a lot of effort into {area}.",
+  "detail": "In the five elements (Metal, Wood, Water, Fire, Earth), each palace has an element, and you have a “birth element” from your birth year. Your birth element, {menhElement}, “feeds” the {palaceElement} of the {palace} palace. You usually put a lot of work into {area} and help it grow. Try this: keep some energy for yourself."
+ },
+ "tuvi.element.relation.cung_sinh_menh": {
+  "title": "The {palace} palace supports you",
+  "summary": "This part of life ({area}) gives you support.",
+  "detail": "In the five elements (Metal, Wood, Water, Fire, Earth), each palace has an element, and you have a “birth element” from your birth year. The {palaceElement} of the {palace} palace “feeds” your birth element, {menhElement}. This part of life usually gives you energy and something to lean on."
+ },
+ "tuvi.element.relation.menh_khac_cung": {
+  "title": "You want to lead in the {palace} palace",
+  "summary": "You want to make the decisions in {area}.",
+  "detail": "In the five elements (Metal, Wood, Water, Fire, Earth), each palace has an element, and you have a “birth element” from your birth year. Your birth element, {menhElement}, “controls” the {palaceElement} of the {palace} palace. You often want to be in charge of {area}. Try this: be gentle and listen, so things go more smoothly here."
+ },
+ "tuvi.element.relation.cung_khac_menh": {
+  "title": "The {palace} palace trains you",
+  "summary": "This part of life ({area}) asks more effort from you.",
+  "detail": "In the five elements (Metal, Wood, Water, Fire, Earth), each palace has an element, and you have a “birth element” from your birth year. The {palaceElement} of the {palace} palace “controls” your birth element, {menhElement}. This part of life may need more patience than other areas, but it is also where you grow the most."
+ },
+ "tuvi.amduong.thuan": {
+  "title": "Yin and yang in line",
+  "summary": "Your nature and your situation rarely pull in opposite directions.",
+  "detail": "Each birth year and each palace is either yin or yang. Your birth year and your Self palace are both yin or both yang; this is called “in line”. It is usually read as a life where things seldom go against what you want."
+ },
+ "tuvi.amduong.nghich": {
+  "title": "Yin and yang crossed",
+  "summary": "You often find your own way, different from the first plan.",
+  "detail": "Each birth year and each palace is either yin or yang. Your birth year and your Self palace are different (one yin, one yang); this is called “crossed”. It is usually read as often turning in a new direction from your first plan. This is not a bad thing."
+ },
+ "tuvi.annual.tieu_han.menh": {
+  "title": "{year}: the Self palace",
+  "summary": "In {year}, yourself gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Self palace, which is about yourself. It is a good time to take care of yourself and look again at your goals."
+ },
+ "tuvi.annual.tieu_han.phu_mau": {
+  "title": "{year}: the Parents palace",
+  "summary": "In {year}, parents and the people above you gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Parents palace, which is about parents and the people above you. It is a good time to pay more attention to your parents, teachers and the people who guide you."
+ },
+ "tuvi.annual.tieu_han.phuc_duc": {
+  "title": "{year}: the Fortune palace",
+  "summary": "In {year}, your inner life gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Fortune palace, which is about your inner life. It is a good time to look after your inner peace and stay close to your family."
+ },
+ "tuvi.annual.tieu_han.dien_trach": {
+  "title": "{year}: the Property palace",
+  "summary": "In {year}, your home gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Property palace, which is about your home. It is a good time to rearrange where you live."
+ },
+ "tuvi.annual.tieu_han.quan_loc": {
+  "title": "{year}: the Career palace",
+  "summary": "In {year}, work gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Career palace, which is about work. It is a good time to focus on your work, your learning and your career path."
+ },
+ "tuvi.annual.tieu_han.no_boc": {
+  "title": "{year}: the Friends palace",
+  "summary": "In {year}, friends and colleagues gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Friends palace, which is about friends and colleagues. It is a good time to build your friendships and your ties with people you work with."
+ },
+ "tuvi.annual.tieu_han.thien_di": {
+  "title": "{year}: the Travel palace",
+  "summary": "In {year}, travel and the outside world gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Travel palace, which is about travel and the outside world. It is a good time to meet more people, travel and try new places."
+ },
+ "tuvi.annual.tieu_han.tai_bach": {
+  "title": "{year}: the Wealth palace",
+  "summary": "In {year}, money gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Wealth palace, which is about money. It is a good time to look again at your spending habits. NurtuRealm does not give financial advice."
+ },
+ "tuvi.annual.tieu_han.tu_tuc": {
+  "title": "{year}: the Children palace",
+  "summary": "In {year}, children and creative work gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Children palace, which is about children and creative work. It is a good time to spend time with children, students or a creative project."
+ },
+ "tuvi.annual.tieu_han.phu_the": {
+  "title": "{year}: the Spouse palace",
+  "summary": "In {year}, love and marriage gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Spouse palace, which is about love and marriage. It is a good time to pay more attention to the person you love and your love life."
+ },
+ "tuvi.annual.tieu_han.huynh_de": {
+  "title": "{year}: the Siblings palace",
+  "summary": "In {year}, brothers, sisters and close friends gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Siblings palace, which is about brothers, sisters and close friends. It is a good time to get closer to your brothers, sisters and close friends."
+ },
+ "tuvi.annual.tieu_han.tat_ach": {
+  "title": "{year}: the Health palace",
+  "summary": "In {year}, your body (in the old tradition) gets more attention.",
+  "detail": "Each year, the Purple Star chart points to one palace that gets the most attention, called the “yearly palace”. In {year} it is the Health palace, which by tradition is about your body. NurtuRealm does not read this palace, because Purple Star is no basis for health. If something worries you, ask a professional."
+ },
+ "tuvi.decade.dai_han.menh": {
+  "title": "10-year palace: Self",
+  "summary": "These ten years you focus on yourself: shaping who you are and what you want.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Self, which is about yourself. These ten years you focus on yourself: shaping who you are and what you want. Try this: take care of yourself and be clear about what you want. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.phu_mau": {
+  "title": "10-year palace: Parents",
+  "summary": "These ten years your bond with your parents and older people gets a lot of attention.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Parents, which is about parents and the people before you. These ten years your bond with your parents and older people gets a lot of attention. Try this: spend time with your parents and learn from people with more experience. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.phuc_duc": {
+  "title": "10-year palace: Fortune",
+  "summary": "These ten years you turn toward your inner life and your family roots.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Fortune, which is about your inner life. These ten years you turn toward your inner life and your family roots. Try this: look after your inner peace. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.dien_trach": {
+  "title": "10-year palace: Property",
+  "summary": "These ten years your home and a settled life get attention.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Property, which is about your home. These ten years your home and a settled life get attention. Try this: build a steady home. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.quan_loc": {
+  "title": "10-year palace: Career",
+  "summary": "These ten years work and career are at the centre.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Career, which is about work. These ten years work and career are at the centre. Try this: set a clear career goal and stick with it. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.no_boc": {
+  "title": "10-year palace: Friends",
+  "summary": "These ten years friends, colleagues and social ties stand out.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Friends, which is about friends and colleagues. These ten years friends, colleagues and social ties stand out. Try this: choose people you can trust. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.thien_di": {
+  "title": "10-year palace: Travel",
+  "summary": "These ten years bring a lot of movement: travel, new places, more people.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Travel, which is about travel and the outside world. These ten years bring a lot of movement: travel, new places, more people. Try this: welcome the new while keeping your roots. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.tai_bach": {
+  "title": "10-year palace: Wealth",
+  "summary": "These ten years how you earn and handle your resources gets attention.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Wealth, which is about money. These ten years how you earn and handle your resources gets attention. Try this: make a clear plan for your resources. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.tu_tuc": {
+  "title": "10-year palace: Children",
+  "summary": "These ten years children, students, the next generation and what you create get attention.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Children, which is about children and creative work. These ten years children, students, the next generation and what you create get attention. Try this: spend time caring for others and passing on what you know. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.phu_the": {
+  "title": "10-year palace: Spouse",
+  "summary": "These ten years your relationship with your partner gets a lot of attention.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Spouse, which is about your partner. These ten years your relationship with your partner gets a lot of attention. Try this: listen and build things together. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.huynh_de": {
+  "title": "10-year palace: Siblings",
+  "summary": "These ten years your bond with brothers, sisters and people close in age stands out.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Siblings, which is about brothers and sisters. These ten years your bond with brothers, sisters and people close in age stands out. Try this: keep in touch and help each other. This is a suggestion; the stars in the palace add more detail."
+ },
+ "tuvi.decade.dai_han.tat_ach": {
+  "title": "10-year palace: Health",
+  "summary": "Your 10-year palace is Health; NurtuRealm does not read this palace.",
+  "detail": "Every ten years the Purple Star chart moves to a new palace, called the “10-year palace”. It shows the big theme of that period. Your current 10-year palace is Health, which by tradition is about your body. NurtuRealm does not read this palace, because Purple Star is no basis for health. Try this: keep a steady daily rhythm; if something worries you, ask a professional."
+ },
+ "tuvi._fallback": {
+  "title": "{star}",
+  "summary": "No specific reading for this yet.",
+  "detail": "The full reading is being written."
+ }
+}

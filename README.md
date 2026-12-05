@@ -21,7 +21,7 @@ they disagree, with plain-language readings written for people who know nothing 
 8. **Vietnamese Numerology** – Vietnamese vowels (Y included), every step shown.
 9. **Private and Offline** – Runs in the browser: no server, no login, installable.
 10. **Transparent and Safe** – Method pages; no health, money or death predictions.
-11. **Vietnamese and English** – Vietnamese by default, English with one tap (`?lang=en`).
+11. **Vietnamese and English** – Vietnamese by default, English with one tap (`?lang=en`): readings, charts and guides in plain English. The screenshots below show the English mode.
 
 ---
 
@@ -38,7 +38,7 @@ NurtuRealm-FortuneReading-React/
 │   │   ├── prerender.mjs        # Prerenders the two content pages for SEO
 │   │   └── make-icons.mjs       # Renders the app icons
 │   └── src/
-│       ├── App.tsx              # Routing, header, share panel
+│       ├── App.tsx              # Routing, header
 │       ├── main.tsx             # Entry point, service worker registration
 │       ├── styles.css           # Design tokens (bronze palette, system colours), light and dark theme
 │       ├── components/          # Birth form, result tabs, colour-coded reading cards
@@ -47,8 +47,7 @@ NurtuRealm-FortuneReading-React/
 │       └── services/
 │           ├── compute.worker.ts# Runs every engine in a Web Worker
 │           ├── useCompute.ts    # React hook for the worker
-│           ├── storage.ts       # localStorage + share-link encoding
-│           ├── shareImage.ts    # Summary PNG drawn on a canvas
+│           ├── storage.ts       # localStorage only
 │           └── systems.ts       # Tab order, ring order and colour per system
 │
 ├── engines/                     # THE CALCULATION ENGINES (pure TypeScript, zod-validated output)
@@ -118,9 +117,10 @@ Reference charts were fetched with made-up birth dates only (`tools/reference-ch
 
 | Check | Result |
 |---|---|
-| Unit, golden and property tests | 956 passing |
-| End-to-end tests (desktop + phone, real CSP, offline) | 39 passing |
+| Unit, golden and property tests | 1,591 passing |
+| End-to-end tests (desktop + phone, real CSP, offline) | 37 passing |
 | Reading coverage | 1,675 / 1,675 possible results have their own text |
+| English mode | 633 / 633 reading texts and the Tử Vi glossary in plain English |
 | Tử Vi vs tuvi.cohoc.net | 40 / 40 charts match on every star position |
 | Thần số học vs hand-worked worksheets | 3 / 3 people match on all 7 numbers |
 | Ma Trận Định Mệnh vs bandosao.me | 13 / 13 charts match on every point |

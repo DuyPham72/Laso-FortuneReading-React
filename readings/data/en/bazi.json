@@ -1,1 +1,342 @@
-{}
+{
+ "bazi.day_master.giap": {
+  "title": "Day master Yang Wood: a big tree",
+  "summary": "You are direct, you have principles, and you like long-term goals.",
+  "detail": "Your “day master” is the first character of your birth day. In BaZi it stands for you. Yang Wood is like a big tree: it stands firm, grows up and gives shelter to others. You usually know what you want and go straight for it. Try this: when something blocks your way, try going around it instead of pushing against it."
+ },
+ "bazi.day_master.at": {
+  "title": "Day master Yin Wood: climbing plants and flowers",
+  "summary": "You are gentle, you adapt easily, and you find smart ways around problems.",
+  "detail": "Your “day master” is the first character of your birth day. In BaZi it stands for you. Yin Wood is like grass and climbing plants: small but tough, growing by leaning on what is around them. You are usually good with people and find ways to work with many of them. Try this: hold on to your own opinion when it matters."
+ },
+ "bazi.day_master.binh": {
+  "title": "Day master Yang Fire: the sun",
+  "summary": "You are warm and open, and your energy lifts other people.",
+  "detail": "Your “day master” is the first character of your birth day. In BaZi it stands for you. Yang Fire is like the sun: bright, keen and generous. People usually like you, and you give them more energy. Try this: work at a steady pace; do not give everything at once and then burn out."
+ },
+ "bazi.day_master.dinh": {
+  "title": "Day master Yin Fire: a lamp",
+  "summary": "You are thoughtful and caring, and you care deeply about the people close to you.",
+  "detail": "Your “day master” is the first character of your birth day. In BaZi it stands for you. Yin Fire is like a lamp: a small light, but warm and long-lasting. You usually notice details and how others feel. Try this: believe that you have a good effect on people, even if you are quiet."
+ },
+ "bazi.day_master.mau": {
+  "title": "Day master Yang Earth: a mountain",
+  "summary": "You are steady and reliable, and you handle pressure well.",
+  "detail": "Your “day master” is the first character of your birth day. In BaZi it stands for you. Yang Earth is like a mountain: stable and protective. In a group you are usually the one who keeps things calm. Try this: be open to change and say what you need."
+ },
+ "bazi.day_master.ky": {
+  "title": "Day master Yin Earth: a field or garden",
+  "summary": "You are hard-working and practical, and you patiently take care of small things.",
+  "detail": "Your “day master” is the first character of your birth day. In BaZi it stands for you. Yin Earth is like a field: soft, rich soil that helps plants grow. You are usually good at caring for others and building things little by little. Try this: do not carry all the responsibility yourself."
+ },
+ "bazi.day_master.canh": {
+  "title": "Day master Yang Metal: raw iron",
+  "summary": "You are decisive and direct, and you like to get started right away.",
+  "detail": "Your “day master” is the first character of your birth day. In BaZi it stands for you. Yang Metal is like iron that has not been shaped yet: strong, hard and ready to stand up for what is right. You usually act firmly. Try this: choose softer words so people accept what you say more easily."
+ },
+ "bazi.day_master.tan": {
+  "title": "Day master Yin Metal: jewellery",
+  "summary": "You are refined, you like things done well, and you have a good eye for beauty.",
+  "detail": "Your “day master” is the first character of your birth day. In BaZi it stands for you. Yin Metal is like polished jewellery: bright, beautiful and sensitive. You usually set high standards for yourself and your work. Try this: accept that not everything has to be perfect."
+ },
+ "bazi.day_master.nham": {
+  "title": "Day master Yang Water: a big river",
+  "summary": "You are smart and active, and you love to explore.",
+  "detail": "Your “day master” is the first character of your birth day. In BaZi it stands for you. Yang Water is like a big river: wide, strong and passing through many places. You usually learn fast and need to feel free. Try this: pick a few clear goals so your energy does not spread too thin."
+ },
+ "bazi.day_master.quy": {
+  "title": "Day master Yin Water: rain and dew",
+  "summary": "You are sharp, imaginative and a deep thinker.",
+  "detail": "Your “day master” is the first character of your birth day. In BaZi it stands for you. Yin Water is like rain and dew: gentle but it goes deep. You usually have good intuition and understand people without many words. Try this: say your thoughts clearly so people understand you better."
+ },
+ "bazi.strength.vuong": {
+  "title": "Strong day master",
+  "summary": "You have a lot of energy, you are confident, and you like to take the lead.",
+  "detail": "NurtuRealm counts the characters in your chart. Many of them support the character that stands for you (the day master), so it is called “strong”. This often shows as confidence and a big capacity for work. Try this: pace yourself and share work with others. Elements that bring balance: {elements}."
+ },
+ "bazi.strength.nhuoc": {
+  "title": "Gentle day master",
+  "summary": "You are sensitive to what is around you, and you do best with people beside you.",
+  "detail": "NurtuRealm counts the characters in your chart. Fewer of them support the character that stands for you (the day master), so it is called “gentle”. This is not a weakness: you usually do best when you work with others and take enough rest. Elements that bring balance: {elements}."
+ },
+ "bazi.annual.ten_god.ty_kien": {
+  "title": "This year: Friend (people like you)",
+  "summary": "A good year to stand on your own and to work with friends and colleagues.",
+  "detail": "Each year has a first character (for 2026, “Yang Fire”). Comparing it with the character that stands for you gives one of ten kinds of relationship, called the ten gods. This year is Friend, meaning “people like you”. You may want to decide more things yourself and meet many people like you. Try this: work together fairly and split the work clearly. This is a suggestion, not a fixed fate."
+ },
+ "bazi.annual.ten_god.kiep_tai": {
+  "title": "This year: Rob Wealth (competition)",
+  "summary": "A year with a lot of competition; be clear when you work with others, especially about money.",
+  "detail": "Each year has a first character (for 2026, “Yang Fire”). Comparing it with the character that stands for you gives one of ten kinds of relationship, called the ten gods. This year is Rob Wealth, meaning “people who compete with you”. You may meet many people aiming for the same thing. Try this: agree on things clearly from the start, even with people you know well. This is a suggestion, not a fixed fate."
+ },
+ "bazi.annual.ten_god.thuc_than": {
+  "title": "This year: Eating God (enjoyment and creativity)",
+  "summary": "A good year for creating, relaxing and showing what you can do.",
+  "detail": "Each year has a first character (for 2026, “Yang Fire”). Comparing it with the character that stands for you gives one of ten kinds of relationship, called the ten gods. This year is Eating God, linked to ease and creativity. It is a good time to learn a new skill or do what you love. Try this: make time for your hobbies and share what you make. This is a suggestion, not a fixed fate."
+ },
+ "bazi.annual.ten_god.thuong_quan": {
+  "title": "This year: Hurting Officer (new ideas)",
+  "summary": "This year you want to change things and do them your way; be gentle when you give feedback.",
+  "detail": "Each year has a first character (for 2026, “Yang Fire”). Comparing it with the character that stands for you gives one of ten kinds of relationship, called the ten gods. This year is Hurting Officer, linked to the wish to break the mould and show yourself. It suits personal projects and new ideas. Try this: give feedback gently so you do not clash with bosses or older people. This is a suggestion, not a fixed fate."
+ },
+ "bazi.annual.ten_god.thien_tai": {
+  "title": "This year: Indirect Wealth (surprise chances)",
+  "summary": "A year with many surprise chances and new people.",
+  "detail": "Each year has a first character (for 2026, “Yang Fire”). Comparing it with the character that stands for you gives one of ten kinds of relationship, called the ten gods. This year is Indirect Wealth, linked to chances that come fast and not as planned. You may meet many new people. Try this: think carefully before you say yes; you do not have to chase every chance. This is a suggestion, not a fixed fate."
+ },
+ "bazi.annual.ten_god.chinh_tai": {
+  "title": "This year: Direct Wealth (steady results)",
+  "summary": "A good year to work steadily and see results from hard work.",
+  "detail": "Each year has a first character (for 2026, “Yang Fire”). Comparing it with the character that stands for you gives one of ten kinds of relationship, called the ten gods. This year is Direct Wealth, linked to results that come from steady work. Try this: keep good habits, go step by step and write down what you achieve. This is a suggestion, not a fixed fate."
+ },
+ "bazi.annual.ten_god.that_sat": {
+  "title": "This year: Seven Killings (pressure that pushes you)",
+  "summary": "A year with pressure that makes you decide; break goals into small parts and rest enough.",
+  "detail": "Each year has a first character (for 2026, “Yang Fire”). Comparing it with the character that stands for you gives one of ten kinds of relationship, called the ten gods. This year is Seven Killings, linked to challenges and pressure. This pressure can make you stronger. Try this: break goals into small parts, sleep enough and do not take on too much. This is a suggestion, not a fixed fate."
+ },
+ "bazi.annual.ten_god.chinh_quan": {
+  "title": "This year: Direct Officer (responsibility)",
+  "summary": "A year that values responsibility, good order and your role in a group.",
+  "detail": "Each year has a first character (for 2026, “Yang Fire”). Comparing it with the character that stands for you gives one of ten kinds of relationship, called the ten gods. This year is Direct Officer, linked to rules, responsibility and being recognised. You may get more work or a new role. Try this: keep your promises and follow the right steps. This is a suggestion, not a fixed fate."
+ },
+ "bazi.annual.ten_god.thien_an": {
+  "title": "This year: Indirect Resource (learning something new)",
+  "summary": "A good year to learn new things, think and see things in a new way.",
+  "detail": "Each year has a first character (for 2026, “Yang Fire”). Comparing it with the character that stands for you gives one of ten kinds of relationship, called the ten gods. This year is Indirect Resource, linked to learning unusual things and finding out for yourself. Try this: read, start a new subject or spend some time alone to think. This is a suggestion, not a fixed fate."
+ },
+ "bazi.annual.ten_god.chinh_an": {
+  "title": "This year: Direct Resource (support)",
+  "summary": "This year support comes to you easily; a good year to study and settle down.",
+  "detail": "Each year has a first character (for 2026, “Yang Fire”). Comparing it with the character that stands for you gives one of ten kinds of relationship, called the ten gods. This year is Direct Resource, linked to support from parents, teachers or people with more experience. Try this: ask questions and learn from people who know more. This is a suggestion, not a fixed fate."
+ },
+ "bazi.element.lacking.moc": {
+  "title": "No Wood in the chart",
+  "summary": "None of the eight characters in your chart is Wood.",
+  "detail": "BaZi sorts everything into five elements: Metal, Wood, Water, Fire and Earth. Wood stands for growth, making plans and learning. When your chart has none of it, you can add it yourself: spend time learning new things and following long-term plans. This is not a flaw."
+ },
+ "bazi.element.lacking.hoa": {
+  "title": "No Fire in the chart",
+  "summary": "None of the eight characters in your chart is Fire.",
+  "detail": "BaZi sorts everything into five elements: Metal, Wood, Water, Fire and Earth. Fire stands for energy, fun and connecting with people. When your chart has none of it, you can add it yourself: find more joy, meet friends and do things that excite you. This is not a flaw."
+ },
+ "bazi.element.lacking.tho": {
+  "title": "No Earth in the chart",
+  "summary": "None of the eight characters in your chart is Earth.",
+  "detail": "BaZi sorts everything into five elements: Metal, Wood, Water, Fire and Earth. Earth stands for stability and being reliable. When your chart has none of it, you can add it yourself: build regular habits and a solid base for yourself. This is not a flaw."
+ },
+ "bazi.element.lacking.kim": {
+  "title": "No Metal in the chart",
+  "summary": "None of the eight characters in your chart is Metal.",
+  "detail": "BaZi sorts everything into five elements: Metal, Wood, Water, Fire and Earth. Metal stands for rules, clear decisions and being tidy. When your chart has none of it, you can add it yourself: practise making clear decisions, keep things tidy and say “no” when you need to. This is not a flaw."
+ },
+ "bazi.element.lacking.thuy": {
+  "title": "No Water in the chart",
+  "summary": "None of the eight characters in your chart is Water.",
+  "detail": "BaZi sorts everything into five elements: Metal, Wood, Water, Fire and Earth. Water stands for wisdom, being flexible and listening. When your chart has none of it, you can add it yourself: take quiet time to read, watch and listen. This is not a flaw."
+ },
+ "bazi._fallback": {
+  "title": "{value}",
+  "summary": "No specific reading for this yet.",
+  "detail": "The full reading is being written."
+ },
+ "bazi.pillar.year.ty_kien": {
+  "title": "Year pillar: Friend (people like you)",
+  "summary": "From a young age you learned to stand on your own among people like you.",
+  "detail": "The year pillar is about your roots, your early years and how the wider world sees you. The first character of this pillar, compared with your day master, is Friend, meaning “people like you”. From a young age you learned to stand on your own among people like you. Try this: stay independent but still ask for help. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.year.kiep_tai": {
+  "title": "Year pillar: Rob Wealth (competition)",
+  "summary": "You grew up with a lot of competition, so you learned early to stand up for yourself.",
+  "detail": "The year pillar is about your roots, your early years and how the wider world sees you. The first character of this pillar, compared with your day master, is Rob Wealth, meaning “competition”. You grew up with a lot of competition, so you learned early to stand up for yourself. Try this: use competition as fuel, not as a fight. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.year.thuc_than": {
+  "title": "Year pillar: Eating God (easy talent)",
+  "summary": "Your childhood was linked to ease and simple joys.",
+  "detail": "The year pillar is about your roots, your early years and how the wider world sees you. The first character of this pillar, compared with your day master, is Eating God, meaning “easy talent”. Your childhood was linked to ease and simple joys. Try this: keep that light heart as you grow up. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.year.thuong_quan": {
+  "title": "Year pillar: Hurting Officer (new ideas)",
+  "summary": "You had your own character early and often questioned old ways.",
+  "detail": "The year pillar is about your roots, your early years and how the wider world sees you. The first character of this pillar, compared with your day master, is Hurting Officer, meaning “new ideas”. You had your own character early and often questioned old ways. Try this: say different things in a kind way. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.year.thien_tai": {
+  "title": "Year pillar: Indirect Wealth (flexible chances)",
+  "summary": "Your roots gave you a quick eye for chances and many contacts.",
+  "detail": "The year pillar is about your roots, your early years and how the wider world sees you. The first character of this pillar, compared with your day master, is Indirect Wealth, meaning “flexible chances”. Your roots gave you a quick eye for chances and many contacts. Try this: choose your chances instead of chasing them all. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.year.chinh_tai": {
+  "title": "Year pillar: Direct Wealth (steady resources)",
+  "summary": "Your family gave you good habits and a sense of the value of hard work.",
+  "detail": "The year pillar is about your roots, your early years and how the wider world sees you. The first character of this pillar, compared with your day master, is Direct Wealth, meaning “steady resources”. Your family gave you good habits and a sense of the value of hard work. Try this: value that base but still dare to try new things. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.year.that_sat": {
+  "title": "Year pillar: Seven Killings (pressure and challenge)",
+  "summary": "You met pressure early, and it made you tough.",
+  "detail": "The year pillar is about your roots, your early years and how the wider world sees you. The first character of this pillar, compared with your day master, is Seven Killings, meaning “pressure and challenge”. You met pressure early, and it made you tough. Try this: see what you got through as a source of strength. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.year.chinh_quan": {
+  "title": "Year pillar: Direct Officer (rules and responsibility)",
+  "summary": "You grew up with order and are used to living by rules.",
+  "detail": "The year pillar is about your roots, your early years and how the wider world sees you. The first character of this pillar, compared with your day master, is Direct Officer, meaning “rules and responsibility”. You grew up with order and are used to living by rules. Try this: keep your rules without being too strict. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.year.thien_an": {
+  "title": "Year pillar: Indirect Resource (unusual knowledge)",
+  "summary": "You were interested in unusual things early and liked to find things out yourself.",
+  "detail": "The year pillar is about your roots, your early years and how the wider world sees you. The first character of this pillar, compared with your day master, is Indirect Resource, meaning “unusual knowledge”. You were interested in unusual things early and liked to find things out yourself. Try this: share what you know instead of keeping it. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.year.chinh_an": {
+  "title": "Year pillar: Direct Resource (support and learning)",
+  "summary": "You were looked after and had chances to learn early.",
+  "detail": "The year pillar is about your roots, your early years and how the wider world sees you. The first character of this pillar, compared with your day master, is Direct Resource, meaning “support and learning”. You were looked after and had chances to learn early. Try this: learn to stand firm when no one is holding you up. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.month.ty_kien": {
+  "title": "Month pillar: Friend (people like you)",
+  "summary": "You work best when you have freedom and work with equals.",
+  "detail": "The month pillar matters most: it shows where you grew up and how you work. The first character of this pillar, compared with your day master, is Friend, meaning “people like you”. You work best when you have freedom and work with equals. Try this: work fairly with others and split tasks clearly. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.month.kiep_tai": {
+  "title": "Month pillar: Rob Wealth (competition)",
+  "summary": "Your setting is competitive; you do well when you have a goal to beat.",
+  "detail": "The month pillar matters most: it shows where you grew up and how you work. The first character of this pillar, compared with your day master, is Rob Wealth, meaning “competition”. Your setting is competitive; you do well when you have a goal to beat. Try this: keep money and friendship clearly apart, even with people you know. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.month.thuc_than": {
+  "title": "Month pillar: Eating God (easy talent)",
+  "summary": "You have natural talent and work well when you feel relaxed.",
+  "detail": "The month pillar matters most: it shows where you grew up and how you work. The first character of this pillar, compared with your day master, is Eating God, meaning “easy talent”. You have natural talent and work well when you feel relaxed. Try this: set goals so your talent is not wasted. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.month.thuong_quan": {
+  "title": "Month pillar: Hurting Officer (new ideas)",
+  "summary": "You are creative and good at finding new ways, but you do not like strict rules.",
+  "detail": "The month pillar matters most: it shows where you grew up and how you work. The first character of this pillar, compared with your day master, is Hurting Officer, meaning “new ideas”. You are creative and good at finding new ways, but you do not like strict rules. Try this: choose a place that lets you try new things, and speak your mind gently. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.month.thien_tai": {
+  "title": "Month pillar: Indirect Wealth (flexible chances)",
+  "summary": "You notice chances quickly and suit flexible work with many people.",
+  "detail": "The month pillar matters most: it shows where you grew up and how you work. The first character of this pillar, compared with your day master, is Indirect Wealth, meaning “flexible chances”. You notice chances quickly and suit flexible work with many people. Try this: stick to the chances you choose. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.month.chinh_tai": {
+  "title": "Month pillar: Direct Wealth (steady resources)",
+  "summary": "You work well in stable jobs with plans and clear results.",
+  "detail": "The month pillar matters most: it shows where you grew up and how you work. The first character of this pillar, compared with your day master, is Direct Wealth, meaning “steady resources”. You work well in stable jobs with plans and clear results. Try this: let yourself try new paths too. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.month.that_sat": {
+  "title": "Month pillar: Seven Killings (pressure and challenge)",
+  "summary": "You do your best under pressure and in work that needs courage.",
+  "detail": "The month pillar matters most: it shows where you grew up and how you work. The first character of this pillar, compared with your day master, is Seven Killings, meaning “pressure and challenge”. You do your best under pressure and in work that needs courage. Try this: rest at the right time so you do not burn out. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.month.chinh_quan": {
+  "title": "Month pillar: Direct Officer (rules and responsibility)",
+  "summary": "You suit well-organised places where responsibility and trust matter.",
+  "detail": "The month pillar matters most: it shows where you grew up and how you work. The first character of this pillar, compared with your day master, is Direct Officer, meaning “rules and responsibility”. You suit well-organised places where responsibility and trust matter. Try this: stay flexible when a rule no longer makes sense. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.month.thien_an": {
+  "title": "Month pillar: Indirect Resource (unusual knowledge)",
+  "summary": "You think differently and suit deep or unusual work.",
+  "detail": "The month pillar matters most: it shows where you grew up and how you work. The first character of this pillar, compared with your day master, is Indirect Resource, meaning “unusual knowledge”. You think differently and suit deep or unusual work. Try this: turn your ideas into real tasks. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.month.chinh_an": {
+  "title": "Month pillar: Direct Resource (support and learning)",
+  "summary": "You learn fast, people with more experience help you, and you suit teaching and research.",
+  "detail": "The month pillar matters most: it shows where you grew up and how you work. The first character of this pillar, compared with your day master, is Direct Resource, meaning “support and learning”. You learn fast, people with more experience help you, and you suit teaching and research. Try this: take the first step yourself instead of waiting to be led. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.hour.ty_kien": {
+  "title": "Hour pillar: Friend (people like you)",
+  "summary": "Later in life you want more and more to decide and live your own way.",
+  "detail": "The hour pillar is about your plans, what you create, and the later part of your life. The first character of this pillar, compared with your day master, is Friend, meaning “people like you”. Later in life you want more and more to decide and live your own way. Try this: keep a few trusted companions. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.hour.kiep_tai": {
+  "title": "Hour pillar: Rob Wealth (competition)",
+  "summary": "Your plans are ambitious, and you like to be your own boss.",
+  "detail": "The hour pillar is about your plans, what you create, and the later part of your life. The first character of this pillar, compared with your day master, is Rob Wealth, meaning “competition”. Your plans are ambitious, and you like to be your own boss. Try this: be clear when you work with others. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.hour.thuc_than": {
+  "title": "Hour pillar: Eating God (easy talent)",
+  "summary": "You have many creative ideas, and later life tends to be relaxed.",
+  "detail": "The hour pillar is about your plans, what you create, and the later part of your life. The first character of this pillar, compared with your day master, is Eating God, meaning “easy talent”. You have many creative ideas, and later life tends to be relaxed. Try this: turn your ideas into real things. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.hour.thuong_quan": {
+  "title": "Hour pillar: Hurting Officer (new ideas)",
+  "summary": "You want to make something new, different from the generation before you.",
+  "detail": "The hour pillar is about your plans, what you create, and the later part of your life. The first character of this pillar, compared with your day master, is Hurting Officer, meaning “new ideas”. You want to make something new, different from the generation before you. Try this: be patient and let your ideas grow. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.hour.thien_tai": {
+  "title": "Hour pillar: Indirect Wealth (flexible chances)",
+  "summary": "Your plans are flexible and go in many directions.",
+  "detail": "The hour pillar is about your plans, what you create, and the later part of your life. The first character of this pillar, compared with your day master, is Indirect Wealth, meaning “flexible chances”. Your plans are flexible and go in many directions. Try this: pick one main direction and follow it. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.hour.chinh_tai": {
+  "title": "Hour pillar: Direct Wealth (steady resources)",
+  "summary": "You build things that last, for yourself and for people after you.",
+  "detail": "The hour pillar is about your plans, what you create, and the later part of your life. The first character of this pillar, compared with your day master, is Direct Wealth, meaning “steady resources”. You build things that last, for yourself and for people after you. Try this: enjoy the results along the way. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.hour.that_sat": {
+  "title": "Hour pillar: Seven Killings (pressure and challenge)",
+  "summary": "You set yourself hard goals and like to test yourself.",
+  "detail": "The hour pillar is about your plans, what you create, and the later part of your life. The first character of this pillar, compared with your day master, is Seven Killings, meaning “pressure and challenge”. You set yourself hard goals and like to test yourself. Try this: choose challenges you can handle so you keep the joy. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.hour.chinh_quan": {
+  "title": "Hour pillar: Direct Officer (rules and responsibility)",
+  "summary": "You want to leave a good name and good habits for those after you.",
+  "detail": "The hour pillar is about your plans, what you create, and the later part of your life. The first character of this pillar, compared with your day master, is Direct Officer, meaning “rules and responsibility”. You want to leave a good name and good habits for those after you. Try this: be gentler with yourself. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.hour.thien_an": {
+  "title": "Hour pillar: Indirect Resource (unusual knowledge)",
+  "summary": "Later on you turn toward deep knowledge and your inner life.",
+  "detail": "The hour pillar is about your plans, what you create, and the later part of your life. The first character of this pillar, compared with your day master, is Indirect Resource, meaning “unusual knowledge”. Later on you turn toward deep knowledge and your inner life. Try this: share what you understand with younger people. This is a suggestion, not a fixed fate."
+ },
+ "bazi.pillar.hour.chinh_an": {
+  "title": "Hour pillar: Direct Resource (support and learning)",
+  "summary": "You like to learn all your life, and many people like and help you.",
+  "detail": "The hour pillar is about your plans, what you create, and the later part of your life. The first character of this pillar, compared with your day master, is Direct Resource, meaning “support and learning”. You like to learn all your life, and many people like and help you. Try this: pass that help on to others. This is a suggestion, not a fixed fate."
+ },
+ "bazi.luck.ten_god.ty_kien": {
+  "title": "10-year period: Friend (people like you)",
+  "summary": "These ten years are good for standing on your own and meeting like-minded people.",
+  "detail": "Every ten years your BaZi chart moves to a new pillar, called a luck pillar. Comparing its first character with your day master gives the mood of the whole period. Your current period is Friend (people like you). These ten years are good for standing on your own and meeting like-minded people. Try this: work together fairly; do not carry everything alone. This is a suggestion, not a fixed fate."
+ },
+ "bazi.luck.ten_god.kiep_tai": {
+  "title": "10-year period: Rob Wealth (competition)",
+  "summary": "These ten years have a lot of competition; you move fast when your goal is clear.",
+  "detail": "Every ten years your BaZi chart moves to a new pillar, called a luck pillar. Comparing its first character with your day master gives the mood of the whole period. Your current period is Rob Wealth (competition). These ten years have a lot of competition; you move fast when your goal is clear. Try this: agree on things clearly from the start, even with people you know well. This is a suggestion, not a fixed fate."
+ },
+ "bazi.luck.ten_god.thuc_than": {
+  "title": "10-year period: Eating God (easy talent)",
+  "summary": "These ten years are good for growing your talents, living easily and creating.",
+  "detail": "Every ten years your BaZi chart moves to a new pillar, called a luck pillar. Comparing its first character with your day master gives the mood of the whole period. Your current period is Eating God (easy talent). These ten years are good for growing your talents, living easily and creating. Try this: turn your hobbies into real things. This is a suggestion, not a fixed fate."
+ },
+ "bazi.luck.ten_god.thuong_quan": {
+  "title": "10-year period: Hurting Officer (new ideas)",
+  "summary": "These ten years push you to change things and show who you are.",
+  "detail": "Every ten years your BaZi chart moves to a new pillar, called a luck pillar. Comparing its first character with your day master gives the mood of the whole period. Your current period is Hurting Officer (new ideas). These ten years push you to change things and show who you are. Try this: speak your mind gently and choose a place that lets you create. This is a suggestion, not a fixed fate."
+ },
+ "bazi.luck.ten_god.thien_tai": {
+  "title": "10-year period: Indirect Wealth (flexible chances)",
+  "summary": "These ten years bring flexible chances and new friends.",
+  "detail": "Every ten years your BaZi chart moves to a new pillar, called a luck pillar. Comparing its first character with your day master gives the mood of the whole period. Your current period is Indirect Wealth (flexible chances). These ten years bring flexible chances and new friends. Try this: choose your chances and stick to what you pick. This is a suggestion, not a fixed fate."
+ },
+ "bazi.luck.ten_god.chinh_tai": {
+  "title": "10-year period: Direct Wealth (steady resources)",
+  "summary": "These ten years are good for building a stable base, step by step.",
+  "detail": "Every ten years your BaZi chart moves to a new pillar, called a luck pillar. Comparing its first character with your day master gives the mood of the whole period. Your current period is Direct Wealth (steady resources). These ten years are good for building a stable base, step by step. Try this: be patient and keep a steady pace. This is a suggestion, not a fixed fate."
+ },
+ "bazi.luck.ten_god.that_sat": {
+  "title": "10-year period: Seven Killings (pressure and challenge)",
+  "summary": "These ten years bring pressure, and also the chance to grow strong and move ahead.",
+  "detail": "Every ten years your BaZi chart moves to a new pillar, called a luck pillar. Comparing its first character with your day master gives the mood of the whole period. Your current period is Seven Killings (pressure and challenge). These ten years bring pressure, and also the chance to grow strong and move ahead. Try this: pick the battles worth fighting and rest at the right time. This is a suggestion, not a fixed fate."
+ },
+ "bazi.luck.ten_god.chinh_quan": {
+  "title": "10-year period: Direct Officer (rules and responsibility)",
+  "summary": "These ten years value responsibility, trust and your place in a group.",
+  "detail": "Every ten years your BaZi chart moves to a new pillar, called a luck pillar. Comparing its first character with your day master gives the mood of the whole period. Your current period is Direct Officer (rules and responsibility). These ten years value responsibility, trust and your place in a group. Try this: keep your word and follow the right steps. This is a suggestion, not a fixed fate."
+ },
+ "bazi.luck.ten_god.thien_an": {
+  "title": "10-year period: Indirect Resource (unusual knowledge)",
+  "summary": "These ten years are good for deep study and unusual subjects.",
+  "detail": "Every ten years your BaZi chart moves to a new pillar, called a luck pillar. Comparing its first character with your day master gives the mood of the whole period. Your current period is Indirect Resource (unusual knowledge). These ten years are good for deep study and unusual subjects. Try this: turn what you learn into real work. This is a suggestion, not a fixed fate."
+ },
+ "bazi.luck.ten_god.chinh_an": {
+  "title": "10-year period: Direct Resource (support and learning)",
+  "summary": "These ten years bring support; good for learning and building inner strength.",
+  "detail": "Every ten years your BaZi chart moves to a new pillar, called a luck pillar. Comparing its first character with your day master gives the mood of the whole period. Your current period is Direct Resource (support and learning). These ten years bring support; good for learning and building inner strength. Try this: accept help and give something back. This is a suggestion, not a fixed fate."
+ }
+}

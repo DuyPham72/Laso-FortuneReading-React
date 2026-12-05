@@ -91,7 +91,7 @@ const GUIDES_EN: Record<'western' | 'bazi' | 'numerology' | 'matrix', Guide> = {
     intro: 'BaZi (the Four Pillars) writes your birth moment as eight characters: four columns of two. Everything is read through the five elements and their relation to the day master, which is you.',
     terms: [
       { term: 'Four pillars', plain: 'The year, month, day and hour columns. Each has a heavenly stem above and an earthly branch below. Without the birth time there are three.' },
-      { term: 'Stems and branches', plain: 'Ten stems (Giáp, Ất, Bính…) and twelve branches (Tý, Sửu, Dần…, the twelve zodiac animals). Each belongs to an element and is yin or yang.' },
+      { term: 'Stems and branches', plain: 'Ten stems (Yang Wood, Yin Wood, Yang Fire…) and twelve branches (Rat, Ox, Tiger…, the twelve zodiac animals). Each belongs to an element and is yin or yang.' },
       { term: 'Day master', plain: 'The stem of the day pillar: it stands for you. The other characters are read by how they support or test it.' },
       { term: 'Five elements', plain: 'Metal, Wood, Water, Fire, Earth. The ring shows how much of each the chart holds. They feed each other: Wood feeds Fire, Fire feeds Earth, Earth feeds Metal, Metal feeds Water, Water feeds Wood. They control each other: Wood controls Earth, Earth controls Water, Water controls Fire, Fire controls Metal, Metal controls Wood.' },
       { term: 'Ten gods', plain: 'The names of the relations between the day master and each other stem, shown in the Ten god row: Friend (a peer), Eating God (expression), Direct Wealth (earned results), Direct Officer (order), Direct Resource (support)…' },
@@ -99,7 +99,7 @@ const GUIDES_EN: Record<'western' | 'bazi' | 'numerology' | 'matrix', Guide> = {
       { term: 'Combinations and clashes', plain: 'Relations between the characters of the four pillars. Combinations bind two or three characters, sometimes into one element. Clashes, punishments, harms and breaks set characters against each other and weaken them. “Combinations and clashes” lists each pair.' },
       { term: 'Life stages', plain: 'Twelve states of the day master on each branch, like a life cycle: Birth, Bath, Cap and belt, Coming of age, Peak (strongest), Decline, Sickness, Rest, Tomb, Severed, Conception, Nurture. These are traditional names for strength, not statements about health.' },
       { term: 'Void', plain: 'Two branches left “empty” by the day pillar. A pillar whose branch is void is marked under it; readers take that character as weaker.' },
-      { term: 'Na Yin', plain: 'A poetic element name for each stem-branch pair, such as “Lộ Bàng Thổ” (roadside earth). A traditional extra to consult.' },
+      { term: 'Element image', plain: 'A poetic element name for each stem-branch pair, such as “Earth by the road”. A traditional extra to look at.' },
       { term: 'Strong, weak and helpful elements', plain: 'The day master is strong with much of its own element or the one feeding it, weak with little. Helpful elements bring the chart back into balance. Schools score this differently, so it is one way of looking.' },
       { term: 'Luck pillars', plain: 'The band under the four columns: a new pillar every ten years, giving the setting of that stretch of life. The marked one is the period you are in.' },
     ],

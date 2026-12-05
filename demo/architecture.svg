@@ -75,13 +75,10 @@
   <text class="s" x="1056" y="350" text-anchor="middle">reading cards</text>
   <text class="s" x="1056" y="370" text-anchor="middle">light and dark theme</text>
 
-  <!-- storage + share -->
+  <!-- storage -->
   <rect class="box" x="52" y="452" width="160" height="72" rx="10"/>
   <text class="t" x="132" y="482" text-anchor="middle">localStorage</text>
   <text class="s" x="132" y="504" text-anchor="middle">last input only</text>
-  <rect class="box" x="966" y="452" width="180" height="72" rx="10"/>
-  <text class="t" x="1056" y="482" text-anchor="middle">Share</text>
-  <text class="s" x="1056" y="504" text-anchor="middle">#link and PNG summary</text>
 
   <!-- connectors -->
   <path class="line" d="M212 326 H242" marker-end="url(#a)"/>
@@ -89,7 +86,6 @@
   <path class="line" d="M718 326 H748" marker-end="url(#a)"/>
   <path class="line" d="M932 326 H962" marker-end="url(#a)"/>
   <path class="line" d="M132 390 V448" marker-start="url(#a)" marker-end="url(#a)"/>
-  <path class="line" d="M1056 402 V448" marker-end="url(#a)"/>
 
   <!-- footer -->
   <text x="600" y="590" text-anchor="middle" font-size="14" font-weight="600" fill="#9c5f24">No API · no database · no analytics · birth data never leaves the device</text>
