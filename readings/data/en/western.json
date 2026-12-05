@@ -1,0 +1,1362 @@
+{
+ "western.planet.sun.aries": {
+  "title": "Sun in Aries",
+  "summary": "Enthusiastic, direct, keen to lead.",
+  "detail": "The Sun shows your core self. Sun in Aries often comes with courage and the wish to act at once. The lesson is patience with people and things that need time."
+ },
+ "western.planet.sun.taurus": {
+  "title": "Sun in Taurus",
+  "summary": "Steady, practical, fond of stability and beauty.",
+  "detail": "The Sun shows your core self. Sun in Taurus often comes with staying power and enjoying simple things. The lesson is being more open to change."
+ },
+ "western.planet.sun.gemini": {
+  "title": "Sun in Gemini",
+  "summary": "Curious, quick, fond of talk and learning.",
+  "detail": "The Sun shows your core self. Sun in Gemini often comes with a flexible mind and many interests. The lesson is going deep into a few things."
+ },
+ "western.planet.sun.cancer": {
+  "title": "Sun in Cancer",
+  "summary": "Emotional, close to family, caring.",
+  "detail": "The Sun shows your core self. Sun in Cancer often comes with protectiveness and a strong emotional memory. The lesson is sharing your needs instead of withdrawing."
+ },
+ "western.planet.sun.leo": {
+  "title": "Sun in Leo",
+  "summary": "Warm, confident, creative and glad to be recognised.",
+  "detail": "The Sun shows your core self. Sun in Leo often comes with generosity and the gift of inspiring others. The lesson is shining while leaving room for others."
+ },
+ "western.planet.sun.virgo": {
+  "title": "Sun in Virgo",
+  "summary": "Careful, thoughtful, wanting things useful and in order.",
+  "detail": "The Sun shows your core self. Sun in Virgo often comes with an analytical mind and a will to serve. The lesson is being gentler with yourself."
+ },
+ "western.planet.sun.libra": {
+  "title": "Sun in Libra",
+  "summary": "Gracious, valuing fairness and relationships.",
+  "detail": "The Sun shows your core self. Sun in Libra often comes with taste and the ability to see many sides. The lesson is deciding firmly when it is needed."
+ },
+ "western.planet.sun.scorpio": {
+  "title": "Sun in Scorpio",
+  "summary": "Deep, private, giving everything to what you choose.",
+  "detail": "The Sun shows your core self. Sun in Scorpio often comes with emotional intensity and the power to renew yourself after hard times. The lesson is trust and letting go."
+ },
+ "western.planet.sun.sagittarius": {
+  "title": "Sun in Sagittarius",
+  "summary": "Optimistic, adventurous, looking for meaning.",
+  "detail": "The Sun shows your core self. Sun in Sagittarius often comes with a spirit of adventure, philosophy and learning. The lesson is minding the details while chasing big ideas."
+ },
+ "western.planet.sun.capricorn": {
+  "title": "Sun in Capricorn",
+  "summary": "Responsible, disciplined, persistent with long-term goals.",
+  "detail": "The Sun shows your core self. Sun in Capricorn often comes with maturity and a builder’s spirit. The lesson is letting yourself play and rest."
+ },
+ "western.planet.sun.aquarius": {
+  "title": "Sun in Aquarius",
+  "summary": "Independent, original, caring about community and new ideas.",
+  "detail": "The Sun shows your core self. Sun in Aquarius often comes with an open mind and a humane spirit. The lesson is connecting closely in feeling, not only in ideas."
+ },
+ "western.planet.sun.pisces": {
+  "title": "Sun in Pisces",
+  "summary": "Imaginative, empathetic, sensitive to feelings.",
+  "detail": "The Sun shows your core self. Sun in Pisces often comes with gentleness, creativity and compassion. The lesson is keeping clear boundaries."
+ },
+ "western.planet.moon.aries": {
+  "title": "Moon in Aries",
+  "summary": "Feelings come fast, strong, and pass quickly.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Aries often makes you react openly and want to act as soon as you feel something. The lesson is pausing for a beat before speaking or deciding in the heat of the moment."
+ },
+ "western.planet.moon.taurus": {
+  "title": "Moon in Taurus",
+  "summary": "You need stability and the familiar to feel safe.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Taurus often comes with calm, loyalty and a love of simple, pleasant things. The lesson is opening up to change instead of holding on when you feel unsure."
+ },
+ "western.planet.moon.gemini": {
+  "title": "Moon in Gemini",
+  "summary": "You work through feelings by thinking and talking.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Gemini often needs to talk things over to know what you feel. The lesson is letting the mind rest and listening to the feeling, not only analysing it."
+ },
+ "western.planet.moon.cancer": {
+  "title": "Moon in Cancer",
+  "summary": "Deep feelings, tied to family and memories.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Cancer often makes you sensitive to the moods around you and keen to care and protect. The lesson is keeping boundaries so you do not carry everyone’s feelings."
+ },
+ "western.planet.moon.leo": {
+  "title": "Moon in Leo",
+  "summary": "You need to be valued and to show warm affection.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Leo often makes you warm, generous and happy to be recognised. The lesson is finding confidence within, not relying too much on praise."
+ },
+ "western.planet.moon.virgo": {
+  "title": "Moon in Virgo",
+  "summary": "You feel at ease when things are tidy and useful.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Virgo often shows care through concrete, thoughtful help. The lesson is criticising yourself less and allowing rest."
+ },
+ "western.planet.moon.libra": {
+  "title": "Moon in Libra",
+  "summary": "You need harmony and a companion.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Libra often keeps the peace and is sensitive to fairness. The lesson is saying what you really feel, not giving in just to avoid friction."
+ },
+ "western.planet.moon.scorpio": {
+  "title": "Moon in Scorpio",
+  "summary": "Strong, deep and loyal feelings.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Scorpio often bonds wholeheartedly but remembers hurts for a long time. The lesson is learning to trust and let go instead of holding tight or wanting control."
+ },
+ "western.planet.moon.sagittarius": {
+  "title": "Moon in Sagittarius",
+  "summary": "You feel safe with room to explore.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Sagittarius often makes you cheerful, optimistic and in need of freedom. The lesson is facing hard feelings instead of rushing to something new to forget them."
+ },
+ "western.planet.moon.capricorn": {
+  "title": "Moon in Capricorn",
+  "summary": "You keep feelings private and value responsibility.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Capricorn often makes you carry a lot yourself and want to look strong. The lesson is allowing yourself to be vulnerable and to ask for help."
+ },
+ "western.planet.moon.aquarius": {
+  "title": "Moon in Aquarius",
+  "summary": "You need space and look at feelings with reason.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Aquarius often makes you independent and friendly with many, while keeping some distance. The lesson is letting those close to you nearer to your real feelings."
+ },
+ "western.planet.moon.pisces": {
+  "title": "Moon in Pisces",
+  "summary": "Very sensitive, intuitive and compassionate.",
+  "detail": "The Moon shows your emotional life and what makes you feel safe. Moon in Pisces often makes you quick to empathise and feel other people’s moods. The lesson is keeping clear boundaries so you are not swept up in everyone’s feelings."
+ },
+ "western.planet.mercury.aries": {
+  "title": "Mercury in Aries",
+  "summary": "Quick thinking, plain speaking, fond of debate.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Aries often helps you decide fast and state your views firmly. The lesson is hearing others out before concluding."
+ },
+ "western.planet.mercury.taurus": {
+  "title": "Mercury in Taurus",
+  "summary": "Solid, practical thinking that changes little.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Taurus often learns slowly but surely and remembers what it understands. The lesson is being open to new views when there is good reason."
+ },
+ "western.planet.mercury.gemini": {
+  "title": "Mercury in Gemini",
+  "summary": "Quick, flexible, a good talker.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Gemini often loves learning many things and links ideas deftly. The lesson is going deep into a few subjects instead of spreading thin."
+ },
+ "western.planet.mercury.cancer": {
+  "title": "Mercury in Cancer",
+  "summary": "Thinking tied to feeling, a good memory.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Cancer often understands others through feeling and keeps memories long. The lesson is separating feedback from the feeling of being hurt."
+ },
+ "western.planet.mercury.leo": {
+  "title": "Mercury in Leo",
+  "summary": "Confident, persuasive communication.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Leo often speaks vividly and passes its enthusiasm on. The lesson is making room for other views, not only wanting to be heard."
+ },
+ "western.planet.mercury.virgo": {
+  "title": "Mercury in Virgo",
+  "summary": "Careful, precise and practical analysis.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Virgo often spots details and organises information clearly. The lesson is easing off perfectionism and being gentler with feedback."
+ },
+ "western.planet.mercury.libra": {
+  "title": "Mercury in Libra",
+  "summary": "Tactful communication that weighs every side.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Libra often mediates and says hard things gracefully. The lesson is deciding more firmly, without waiting for everyone to agree."
+ },
+ "western.planet.mercury.scorpio": {
+  "title": "Mercury in Scorpio",
+  "summary": "Sharp, deep, keen to get to the root.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Scorpio often sees what others miss and keeps its thoughts private. The lesson is sharing more openly and suspecting less."
+ },
+ "western.planet.mercury.sagittarius": {
+  "title": "Mercury in Sagittarius",
+  "summary": "Frank, fond of philosophy and big ideas.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Sagittarius often has humour and curiosity about many cultures and views. The lesson is weighing your words and minding details."
+ },
+ "western.planet.mercury.capricorn": {
+  "title": "Mercury in Capricorn",
+  "summary": "Practical, planned and structured thinking.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Capricorn often says little but solidly, seeing problems through long-term goals. The lesson is being more flexible and letting warmth into your words."
+ },
+ "western.planet.mercury.aquarius": {
+  "title": "Mercury in Aquarius",
+  "summary": "Original, objective thinking ahead of its time.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Aquarius often loves new ideas and sees things from unusual angles. The lesson is patiently explaining so others can keep up."
+ },
+ "western.planet.mercury.pisces": {
+  "title": "Mercury in Pisces",
+  "summary": "Imaginative, thinking in images and impressions.",
+  "detail": "Mercury shows how you think and communicate. Mercury in Pisces often has good intuition and an artistic gift. The lesson is writing down and ordering your ideas to express them clearly."
+ },
+ "western.planet.venus.aries": {
+  "title": "Venus in Aries",
+  "summary": "Loves directly, actively and with enthusiasm.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Aries often loves what is new and dares to show feelings first. The lesson is patience so that love has time to grow."
+ },
+ "western.planet.venus.taurus": {
+  "title": "Venus in Taurus",
+  "summary": "Loyal, fond of stability and beauty.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Taurus often loves simple, pleasant joys and lasting bonds. The lesson is finding security within and avoiding possessiveness."
+ },
+ "western.planet.venus.gemini": {
+  "title": "Venus in Gemini",
+  "summary": "Charming, fond of lively conversation.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Gemini is often drawn to wit and humour. The lesson is giving the bond time to deepen."
+ },
+ "western.planet.venus.cancer": {
+  "title": "Venus in Cancer",
+  "summary": "Tender, thoughtful, home comes first.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Cancer often shows love through care and protection. The lesson is saying what you want instead of withdrawing when hurt."
+ },
+ "western.planet.venus.leo": {
+  "title": "Venus in Leo",
+  "summary": "Warm, generous and glad to be appreciated.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Leo often shows love openly and warmly, like a gift. The lesson is valuing the quiet gestures of others too."
+ },
+ "western.planet.venus.virgo": {
+  "title": "Venus in Virgo",
+  "summary": "Shows love through practical deeds.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Virgo often cares through small, thoughtful daily things. The lesson is easing perfectionism with yourself and those you love."
+ },
+ "western.planet.venus.libra": {
+  "title": "Venus in Libra",
+  "summary": "Charming, loving harmony and beauty.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Libra often has taste and a gift for a pleasant atmosphere. The lesson is keeping your own voice in relationships."
+ },
+ "western.planet.venus.scorpio": {
+  "title": "Venus in Scorpio",
+  "summary": "Passionate, deep and loyal.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Scorpio often gives itself fully and seeks a truly deep connection. The lesson is building trust instead of wanting to hold on."
+ },
+ "western.planet.venus.sagittarius": {
+  "title": "Venus in Sagittarius",
+  "summary": "Open, freedom-loving, fond of shared experiences.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Sagittarius is often drawn to optimism and new horizons. The lesson is balancing the need for freedom with closeness."
+ },
+ "western.planet.venus.capricorn": {
+  "title": "Venus in Capricorn",
+  "summary": "Serious, valuing long-term commitment.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Capricorn often shows love through reliability and responsibility. The lesson is letting yourself express feelings more warmly."
+ },
+ "western.planet.venus.aquarius": {
+  "title": "Venus in Aquarius",
+  "summary": "Values friendship, independence and respect.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Aquarius is often drawn to free, different souls. The lesson is showing feelings, not only keeping a safe distance."
+ },
+ "western.planet.venus.pisces": {
+  "title": "Venus in Pisces",
+  "summary": "Romantic, empathetic, deeply compassionate.",
+  "detail": "Venus shows how you love and what you find beautiful. Venus in Pisces often loves with the whole heart and is ready to give way. The lesson is keeping boundaries and seeing others as they are."
+ },
+ "western.planet.mars.aries": {
+  "title": "Mars in Aries",
+  "summary": "Bold, decisive, keen to lead.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Aries often brings plenty of energy and a can-do spirit. The lesson is patience and calm when things do not go your way."
+ },
+ "western.planet.mars.taurus": {
+  "title": "Mars in Taurus",
+  "summary": "Steady, persistent, seeing things through.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Taurus often acts slowly but surely and rarely gives up. The lesson is being more flexible when a change of course is needed."
+ },
+ "western.planet.mars.gemini": {
+  "title": "Mars in Gemini",
+  "summary": "Quick-witted, flexible, doing many things at once.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Gemini often draws drive from words and ideas. The lesson is finishing one thing before moving to the next."
+ },
+ "western.planet.mars.cancer": {
+  "title": "Mars in Cancer",
+  "summary": "Acting on feeling, protecting loved ones wholeheartedly.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Cancer is often strongest when standing up for the people it loves. The lesson is saying what you want straight out instead of going around it."
+ },
+ "western.planet.mars.leo": {
+  "title": "Mars in Leo",
+  "summary": "Enthusiastic, confident, able to lead.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Leo often works with pride and wants to leave a mark. The lesson is sharing the spotlight with others."
+ },
+ "western.planet.mars.virgo": {
+  "title": "Mars in Virgo",
+  "summary": "Disciplined, precise, working to a plan.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Virgo often puts its energy into perfecting every detail. The lesson is being less hard on yourself and those you work with."
+ },
+ "western.planet.mars.libra": {
+  "title": "Mars in Libra",
+  "summary": "Acting tactfully, good at negotiating.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Libra often looks for a fair solution for every side. The lesson is daring to face necessary conflict and deciding firmly."
+ },
+ "western.planet.mars.scorpio": {
+  "title": "Mars in Scorpio",
+  "summary": "Strong will, persistence, good under pressure.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Scorpio often pursues goals to the end with great focus. The lesson is opening up and letting go of the wish to control."
+ },
+ "western.planet.mars.sagittarius": {
+  "title": "Mars in Sagittarius",
+  "summary": "Adventurous, independent, free to act.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Sagittarius is often driven by big goals and new experiences. The lesson is patience to finish the road you chose."
+ },
+ "western.planet.mars.capricorn": {
+  "title": "Mars in Capricorn",
+  "summary": "Persistent, ambitious, composed.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Capricorn often works with strategy and aims at lasting results. The lesson is making time to rest, not only to work."
+ },
+ "western.planet.mars.aquarius": {
+  "title": "Mars in Aquarius",
+  "summary": "Acting for new ideas and fairness.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Aquarius is often driven by doing something different that helps many. The lesson is tying ideals to practical steps."
+ },
+ "western.planet.mars.pisces": {
+  "title": "Mars in Pisces",
+  "summary": "Acting on intuition and compassion.",
+  "detail": "Mars shows how you act and go after what you want. Mars in Pisces is often driven by creativity and the wish to help. The lesson is saving your strength and setting clear goals so others do not sweep you along."
+ },
+ "western.asc.aries": {
+  "title": "Ascendant in Aries",
+  "summary": "Others see you as strong, active and direct.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Aries often makes you step into new situations quickly and lead the way. The lesson is patience with things that need time."
+ },
+ "western.asc.taurus": {
+  "title": "Ascendant in Taurus",
+  "summary": "Others see you as calm, pleasant and reliable.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Taurus often gives a steady, unhurried manner. The lesson is being more open to change."
+ },
+ "western.asc.gemini": {
+  "title": "Ascendant in Gemini",
+  "summary": "Others see you as quick, curious and easy to talk to.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Gemini often helps you adapt fast and connect with many people. The lesson is keeping your focus once you have started something."
+ },
+ "western.asc.cancer": {
+  "title": "Ascendant in Cancer",
+  "summary": "Others see you as gentle, warm and a little reserved.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Cancer often makes you watch first before opening up to someone new. The lesson is not assuming that others are judging you."
+ },
+ "western.asc.leo": {
+  "title": "Ascendant in Leo",
+  "summary": "Others see you as confident, striking and generous.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Leo often makes a warm impression with a natural pull. The lesson is keeping your confidence even when no one is watching."
+ },
+ "western.asc.virgo": {
+  "title": "Ascendant in Virgo",
+  "summary": "Others see you as neat, thoughtful and perceptive.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Virgo often makes you observe closely and help in practical ways. The lesson is finding fault less and letting others see your warmth."
+ },
+ "western.asc.libra": {
+  "title": "Ascendant in Libra",
+  "summary": "Others see you as charming, polite and friendly.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Libra often brings a pleasant, harmonious mood to meetings. The lesson is daring to state your view even when it differs."
+ },
+ "western.asc.scorpio": {
+  "title": "Ascendant in Scorpio",
+  "summary": "Others see you as private, deep and magnetic.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Scorpio often makes you careful at first and open only to people you trust. The lesson is lowering your guard so others can understand you."
+ },
+ "western.asc.sagittarius": {
+  "title": "Ascendant in Sagittarius",
+  "summary": "Others see you as open, cheerful and frank.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Sagittarius often brings optimism and a spirit of discovery. The lesson is weighing your words so frankness does not hurt."
+ },
+ "western.asc.capricorn": {
+  "title": "Ascendant in Capricorn",
+  "summary": "Others see you as serious, mature and responsible.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Capricorn often gives a reliable, well-planned impression. The lesson is letting yourself relax and have more fun."
+ },
+ "western.asc.aquarius": {
+  "title": "Ascendant in Aquarius",
+  "summary": "Others see you as friendly, original and different.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Aquarius often makes you meet the world with curiosity and your own angle. The lesson is letting others closer, not only keeping your distance."
+ },
+ "western.asc.pisces": {
+  "title": "Ascendant in Pisces",
+  "summary": "Others see you as soft, dreamy and empathetic.",
+  "detail": "The Ascendant is the sign rising on the eastern horizon when you were born; it shows the first impression you make. An Ascendant in Pisces often gives a gentle, intuitive impression. The lesson is keeping boundaries and starting on what needs doing instead of putting it off."
+ },
+ "western.element.dominant.fire": {
+  "title": "Fire dominant",
+  "summary": "Many planets in Fire signs: enthusiastic, active, fond of action.",
+  "detail": "The twelve signs fall into four element groups. Fire is Aries, Leo, Sagittarius. NurtuRealm counts the ten planets of your chart and finds the most in Fire. It is a simple count; where each planet stands still matters more."
+ },
+ "western.element.dominant.earth": {
+  "title": "Earth dominant",
+  "summary": "Many planets in Earth signs: practical, steady, focused on concrete results.",
+  "detail": "The twelve signs fall into four element groups. Earth is Taurus, Virgo, Capricorn. NurtuRealm counts the ten planets of your chart and finds the most in Earth. It is a simple count; where each planet stands still matters more."
+ },
+ "western.element.dominant.air": {
+  "title": "Air dominant",
+  "summary": "Many planets in Air signs: fond of ideas, communication and connection.",
+  "detail": "The twelve signs fall into four element groups. Air is Gemini, Libra, Aquarius. NurtuRealm counts the ten planets of your chart and finds the most in Air. It is a simple count; where each planet stands still matters more."
+ },
+ "western.element.dominant.water": {
+  "title": "Water dominant",
+  "summary": "Many planets in Water signs: emotional, intuitive and empathetic.",
+  "detail": "The twelve signs fall into four element groups. Water is Cancer, Scorpio, Pisces. NurtuRealm counts the ten planets of your chart and finds the most in Water. It is a simple count; where each planet stands still matters more."
+ },
+ "western._fallback": {
+  "title": "{value}",
+  "summary": "No specific reading for this yet.",
+  "detail": "No specific reading for this yet."
+ },
+ "western.planet.jupiter.aries": {
+  "title": "Jupiter in Aries",
+  "summary": "You grow by daring to start and opening your own road.",
+  "detail": "Jupiter shows how you grow and where things go your way. Chances often come when you take the lead and try what no one has tried. Try this: finish what you start before rushing into the next thing."
+ },
+ "western.planet.jupiter.taurus": {
+  "title": "Jupiter in Taurus",
+  "summary": "You grow steadily through patience and building bit by bit.",
+  "detail": "Jupiter shows how you grow and where things go your way. Plenty comes from staying power, enjoying good things and laying firm foundations. Try this: be generous with others and open to the new."
+ },
+ "western.planet.jupiter.gemini": {
+  "title": "Jupiter in Gemini",
+  "summary": "Your chances come through learning, talking and connecting.",
+  "detail": "Jupiter shows how you grow and where things go your way. You are curious, love to read and explain well; every meeting can open a door. Try this: go deep into a few fields instead of knowing a little of everything."
+ },
+ "western.planet.jupiter.cancer": {
+  "title": "Jupiter in Cancer",
+  "summary": "You flourish when you care for others and bring them warmth.",
+  "detail": "Jupiter shows how you grow and where things go your way. This is Jupiter’s sign of exaltation: kindness, family and belonging are your great sources of luck. Try this: care for yourself as you care for others."
+ },
+ "western.planet.jupiter.leo": {
+  "title": "Jupiter in Leo",
+  "summary": "You grow when you dare to shine and inspire.",
+  "detail": "Jupiter shows how you grow and where things go your way. You are generous, enthusiastic, with a gift for leading and standing before a crowd. Try this: let others shine beside you."
+ },
+ "western.planet.jupiter.virgo": {
+  "title": "Jupiter in Virgo",
+  "summary": "You progress through care and practical helpfulness.",
+  "detail": "Jupiter shows how you grow and where things go your way. Chances come when you do each detail well, improve how things are done and help in real ways. Try this: accept that good enough is good."
+ },
+ "western.planet.jupiter.libra": {
+  "title": "Jupiter in Libra",
+  "summary": "Your luck comes through relationships and working together.",
+  "detail": "Jupiter shows how you grow and where things go your way. You are fair, refined, with taste and a gift for bringing people together. Try this: make your own decisions instead of waiting for everyone to agree."
+ },
+ "western.planet.jupiter.scorpio": {
+  "title": "Jupiter in Scorpio",
+  "summary": "You mature by going to the heart of things and daring to change.",
+  "detail": "Jupiter shows how you grow and where things go your way. You suit research, understanding people, and turning hardship into strength. Try this: trust people more and share decisions."
+ },
+ "western.planet.jupiter.sagittarius": {
+  "title": "Jupiter in Sagittarius",
+  "summary": "You grow through travel, wide learning and the search for meaning.",
+  "detail": "Jupiter shows how you grow and where things go your way. This is Jupiter’s own sign: optimistic, adventurous, fond of philosophy and sharing what you know. Try this: keep your promises and mind the small details."
+ },
+ "western.planet.jupiter.capricorn": {
+  "title": "Jupiter in Capricorn",
+  "summary": "You succeed slowly but surely through discipline and responsibility.",
+  "detail": "Jupiter shows how you grow and where things go your way. In Capricorn Jupiter is more reserved: chances come when you build steadily with a plan, and results come late but last. Try this: let yourself have fun and trust in good things."
+ },
+ "western.planet.jupiter.aquarius": {
+  "title": "Jupiter in Aquarius",
+  "summary": "You grow by contributing to the community and thinking off the beaten path.",
+  "detail": "Jupiter shows how you grow and where things go your way. Luck comes from new ideas, friendship and shared ideals. Try this: bring big ideas down to concrete steps."
+ },
+ "western.planet.jupiter.pisces": {
+  "title": "Jupiter in Pisces",
+  "summary": "Your luck comes from compassion and imagination.",
+  "detail": "Jupiter shows how you grow and where things go your way. You are deeply understanding, suited to art and the inner life, helping without counting. Try this: set boundaries so your kindness is not used."
+ },
+ "western.planet.saturn.aries": {
+  "title": "Saturn in Aries",
+  "summary": "You learn to act with a plan rather than on impulse.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. In Aries, Saturn can make you hesitate when you need to stand up for yourself, or the opposite, rush; over time you build disciplined courage. The lesson is to lead with confidence while staying patient."
+ },
+ "western.planet.saturn.taurus": {
+  "title": "Saturn in Taurus",
+  "summary": "You build security step by step, slowly but surely.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. You value stability and may worry about resources. The lesson is to trust your own worth, not only what you own."
+ },
+ "western.planet.saturn.gemini": {
+  "title": "Saturn in Gemini",
+  "summary": "You train clear thinking and words that carry weight.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. You may once have felt you did not know enough, so you study very seriously. The lesson is to trust your own voice and focus on what matters most."
+ },
+ "western.planet.saturn.cancer": {
+  "title": "Saturn in Cancer",
+  "summary": "You learn to open up and to care without straining.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. Feelings are kept private, and you may take on family duties early. The lesson is to allow yourself to be cared for."
+ },
+ "western.planet.saturn.leo": {
+  "title": "Saturn in Leo",
+  "summary": "You learn to shine without needing anyone’s approval.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. At times you hold back from showing yourself for fear of not being valued. The lesson is to create for the joy of it, not for praise."
+ },
+ "western.planet.saturn.virgo": {
+  "title": "Saturn in Virgo",
+  "summary": "You have a reliable sense of duty and precision.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. You work carefully and often set yourself very high standards. The lesson is to be less strict with yourself and others."
+ },
+ "western.planet.saturn.libra": {
+  "title": "Saturn in Libra",
+  "summary": "You value commitment and fairness in relationships.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. This is Saturn’s sign of exaltation: relationships are built on responsibility, and you have a fair mind. The lesson is to choose companions for real compatibility, not out of duty."
+ },
+ "western.planet.saturn.scorpio": {
+  "title": "Saturn in Scorpio",
+  "summary": "You have deep inner strength and the power to overcome trials.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. You are private, hold your feelings tight and are very resilient in hard times. The lesson is to trust and loosen the need for control."
+ },
+ "western.planet.saturn.sagittarius": {
+  "title": "Saturn in Sagittarius",
+  "summary": "You build faith and understanding through real experience.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. You take learning and your philosophy of life seriously and do not readily believe what is unproven. The lesson is to keep your beliefs open without becoming dogmatic."
+ },
+ "western.planet.saturn.capricorn": {
+  "title": "Saturn in Capricorn",
+  "summary": "You have great ambition, persistence and the skill to build for the long run.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. This is Saturn’s own sign: discipline comes naturally, you are ambitious and take on responsibility early. The lesson is to balance achievement with joy and relationships."
+ },
+ "western.planet.saturn.aquarius": {
+  "title": "Saturn in Aquarius",
+  "summary": "You turn new ideas into structures that help many people.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. You think in systems and feel responsible to the community. The lesson is to fit in while keeping your character."
+ },
+ "western.planet.saturn.pisces": {
+  "title": "Saturn in Pisces",
+  "summary": "You learn to give shape to dreams and feelings.",
+  "detail": "Saturn shows where you need discipline and growing up; what it brings comes slowly but lasts. You are sensitive and sometimes find the world too loud; you do best when you bring discipline to intuition and art. The lesson is to set boundaries and keep a steady rhythm of life."
+ },
+ "western.outer.uranus.aries": {
+  "title": "Uranus in Aries",
+  "summary": "A generational mark: a pioneering spirit, wanting freedom to act and to break old ways.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Aries, your generation carries the mark of a pioneering spirit, wanting freedom to act and to break old ways. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.taurus": {
+  "title": "Uranus in Taurus",
+  "summary": "A generational mark: new ways of making and using wealth, valuing what lasts.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Taurus, your generation carries the mark of new ways of making and using wealth, valuing what lasts. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.gemini": {
+  "title": "Uranus in Gemini",
+  "summary": "A generational mark: new ways of communicating, learning and passing on information.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Gemini, your generation carries the mark of new ways of communicating, learning and passing on information. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.cancer": {
+  "title": "Uranus in Cancer",
+  "summary": "A generational mark: new ideas about family and home.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Cancer, your generation carries the mark of new ideas about family and home. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.leo": {
+  "title": "Uranus in Leo",
+  "summary": "A generational mark: new ways of expressing yourself and creating.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Leo, your generation carries the mark of new ways of expressing yourself and creating. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.virgo": {
+  "title": "Uranus in Virgo",
+  "summary": "A generational mark: new ways of working, technology and daily habits.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Virgo, your generation carries the mark of new ways of working, technology and daily habits. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.libra": {
+  "title": "Uranus in Libra",
+  "summary": "A generational mark: new ideas about marriage and equality in relationships.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Libra, your generation carries the mark of new ideas about marriage and equality in relationships. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.scorpio": {
+  "title": "Uranus in Scorpio",
+  "summary": "A generational mark: daring to touch taboos, wanting change at the root.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Scorpio, your generation carries the mark of daring to touch taboos, wanting change at the root. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.sagittarius": {
+  "title": "Uranus in Sagittarius",
+  "summary": "A generational mark: new ways of education, travel and belief.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Sagittarius, your generation carries the mark of new ways of education, travel and belief. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.capricorn": {
+  "title": "Uranus in Capricorn",
+  "summary": "A generational mark: new ways of organising and working.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Capricorn, your generation carries the mark of new ways of organising and working. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.aquarius": {
+  "title": "Uranus in Aquarius",
+  "summary": "A generational mark: technology, networks and humanitarian ideals.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Aquarius, your generation carries the mark of technology, networks and humanitarian ideals. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.uranus.pisces": {
+  "title": "Uranus in Pisces",
+  "summary": "A generational mark: new forms of art, inner life and compassion.",
+  "detail": "Uranus speaks of change, surprise and freedom. It stays in each sign for about seven years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Pisces, your generation carries the mark of new forms of art, inner life and compassion. Try this: change with purpose, not only to break things."
+ },
+ "western.outer.neptune.aries": {
+  "title": "Neptune in Aries",
+  "summary": "A generational mark: ideals of courage and new beginnings.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Aries, your generation carries the mark of ideals of courage and new beginnings. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.taurus": {
+  "title": "Neptune in Taurus",
+  "summary": "A generational mark: dreams of natural beauty and plenty.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Taurus, your generation carries the mark of dreams of natural beauty and plenty. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.gemini": {
+  "title": "Neptune in Gemini",
+  "summary": "A generational mark: imagination in words and information.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Gemini, your generation carries the mark of imagination in words and information. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.cancer": {
+  "title": "Neptune in Cancer",
+  "summary": "A generational mark: idealising family and homeland.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Cancer, your generation carries the mark of idealising family and homeland. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.leo": {
+  "title": "Neptune in Leo",
+  "summary": "A generational mark: dreams of the stage, film and romance.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Leo, your generation carries the mark of dreams of the stage, film and romance. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.virgo": {
+  "title": "Neptune in Virgo",
+  "summary": "A generational mark: ideals of service and healing.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Virgo, your generation carries the mark of ideals of service and healing. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.libra": {
+  "title": "Neptune in Libra",
+  "summary": "A generational mark: ideals of love, peace and beauty.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Libra, your generation carries the mark of ideals of love, peace and beauty. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.scorpio": {
+  "title": "Neptune in Scorpio",
+  "summary": "A generational mark: exploring the depths of the mind and the mysterious.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Scorpio, your generation carries the mark of exploring the depths of the mind and the mysterious. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.sagittarius": {
+  "title": "Neptune in Sagittarius",
+  "summary": "A generational mark: a longing for freedom, travel and the spiritual.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Sagittarius, your generation carries the mark of a longing for freedom, travel and the spiritual. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.capricorn": {
+  "title": "Neptune in Capricorn",
+  "summary": "A generational mark: idealising achievement and social order.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Capricorn, your generation carries the mark of idealising achievement and social order. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.aquarius": {
+  "title": "Neptune in Aquarius",
+  "summary": "A generational mark: dreams of a globally connected community.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Aquarius, your generation carries the mark of dreams of a globally connected community. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.neptune.pisces": {
+  "title": "Neptune in Pisces",
+  "summary": "A generational mark: compassion, art and spirituality, where Neptune is strongest.",
+  "detail": "Neptune speaks of dreams, ideals and imagination. It stays in each sign for about fourteen years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Pisces, your generation carries the mark of compassion, art and spirituality, where Neptune is strongest. Try this: keep your dreams while seeing reality clearly."
+ },
+ "western.outer.pluto.aries": {
+  "title": "Pluto in Aries",
+  "summary": "A generational mark: transformation through self-reliance.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Aries, your generation carries the mark of transformation through self-reliance. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.taurus": {
+  "title": "Pluto in Taurus",
+  "summary": "A generational mark: transformation of ideas about resources and worth.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Taurus, your generation carries the mark of transformation of ideas about resources and worth. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.gemini": {
+  "title": "Pluto in Gemini",
+  "summary": "A generational mark: transformation of how we think and share news.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Gemini, your generation carries the mark of transformation of how we think and share news. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.cancer": {
+  "title": "Pluto in Cancer",
+  "summary": "A generational mark: transformation of family and homeland.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Cancer, your generation carries the mark of transformation of family and homeland. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.leo": {
+  "title": "Pluto in Leo",
+  "summary": "A generational mark: transformation of self-expression and the right to assert oneself.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Leo, your generation carries the mark of transformation of self-expression and the right to assert oneself. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.virgo": {
+  "title": "Pluto in Virgo",
+  "summary": "A generational mark: transformation of work, technique and ways of living.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Virgo, your generation carries the mark of transformation of work, technique and ways of living. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.libra": {
+  "title": "Pluto in Libra",
+  "summary": "A generational mark: transformation of relationships and ideas of fairness.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Libra, your generation carries the mark of transformation of relationships and ideas of fairness. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.scorpio": {
+  "title": "Pluto in Scorpio",
+  "summary": "A generational mark: facing power, depth and rebirth.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Scorpio, your generation carries the mark of facing power, depth and rebirth. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.sagittarius": {
+  "title": "Pluto in Sagittarius",
+  "summary": "A generational mark: transformation of belief, education and global exchange.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Sagittarius, your generation carries the mark of transformation of belief, education and global exchange. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.capricorn": {
+  "title": "Pluto in Capricorn",
+  "summary": "A generational mark: transformation of power structures and institutions.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Capricorn, your generation carries the mark of transformation of power structures and institutions. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.aquarius": {
+  "title": "Pluto in Aquarius",
+  "summary": "A generational mark: transformation of community and technology.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Aquarius, your generation carries the mark of transformation of community and technology. Try this: use your strength to renew, not to control."
+ },
+ "western.outer.pluto.pisces": {
+  "title": "Pluto in Pisces",
+  "summary": "A generational mark: transformation of spiritual life and art.",
+  "detail": "Pluto speaks of deep transformation and the power to renew. It stays in each sign for 12 to 30 years, so everyone born around your time shares this position; it describes the mood of a generation more than you alone. In Pisces, your generation carries the mark of transformation of spiritual life and art. Try this: use your strength to renew, not to control."
+ },
+ "western.node.aries": {
+  "title": "North Node in Aries",
+  "summary": "The way you are invited to grow: deciding for yourself and daring to stand alone.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Aries you grow through deciding for yourself and daring to stand alone. The familiar ground (South Node in Libra) is pleasing others and waiting for them to decide: a ready gift, but staying there leaves you stuck. Try this: say clearly “I want” when you need to."
+ },
+ "western.node.taurus": {
+  "title": "North Node in Taurus",
+  "summary": "The way you are invited to grow: living simply and steadily, trusting your own worth.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Taurus you grow through living simply and steadily, trusting your own worth. The familiar ground (South Node in Scorpio) is drama, control and living from crisis to crisis: a ready gift, but staying there leaves you stuck. Try this: enjoy peace and quiet."
+ },
+ "western.node.gemini": {
+  "title": "North Node in Gemini",
+  "summary": "The way you are invited to grow: listening, curiosity and asking questions.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Gemini you grow through listening, curiosity and asking questions. The familiar ground (South Node in Sagittarius) is being sure you are right and lecturing others: a ready gift, but staying there leaves you stuck. Try this: ask before you conclude."
+ },
+ "western.node.cancer": {
+  "title": "North Node in Cancer",
+  "summary": "The way you are invited to grow: feeling, family and care.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Cancer you grow through feeling, family and care. The familiar ground (South Node in Capricorn) is chasing achievement and keeping a hard shell: a ready gift, but staying there leaves you stuck. Try this: give real time to the people close to you."
+ },
+ "western.node.leo": {
+  "title": "North Node in Leo",
+  "summary": "The way you are invited to grow: showing your character, creating and leading from the heart.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Leo you grow through showing your character, creating and leading from the heart. The familiar ground (South Node in Aquarius) is blending into the crowd and watching from the side: a ready gift, but staying there leaves you stuck. Try this: dare to step into the light."
+ },
+ "western.node.virgo": {
+  "title": "North Node in Virgo",
+  "summary": "The way you are invited to grow: routine, organisation and practical help.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Virgo you grow through routine, organisation and practical help. The familiar ground (South Node in Pisces) is drifting, avoiding and vague self-sacrifice: a ready gift, but staying there leaves you stuck. Try this: turn intentions into a concrete schedule."
+ },
+ "western.node.libra": {
+  "title": "North Node in Libra",
+  "summary": "The way you are invited to grow: working together and listening to others’ needs.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Libra you grow through working together and listening to others’ needs. The familiar ground (South Node in Aries) is doing everything alone and rushing: a ready gift, but staying there leaves you stuck. Try this: ask your companions before deciding."
+ },
+ "western.node.scorpio": {
+  "title": "North Node in Scorpio",
+  "summary": "The way you are invited to grow: sharing, deep trust and daring to change.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Scorpio you grow through sharing, deep trust and daring to change. The familiar ground (South Node in Taurus) is clinging to stability and to what you own: a ready gift, but staying there leaves you stuck. Try this: let go of what has grown old."
+ },
+ "western.node.sagittarius": {
+  "title": "North Node in Sagittarius",
+  "summary": "The way you are invited to grow: seeking meaning, faith and the big picture.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Sagittarius you grow through seeking meaning, faith and the big picture. The familiar ground (South Node in Gemini) is gathering scraps of information and getting distracted: a ready gift, but staying there leaves you stuck. Try this: choose one direction and trust it."
+ },
+ "western.node.capricorn": {
+  "title": "North Node in Capricorn",
+  "summary": "The way you are invited to grow: responsibility, goals and maturity.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Capricorn you grow through responsibility, goals and maturity. The familiar ground (South Node in Cancer) is leaning on others and letting feelings lead: a ready gift, but staying there leaves you stuck. Try this: set long-term goals and carry your own weight."
+ },
+ "western.node.aquarius": {
+  "title": "North Node in Aquarius",
+  "summary": "The way you are invited to grow: community, friendship and shared ideals.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Aquarius you grow through community, friendship and shared ideals. The familiar ground (South Node in Leo) is needing attention and putting the ego first: a ready gift, but staying there leaves you stuck. Try this: contribute to shared work without needing credit."
+ },
+ "western.node.pisces": {
+  "title": "North Node in Pisces",
+  "summary": "The way you are invited to grow: trust, letting go and compassion.",
+  "detail": "The North Node points the way you grow in life; the South Node, always in the opposite sign, is the familiar, easy ground. With the North Node in Pisces you grow through trust, letting go and compassion. The familiar ground (South Node in Virgo) is controlling details, worrying and criticising: a ready gift, but staying there leaves you stuck. Try this: allow things to be imperfect."
+ },
+ "western.mc.aries": {
+  "title": "Midheaven in Aries",
+  "summary": "You suit an independent path where you lead and start things.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Aries: you suit an independent path where you lead and start things. Try this: be patient with long processes."
+ },
+ "western.mc.taurus": {
+  "title": "Midheaven in Taurus",
+  "summary": "You suit stable work that creates tangible value or is tied to beauty.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Taurus: you suit stable work that creates tangible value or is tied to beauty. Try this: dare to change when the setting grows too narrow."
+ },
+ "western.mc.gemini": {
+  "title": "Midheaven in Gemini",
+  "summary": "You suit work in communication, writing, teaching and connecting.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Gemini: you suit work in communication, writing, teaching and connecting. Try this: follow one direction long enough to become an expert."
+ },
+ "western.mc.cancer": {
+  "title": "Midheaven in Cancer",
+  "summary": "You suit work in care, education and nurturing people.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Cancer: you suit work in care, education and nurturing people. Try this: separate personal feelings from feedback at work."
+ },
+ "western.mc.leo": {
+  "title": "Midheaven in Leo",
+  "summary": "You suit visible roles: leading, creating, performing.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Leo: you suit visible roles: leading, creating, performing. Try this: welcome feedback as part of the stage."
+ },
+ "western.mc.virgo": {
+  "title": "Midheaven in Virgo",
+  "summary": "You are known for dedication, precision and skill.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Virgo: you are known for dedication, precision and skill. Try this: take the credit your work deserves."
+ },
+ "western.mc.libra": {
+  "title": "Midheaven in Libra",
+  "summary": "You suit work that needs finesse: negotiation, aesthetics or fairness.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Libra: you suit work that needs finesse: negotiation, aesthetics or fairness. Try this: be decisive when you must choose between sides."
+ },
+ "western.mc.scorpio": {
+  "title": "Midheaven in Scorpio",
+  "summary": "You suit work that goes deep: research, psychology, managing resources.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Scorpio: you suit work that goes deep: research, psychology, managing resources. Try this: share the running with your partners."
+ },
+ "western.mc.sagittarius": {
+  "title": "Midheaven in Sagittarius",
+  "summary": "You suit work that widens horizons: education, travel, publishing, international work.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Sagittarius: you suit work that widens horizons: education, travel, publishing, international work. Try this: follow the details of a project to the end."
+ },
+ "western.mc.capricorn": {
+  "title": "Midheaven in Capricorn",
+  "summary": "You have clear ambition and suit management and building for the long run.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Capricorn: you have clear ambition and suit management and building for the long run. Try this: keep room for private life beside your career."
+ },
+ "western.mc.aquarius": {
+  "title": "Midheaven in Aquarius",
+  "summary": "You suit work in innovation, technology or the common good.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Aquarius: you suit work in innovation, technology or the common good. Try this: persist with the small steps of a big idea."
+ },
+ "western.mc.pisces": {
+  "title": "Midheaven in Pisces",
+  "summary": "You suit work in art, healing or inspiring others.",
+  "detail": "The Midheaven (MC) is the highest point of the chart: the career direction and public image you aim for. With the MC in Pisces: you suit work in art, healing or inspiring others. Try this: set clear goals for your career dreams."
+ },
+ "western.lilith.aries": {
+  "title": "Lilith in Aries",
+  "summary": "The instinct you once had to hold back: self-assertion and rightful anger.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Aries, that is self-assertion and rightful anger. Try this: state your needs plainly and calmly."
+ },
+ "western.lilith.taurus": {
+  "title": "Lilith in Taurus",
+  "summary": "The instinct you once had to hold back: the need for pleasure and bodily comfort.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Taurus, that is the need for pleasure and bodily comfort. Try this: enjoy things without feeling guilty."
+ },
+ "western.lilith.gemini": {
+  "title": "Lilith in Gemini",
+  "summary": "The instinct you once had to hold back: your own voice and the right to think differently.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Gemini, that is your own voice and the right to think differently. Try this: say what you think, respectfully."
+ },
+ "western.lilith.cancer": {
+  "title": "Lilith in Cancer",
+  "summary": "The instinct you once had to hold back: the need to be cared for and to be soft.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Cancer, that is the need to be cared for and to be soft. Try this: ask for help when you need it."
+ },
+ "western.lilith.leo": {
+  "title": "Lilith in Leo",
+  "summary": "The instinct you once had to hold back: the wish to be seen and proud of yourself.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Leo, that is the wish to be seen and proud of yourself. Try this: take compliments without dodging them."
+ },
+ "western.lilith.virgo": {
+  "title": "Lilith in Virgo",
+  "summary": "The instinct you once had to hold back: imperfection and the need to rest.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Virgo, that is imperfection and the need to rest. Try this: do enough and rest when tired."
+ },
+ "western.lilith.libra": {
+  "title": "Lilith in Libra",
+  "summary": "The instinct you once had to hold back: the right to say “no” in relationships.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Libra, that is the right to say “no” in relationships. Try this: hold your view when you differ from loved ones."
+ },
+ "western.lilith.scorpio": {
+  "title": "Lilith in Scorpio",
+  "summary": "The instinct you once had to hold back: intense feelings and inner depth.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Scorpio, that is intense feelings and inner depth. Try this: name your feelings instead of pressing them down."
+ },
+ "western.lilith.sagittarius": {
+  "title": "Lilith in Sagittarius",
+  "summary": "The instinct you once had to hold back: your own beliefs and longing for freedom.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Sagittarius, that is your own beliefs and longing for freedom. Try this: live by your values without needing permission."
+ },
+ "western.lilith.capricorn": {
+  "title": "Lilith in Capricorn",
+  "summary": "The instinct you once had to hold back: ambition and the wish for a voice and a place.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Capricorn, that is ambition and the wish for a voice and a place. Try this: pursue your goals without apologising for them."
+ },
+ "western.lilith.aquarius": {
+  "title": "Lilith in Aquarius",
+  "summary": "The instinct you once had to hold back: being different and the right to be like no one else.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Aquarius, that is being different and the right to be like no one else. Try this: belong to a group while keeping your character."
+ },
+ "western.lilith.pisces": {
+  "title": "Lilith in Pisces",
+  "summary": "The instinct you once had to hold back: intuition, sensitivity and your imaginary world.",
+  "detail": "Lilith (the Black Moon) is a calculated point on the Moon’s orbit, not a body, and schools read it a little differently. The common reading: it marks the instinct we were told to hide. In Pisces, that is intuition, sensitivity and your imaginary world. Try this: trust what you sense, with clear boundaries."
+ },
+ "western.house.sun.1": {
+  "title": "Sun in house 1",
+  "summary": "You have a clear character and get noticed from the first meeting.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 1 is the self, appearance and how you begin things. You have a clear character and get noticed from the first meeting. Try this: listen before you lead."
+ },
+ "western.house.sun.2": {
+  "title": "Sun in house 2",
+  "summary": "You find yourself by building your own worth and talents.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 2 is self-worth, talents and how you create resources. You find yourself by building your own worth and talents. Try this: measure yourself by who you are, not by what you own."
+ },
+ "western.house.sun.3": {
+  "title": "Sun in house 3",
+  "summary": "You shine through speech, writing and a love of learning.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 3 is communication, learning, siblings and your surroundings. You shine through speech, writing and a love of learning. Try this: talk a little less and listen a little more."
+ },
+ "western.house.sun.4": {
+  "title": "Sun in house 4",
+  "summary": "Family and home are at the centre of your life.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 4 is family, roots and home. Family and home are at the centre of your life. Try this: build your own identity beyond your role in the family."
+ },
+ "western.house.sun.5": {
+  "title": "Sun in house 5",
+  "summary": "You live most fully when you create, play and love.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 5 is creativity, joy, romance and children. You live most fully when you create, play and love. Try this: finish projects, not only start them."
+ },
+ "western.house.sun.6": {
+  "title": "Sun in house 6",
+  "summary": "You prove yourself through devoted, useful work.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 6 is daily work, habits and helping. You prove yourself through devoted, useful work. Try this: rest without feeling guilty."
+ },
+ "western.house.sun.7": {
+  "title": "Sun in house 7",
+  "summary": "You understand yourself best through close relationships.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 7 is partners, marriage and one-to-one relationships. You understand yourself best through close relationships. Try this: keep your own identity while working with others."
+ },
+ "western.house.sun.8": {
+  "title": "Sun in house 8",
+  "summary": "You have depth and are drawn to what lies beneath the surface.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 8 is deep bonds, shared resources and inner change. You have depth and are drawn to what lies beneath the surface. Try this: share what is private with someone you trust."
+ },
+ "western.house.sun.9": {
+  "title": "Sun in house 9",
+  "summary": "You grow through travel, higher learning and the search for meaning.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 9 is higher learning, travel, belief and philosophy of life. You grow through travel, higher learning and the search for meaning. Try this: turn understanding into concrete action."
+ },
+ "western.house.sun.10": {
+  "title": "Sun in house 10",
+  "summary": "Career and achievement are where you want to be recognised.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 10 is career, reputation and your role in society. Career and achievement are where you want to be recognised. Try this: keep room for private life beside work."
+ },
+ "western.house.sun.11": {
+  "title": "Sun in house 11",
+  "summary": "You shine among friends and like-minded groups.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 11 is friends, community and long-term dreams. You shine among friends and like-minded groups. Try this: take the lead when the group needs it."
+ },
+ "western.house.sun.12": {
+  "title": "Sun in house 12",
+  "summary": "You live inwardly and are strongest working quietly behind the scenes.",
+  "detail": "The Sun in a house shows the area where you most want to shine. House 12 is the inner world, stillness and what happens behind the scenes. You live inwardly and are strongest working quietly behind the scenes. Try this: let others see your real ability."
+ },
+ "western.house.moon.1": {
+  "title": "Moon in house 1",
+  "summary": "Your feelings show plainly on your face and in your manner.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 1 is the self, appearance and how you begin things. Your feelings show plainly on your face and in your manner. Try this: give yourself a moment of quiet before reacting."
+ },
+ "western.house.moon.2": {
+  "title": "Moon in house 2",
+  "summary": "You feel at ease with a stable material base.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 2 is self-worth, talents and how you create resources. You feel at ease with a stable material base. Try this: find security within, not only in what you have."
+ },
+ "western.house.moon.3": {
+  "title": "Moon in house 3",
+  "summary": "You need to talk to understand your feelings.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 3 is communication, learning, siblings and your surroundings. You need to talk to understand your feelings. Try this: write your feelings down when they tangle."
+ },
+ "western.house.moon.4": {
+  "title": "Moon in house 4",
+  "summary": "Home is your most important emotional anchor.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 4 is family, roots and home. Home is your most important emotional anchor. Try this: create a sense of home wherever you live."
+ },
+ "western.house.moon.5": {
+  "title": "Moon in house 5",
+  "summary": "You are happiest playing, creating and being with children.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 5 is creativity, joy, romance and children. You are happiest playing, creating and being with children. Try this: keep your joy even when no one praises you."
+ },
+ "western.house.moon.6": {
+  "title": "Moon in house 6",
+  "summary": "You feel at ease when daily life has a routine.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 6 is daily work, habits and helping. You feel at ease when daily life has a routine. Try this: stay flexible when plans change."
+ },
+ "western.house.moon.7": {
+  "title": "Moon in house 7",
+  "summary": "You need a companion to feel balanced.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 7 is partners, marriage and one-to-one relationships. You need a companion to feel balanced. Try this: comfort yourself before turning to others."
+ },
+ "western.house.moon.8": {
+  "title": "Moon in house 8",
+  "summary": "Your feelings run deep and need a sincere bond.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 8 is deep bonds, shared resources and inner change. Your feelings run deep and need a sincere bond. Try this: trust step by step instead of keeping everything inside."
+ },
+ "western.house.moon.9": {
+  "title": "Moon in house 9",
+  "summary": "Your heart longs for new horizons and meaning in life.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 9 is higher learning, travel, belief and philosophy of life. Your heart longs for new horizons and meaning in life. Try this: find peace right where you are."
+ },
+ "western.house.moon.10": {
+  "title": "Moon in house 10",
+  "summary": "Your feelings are tied to your public role and image.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 10 is career, reputation and your role in society. Your feelings are tied to your public role and image. Try this: separate your worth from what others think of you."
+ },
+ "western.house.moon.11": {
+  "title": "Moon in house 11",
+  "summary": "You feel safe with friends and community around you.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 11 is friends, community and long-term dreams. You feel safe with friends and community around you. Try this: make time for your own feelings."
+ },
+ "western.house.moon.12": {
+  "title": "Moon in house 12",
+  "summary": "You have a rich inner world and need time alone.",
+  "detail": "The Moon in a house shows where you need safety and are easily moved. House 12 is the inner world, stillness and what happens behind the scenes. You have a rich inner world and need time alone. Try this: say what you need instead of waiting for others to guess."
+ },
+ "western.house.mercury.1": {
+  "title": "Mercury in house 1",
+  "summary": "You are quick and talkative; what you think shows at once.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 1 is the self, appearance and how you begin things. You are quick and talkative; what you think shows at once. Try this: pause for a beat before speaking."
+ },
+ "western.house.mercury.2": {
+  "title": "Mercury in house 2",
+  "summary": "You think practically and are good at judging value and resources.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 2 is self-worth, talents and how you create resources. You think practically and are good at judging value and resources. Try this: stay open to ideas with no immediate payoff."
+ },
+ "western.house.mercury.3": {
+  "title": "Mercury in house 3",
+  "summary": "You have a lively mind and love reading, writing and exchange.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 3 is communication, learning, siblings and your surroundings. You have a lively mind and love reading, writing and exchange. Try this: go deep into one subject instead of skimming many."
+ },
+ "western.house.mercury.4": {
+  "title": "Mercury in house 4",
+  "summary": "You often think about family, memories and roots.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 4 is family, roots and home. You often think about family, memories and roots. Try this: share your thoughts with family instead of keeping them in."
+ },
+ "western.house.mercury.5": {
+  "title": "Mercury in house 5",
+  "summary": "You think creatively, with humour and a gift for stories.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 5 is creativity, joy, romance and children. You think creatively, with humour and a gift for stories. Try this: turn playful ideas into real work."
+ },
+ "western.house.mercury.6": {
+  "title": "Mercury in house 6",
+  "summary": "You are good at analysing, organising and solving practical problems.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 6 is daily work, habits and helping. You are good at analysing, organising and solving practical problems. Try this: do not let small worries fill your mind."
+ },
+ "western.house.mercury.7": {
+  "title": "Mercury in house 7",
+  "summary": "You think most clearly in conversation with others.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 7 is partners, marriage and one-to-one relationships. You think most clearly in conversation with others. Try this: trust your own conclusions."
+ },
+ "western.house.mercury.8": {
+  "title": "Mercury in house 8",
+  "summary": "You have a deep mind that loves research and mysteries.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 8 is deep bonds, shared resources and inner change. You have a deep mind that loves research and mysteries. Try this: share what you discover instead of keeping it private."
+ },
+ "western.house.mercury.9": {
+  "title": "Mercury in house 9",
+  "summary": "You love big ideas, philosophy, languages and study far away.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 9 is higher learning, travel, belief and philosophy of life. You love big ideas, philosophy, languages and study far away. Try this: check the details before you assert."
+ },
+ "western.house.mercury.10": {
+  "title": "Mercury in house 10",
+  "summary": "Thinking and communicating are strengths in your career.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 10 is career, reputation and your role in society. Thinking and communicating are strengths in your career. Try this: say what you can do, modestly but plainly."
+ },
+ "western.house.mercury.11": {
+  "title": "Mercury in house 11",
+  "summary": "You have many ideas for the community and enjoy group discussion.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 11 is friends, community and long-term dreams. You have many ideas for the community and enjoy group discussion. Try this: turn discussion into a plan of action."
+ },
+ "western.house.mercury.12": {
+  "title": "Mercury in house 12",
+  "summary": "You think a lot in quiet and have good intuition.",
+  "detail": "Mercury in a house shows the area you think and talk about most. House 12 is the inner world, stillness and what happens behind the scenes. You think a lot in quiet and have good intuition. Try this: write ideas down so they do not drift away."
+ },
+ "western.house.venus.1": {
+  "title": "Venus in house 1",
+  "summary": "You have natural charm and are easily liked.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 1 is the self, appearance and how you begin things. You have natural charm and are easily liked. Try this: let people value you for who you are, not only how you look."
+ },
+ "western.house.venus.2": {
+  "title": "Venus in house 2",
+  "summary": "You treasure beauty, comfort and lasting value.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 2 is self-worth, talents and how you create resources. You treasure beauty, comfort and lasting value. Try this: spend by real value rather than impulse."
+ },
+ "western.house.venus.3": {
+  "title": "Venus in house 3",
+  "summary": "Your words are gentle and win goodwill easily.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 3 is communication, learning, siblings and your surroundings. Your words are gentle and win goodwill easily. Try this: tell the truth even when it is hard to hear."
+ },
+ "western.house.venus.4": {
+  "title": "Venus in house 4",
+  "summary": "You love a lovely, peaceful home and stay close to family.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 4 is family, roots and home. You love a lovely, peaceful home and stay close to family. Try this: open up to people beyond the family circle."
+ },
+ "western.house.venus.5": {
+  "title": "Venus in house 5",
+  "summary": "You love romance, with plenty of artistic inspiration and joy.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 5 is creativity, joy, romance and children. You love romance, with plenty of artistic inspiration and joy. Try this: keep romance in small everyday things."
+ },
+ "western.house.venus.6": {
+  "title": "Venus in house 6",
+  "summary": "You create a pleasant mood at work and like neat, beautiful work.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 6 is daily work, habits and helping. You create a pleasant mood at work and like neat, beautiful work. Try this: speak up when the workload is too much."
+ },
+ "western.house.venus.7": {
+  "title": "Venus in house 7",
+  "summary": "Partnership and marriage are where you feel happiest.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 7 is partners, marriage and one-to-one relationships. Partnership and marriage are where you feel happiest. Try this: keep your own interests and friends in a relationship."
+ },
+ "western.house.venus.8": {
+  "title": "Venus in house 8",
+  "summary": "You love deeply and need a whole, trusting bond.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 8 is deep bonds, shared resources and inner change. You love deeply and need a whole, trusting bond. Try this: give the other person their own space."
+ },
+ "western.house.venus.9": {
+  "title": "Venus in house 9",
+  "summary": "You are drawn to distant cultures, different people and travel.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 9 is higher learning, travel, belief and philosophy of life. You are drawn to distant cultures, different people and travel. Try this: value the people close by too."
+ },
+ "western.house.venus.10": {
+  "title": "Venus in house 10",
+  "summary": "You suit work tied to beauty, diplomacy or people.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 10 is career, reputation and your role in society. You suit work tied to beauty, diplomacy or people. Try this: let people value your skill, not only your likeability."
+ },
+ "western.house.venus.11": {
+  "title": "Venus in house 11",
+  "summary": "You have many good friends, and friendship brings much joy.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 11 is friends, community and long-term dreams. You have many good friends, and friendship brings much joy. Try this: give deep time to a few close friends."
+ },
+ "western.house.venus.12": {
+  "title": "Venus in house 12",
+  "summary": "You love quietly and with great compassion.",
+  "detail": "Venus in a house shows where you find joy, beauty and harmony. House 12 is the inner world, stillness and what happens behind the scenes. You love quietly and with great compassion. Try this: say how you feel instead of keeping it inside."
+ },
+ "western.house.mars.1": {
+  "title": "Mars in house 1",
+  "summary": "You act fast, directly and with energy.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 1 is the self, appearance and how you begin things. You act fast, directly and with energy. Try this: count to ten before reacting."
+ },
+ "western.house.mars.2": {
+  "title": "Mars in house 2",
+  "summary": "You work hard to create your own resources.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 2 is self-worth, talents and how you create resources. You work hard to create your own resources. Try this: be patient with long-term results."
+ },
+ "western.house.mars.3": {
+  "title": "Mars in house 3",
+  "summary": "You argue sharply and think and speak fast.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 3 is communication, learning, siblings and your surroundings. You argue sharply and think and speak fast. Try this: argue to understand each other, not to win."
+ },
+ "western.house.mars.4": {
+  "title": "Mars in house 4",
+  "summary": "Your energy goes into family and home.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 4 is family, roots and home. Your energy goes into family and home. Try this: settle tension at home through calm talk."
+ },
+ "western.house.mars.5": {
+  "title": "Mars in house 5",
+  "summary": "You are passionate, love challenges, sport and bold creation.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 5 is creativity, joy, romance and children. You are passionate, love challenges, sport and bold creation. Try this: play hard while knowing your limits."
+ },
+ "western.house.mars.6": {
+  "title": "Mars in house 6",
+  "summary": "You work keenly and efficiently and like to settle things at once.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 6 is daily work, habits and helping. You work keenly and efficiently and like to settle things at once. Try this: rest at the right time to keep your stamina."
+ },
+ "western.house.mars.7": {
+  "title": "Mars in house 7",
+  "summary": "You like a strong partner; your relationships can be lively.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 7 is partners, marriage and one-to-one relationships. You like a strong partner; your relationships can be lively. Try this: turn differences into joint strength."
+ },
+ "western.house.mars.8": {
+  "title": "Mars in house 8",
+  "summary": "You have a strong will and dare to face hard things and deep change.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 8 is deep bonds, shared resources and inner change. You have a strong will and dare to face hard things and deep change. Try this: use your strength to protect, not to control."
+ },
+ "western.house.mars.9": {
+  "title": "Mars in house 9",
+  "summary": "You pursue your beliefs keenly and love adventure and learning.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 9 is higher learning, travel, belief and philosophy of life. You pursue your beliefs keenly and love adventure and learning. Try this: respect beliefs different from yours."
+ },
+ "western.house.mars.10": {
+  "title": "Mars in house 10",
+  "summary": "You have strong career ambition and want to reach the top yourself.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 10 is career, reputation and your role in society. You have strong career ambition and want to reach the top yourself. Try this: work with those above you instead of against them."
+ },
+ "western.house.mars.11": {
+  "title": "Mars in house 11",
+  "summary": "You work keenly for shared goals and easily lead a group.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 11 is friends, community and long-term dreams. You work keenly for shared goals and easily lead a group. Try this: listen to opposing views in the group."
+ },
+ "western.house.mars.12": {
+  "title": "Mars in house 12",
+  "summary": "You act quietly with hidden strength.",
+  "detail": "Mars in a house shows where you put your energy and heat up most easily. House 12 is the inner world, stillness and what happens behind the scenes. You act quietly with hidden strength. Try this: say clearly when you disagree instead of staying silent."
+ },
+ "western.aspect.sun.moon.conjunction": {
+  "title": "Sun conjunct Moon",
+  "summary": "Your will and your feelings usually point the same way.",
+  "detail": "A conjunction (0°) blends two energies into one, strengthening both their gifts and their difficulties. Here it is the Sun (will, self) and the Moon (feelings, needs). Your will and your feelings usually point the same way. Try this: look from other people’s angle too."
+ },
+ "western.aspect.sun.moon.opposition": {
+  "title": "Sun opposite Moon",
+  "summary": "You are often torn between what you want and what you need.",
+  "detail": "An opposition (180°) puts two energies at either end; you grow by balancing them. Here it is the Sun (will, self) and the Moon (feelings, needs). You are often torn between what you want and what you need. Try this: give both reason and feeling a voice."
+ },
+ "western.aspect.sun.moon.trine": {
+  "title": "Sun trine Moon",
+  "summary": "You are fairly at peace inside and at ease with yourself.",
+  "detail": "A trine (120°) lets two energies flow easily, like a natural gift. Here it is the Sun (will, self) and the Moon (feelings, needs). You are fairly at peace inside and at ease with yourself. Try this: use that calm to challenge yourself more."
+ },
+ "western.aspect.sun.moon.square": {
+  "title": "Sun square Moon",
+  "summary": "There is a pull inside you between goals and emotional needs, and it is also your drive.",
+  "detail": "A square (90°) creates tension between two energies; that tension pushes you to act and grow. Here it is the Sun (will, self) and the Moon (feelings, needs). There is a pull inside you between goals and emotional needs, and it is also your drive. Try this: rest at the right time instead of straining."
+ },
+ "western.aspect.sun.moon.sextile": {
+  "title": "Sun sextile Moon",
+  "summary": "You blend reason and feeling easily when you make the effort.",
+  "detail": "A sextile (60°) opens chances between two energies when you use it actively. Here it is the Sun (will, self) and the Moon (feelings, needs). You blend reason and feeling easily when you make the effort. Try this: listen to feelings as a source of information."
+ },
+ "western.aspect.sun.mercury.conjunction": {
+  "title": "Sun conjunct Mercury",
+  "summary": "Your thinking is bound up with your identity; you say what you believe.",
+  "detail": "A conjunction (0°) blends two energies into one, strengthening both their gifts and their difficulties. Here it is the Sun (will, self) and Mercury (thought, speech). Your thinking is bound up with your identity; you say what you believe. Try this: hear opposing views without feeling attacked."
+ },
+ "western.aspect.sun.venus.conjunction": {
+  "title": "Sun conjunct Venus",
+  "summary": "You have natural grace and love beauty.",
+  "detail": "A conjunction (0°) blends two energies into one, strengthening both their gifts and their difficulties. Here it is the Sun (will, self) and Venus (love, beauty). You have natural grace and love beauty. Try this: dare to say “no” even if you fear displeasing."
+ },
+ "western.aspect.sun.mars.conjunction": {
+  "title": "Sun conjunct Mars",
+  "summary": "You have lots of energy, dare to act and like to compete.",
+  "detail": "A conjunction (0°) blends two energies into one, strengthening both their gifts and their difficulties. Here it is the Sun (will, self) and Mars (action, will). You have lots of energy, dare to act and like to compete. Try this: spend your energy on goals rather than quarrels."
+ },
+ "western.aspect.sun.mars.opposition": {
+  "title": "Sun opposite Mars",
+  "summary": "You often meet people or situations that test your will.",
+  "detail": "An opposition (180°) puts two energies at either end; you grow by balancing them. Here it is the Sun (will, self) and Mars (action, will). You often meet people or situations that test your will. Try this: see rivals as people who make you stronger."
+ },
+ "western.aspect.sun.mars.trine": {
+  "title": "Sun trine Mars",
+  "summary": "You act with confidence, stamina and efficiency.",
+  "detail": "A trine (120°) lets two energies flow easily, like a natural gift. Here it is the Sun (will, self) and Mars (action, will). You act with confidence, stamina and efficiency. Try this: set goals big enough not to get bored."
+ },
+ "western.aspect.sun.mars.square": {
+  "title": "Sun square Mars",
+  "summary": "You have strong drive but grow impatient easily.",
+  "detail": "A square (90°) creates tension between two energies; that tension pushes you to act and grow. Here it is the Sun (will, self) and Mars (action, will). You have strong drive but grow impatient easily. Try this: turn frustration into exercise or work."
+ },
+ "western.aspect.sun.mars.sextile": {
+  "title": "Sun sextile Mars",
+  "summary": "You know how to seize a chance and act at the right moment.",
+  "detail": "A sextile (60°) opens chances between two energies when you use it actively. Here it is the Sun (will, self) and Mars (action, will). You know how to seize a chance and act at the right moment. Try this: get started as soon as you see an opening."
+ },
+ "western.aspect.moon.mercury.conjunction": {
+  "title": "Moon conjunct Mercury",
+  "summary": "You think with your feelings and put them into words easily.",
+  "detail": "A conjunction (0°) blends two energies into one, strengthening both their gifts and their difficulties. Here it is the Moon (feelings, needs) and Mercury (thought, speech). You think with your feelings and put them into words easily. Try this: separate facts from feelings when you must decide."
+ },
+ "western.aspect.moon.mercury.opposition": {
+  "title": "Moon opposite Mercury",
+  "summary": "Your head and your heart sometimes say different things.",
+  "detail": "An opposition (180°) puts two energies at either end; you grow by balancing them. Here it is the Moon (feelings, needs) and Mercury (thought, speech). Your head and your heart sometimes say different things. Try this: give both time before you choose."
+ },
+ "western.aspect.moon.mercury.trine": {
+  "title": "Moon trine Mercury",
+  "summary": "You understand and express feelings clearly and empathise easily.",
+  "detail": "A trine (120°) lets two energies flow easily, like a natural gift. Here it is the Moon (feelings, needs) and Mercury (thought, speech). You understand and express feelings clearly and empathise easily. Try this: use this to listen and to make peace."
+ },
+ "western.aspect.moon.mercury.square": {
+  "title": "Moon square Mercury",
+  "summary": "You tend to overthink when feelings rise.",
+  "detail": "A square (90°) creates tension between two energies; that tension pushes you to act and grow. Here it is the Moon (feelings, needs) and Mercury (thought, speech). You tend to overthink when feelings rise. Try this: write or move to lighten your mind."
+ },
+ "western.aspect.moon.mercury.sextile": {
+  "title": "Moon sextile Mercury",
+  "summary": "You have a good memory for feelings and kind words.",
+  "detail": "A sextile (60°) opens chances between two energies when you use it actively. Here it is the Moon (feelings, needs) and Mercury (thought, speech). You have a good memory for feelings and kind words. Try this: reach out to the people around you."
+ },
+ "western.aspect.moon.venus.conjunction": {
+  "title": "Moon conjunct Venus",
+  "summary": "You are gentle, affectionate and need harmony.",
+  "detail": "A conjunction (0°) blends two energies into one, strengthening both their gifts and their difficulties. Here it is the Moon (feelings, needs) and Venus (love, beauty). You are gentle, affectionate and need harmony. Try this: say what bothers you instead of swallowing it."
+ },
+ "western.aspect.moon.venus.opposition": {
+  "title": "Moon opposite Venus",
+  "summary": "You are sometimes torn between needing care and wanting to please others.",
+  "detail": "An opposition (180°) puts two energies at either end; you grow by balancing them. Here it is the Moon (feelings, needs) and Venus (love, beauty). You are sometimes torn between needing care and wanting to please others. Try this: look after your own needs first."
+ },
+ "western.aspect.moon.venus.trine": {
+  "title": "Moon trine Venus",
+  "summary": "You are likeable and warm and create a pleasant mood.",
+  "detail": "A trine (120°) lets two energies flow easily, like a natural gift. Here it is the Moon (feelings, needs) and Venus (love, beauty). You are likeable and warm and create a pleasant mood. Try this: use that warmth to connect more deeply."
+ },
+ "western.aspect.moon.venus.square": {
+  "title": "Moon square Venus",
+  "summary": "When you are sad you easily look for pleasure outside to forget.",
+  "detail": "A square (90°) creates tension between two energies; that tension pushes you to act and grow. Here it is the Moon (feelings, needs) and Venus (love, beauty). When you are sad you easily look for pleasure outside to forget. Try this: find healthy ways to comfort yourself."
+ },
+ "western.aspect.moon.venus.sextile": {
+  "title": "Moon sextile Venus",
+  "summary": "You know how to put people at ease.",
+  "detail": "A sextile (60°) opens chances between two energies when you use it actively. Here it is the Moon (feelings, needs) and Venus (love, beauty). You know how to put people at ease. Try this: invite the friends you care about."
+ },
+ "western.aspect.moon.mars.conjunction": {
+  "title": "Moon conjunct Mars",
+  "summary": "Your feelings are strong and show quickly.",
+  "detail": "A conjunction (0°) blends two energies into one, strengthening both their gifts and their difficulties. Here it is the Moon (feelings, needs) and Mars (action, will). Your feelings are strong and show quickly. Try this: count to ten when you are angry."
+ },
+ "western.aspect.moon.mars.opposition": {
+  "title": "Moon opposite Mars",
+  "summary": "You react strongly when your feelings are challenged.",
+  "detail": "An opposition (180°) puts two energies at either end; you grow by balancing them. Here it is the Moon (feelings, needs) and Mars (action, will). You react strongly when your feelings are challenged. Try this: say what you need instead of striking back."
+ },
+ "western.aspect.moon.mars.trine": {
+  "title": "Moon trine Mars",
+  "summary": "You are emotionally brave and stand up for the people you love.",
+  "detail": "A trine (120°) lets two energies flow easily, like a natural gift. Here it is the Moon (feelings, needs) and Mars (action, will). You are emotionally brave and stand up for the people you love. Try this: use that courage for difficult conversations."
+ },
+ "western.aspect.moon.mars.square": {
+  "title": "Moon square Mars",
+  "summary": "You heat up quickly when your feelings are touched, but you are very resilient.",
+  "detail": "A square (90°) creates tension between two energies; that tension pushes you to act and grow. Here it is the Moon (feelings, needs) and Mars (action, will). You heat up quickly when your feelings are touched, but you are very resilient. Try this: turn emotional energy into movement."
+ },
+ "western.aspect.moon.mars.sextile": {
+  "title": "Moon sextile Mars",
+  "summary": "You turn feelings into useful action.",
+  "detail": "A sextile (60°) opens chances between two energies when you use it actively. Here it is the Moon (feelings, needs) and Mars (action, will). You turn feelings into useful action. Try this: step in when you see someone needs help."
+ },
+ "western.aspect.mercury.venus.conjunction": {
+  "title": "Mercury conjunct Venus",
+  "summary": "You speak gracefully, with a gift for words and art.",
+  "detail": "A conjunction (0°) blends two energies into one, strengthening both their gifts and their difficulties. Here it is Mercury (thought, speech) and Venus (love, beauty). You speak gracefully, with a gift for words and art. Try this: tell the truth even when it is hard to hear."
+ },
+ "western.aspect.mercury.venus.sextile": {
+  "title": "Mercury sextile Venus",
+  "summary": "You are diplomatic and know how to choose words that please.",
+  "detail": "A sextile (60°) opens chances between two energies when you use it actively. Here it is Mercury (thought, speech) and Venus (love, beauty). You are diplomatic and know how to choose words that please. Try this: use your words to connect and reconcile."
+ },
+ "western.aspect.mercury.mars.conjunction": {
+  "title": "Mercury conjunct Mars",
+  "summary": "You think fast, speak plainly and like to argue.",
+  "detail": "A conjunction (0°) blends two energies into one, strengthening both their gifts and their difficulties. Here it is Mercury (thought, speech) and Mars (action, will). You think fast, speak plainly and like to argue. Try this: hear people out before you object."
+ },
+ "western.aspect.mercury.mars.opposition": {
+  "title": "Mercury opposite Mars",
+  "summary": "You often get into heated debates with people who see things differently.",
+  "detail": "An opposition (180°) puts two energies at either end; you grow by balancing them. Here it is Mercury (thought, speech) and Mars (action, will). You often get into heated debates with people who see things differently. Try this: look for common ground before differences."
+ },
+ "western.aspect.mercury.mars.trine": {
+  "title": "Mercury trine Mars",
+  "summary": "Your thinking is sharp, decisive and efficient.",
+  "detail": "A trine (120°) lets two energies flow easily, like a natural gift. Here it is Mercury (thought, speech) and Mars (action, will). Your thinking is sharp, decisive and efficient. Try this: use that sharpness to solve shared problems."
+ },
+ "western.aspect.mercury.mars.square": {
+  "title": "Mercury square Mars",
+  "summary": "Your words can be sharper than you think.",
+  "detail": "A square (90°) creates tension between two energies; that tension pushes you to act and grow. Here it is Mercury (thought, speech) and Mars (action, will). Your words can be sharper than you think. Try this: pause before answering when things are tense."
+ },
+ "western.aspect.mercury.mars.sextile": {
+  "title": "Mercury sextile Mars",
+  "summary": "You know when to speak and are persuasive.",
+  "detail": "A sextile (60°) opens chances between two energies when you use it actively. Here it is Mercury (thought, speech) and Mars (action, will). You know when to speak and are persuasive. Try this: put your ideas forward yourself."
+ },
+ "western.aspect.venus.mars.conjunction": {
+  "title": "Venus conjunct Mars",
+  "summary": "You have strong appeal, passion and romance.",
+  "detail": "A conjunction (0°) blends two energies into one, strengthening both their gifts and their difficulties. Here it is Venus (love, beauty) and Mars (action, will). You have strong appeal, passion and romance. Try this: let love grow slowly."
+ },
+ "western.aspect.venus.mars.opposition": {
+  "title": "Venus opposite Mars",
+  "summary": "You are drawn to people unlike you; relationships run hot and tense by turns.",
+  "detail": "An opposition (180°) puts two energies at either end; you grow by balancing them. Here it is Venus (love, beauty) and Mars (action, will). You are drawn to people unlike you; relationships run hot and tense by turns. Try this: balance giving and receiving."
+ },
+ "western.aspect.venus.mars.trine": {
+  "title": "Venus trine Mars",
+  "summary": "You balance tenderness and initiative in love.",
+  "detail": "A trine (120°) lets two energies flow easily, like a natural gift. Here it is Venus (love, beauty) and Mars (action, will). You balance tenderness and initiative in love. Try this: use that harmony in creative projects too."
+ },
+ "western.aspect.venus.mars.square": {
+  "title": "Venus square Mars",
+  "summary": "Your passion is strong, but emotional needs and desires sometimes clash.",
+  "detail": "A square (90°) creates tension between two energies; that tension pushes you to act and grow. Here it is Venus (love, beauty) and Mars (action, will). Your passion is strong, but emotional needs and desires sometimes clash. Try this: say clearly what you expect from the person you love."
+ },
+ "western.aspect.venus.mars.sextile": {
+  "title": "Venus sextile Mars",
+  "summary": "You show affection naturally and connect easily.",
+  "detail": "A sextile (60°) opens chances between two energies when you use it actively. Here it is Venus (love, beauty) and Mars (action, will). You show affection naturally and connect easily. Try this: show people that you care."
+ }
+}

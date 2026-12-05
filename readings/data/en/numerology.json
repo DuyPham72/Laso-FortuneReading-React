@@ -1,0 +1,952 @@
+{
+ "numerology.personal_year.1": {
+  "title": "Personal year 1: A year of beginnings",
+  "summary": "A good time to start new plans and take the lead.",
+  "detail": "Your personal year is your own number for this year, from your birth day, birth month and the current year. The numbers run from 1 to 9 and repeat. It is a good time to start something new and take more initiative."
+ },
+ "numerology.personal_year.2": {
+  "title": "Personal year 2: A year of connection",
+  "summary": "A slower pace, good for tending relationships and working together.",
+  "detail": "Your personal year is your own number for this year, from your birth day, birth month and the current year. The numbers run from 1 to 9 and repeat. It is a good time to slow down, tend relationships and work with others."
+ },
+ "numerology.personal_year.3": {
+  "title": "Personal year 3: A year of expression",
+  "summary": "Good for creating, socialising and showing yourself.",
+  "detail": "Your personal year is your own number for this year, from your birth day, birth month and the current year. The numbers run from 1 to 9 and repeat. It is a good time to create, meet people and express yourself."
+ },
+ "numerology.personal_year.4": {
+  "title": "Personal year 4: A year of foundations",
+  "summary": "Good for organising, working to a plan and consolidating.",
+  "detail": "Your personal year is your own number for this year, from your birth day, birth month and the current year. The numbers run from 1 to 9 and repeat. It is a good time to organise, work to a plan and build firm ground."
+ },
+ "numerology.personal_year.5": {
+  "title": "Personal year 5: A year of change",
+  "summary": "Plenty of movement and new chances; stay flexible.",
+  "detail": "Your personal year is your own number for this year, from your birth day, birth month and the current year. The numbers run from 1 to 9 and repeat. The year brings change and new chances; stay flexible."
+ },
+ "numerology.personal_year.6": {
+  "title": "Personal year 6: A year of responsibility",
+  "summary": "Family and commitments ask for more attention.",
+  "detail": "Your personal year is your own number for this year, from your birth day, birth month and the current year. The numbers run from 1 to 9 and repeat. Family and responsibilities will need more of your care."
+ },
+ "numerology.personal_year.7": {
+  "title": "Personal year 7: A year of reflection",
+  "summary": "Good for learning, resting and looking within.",
+  "detail": "Your personal year is your own number for this year, from your birth day, birth month and the current year. The numbers run from 1 to 9 and repeat. It is a good time to learn, rest and look back at yourself."
+ },
+ "numerology.personal_year.8": {
+  "title": "Personal year 8: A year of harvest",
+  "summary": "Good for focusing on goals and concrete results.",
+  "detail": "Your personal year is your own number for this year, from your birth day, birth month and the current year. The numbers run from 1 to 9 and repeat. It is a good time to focus on goals and concrete results."
+ },
+ "numerology.personal_year.9": {
+  "title": "Personal year 9: A year of closing",
+  "summary": "Good for finishing, letting go of what no longer fits and preparing a new cycle.",
+  "detail": "Your personal year is your own number for this year, from your birth day, birth month and the current year. The numbers run from 1 to 9 and repeat. It is a good time to finish what is undone and let go of what no longer fits, ready for a new round."
+ },
+ "numerology.karmic_debt.13": {
+  "title": "Karmic debt 13: a lesson in perseverance",
+  "summary": "Suggests building persistence and working methodically.",
+  "detail": "Karmic debt numbers are 13, 14, 16 or 19 appearing on the way to a number. Numerology sees them as a lesson to work on in life, not a bad omen. Number 13 asks you to persist and work with method: good results come from firm steps, not shortcuts."
+ },
+ "numerology.karmic_debt.14": {
+  "title": "Karmic debt 14: a lesson in freedom and moderation",
+  "summary": "Suggests balancing the wish for experience with commitment.",
+  "detail": "Karmic debt numbers are 13, 14, 16 or 19 appearing on the way to a number. Numerology sees them as a lesson to work on in life, not a bad omen. Number 14 asks you to use freedom responsibly: live in moderation and follow what you chose long enough to see results."
+ },
+ "numerology.karmic_debt.16": {
+  "title": "Karmic debt 16: a lesson in humility and renewal",
+  "summary": "Suggests being ready to rethink and rebuild when plans change.",
+  "detail": "Karmic debt numbers are 13, 14, 16 or 19 appearing on the way to a number. Numerology sees them as a lesson to work on in life, not a bad omen. Number 16 asks for humility: when plans do not work out, look again and rebuild on firmer ground."
+ },
+ "numerology.karmic_debt.19": {
+  "title": "Karmic debt 19: a lesson in self-reliance and asking for help",
+  "summary": "Suggests standing on your own while staying open to support.",
+  "detail": "Karmic debt numbers are 13, 14, 16 or 19 appearing on the way to a number. Numerology sees them as a lesson to work on in life, not a bad omen. Number 19 asks you to balance self-reliance with asking others for help: together you often go further."
+ },
+ "numerology.arrow.full.1-2-3": {
+  "title": "Arrow 1-2-3: planning",
+  "summary": "You like to arrange things and think the steps through before starting.",
+  "detail": "Having 1, 2 and 3 together often shows a gift for planning and organising work neatly. You do well with a clear route. Try this: leave room for change, because not everything goes as planned."
+ },
+ "numerology.arrow.full.4-5-6": {
+  "title": "Arrow 4-5-6: will",
+  "summary": "Persistent and determined to follow what you have chosen.",
+  "detail": "Having 4, 5 and 6 together often shows a strong will: once you set a goal you seldom give up halfway. The lesson is to listen to others’ feedback so steadiness does not turn into rigidity."
+ },
+ "numerology.arrow.full.7-8-9": {
+  "title": "Arrow 7-8-9: action",
+  "summary": "Active, preferring to get to work rather than only talk.",
+  "detail": "Having 7, 8 and 9 together often shows plenty of energy for action: you learn fastest by doing. Try this: keep a rhythm of rest and finish one thing before starting another."
+ },
+ "numerology.arrow.full.1-4-7": {
+  "title": "Arrow 1-4-7: practicality",
+  "summary": "Good with your hands, focused on concrete results and a stable material life.",
+  "detail": "Having 1, 4 and 7 together often shows a practical mind and a gift for working with your hands and through direct experience. You trust what you can see and do. The lesson is to make more room for feelings and ideas not yet formed."
+ },
+ "numerology.arrow.full.2-5-8": {
+  "title": "Arrow 2-5-8: emotional balance",
+  "summary": "Emotionally steady, a good listener who keeps the peace.",
+  "detail": "Having 2, 5 and 8 together often shows emotional balance: you empathise easily and stay calm when others are tense. The lesson is to voice your own feelings, not only be a support for others."
+ },
+ "numerology.arrow.full.3-6-9": {
+  "title": "Arrow 3-6-9: intellect",
+  "summary": "Eager to know, with a good memory and a love of thinking things through.",
+  "detail": "Having 3, 6 and 9 together often shows thinking and memory: you absorb quickly and like to dig deep. The lesson is to combine thinking with real experience so understanding is not only theory."
+ },
+ "numerology.arrow.full.1-5-9": {
+  "title": "Arrow 1-5-9: determination",
+  "summary": "Persistent, with clear goals, seeing things through.",
+  "detail": "Having 1, 5 and 9 together often shows determination: you can pursue long-term goals despite obstacles. The lesson is to be gentle in how you go about it, so your persistence does not pressure others."
+ },
+ "numerology.arrow.full.3-5-7": {
+  "title": "Arrow 3-5-7: empathy",
+  "summary": "Sensitive to others’ feelings, with a deep inner life.",
+  "detail": "Having 3, 5 and 7 together often shows empathy and intuition: you easily sense what others have not said. The lesson is to keep boundaries so caring for others does not wear you out."
+ },
+ "numerology.arrow.empty.1-2-3": {
+  "title": "Empty arrow 1-2-3: planning",
+  "summary": "Suggests the habit of noting things down and splitting work into steps.",
+  "detail": "When cells 1, 2 and 3 are all empty, it is often a reminder to take time to plan instead of following impulse. (For anyone born from 1800 to 2300 the birth year always has a 1 or a 2, so this arrow almost never appears.)"
+ },
+ "numerology.arrow.empty.4-5-6": {
+  "title": "Empty arrow 4-5-6: patience",
+  "summary": "Suggests building patience when things are not going your way.",
+  "detail": "When cells 4, 5 and 6 are all empty, it is often a lesson in patience: it is easy to lose heart when results come slowly. Splitting goals into small parts and noting progress each day keeps you going."
+ },
+ "numerology.arrow.empty.7-8-9": {
+  "title": "Empty arrow 7-8-9: initiative",
+  "summary": "Suggests starting small to build momentum.",
+  "detail": "When cells 7, 8 and 9 are all empty, it often shows a habit of waiting for the perfect moment to start. One small step taken now often helps more than a big plan not yet carried out."
+ },
+ "numerology.arrow.empty.1-4-7": {
+  "title": "Empty arrow 1-4-7: order",
+  "summary": "Suggests building habits of tidying your things, your time and your work.",
+  "detail": "When cells 1, 4 and 7 are all empty, it is often a lesson in tidiness and a steady daily rhythm. Small habits repeated every day make everything lighter."
+ },
+ "numerology.arrow.empty.2-5-8": {
+  "title": "Empty arrow 2-5-8: feelings",
+  "summary": "Suggests caring for your feelings and sharing with someone you trust.",
+  "detail": "When cells 2, 5 and 8 are all empty, it often shows high sensitivity, easily stirred by what others say. Naming your feelings and talking with someone you trust keeps you balanced."
+ },
+ "numerology.arrow.empty.3-6-9": {
+  "title": "Empty arrow 3-6-9: memory",
+  "summary": "Suggests taking notes and reviewing to keep information longer.",
+  "detail": "When cells 3, 6 and 9 are all empty, it is often a reminder to rely on notes, diagrams and repetition when learning something new. It is a way of learning that suits you, not a limit on intelligence."
+ },
+ "numerology.arrow.empty.1-5-9": {
+  "title": "Empty arrow 1-5-9: putting things off",
+  "summary": "Suggests setting clear deadlines so work does not pile up.",
+  "detail": "When cells 1, 5 and 9 are all empty, it often shows a habit of leaving things for tomorrow. Setting concrete dates and splitting the work helps turn intentions into results."
+ },
+ "numerology.arrow.empty.3-5-7": {
+  "title": "Empty arrow 3-5-7: trust",
+  "summary": "Suggests opening up to try what you have never experienced.",
+  "detail": "When cells 3, 5 and 7 are all empty, it often shows a habit of needing clear proof before believing. That caution is useful; the lesson is to sometimes let yourself try something new without being sure."
+ },
+ "numerology.number.1.life_path": {
+  "title": "{label} 1: the initiator",
+  "summary": "Your path is learning to stand on your own and dare to go first.",
+  "detail": "Life path 1 often puts you where you must decide for yourself and open your own way. The lesson is to trust your choices while still listening to others."
+ },
+ "numerology.number.2.life_path": {
+  "title": "{label} 2: the connector",
+  "summary": "Your path is about cooperation, connection and keeping the peace.",
+  "detail": "Life path 2 often does best as the connector and peacemaker. The big lesson is to trust your own worth, not only live for others’ approval."
+ },
+ "numerology.number.3.life_path": {
+  "title": "{label} 3: the inspirer",
+  "summary": "Your path is tied to expression: speech, writing, art.",
+  "detail": "Life path 3 often finds joy in creating and sharing. The lesson is to keep your focus so talent bears concrete fruit."
+ },
+ "numerology.number.4.life_path": {
+  "title": "{label} 4: the builder",
+  "summary": "Your path is laying firm foundations through hard work.",
+  "detail": "Life path 4 is often trusted for discipline and a systematic approach. The lesson is to be flexible when circumstances change and to allow yourself rest."
+ },
+ "numerology.number.5.life_path": {
+  "title": "{label} 5: the explorer",
+  "summary": "Your path is experience, change and learning from freedom.",
+  "detail": "Life path 5 often passes through many settings and roles. The lesson is to use freedom responsibly and follow what you chose long enough."
+ },
+ "numerology.number.6.life_path": {
+  "title": "{label} 6: the carer",
+  "summary": "Your path is tied to responsibility and caring for others.",
+  "detail": "Life path 6 is often the support of family and community. The lesson is to balance caring for others with caring for yourself."
+ },
+ "numerology.number.7.life_path": {
+  "title": "{label} 7: the seeker",
+  "summary": "Your path is seeking, reflecting and looking for the essence, including spiritual depth.",
+  "detail": "Life path 7 often needs time alone to learn and check things for itself. The lesson is to share what you understand and open up to those around you."
+ },
+ "numerology.number.8.life_path": {
+  "title": "{label} 8: the organiser",
+  "summary": "Your path is learning to organise, manage and create results.",
+  "detail": "Life path 8 is often tied to ambition, material life and work that needs leadership. The lesson is to balance achievement and relationships, and keep a pace that does not overstrain you."
+ },
+ "numerology.number.9.life_path": {
+  "title": "{label} 9: the compassionate one",
+  "summary": "Your path leads toward generosity and giving to the community.",
+  "detail": "Life path 9 often feels for many kinds of people and wants to do something widely meaningful. The lesson is to close what is past and look after your own needs."
+ },
+ "numerology.number.11.life_path": {
+  "title": "{label} 11 (master number): the messenger",
+  "summary": "Your path is tied to intuition and the power to inspire.",
+  "detail": "Master numbers (11, 22, 33) are not reduced further; numerology sees them as a stronger form of 2. You are sensitive and visionary, sometimes putting pressure on yourself. Try this: keep a balanced pace of life so intuition becomes a strength."
+ },
+ "numerology.number.22.life_path": {
+  "title": "{label} 22 (master number): the master builder",
+  "summary": "Your path is turning a big vision into concrete work.",
+  "detail": "Master numbers (11, 22, 33) are not reduced further; numerology sees them as a stronger form of 4. You have big ideas and the ability to make them real. Try this: split goals into steps and do not demand too much of yourself."
+ },
+ "numerology.number.33.life_path": {
+  "title": "{label} 33 (master number): the uplifter",
+  "summary": "Your path is tied to service, teaching and lifting others up.",
+  "detail": "Master numbers (11, 22, 33) are not reduced further; numerology sees them as a stronger form of 6. You have a very strong urge to care for and guide others. Try this: save your strength so your help can last."
+ },
+ "numerology.number.1.expression": {
+  "title": "{label} 1: the initiator",
+  "summary": "Your natural talent is starting things and leading.",
+  "detail": "Expression 1 shows you often do well when you are independent and open new work. Use this to motivate the whole group, not only yourself."
+ },
+ "numerology.number.2.expression": {
+  "title": "{label} 2: the connector",
+  "summary": "Your natural talent is connecting and teamwork.",
+  "detail": "Expression 2 shows you are good at seeing what others need and helping sides understand each other. Advisory, mediating or support roles often suit you. The lesson is to trust your own decisions and not let others’ feelings make you hold back."
+ },
+ "numerology.number.3.expression": {
+  "title": "{label} 3: the inspirer",
+  "summary": "Your natural talent is expressing and inspiring.",
+  "detail": "Expression 3 shows a gift for presenting, writing or creating. Settings where ideas are shared let you shine. The lesson is to keep your focus and go deep in relationships, not stay on the surface."
+ },
+ "numerology.number.4.expression": {
+  "title": "{label} 4: the builder",
+  "summary": "Your natural talent is organising and seeing work through.",
+  "detail": "Expression 4 shows you do well with tasks that need process, precision and staying power. People feel safe handing you important work. The lesson is to be more flexible when a better way comes along."
+ },
+ "numerology.number.5.expression": {
+  "title": "{label} 5: the explorer",
+  "summary": "Your natural talent is adapting and connecting with many people.",
+  "detail": "Expression 5 shows you learn fast, communicate flexibly and suit work with plenty of movement. Keeping commitments lets that talent go far."
+ },
+ "numerology.number.6.expression": {
+  "title": "{label} 6: the carer",
+  "summary": "Your natural talent is caring and creating harmony.",
+  "detail": "Expression 6 shows you suit support, education, care or making shared spaces beautiful. You often make others feel looked after. The lesson is to care for yourself as thoughtfully as for others."
+ },
+ "numerology.number.7.expression": {
+  "title": "{label} 7: the seeker",
+  "summary": "Your natural talent is analysis and deep research.",
+  "detail": "Expression 7 shows you are good at asking questions, finding the heart of a problem, with spiritual depth. Specialist work, research or work needing independent thought often suits you. The lesson is to doubt less and open up to those around you."
+ },
+ "numerology.number.8.expression": {
+  "title": "{label} 8: the organiser",
+  "summary": "Your natural talent is running things and managing resources.",
+  "detail": "Expression 8 shows you see how to turn goals into measurable results. Management, business or large organisations often bring this out. The lesson is to be patient with others and keep ambition healthy."
+ },
+ "numerology.number.9.expression": {
+  "title": "{label} 9: the compassionate one",
+  "summary": "Your natural talent is understanding and giving to many.",
+  "detail": "Expression 9 shows you suit bringing value to the community: education, art, social work. You easily win the trust of many kinds of people."
+ },
+ "numerology.number.11.expression": {
+  "title": "{label} 11 (master number): the messenger",
+  "summary": "Your natural talent is intuition and the gift of opening others’ eyes.",
+  "detail": "Expression 11 shows you can become an inspirer, a mentor or a visionary creator. The lesson is to turn ideas into concrete plans, step by step."
+ },
+ "numerology.number.22.expression": {
+  "title": "{label} 22 (master number): the master builder",
+  "summary": "Your natural talent is building things on a large scale.",
+  "detail": "Expression 22 shows you can join vision with practical organisation. Projects that need many people and long-term plans often suit you. The lesson is to listen to your team so a big vision wins everyone’s support."
+ },
+ "numerology.number.33.expression": {
+  "title": "{label} 33 (master number): the uplifter",
+  "summary": "Your natural talent is teaching, healing and lifting others up.",
+  "detail": "Expression 33 shows you can make others feel comforted and guided. Caring for yourself makes your giving last."
+ },
+ "numerology.number.1.personality": {
+  "title": "{label} 1: the initiator",
+  "summary": "Others often see you as confident and decisive.",
+  "detail": "Personality 1 gives the impression of someone who knows what they want and dares to act. Directness can sometimes read as hardness, so a gentle question helps people approach you."
+ },
+ "numerology.number.2.personality": {
+  "title": "{label} 2: the connector",
+  "summary": "Others often see you as gentle and approachable.",
+  "detail": "Personality 2 gives the impression of someone who listens and respects others. Let people see your opinions too, not only your courtesy."
+ },
+ "numerology.number.3.personality": {
+  "title": "{label} 3: the inspirer",
+  "summary": "Others often see you as cheerful and lively.",
+  "detail": "Personality 3 gives the impression of someone open and engaging to talk to. Sincerity and keeping your word turn that first impression into lasting trust."
+ },
+ "numerology.number.4.personality": {
+  "title": "{label} 4: the builder",
+  "summary": "Others often see you as reliable and serious.",
+  "detail": "Personality 4 gives the impression of someone neat and responsible. A little more openness helps new people feel less shy with you."
+ },
+ "numerology.number.5.personality": {
+  "title": "{label} 5: the explorer",
+  "summary": "Others often see you as lively and interesting.",
+  "detail": "Personality 5 gives the impression of someone flexible who loves new experiences. Steady behaviour helps others feel safe going along with you."
+ },
+ "numerology.number.6.personality": {
+  "title": "{label} 6: the carer",
+  "summary": "Others often see you as warm and thoughtful.",
+  "detail": "Personality 6 gives the impression of someone trustworthy to confide in. You do not always need to be helping to be liked."
+ },
+ "numerology.number.7.personality": {
+  "title": "{label} 7: the seeker",
+  "summary": "Others often see you as calm, deep and a little private.",
+  "detail": "Personality 7 gives the impression of someone who thinks before speaking. Sharing a little helps others see that your quiet is not distance."
+ },
+ "numerology.number.8.personality": {
+  "title": "{label} 8: the organiser",
+  "summary": "Others often see you as capable and self-assured.",
+  "detail": "Personality 8 gives the impression of someone in control of the situation. Care and listening help people find you approachable, not only strong."
+ },
+ "numerology.number.9.personality": {
+  "title": "{label} 9: the compassionate one",
+  "summary": "Others often see you as generous, understanding and magnetic.",
+  "detail": "Personality 9 gives the impression of someone who cares about something bigger than themselves. Clear boundaries keep you from taking on too much of other people’s work."
+ },
+ "numerology.number.11.personality": {
+  "title": "{label} 11 (master number): the messenger",
+  "summary": "Others often see you as sensitive, perceptive and a good listener.",
+  "detail": "Personality 11 gives the impression of someone gentle who understands others quickly through intuition. The lesson is to stay calm and set clear boundaries, because sensitivity can make you easy to take advantage of."
+ },
+ "numerology.number.22.personality": {
+  "title": "{label} 22 (master number): the master builder",
+  "summary": "Others often see you as steady, with a big vision.",
+  "detail": "Personality 22 gives the impression of someone trustworthy who can carry great things. The lesson is to trust your ability and save your strength, not carry everything alone."
+ },
+ "numerology.number.33.personality": {
+  "title": "{label} 33 (master number): the uplifter",
+  "summary": "Others often see you as generous, like a teacher.",
+  "detail": "Personality 33 gives the impression of someone ready to lift others up. Let yourself receive help too, not only give it."
+ },
+ "numerology.number.1.soul_urge": {
+  "title": "{label} 1: the initiator",
+  "summary": "Deep inside, you want independence and to leave your own mark.",
+  "detail": "Soul urge 1 shows your greatest drive is to decide for yourself and go your own way. You feel fulfilled when recognised for what you made yourself. The lesson is patience and not imposing on others when working together."
+ },
+ "numerology.number.2.soul_urge": {
+  "title": "{label} 2: the connector",
+  "summary": "Deep inside, you want closeness and peace in your relationships.",
+  "detail": "Soul urge 2 shows you need to feel understood and accompanied. Sincere relationships are your most important source of energy. The lesson is not to give way so much that you lose your voice."
+ },
+ "numerology.number.3.soul_urge": {
+  "title": "{label} 3: the inspirer",
+  "summary": "Deep inside, you want to express yourself and share joy.",
+  "detail": "Soul urge 3 shows you need room to create and to be heard. When you can express yourself freely you are full of energy. The lesson is to focus on a few things so your ideas are not scattered."
+ },
+ "numerology.number.4.soul_urge": {
+  "title": "{label} 4: the builder",
+  "summary": "Deep inside, you want stability and order.",
+  "detail": "Soul urge 4 shows you feel at ease when things are clear and planned. A firm foundation is what you always want to build. The lesson is to leave room for flexibility and rest, and to avoid taking on everything or wanting to control it all."
+ },
+ "numerology.number.5.soul_urge": {
+  "title": "{label} 5: the explorer",
+  "summary": "Deep inside, you want freedom to explore.",
+  "detail": "Soul urge 5 shows you need novelty and experience to feel fully alive. Long confinement easily makes you lose interest. The lesson is to use freedom responsibly and finish what you start."
+ },
+ "numerology.number.6.soul_urge": {
+  "title": "{label} 6: the carer",
+  "summary": "Deep inside, you want to love and care for those close to you.",
+  "detail": "Soul urge 6 shows home and the people you care about are a great drive. You are happy when those around you are at peace. The lesson is to love without stepping too far into others’ lives."
+ },
+ "numerology.number.7.soul_urge": {
+  "title": "{label} 7: the seeker",
+  "summary": "Deep inside, you want deep understanding and time of your own.",
+  "detail": "Soul urge 7 shows you need quiet to reflect and find answers. Knowledge and truth are what you value. The lesson is to learn to trust and open up, so depth does not become distance."
+ },
+ "numerology.number.8.soul_urge": {
+  "title": "{label} 8: the organiser",
+  "summary": "Deep inside, you want achievement and recognition.",
+  "detail": "Soul urge 8 shows you are driven by clear goals and concrete results. Feeling in charge of your life gives you peace of mind. The lesson is to use your influence fairly and with finesse."
+ },
+ "numerology.number.9.soul_urge": {
+  "title": "{label} 9: the compassionate one",
+  "summary": "Deep inside, you want a meaningful life that helps the world.",
+  "detail": "Soul urge 9 shows you need to feel you are giving to something bigger than yourself. Compassion is your deepest drive. The lesson is to forgive, to look after your own needs too and to give others the chance to help you."
+ },
+ "numerology.number.11.soul_urge": {
+  "title": "{label} 11 (master number): the messenger",
+  "summary": "Deep inside, you want to find meaning and to inspire.",
+  "detail": "Soul urge 11 shows a longing to connect with spiritual values and share them. Quiet time helps you hear your inner voice clearly."
+ },
+ "numerology.number.22.soul_urge": {
+  "title": "{label} 22 (master number): the master builder",
+  "summary": "Deep inside, you want to leave a work of lasting value.",
+  "detail": "Soul urge 22 shows you want to turn ideals into something useful to many. Patience with each small step gives that great wish its shape. The lesson is to stay humble and begin with the first bricks."
+ },
+ "numerology.number.33.soul_urge": {
+  "title": "{label} 33 (master number): the uplifter",
+  "summary": "Deep inside, you want to lift and heal others.",
+  "detail": "Soul urge 33 shows your greatest joy comes from helping others grow. Give yourself the tenderness you give others."
+ },
+ "numerology.number.1.attitude": {
+  "title": "{label} 1: the initiator",
+  "summary": "Faced with something new, you usually take charge at once.",
+  "detail": "Attitude 1 shows your natural reflex is to step up and decide. Pausing to hear others makes your decisions firmer."
+ },
+ "numerology.number.2.attitude": {
+  "title": "{label} 2: the connector",
+  "summary": "Faced with something new, you usually watch and look for a middle way.",
+  "detail": "Attitude 2 shows you react gently and put peace first. Sometimes you need to say plainly what you want."
+ },
+ "numerology.number.3.attitude": {
+  "title": "{label} 3: the inspirer",
+  "summary": "Faced with something new, you usually react with optimism and openness.",
+  "detail": "Attitude 3 shows you easily find the bright side and lighten the mood. Thinking twice before promising keeps you trusted."
+ },
+ "numerology.number.4.attitude": {
+  "title": "{label} 4: the builder",
+  "summary": "Faced with something new, you are usually careful and want to proceed in order.",
+  "detail": "Attitude 4 shows you want to understand the rules before acting. Flexibility helps you adapt faster when plans change."
+ },
+ "numerology.number.5.attitude": {
+  "title": "{label} 5: the explorer",
+  "summary": "Faced with something new, you are usually excited and adapt fast.",
+  "detail": "Attitude 5 shows you welcome change easily. Mind the commitments you already have before rushing into something new."
+ },
+ "numerology.number.6.attitude": {
+  "title": "{label} 6: the carer",
+  "summary": "Faced with something new, you usually think of others first.",
+  "detail": "Attitude 6 shows your natural reflex is to care and take responsibility. Do not forget to ask what you need yourself."
+ },
+ "numerology.number.7.attitude": {
+  "title": "{label} 7: the seeker",
+  "summary": "Faced with something new, you usually watch and analyse before reacting.",
+  "detail": "Attitude 7 shows you need time to understand the problem. Others may think you reserved, so sharing your thoughts helps them understand you."
+ },
+ "numerology.number.8.attitude": {
+  "title": "{label} 8: the organiser",
+  "summary": "Faced with something new, you usually size it up fast and take the initiative.",
+  "detail": "Attitude 8 shows you react practically, aiming at results. Gentle words make it easier for others to act with you."
+ },
+ "numerology.number.9.attitude": {
+  "title": "{label} 9: the compassionate one",
+  "summary": "Faced with something new, you are usually generous and see the big picture.",
+  "detail": "Attitude 9 shows you respond with understanding rather than judgement. Keeping boundaries stops you from taking on too much."
+ },
+ "numerology.number.1.birthday": {
+  "title": "{label} 1: the initiator",
+  "summary": "Your inborn strength is initiative and independence.",
+  "detail": "Birthday number 1 is a supporting ability: when needed, you can start and lead on your own. This strength complements your main path."
+ },
+ "numerology.number.2.birthday": {
+  "title": "{label} 2: the connector",
+  "summary": "Your inborn strength is sensitivity and cooperation.",
+  "detail": "Birthday number 2 helps you work in a team and notice others’ feelings. It is a valuable support in every relationship."
+ },
+ "numerology.number.3.birthday": {
+  "title": "{label} 3: the inspirer",
+  "summary": "Your inborn strength is expression and creativity.",
+  "detail": "Birthday number 3 helps you convey ideas vividly and bring a cheerful mood. Use it as a bridge to people."
+ },
+ "numerology.number.4.birthday": {
+  "title": "{label} 4: the builder",
+  "summary": "Your inborn strength is hard work and method.",
+  "detail": "Birthday number 4 helps you finish difficult work through persistence. It is solid ground for any goal you pursue."
+ },
+ "numerology.number.5.birthday": {
+  "title": "{label} 5: the explorer",
+  "summary": "Your inborn strength is flexibility and quickness.",
+  "detail": "Birthday number 5 helps you adapt well to new settings and learn fast. This is especially useful when circumstances change."
+ },
+ "numerology.number.6.birthday": {
+  "title": "{label} 6: the carer",
+  "summary": "Your inborn strength is responsibility and thoughtfulness.",
+  "detail": "Birthday number 6 helps you build bonds and look after the group. People often turn to you when they need support."
+ },
+ "numerology.number.7.birthday": {
+  "title": "{label} 7: the seeker",
+  "summary": "Your inborn strength is analysis, intuition and spiritual depth.",
+  "detail": "Birthday number 7 helps you look deep into problems and find what others miss. It is a valuable gift in study and specialist work."
+ },
+ "numerology.number.8.birthday": {
+  "title": "{label} 8: the organiser",
+  "summary": "Your inborn strength is organising and managing.",
+  "detail": "Birthday number 8 helps you arrange resources sensibly and aim at results. It supports long-term goals well."
+ },
+ "numerology.number.9.birthday": {
+  "title": "{label} 9: the compassionate one",
+  "summary": "Your inborn strength is generosity and a wide view.",
+  "detail": "Birthday number 9 helps you connect with many kinds of people and see the overall picture. It supports community work."
+ },
+ "numerology.number.11.birthday": {
+  "title": "{label} 11 (master number): the messenger",
+  "summary": "Your inborn strength is sharp intuition.",
+  "detail": "Birthday number 11 (born on the 11th or 29th) helps you sense situations quickly and inspire others. Staying calm lets this intuition work best."
+ },
+ "numerology.number.22.birthday": {
+  "title": "{label} 22 (master number): the master builder",
+  "summary": "Your inborn strength is turning ideas into reality.",
+  "detail": "Birthday number 22 helps you join vision with hard work. It supports projects that need long persistence."
+ },
+ "numerology.number.1.maturity": {
+  "title": "{label} 1: the initiator",
+  "summary": "As you mature, you grow more confident on your own path.",
+  "detail": "Maturity 1 suggests that from about 30–35 you tend to become more active and independent. Accumulated experience makes you ready to lead. Mind that independence does not turn into isolation."
+ },
+ "numerology.number.2.maturity": {
+  "title": "{label} 2: the connector",
+  "summary": "As you mature, you value connection and cooperation more.",
+  "detail": "Maturity 2 suggests that from about 30–35 close relationships become central. You tend to become a peacemaker who supports others. Mind that you keep your voice and harmony does not make you passive."
+ },
+ "numerology.number.3.maturity": {
+  "title": "{label} 3: the inspirer",
+  "summary": "As you mature, your need to create and share grows.",
+  "detail": "Maturity 3 suggests that from about 30–35 you may find great joy in expression: writing, teaching, art. This is when that talent has room to bloom. Mind that you keep your focus on long-term goals."
+ },
+ "numerology.number.4.maturity": {
+  "title": "{label} 4: the builder",
+  "summary": "As you mature, you aim more at stability and firm foundations.",
+  "detail": "Maturity 4 suggests that from about 30–35 you value building what lasts. The persistence you built up starts to show results. Mind that you avoid rigidity when circumstances change."
+ },
+ "numerology.number.5.maturity": {
+  "title": "{label} 5: the explorer",
+  "summary": "As you mature, you want more freedom to experience.",
+  "detail": "Maturity 5 suggests that from about 30–35 you may seek new travel, work or hobbies. Flexibility brings joy to this stage. Mind that you keep your commitments so your energy is not scattered."
+ },
+ "numerology.number.6.maturity": {
+  "title": "{label} 6: the carer",
+  "summary": "As you mature, you grow closer to family and community duty.",
+  "detail": "Maturity 6 suggests that from about 30–35 you find meaning in caring for and guiding others. Remember to keep time for yourself."
+ },
+ "numerology.number.7.maturity": {
+  "title": "{label} 7: the seeker",
+  "summary": "As you mature, you turn more toward depth of knowledge and inner life.",
+  "detail": "Maturity 7 suggests that from about 30–35 you may give much time to learning and reflection. What you have learned becomes something you can share. Mind that you do not withdraw too long; share with those close to you."
+ },
+ "numerology.number.8.maturity": {
+  "title": "{label} 8: the organiser",
+  "summary": "As you mature, your ability to manage and create results grows.",
+  "detail": "Maturity 8 suggests that from about 30–35 you tend to take on leading roles. Balancing work and relationships makes your results more complete."
+ },
+ "numerology.number.9.maturity": {
+  "title": "{label} 9: the compassionate one",
+  "summary": "As you mature, you want to live for something bigger than yourself.",
+  "detail": "Maturity 9 suggests that from about 30–35 you find meaning in giving and sharing. Generosity becomes a standout strength. Mind that you let go of the past and live for yourself too."
+ },
+ "numerology.number.11.maturity": {
+  "title": "{label} 11 (master number): the messenger",
+  "summary": "As you mature, your intuition and power to inspire grow clearer.",
+  "detail": "Maturity 11 suggests that from about 30–35 you can become someone who opens and guides others spiritually. A balanced pace of life keeps that energy lasting."
+ },
+ "numerology.pinnacle.1": {
+  "title": "Pinnacle 1: a stage of independence",
+  "summary": "A stage of learning to stand on your own feet and take more initiative.",
+  "detail": "A pinnacle is a stage of life counted from the birth date; everyone has four in a row. Its number gives the main theme of that stage. You are pushed to decide, start and answer for your own choices. Try this: trust your ability while still listening to advice."
+ },
+ "numerology.pinnacle.2": {
+  "title": "Pinnacle 2: a stage of cooperation",
+  "summary": "A stage of relationships, patience and working with others.",
+  "detail": "A pinnacle is a stage of life counted from the birth date; everyone has four in a row. Its number gives the main theme of that stage. Results in this stage usually come from working together rather than alone. Try this: be patient, and say what you want instead of always giving way."
+ },
+ "numerology.pinnacle.3": {
+  "title": "Pinnacle 3: a stage of expression",
+  "summary": "A stage for showing yourself, creating and widening your circle.",
+  "detail": "A pinnacle is a stage of life counted from the birth date; everyone has four in a row. Its number gives the main theme of that stage. You are easily noticed for the way you speak, write or create. Try this: choose a few things to follow through instead of spreading thin."
+ },
+ "numerology.pinnacle.4": {
+  "title": "Pinnacle 4: a stage of building",
+  "summary": "A stage of hard work to lay firm foundations.",
+  "detail": "A pinnacle is a stage of life counted from the birth date; everyone has four in a row. Its number gives the main theme of that stage. Things move slowly but surely; the effort you put in now is the ground for later years. Try this: stick to your plans and rest at the right times."
+ },
+ "numerology.pinnacle.5": {
+  "title": "Pinnacle 5: a stage of change",
+  "summary": "A stage of many changes, travel and new experiences.",
+  "detail": "A pinnacle is a stage of life counted from the birth date; everyone has four in a row. Its number gives the main theme of that stage. You may change jobs, homes or ways of living; freedom helps you grow fast. Try this: think before changing course so change brings good."
+ },
+ "numerology.pinnacle.6": {
+  "title": "Pinnacle 6: a stage of responsibility",
+  "summary": "A stage tied to family, care and responsibility for loved ones.",
+  "detail": "A pinnacle is a stage of life counted from the birth date; everyone has four in a row. Its number gives the main theme of that stage. People often trust you and come to you; home and community are at the centre. Try this: care for others without forgetting to care for yourself."
+ },
+ "numerology.pinnacle.7": {
+  "title": "Pinnacle 7: a stage of depth",
+  "summary": "A stage for learning, research and looking within.",
+  "detail": "A pinnacle is a stage of life counted from the birth date; everyone has four in a row. Its number gives the main theme of that stage. You tend to live more inwardly, study closely and grow deep expertise. Try this: share what you understand instead of keeping it to yourself."
+ },
+ "numerology.pinnacle.8": {
+  "title": "Pinnacle 8: a stage of achievement",
+  "summary": "A stage for big work, management and reaping results.",
+  "detail": "A pinnacle is a stage of life counted from the birth date; everyone has four in a row. Its number gives the main theme of that stage. Your organising ability and ambition are tested and recognised. Try this: keep a balance between work, family and your peace of mind."
+ },
+ "numerology.pinnacle.9": {
+  "title": "Pinnacle 9: a stage of completion",
+  "summary": "A stage of closing old chapters, generosity and giving more.",
+  "detail": "A pinnacle is a stage of life counted from the birth date; everyone has four in a row. Its number gives the main theme of that stage. You easily care about things bigger than yourself and want to help others. Try this: let go of what is finished to make room for the new."
+ },
+ "numerology.pinnacle.11": {
+  "title": "Pinnacle 11/2: a stage of inspiration",
+  "summary": "A stage of strong intuition and inspiring others easily.",
+  "detail": "A pinnacle is a stage of life counted from the birth date; everyone has four in a row. Its number gives the main theme of that stage. This is the stronger form of 2: you are sensitive to those around you and can lead through understanding. Try this: keep a balanced pace so you are not emotionally overloaded."
+ },
+ "numerology.challenge.0": {
+  "title": "Challenge 0: choosing your own lesson",
+  "summary": "A stage without one fixed lesson; you choose your own direction.",
+  "detail": "Challenges are the lessons that come with each stage of life; everyone has four, matching the four pinnacles. Its number names what to work on in that stage. Zero means you have many options, but may hesitate, not knowing where to start. Try this: choose one clear direction and commit to it."
+ },
+ "numerology.challenge.1": {
+  "title": "Challenge 1: trusting yourself",
+  "summary": "The lesson is believing in yourself and standing up for what you want.",
+  "detail": "Challenges are the lessons that come with each stage of life; everyone has four, matching the four pinnacles. Its number names what to work on in that stage. You may wait for others to decide for you, or the opposite, be too stubborn. Try this: state your view calmly and clearly."
+ },
+ "numerology.challenge.2": {
+  "title": "Challenge 2: easing oversensitivity",
+  "summary": "The lesson is not letting others’ words shake you too much.",
+  "detail": "Challenges are the lessons that come with each stage of life; everyone has four, matching the four pinnacles. Its number names what to work on in that stage. You are easily hurt and give way to keep the peace. Try this: set gentle boundaries and trust your own sense of things."
+ },
+ "numerology.challenge.3": {
+  "title": "Challenge 3: expressing yourself well",
+  "summary": "The lesson is to voice feelings and ideas rather than hiding them or overdoing it.",
+  "detail": "Challenges are the lessons that come with each stage of life; everyone has four, matching the four pinnacles. Its number names what to work on in that stage. You may be shy to show yourself, or scatter your energy over too many things. Try this: choose the right time and way to speak, then follow one idea to the end."
+ },
+ "numerology.challenge.4": {
+  "title": "Challenge 4: persistence and method",
+  "summary": "The lesson is working steadily, with a plan, seeing things through.",
+  "detail": "Challenges are the lessons that come with each stage of life; everyone has four, matching the four pinnacles. Its number names what to work on in that stage. You may tire of repetition, or the opposite, cling too tightly to rules. Try this: split big work into small steps and keep an even pace."
+ },
+ "numerology.challenge.5": {
+  "title": "Challenge 5: freedom with commitment",
+  "summary": "The lesson is balancing the wish for freedom with commitments you took on.",
+  "detail": "Challenges are the lessons that come with each stage of life; everyone has four, matching the four pinnacles. Its number names what to work on in that stage. You may be impulsive and keep changing, or the opposite, fear change. Try this: think before changing course and keep your promises."
+ },
+ "numerology.challenge.6": {
+  "title": "Challenge 6: just enough responsibility",
+  "summary": "The lesson is caring for others without taking on too much or demanding perfection.",
+  "detail": "Challenges are the lessons that come with each stage of life; everyone has four, matching the four pinnacles. Its number names what to work on in that stage. You may take on too much of others’ work, or expect too much of loved ones. Try this: accept that everyone has their own way of living."
+ },
+ "numerology.challenge.7": {
+  "title": "Challenge 7: openness and trust",
+  "summary": "The lesson is doubting less and opening up to others and to the new.",
+  "detail": "Challenges are the lessons that come with each stage of life; everyone has four, matching the four pinnacles. Its number names what to work on in that stage. You may withdraw, be slow to share and overanalyse. Try this: tell someone you trust what you are thinking."
+ },
+ "numerology.challenge.8": {
+  "title": "Challenge 8: balancing ambition",
+  "summary": "The lesson is to have big goals without letting achievement rule your whole life.",
+  "detail": "Challenges are the lessons that come with each stage of life; everyone has four, matching the four pinnacles. Its number names what to work on in that stage. You may put too much weight on success and status, or the opposite, avoid leading. Try this: measure success by peace of mind too, not only by results."
+ },
+ "numerology.lesson.1": {
+  "title": "1 missing from the name: learning initiative",
+  "summary": "The lesson is to step up with confidence and start things yourself.",
+  "detail": "A missing number is a digit absent from your name (by letter value). Numerology sees it as something you learn over time; if your birth date has it, the combined chart makes up for it. You may be used to waiting for others to lead. Try this: take on a small task and do it from start to finish."
+ },
+ "numerology.lesson.2": {
+  "title": "2 missing from the name: learning patience",
+  "summary": "The lesson is patience, listening and cooperation.",
+  "detail": "A missing number is a digit absent from your name (by letter value). Numerology sees it as something you learn over time; if your birth date has it, the combined chart makes up for it. You may want things to go quickly your way. Try this: hear people out fully before you answer."
+ },
+ "numerology.lesson.3": {
+  "title": "3 missing from the name: learning to express",
+  "summary": "The lesson is to voice your thoughts and feelings.",
+  "detail": "A missing number is a digit absent from your name (by letter value). Numerology sees it as something you learn over time; if your birth date has it, the combined chart makes up for it. You may keep a lot inside. Try this: write or say a little of what you think every day."
+ },
+ "numerology.lesson.4": {
+  "title": "4 missing from the name: learning discipline",
+  "summary": "The lesson is to work to a plan and see things through.",
+  "detail": "A missing number is a digit absent from your name (by letter value). Numerology sees it as something you learn over time; if your birth date has it, the combined chart makes up for it. You may start many things but struggle to keep them up. Try this: keep one small habit very regularly."
+ },
+ "numerology.lesson.5": {
+  "title": "5 missing from the name: learning to adapt",
+  "summary": "The lesson is welcoming change and new experiences.",
+  "detail": "A missing number is a digit absent from your name (by letter value). Numerology sees it as something you learn over time; if your birth date has it, the combined chart makes up for it. You may prefer the familiar and shy away from change. Try this: now and then try something you have never done."
+ },
+ "numerology.lesson.6": {
+  "title": "6 missing from the name: learning responsibility",
+  "summary": "The lesson is closeness and care for family and community.",
+  "detail": "A missing number is a digit absent from your name (by letter value). Numerology sees it as something you learn over time; if your birth date has it, the combined chart makes up for it. You may put your own affairs before those around you. Try this: set regular time aside for loved ones."
+ },
+ "numerology.lesson.7": {
+  "title": "7 missing from the name: learning reflection",
+  "summary": "The lesson is to pause, reflect and look deeper.",
+  "detail": "A missing number is a digit absent from your name (by letter value). Numerology sees it as something you learn over time; if your birth date has it, the combined chart makes up for it. You may move fast and seldom look back. Try this: take a few minutes a day to think about what you just went through."
+ },
+ "numerology.lesson.8": {
+  "title": "8 missing from the name: learning organisation",
+  "summary": "The lesson is managing your work, time and resources.",
+  "detail": "A missing number is a digit absent from your name (by letter value). Numerology sees it as something you learn over time; if your birth date has it, the combined chart makes up for it. You may avoid tasks that need calculating and arranging. Try this: make a simple weekly plan and follow it."
+ },
+ "numerology.lesson.9": {
+  "title": "9 missing from the name: learning generosity",
+  "summary": "The lesson is to see beyond yourself and be generous to others.",
+  "detail": "A missing number is a digit absent from your name (by letter value). Numerology sees it as something you learn over time; if your birth date has it, the combined chart makes up for it. You may focus a lot on your own goals. Try this: do a small kindness for someone without expecting anything back."
+ },
+ "numerology.passion.1": {
+  "title": "Hidden passion 1: being your own master",
+  "summary": "You secretly love to decide and lead.",
+  "detail": "The hidden passion is the digit that appears most in your name. It shows an ability you have in plenty and what you secretly love to do. You have plenty of energy to start things and step forward. Try this: let others join in instead of doing everything alone."
+ },
+ "numerology.passion.2": {
+  "title": "Hidden passion 2: connecting people",
+  "summary": "You secretly love being the bridge and keeping the peace.",
+  "detail": "The hidden passion is the digit that appears most in your name. It shows an ability you have in plenty and what you secretly love to do. You are sensitive to others’ feelings and good at working together. Try this: say what you want, not only go along with others."
+ },
+ "numerology.passion.3": {
+  "title": "Hidden passion 3: creating and expressing",
+  "summary": "You secretly love creating, telling stories and showing yourself.",
+  "detail": "The hidden passion is the digit that appears most in your name. It shows an ability you have in plenty and what you secretly love to do. You have a gift for expression in words, writing or images. Try this: finish your works instead of starting too many."
+ },
+ "numerology.passion.4": {
+  "title": "Hidden passion 4: building to last",
+  "summary": "You secretly love making solid, orderly things.",
+  "detail": "The hidden passion is the digit that appears most in your name. It shows an ability you have in plenty and what you secretly love to do. You are persistent, hard-working and reliable. Try this: be more flexible when plans need to change."
+ },
+ "numerology.passion.5": {
+  "title": "Hidden passion 5: the freedom to explore",
+  "summary": "You secretly love travel and trying new things.",
+  "detail": "The hidden passion is the digit that appears most in your name. It shows an ability you have in plenty and what you secretly love to do. You are quick, adaptable and curious about everything. Try this: stay with one thing long enough to see results."
+ },
+ "numerology.passion.6": {
+  "title": "Hidden passion 6: caring and nurturing",
+  "summary": "You secretly love looking after others and making a lovely home.",
+  "detail": "The hidden passion is the digit that appears most in your name. It shows an ability you have in plenty and what you secretly love to do. You are responsible and warm-hearted. Try this: let others handle their own share."
+ },
+ "numerology.passion.7": {
+  "title": "Hidden passion 7: getting to the bottom of things",
+  "summary": "You secretly love research and understanding the essence of things.",
+  "detail": "The hidden passion is the digit that appears most in your name. It shows an ability you have in plenty and what you secretly love to do. You have an analytical mind and love to learn. Try this: share what you know with others."
+ },
+ "numerology.passion.8": {
+  "title": "Hidden passion 8: organising and reaching goals",
+  "summary": "You secretly love managing, coordinating and reaching big goals.",
+  "detail": "The hidden passion is the digit that appears most in your name. It shows an ability you have in plenty and what you secretly love to do. You have vision and the ability to organise work. Try this: listen to others while pursuing your goals."
+ },
+ "numerology.passion.9": {
+  "title": "Hidden passion 9: giving to others",
+  "summary": "You secretly love helping and doing meaningful things for the community.",
+  "detail": "The hidden passion is the digit that appears most in your name. It shows an ability you have in plenty and what you secretly love to do. You are generous and idealistic. Try this: save your strength so you can keep giving."
+ },
+ "numerology.balance.1": {
+  "title": "Balance number 1: standing firm yourself",
+  "summary": "When things are hard, you regain balance by stepping up to solve them yourself.",
+  "detail": "The balance number comes from the initials of your full name. It suggests how you regain your footing when things get hard. You get stronger when you take the initiative and trust yourself. Try this: ask for help when you need it rather than carrying everything alone."
+ },
+ "numerology.balance.2": {
+  "title": "Balance number 2: finding a companion",
+  "summary": "When things are hard, you regain balance through company and understanding.",
+  "detail": "The balance number comes from the initials of your full name. It suggests how you regain your footing when things get hard. Talking with someone you trust calms you down. Try this: look for reconciliation instead of avoiding conflict."
+ },
+ "numerology.balance.3": {
+  "title": "Balance number 3: talking it out",
+  "summary": "When things are hard, you regain balance by sharing and staying optimistic.",
+  "detail": "The balance number comes from the initials of your full name. It suggests how you regain your footing when things get hard. Talking, writing or creating helps you let go. Try this: look straight at the problem instead of only laughing it off."
+ },
+ "numerology.balance.4": {
+  "title": "Balance number 4: making a plan",
+  "summary": "When things are hard, you regain balance by putting things in order.",
+  "detail": "The balance number comes from the initials of your full name. It suggests how you regain your footing when things get hard. A clear plan puts you at ease. Try this: split the problem into small steps and take them one by one."
+ },
+ "numerology.balance.5": {
+  "title": "Balance number 5: a change of view",
+  "summary": "When things are hard, you regain balance by a change of air and perspective.",
+  "detail": "The balance number comes from the initials of your full name. It suggests how you regain your footing when things get hard. Going out, moving or trying another way clears your head. Try this: avoid deciding in a hurry when you are upset."
+ },
+ "numerology.balance.6": {
+  "title": "Balance number 6: leaning on family",
+  "summary": "When things are hard, you regain balance through family and loved ones.",
+  "detail": "The balance number comes from the initials of your full name. It suggests how you regain your footing when things get hard. Care given and received steadies you. Try this: accept help, not only be the one who gives."
+ },
+ "numerology.balance.7": {
+  "title": "Balance number 7: stepping back to reflect",
+  "summary": "When things are hard, you regain balance by stepping back a little to think.",
+  "detail": "The balance number comes from the initials of your full name. It suggests how you regain your footing when things get hard. A moment of quiet helps you see the problem clearly. Try this: do not withdraw too long; share with someone you trust."
+ },
+ "numerology.balance.8": {
+  "title": "Balance number 8: keeping hold of the wheel",
+  "summary": "When things are hard, you regain balance by taking back the initiative.",
+  "detail": "The balance number comes from the initials of your full name. It suggests how you regain your footing when things get hard. You are calmer when you know what you can control. Try this: accept what is out of your hands."
+ },
+ "numerology.balance.9": {
+  "title": "Balance number 9: seeing the big picture",
+  "summary": "When things are hard, you regain balance by looking wider and being generous.",
+  "detail": "The balance number comes from the initials of your full name. It suggests how you regain your footing when things get hard. Thinking of the long-term meaning eases your heart. Try this: forgive yourself and others."
+ },
+ "numerology._fallback": {
+  "title": "{label} {value}",
+  "summary": "No specific reading for {label} {value} yet.",
+  "detail": "The full reading is being written. You can see the calculation in the “How it is calculated” box."
+ },
+ "numerology.grid.1.1": {
+  "title": "Number 1 appears once: self-expression",
+  "summary": "You understand yourself but sometimes find it hard to say what you feel.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 1 speaks of self-expression; here it appears once. You understand yourself but sometimes find it hard to say what you feel. Try this: name a feeling in words, even in one short sentence."
+ },
+ "numerology.grid.1.2": {
+  "title": "Number 1 appears twice: self-expression",
+  "summary": "You express yourself in balance, saying just enough and being understood.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 1 speaks of self-expression; here it appears twice. You express yourself in balance, saying just enough and being understood. Try this: keep that balance even under pressure."
+ },
+ "numerology.grid.1.3": {
+  "title": "Number 1 appears three times: self-expression",
+  "summary": "You talk a lot, lively, keen to speak up first.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 1 speaks of self-expression; here it appears three times. You talk a lot, lively, keen to speak up first. Try this: listen fully before answering."
+ },
+ "numerology.grid.1.4": {
+  "title": "Number 1 appears four times or more: self-expression",
+  "summary": "You have a great deal to say, but others sometimes find it hard to keep up.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 1 speaks of self-expression; here it appears four times or more. You have a great deal to say, but others sometimes find it hard to keep up. Try this: slow down and choose what matters most."
+ },
+ "numerology.grid.2.1": {
+  "title": "Number 2 appears once: intuition and sensitivity",
+  "summary": "You have intuition and sense the mood around you.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 2 speaks of intuition and sensitivity; here it appears once. You have intuition and sense the mood around you. Try this: trust your first impression."
+ },
+ "numerology.grid.2.2": {
+  "title": "Number 2 appears twice: intuition and sensitivity",
+  "summary": "Your intuition is quite keen; you read people well.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 2 speaks of intuition and sensitivity; here it appears twice. Your intuition is quite keen; you read people well. Try this: use it to understand, not to worry on others’ behalf."
+ },
+ "numerology.grid.2.3": {
+  "title": "Number 2 appears three times: intuition and sensitivity",
+  "summary": "You are very sensitive and easily touched by the feelings of those around you.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 2 speaks of intuition and sensitivity; here it appears three times. You are very sensitive and easily touched by the feelings of those around you. Try this: make quiet time for yourself to regain balance."
+ },
+ "numerology.grid.2.4": {
+  "title": "Number 2 appears four times or more: intuition and sensitivity",
+  "summary": "You feel everything very strongly, sometimes to the point of tiredness.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 2 speaks of intuition and sensitivity; here it appears four times or more. You feel everything very strongly, sometimes to the point of tiredness. Try this: set boundaries with what overloads you."
+ },
+ "numerology.grid.3.1": {
+  "title": "Number 3 appears once: thinking and memory",
+  "summary": "You have a good memory and a creative mind.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 3 speaks of thinking and memory; here it appears once. You have a good memory and a creative mind. Try this: note ideas down to turn them into concrete work."
+ },
+ "numerology.grid.3.2": {
+  "title": "Number 3 appears twice: thinking and memory",
+  "summary": "You think fast, rich in ideas, fond of analysis.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 3 speaks of thinking and memory; here it appears twice. You think fast, rich in ideas, fond of analysis. Try this: share ideas instead of keeping them in your head."
+ },
+ "numerology.grid.3.3": {
+  "title": "Number 3 appears three times: thinking and memory",
+  "summary": "You have a rich imagination and sometimes think more than you act.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 3 speaks of thinking and memory; here it appears three times. You have a rich imagination and sometimes think more than you act. Try this: pick one idea and follow it through."
+ },
+ "numerology.grid.3.4": {
+  "title": "Number 3 appears four times or more: thinking and memory",
+  "summary": "Your mind is always busy with thoughts and hard to stop.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 3 speaks of thinking and memory; here it appears four times or more. Your mind is always busy with thoughts and hard to stop. Try this: move or write things down to let your mind rest."
+ },
+ "numerology.grid.4.1": {
+  "title": "Number 4 appears once: practicality and order",
+  "summary": "You are practical, work to a plan and are good with your hands.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 4 speaks of practicality and order; here it appears once. You are practical, work to a plan and are good with your hands. Try this: stay flexible when plans change."
+ },
+ "numerology.grid.4.2": {
+  "title": "Number 4 appears twice: practicality and order",
+  "summary": "You are very orderly, hard-working and reliable.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 4 speaks of practicality and order; here it appears twice. You are very orderly, hard-working and reliable. Try this: let yourself rest when you have done enough."
+ },
+ "numerology.grid.4.3": {
+  "title": "Number 4 appears three times: practicality and order",
+  "summary": "You value material things and order and can be a little rigid.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 4 speaks of practicality and order; here it appears three times. You value material things and order and can be a little rigid. Try this: try new ways instead of one familiar road."
+ },
+ "numerology.grid.4.4": {
+  "title": "Number 4 appears four times or more: practicality and order",
+  "summary": "You live by strict principles; everything must go in order.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 4 speaks of practicality and order; here it appears four times or more. You live by strict principles; everything must go in order. Try this: leave room for surprise and fun."
+ },
+ "numerology.grid.5.1": {
+  "title": "Number 5 appears once: feelings and freedom",
+  "summary": "Your feelings are steady and you show them at the right time.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 5 speaks of feelings and freedom; here it appears once. Your feelings are steady and you show them at the right time. Try this: keep that balance through big changes."
+ },
+ "numerology.grid.5.2": {
+  "title": "Number 5 appears twice: feelings and freedom",
+  "summary": "You are full of enthusiasm, decisive and freedom-loving.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 5 speaks of feelings and freedom; here it appears twice. You are full of enthusiasm, decisive and freedom-loving. Try this: be patient with things that need time."
+ },
+ "numerology.grid.5.3": {
+  "title": "Number 5 appears three times: feelings and freedom",
+  "summary": "Your feelings are strong and you act quickly on inspiration.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 5 speaks of feelings and freedom; here it appears three times. Your feelings are strong and you act quickly on inspiration. Try this: count to ten before deciding when you are angry."
+ },
+ "numerology.grid.5.4": {
+  "title": "Number 5 appears four times or more: feelings and freedom",
+  "summary": "You are very strong and long for freedom, uneasy when confined.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 5 speaks of feelings and freedom; here it appears four times or more. You are very strong and long for freedom, uneasy when confined. Try this: choose the commitments that really matter to you."
+ },
+ "numerology.grid.6.1": {
+  "title": "Number 6 appears once: creativity and care",
+  "summary": "You love your family, like to care for others and are creative.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 6 speaks of creativity and care; here it appears once. You love your family, like to care for others and are creative. Try this: care for yourself as you care for others."
+ },
+ "numerology.grid.6.2": {
+  "title": "Number 6 appears twice: creativity and care",
+  "summary": "You care a lot about home and sometimes worry.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 6 speaks of creativity and care; here it appears twice. You care a lot about home and sometimes worry. Try this: trust that loved ones can look after themselves too."
+ },
+ "numerology.grid.6.3": {
+  "title": "Number 6 appears three times: creativity and care",
+  "summary": "You put great weight on family duty and worry easily.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 6 speaks of creativity and care; here it appears three times. You put great weight on family duty and worry easily. Try this: share the load instead of carrying it all."
+ },
+ "numerology.grid.6.4": {
+  "title": "Number 6 appears four times or more: creativity and care",
+  "summary": "You are a perfectionist about home and family.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 6 speaks of creativity and care; here it appears four times or more. You are a perfectionist about home and family. Try this: accept that things do not need to be perfect."
+ },
+ "numerology.grid.7.1": {
+  "title": "Number 7 appears once: lessons through experience",
+  "summary": "You learn most from your own experience.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 7 speaks of lessons through experience; here it appears once. You learn most from your own experience. Try this: look back at each experience for one lesson."
+ },
+ "numerology.grid.7.2": {
+  "title": "Number 7 appears twice: lessons through experience",
+  "summary": "You grow through falling and getting up, understanding life beyond your years.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 7 speaks of lessons through experience; here it appears twice. You grow through falling and getting up, understanding life beyond your years. Try this: share what you learned so it weighs less."
+ },
+ "numerology.grid.7.3": {
+  "title": "Number 7 appears three times: lessons through experience",
+  "summary": "Your life holds many big lessons, and you learn them deeply.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 7 speaks of lessons through experience; here it appears three times. Your life holds many big lessons, and you learn them deeply. Try this: find a companion instead of getting through alone."
+ },
+ "numerology.grid.7.4": {
+  "title": "Number 7 appears four times or more: lessons through experience",
+  "summary": "You are shaped by a great many experiences, so you have rare depth.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 7 speaks of lessons through experience; here it appears four times or more. You are shaped by a great many experiences, so you have rare depth. Try this: let yourself rest and accept help."
+ },
+ "numerology.grid.8.1": {
+  "title": "Number 8 appears once: care for detail and responsibility",
+  "summary": "You are meticulous, notice details and work responsibly.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 8 speaks of care for detail and responsibility; here it appears once. You are meticulous, notice details and work responsibly. Try this: see the big picture, not only each detail."
+ },
+ "numerology.grid.8.2": {
+  "title": "Number 8 appears twice: care for detail and responsibility",
+  "summary": "You are very thoughtful, careful and reliable at work.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 8 speaks of care for detail and responsibility; here it appears twice. You are very thoughtful, careful and reliable at work. Try this: be less strict about small mistakes, yours and others’."
+ },
+ "numerology.grid.8.3": {
+  "title": "Number 8 appears three times: care for detail and responsibility",
+  "summary": "You are so careful that you sometimes worry about small things.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 8 speaks of care for detail and responsibility; here it appears three times. You are so careful that you sometimes worry about small things. Try this: tell what needs to be perfect from what only needs to be good enough."
+ },
+ "numerology.grid.8.4": {
+  "title": "Number 8 appears four times or more: care for detail and responsibility",
+  "summary": "You are a perfectionist and ask a lot of yourself.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 8 speaks of care for detail and responsibility; here it appears four times or more. You are a perfectionist and ask a lot of yourself. Try this: acknowledge what you have done well."
+ },
+ "numerology.grid.9.1": {
+  "title": "Number 9 appears once: ideals and intellect",
+  "summary": "You have ideals, ambition and a sense of duty to the community.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 9 speaks of ideals and intellect; here it appears once. You have ideals, ambition and a sense of duty to the community. Try this: turn ideals into small steps."
+ },
+ "numerology.grid.9.2": {
+  "title": "Number 9 appears twice: ideals and intellect",
+  "summary": "You are intelligent, with big ambitions, and tend to analyse others.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 9 speaks of ideals and intellect; here it appears twice. You are intelligent, with big ambitions, and tend to analyse others. Try this: judge others more gently."
+ },
+ "numerology.grid.9.3": {
+  "title": "Number 9 appears three times: ideals and intellect",
+  "summary": "You are very idealistic and sometimes find the world not as you hoped.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 9 speaks of ideals and intellect; here it appears three times. You are very idealistic and sometimes find the world not as you hoped. Try this: see the good in what you already have."
+ },
+ "numerology.grid.9.4": {
+  "title": "Number 9 appears four times or more: ideals and intellect",
+  "summary": "You live a lot in your world of ideals and thoughts.",
+  "detail": "On the chart each cell is a number, and how often it repeats shows how strong that trait is. Number 9 speaks of ideals and intellect; here it appears four times or more. You live a lot in your world of ideals and thoughts. Try this: connect with everyday life and the people close by."
+ }
+}

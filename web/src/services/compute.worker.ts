@@ -15,6 +15,8 @@ export interface ComputeRequest {
   tuviOptions?: TuviOptions;
   numerologyOptions?: NumerologyInput['options'];
   forYear: number;
+  /** Language of the reading texts. */
+  lang?: 'vi' | 'en';
 }
 export interface ComputeResult {
   moment: BirthMoment;
@@ -39,6 +41,7 @@ export type WorkerReply = { ok: true; result: ComputeResult } | { ok: false; err
 function compute(req: ComputeRequest): ComputeResult {
   const moment = normalizeBirth(req.input);
   const birth = moment.civil;
+  const L = req.lang ?? 'vi';
   const name = moment.input.name?.trim();
   const num = name ? numerology({ fullName: name, birth, forYear: req.forYear, ...(req.forYear === new Date().getFullYear() ? { forMonth: new Date().getMonth() + 1 } : {}), ...(req.numerologyOptions ? { options: req.numerologyOptions } : {}) }) : null;
   const mat = destinyMatrix({ birth });
@@ -53,16 +56,16 @@ function compute(req: ComputeRequest): ComputeResult {
   const requests = [
     ...(num ? numerologyRequests(num) : []), ...matrixRequests(mat), ...baziRequests(bz), ...matrixYearRequests(mat, req.forYear, birth.y), ...westernRequests(we), ...(tv ? tuviRequests(tv) : []),
   ];
-  const readings = read(requests);
-  const matrixZones = Object.fromEntries(MATRIX_ZONES.map((z) => [z.id, read(matrixZoneRequests(mat, z))]));
-  const westernMore = read(westernMoreRequests(we));
-  const baziPillars = Object.fromEntries(Object.entries(baziPillarRequests(bz)).map(([k, v]) => [k, read(v)]));
+  const readings = read(requests, L);
+  const matrixZones = Object.fromEntries(MATRIX_ZONES.map((z) => [z.id, read(matrixZoneRequests(mat, z), L)]));
+  const westernMore = read(westernMoreRequests(we), L);
+  const baziPillars = Object.fromEntries(Object.entries(baziPillarRequests(bz)).map(([k, v]) => [k, read(v, L)]));
   // The drum reads every reading the tabs show. Agreement counts systems, not readings, so a system with more readings
   // cannot agree with itself; label-less readings (generational planets, Lilith) say nothing to compare and stay out.
   const seen = new Set(readings.map((r) => r.requestedKey));
   const extra = [...westernMore, ...Object.values(baziPillars).flat(), ...Object.values(matrixZones).flat()]
     .filter((r) => r.entry.labels.length && !seen.has(r.requestedKey) && seen.add(r.requestedKey));
-  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, matrixZones, westernMore, baziPillars, numerologyGrids: num ? { birth: read(numerologyGridRequests(num, 'birth')), name: read(numerologyGridRequests(num, 'name')), combined: read(numerologyGridRequests(num, 'combined')) } : null, synthesis: synthesize([...readings, ...extra]) };
+  return { moment, numerology: num, matrix: mat, bazi: bz, western: we, tuvi: tv, readings, matrixZones, westernMore, baziPillars, numerologyGrids: num ? { birth: read(numerologyGridRequests(num, 'birth'), L), name: read(numerologyGridRequests(num, 'name'), L), combined: read(numerologyGridRequests(num, 'combined'), L) } : null, synthesis: synthesize([...readings, ...extra]) };
 }
 
 self.onmessage = (e: MessageEvent<ComputeRequest>) => {

@@ -1,4 +1,4 @@
-import { t, LANG, el as elName, tenGod, stage, relation } from '../services/i18n';
+import { t, LANG, el as elName, tenGod, tenGodShort, stage, relation } from '../services/i18n';
 import { useState } from 'react';
 import type { BaziResult, Pillar } from '@laso/engines/bazi';
 import { bandPath } from './drum';
@@ -29,11 +29,11 @@ export function Pillars({ chart, showHan, detail = true, selected, onSelect }: {
         <tr><th scope="row">{t('Thập thần', 'Ten god')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? (p.tenGod ? tenGod(p.tenGod) : t('Nhật chủ', 'Day master')) : '—'}</td>; })}</tr>
         <tr className="pl-row"><th scope="row">{t('Thiên can', 'Stem')}</th>{COLS.map(([k]) => <td key={k} {...cellProps(k)} {...(k === 'day' ? { 'data-dm': '' } : {})}>{cell(chart.pillars[k], 'stem')}</td>)}</tr>
         <tr className="pl-row"><th scope="row">{t('Địa chi', 'Branch')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{cell(p, 'branch')}{detail && p?.void && <span className="pl-void">{t('không vong', 'void')}</span>}</td>; })}</tr>
-        {detail && <><tr><th scope="row">{t('Tàng can', 'Hidden stems')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? p.hidden.map((h) => <div key={h.stem}>{h.stem} <span className="hint">{tenGod(h.tenGod)}</span></div>) : '—'}</td>; })}</tr>
+        {detail && <><tr><th scope="row">{t('Tàng can', 'Hidden stems')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? p.hidden.map((h) => <div key={h.stem}>{h.stem} <span className="hint" title={tenGod(h.tenGod)}>{tenGodShort(h.tenGod)}</span></div>) : '—'}</td>; })}</tr>
         <tr><th scope="row">{t('Nạp âm', 'Na Yin')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? p.nayin : '—'}</td>; })}</tr>
         <tr><th scope="row">{t('Trường sinh', 'Life stage')}</th>{COLS.map(([k]) => { const p = chart.pillars[k]; return <td key={k} {...cellProps(k)}>{p ? stage(p.lifeStage) : '—'}</td>; })}</tr></>}
       </tbody>
-      {detail && <caption className="pl-caption">{t('Trường sinh: trạng thái của Nhật chủ trên chi của từng trụ. Không vong (theo trụ ngày):', 'Life stage: the state of the day master on each pillar’s branch. Void branches (from the day pillar):')} {chart.voidBranches.join(', ')}.</caption>}
+      {detail && <caption className="pl-caption">{t('Trường sinh: trạng thái của Nhật chủ trên chi của từng trụ. Không vong (theo trụ ngày):', 'Life stage: the state of the day master on each pillar’s branch. Void branches (from the day pillar):')} {chart.voidBranches.join(', ')}.{LANG === 'en' && ' Hidden stems: F Friend, RW Rob Wealth, EG Eating God, HO Hurting Officer, IW/DW Indirect/Direct Wealth, 7K Seven Killings, DO Direct Officer, IR/DR Indirect/Direct Resource.'}</caption>}
     </table>
   );
 }

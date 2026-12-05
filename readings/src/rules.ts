@@ -1,5 +1,6 @@
 // Rule layer: engine results → reading requests (deterministic). Also enumerates every key a rule can
 // emit, which the coverage test uses.
+import { ZONE_EN } from './matrix-en.js';
 import type { NumerologyResult } from '@laso/engines/numerology';
 import type { MatrixResult } from '@laso/engines/matrix';
 import type { BaziResult } from '@laso/engines/bazi';
@@ -7,7 +8,7 @@ import type { WesternResult } from '@laso/engines/western';
 import type { TuviResult } from '@laso/engines/tuvi';
 import type { SystemId, Theme } from './schema.js';
 
-export interface Request { system: SystemId; key: string; themes: Theme[]; context: string; vars: Record<string, string | number> }
+export interface Request { system: SystemId; key: string; themes: Theme[]; context: string; contextEn?: string; vars: Record<string, string | number> }
 
 const NUMBERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22, 33];
 const ARROWS = ['1-2-3', '4-5-6', '7-8-9', '1-4-7', '2-5-8', '3-6-9', '1-5-9', '3-5-7'];
@@ -40,6 +41,14 @@ const TUVI_AREA: Record<string, string> = {
 };
 const BRIGHT_SLUG: Record<string, string> = { M: 'mieu', V: 'vuong', 'Đ': 'dac', B: 'binh', H: 'ham' };
 const BRIGHT_VI: Record<string, string> = { M: 'miếu', V: 'vượng', 'Đ': 'đắc', B: 'bình', H: 'hãm' };
+// English names for the English context line under each reading (the Vietnamese one stays: the app matches on it).
+const BRIGHT_EN: Record<string, string> = { M: 'exalted', V: 'strong', 'Đ': 'favoured', B: 'neutral', H: 'weak' };
+const SIGN_EN = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces'];
+const BODY_EN: Record<string, string> = { Sun: 'Sun', Moon: 'Moon', Mercury: 'Mercury', Venus: 'Venus', Mars: 'Mars', Jupiter: 'Jupiter', Saturn: 'Saturn', Uranus: 'Uranus', Neptune: 'Neptune', Pluto: 'Pluto', TrueNode: 'North Node', MeanNode: 'North Node', MeanLilith: 'Lilith' };
+const EL_EN: Record<string, string> = { Mộc: 'Wood', Hỏa: 'Fire', Thổ: 'Earth', Kim: 'Metal', Thủy: 'Water' };
+const PALACE_EN: Record<string, string> = { Mệnh: 'Self', 'Phụ mẫu': 'Parents', 'Phúc đức': 'Fortune', 'Điền trạch': 'Property', 'Quan lộc': 'Career', 'Nô bộc': 'Friends', 'Thiên di': 'Travel', 'Tật ách': 'Health', 'Tài bạch': 'Wealth', 'Tử tức': 'Children', 'Phu thê': 'Spouse', 'Huynh đệ': 'Siblings' };
+const GOD_EN: Record<string, string> = { 'Tỷ Kiên': 'Friend', 'Kiếp Tài': 'Rob Wealth', 'Thực Thần': 'Eating God', 'Thương Quan': 'Hurting Officer', 'Thiên Tài': 'Indirect Wealth', 'Chính Tài': 'Direct Wealth', 'Thất Sát': 'Seven Killings', 'Chính Quan': 'Direct Officer', 'Thiên Ấn': 'Indirect Resource', 'Chính Ấn': 'Direct Resource' };
+const NUM_EN: Record<string, string> = { 'Số Đường đời': 'Life path', 'Số Sứ mệnh': 'Expression', 'Số Nhân cách': 'Personality', 'Số Linh hồn': 'Soul urge', 'Số Thái độ': 'Attitude', 'Số Ngày sinh': 'Birthday', 'Số Trưởng thành': 'Maturity', 'Năm cá nhân': 'Personal year' };
 
 // --- requests --------------------------------------------------------------------------------
 export function numerologyRequests(r: NumerologyResult): Request[] {
@@ -47,7 +56,7 @@ export function numerologyRequests(r: NumerologyResult): Request[] {
   // chain falls back to the general text for <n> and the position is shown as context.
   const n = (key: string, label: string, theme: Theme, num: { value: number; display: string }): Request => {
     const v = num.value;
-    return { system: 'numerology', key: key === 'personal_year' ? `numerology.personal_year.${v}` : `numerology.number.${v}.${key}`, themes: [theme], context: `${label} ${num.display}`, vars: { value: v, label } };
+    return { system: 'numerology', key: key === 'personal_year' ? `numerology.personal_year.${v}` : `numerology.number.${v}.${key}`, themes: [theme], context: `${label} ${num.display}`, contextEn: `${NUM_EN[label] ?? label} ${num.display}`, vars: { value: v, label } };
   };
   const out = [
     n('life_path', 'Số Đường đời', 'core', r.lifePath),
@@ -62,27 +71,27 @@ export function numerologyRequests(r: NumerologyResult): Request[] {
   const NAME: Record<string, string> = { lifePath: 'Đường đời', expression: 'Sứ mệnh', personality: 'Nhân cách', soulUrge: 'Linh hồn', birthday: 'Ngày sinh' };
   for (const k of r.karmicDebts) {
     const label = `Số nợ nghiệp ${r[k.number].display}`;
-    out.push({ system: 'numerology', key: `numerology.karmic_debt.${k.debt}`, themes: ['growth'], context: `${label} (số ${NAME[k.number]})`, vars: { value: r[k.number].display, label } });
+    out.push({ system: 'numerology', key: `numerology.karmic_debt.${k.debt}`, themes: ['growth'], context: `${label} (số ${NAME[k.number]})`, contextEn: `Karmic debt ${r[k.number].display} (${NUM_EN[`Số ${NAME[k.number]}`] ?? k.number})`, vars: { value: r[k.number].display, label } });
   }
   for (const a of r.arrows) {
     const [kind, digits] = a.split(':') as [string, string];
-    out.push({ system: 'numerology', key: `numerology.arrow.${kind}.${digits}`, themes: ['mind'], context: `Mũi tên ${kind === 'full' ? '' : 'trống '}${digits}`, vars: { value: digits, label: 'Mũi tên' } });
+    out.push({ system: 'numerology', key: `numerology.arrow.${kind}.${digits}`, themes: ['mind'], context: `Mũi tên ${kind === 'full' ? '' : 'trống '}${digits}`, contextEn: `${kind === 'full' ? 'Arrow' : 'Empty arrow'} ${digits}`, vars: { value: digits, label: 'Mũi tên' } });
   }
   // Full arrows the name completes: present on the combined chart but not on the birth chart alone.
   for (const a of r.combinedArrows.filter((x) => x.startsWith('full:') && !r.arrows.includes(x))) {
     const digits = a.slice(5);
-    out.push({ system: 'numerology', key: `numerology.arrow.full.${digits}`, themes: ['mind'], context: `Mũi tên ${digits} (biểu đồ tổng hợp, tên bù đủ)`, vars: { value: digits, label: 'Mũi tên' } });
+    out.push({ system: 'numerology', key: `numerology.arrow.full.${digits}`, themes: ['mind'], context: `Mũi tên ${digits} (biểu đồ tổng hợp, tên bù đủ)`, contextEn: `Arrow ${digits} (combined chart, completed by the name)`, vars: { value: digits, label: 'Mũi tên' } });
   }
   // The pinnacle and challenge of the current period.
   const now = (x: { from: number; to: number | null }) => r.age >= x.from && (x.to === null || r.age <= x.to);
   const span = (x: { from: number; to: number | null }) => (x.to === null ? `từ ${x.from} tuổi` : `${x.from}–${x.to} tuổi`);
   const pi = Math.max(0, r.pinnacles.findIndex(now)), ci = Math.max(0, r.challenges.findIndex(now));
   const pn = r.pinnacles[pi]!, ch = r.challenges[ci]!;
-  out.push({ system: 'numerology', key: `numerology.pinnacle.${pn.value}`, themes: ['now'], context: `Đỉnh cao ${pi + 1} (${span(pn)}): số ${pn.display}`, vars: { value: pn.display, label: 'Đỉnh cao' } });
-  out.push({ system: 'numerology', key: `numerology.challenge.${ch.value}`, themes: ['growth'], context: `Thử thách ${ci + 1} (${span(ch)}): số ${ch.value}`, vars: { value: ch.value, label: 'Thử thách' } });
-  for (const d of r.karmicLessons) out.push({ system: 'numerology', key: `numerology.lesson.${d}`, themes: ['growth'], context: `Tên thiếu số ${d}`, vars: { value: d, label: 'Số thiếu' } });
-  for (const d of r.hiddenPassion.slice(0, 2)) out.push({ system: 'numerology', key: `numerology.passion.${d}`, themes: ['core'], context: `Số đam mê ẩn ${d}`, vars: { value: d, label: 'Đam mê ẩn' } });
-  out.push({ system: 'numerology', key: `numerology.balance.${r.balance.value}`, themes: ['emotion'], context: `Số cân bằng ${r.balance.value}`, vars: { value: r.balance.value, label: 'Số cân bằng' } });
+  out.push({ system: 'numerology', key: `numerology.pinnacle.${pn.value}`, themes: ['now'], context: `Đỉnh cao ${pi + 1} (${span(pn)}): số ${pn.display}`, contextEn: `Pinnacle ${pi + 1} (${span(pn).replace('tuổi', 'age').replace('từ', 'from')}): ${pn.display}`, vars: { value: pn.display, label: 'Đỉnh cao' } });
+  out.push({ system: 'numerology', key: `numerology.challenge.${ch.value}`, themes: ['growth'], context: `Thử thách ${ci + 1} (${span(ch)}): số ${ch.value}`, contextEn: `Challenge ${ci + 1} (${span(ch).replace('tuổi', 'age').replace('từ', 'from')}): ${ch.value}`, vars: { value: ch.value, label: 'Thử thách' } });
+  for (const d of r.karmicLessons) out.push({ system: 'numerology', key: `numerology.lesson.${d}`, themes: ['growth'], context: `Tên thiếu số ${d}`, contextEn: `${d} is missing from the name`, vars: { value: d, label: 'Số thiếu' } });
+  for (const d of r.hiddenPassion.slice(0, 2)) out.push({ system: 'numerology', key: `numerology.passion.${d}`, themes: ['core'], context: `Số đam mê ẩn ${d}`, contextEn: `Hidden passion ${d}`, vars: { value: d, label: 'Đam mê ẩn' } });
+  out.push({ system: 'numerology', key: `numerology.balance.${r.balance.value}`, themes: ['emotion'], context: `Số cân bằng ${r.balance.value}`, contextEn: `Balance number ${r.balance.value}`, vars: { value: r.balance.value, label: 'Số cân bằng' } });
   return out;
 }
 
@@ -93,26 +102,28 @@ const MATRIX_POS: [keyof MatrixResult | 'personal', string, string, Theme][] = [
   ['D', 'lesson', 'Bài học chính', 'growth'],
   ['personal', 'purpose', 'Mục đích cá nhân', 'career'],
 ];
+const MATRIX_POS_EN: Record<string, string> = { center: 'Centre energy', self: 'How you see yourself', others: 'How others see you', lesson: 'Main lesson', purpose: 'Personal purpose' };
 export function matrixRequests(r: MatrixResult): Request[] {
   return MATRIX_POS.map(([k, pos, label, theme]) => {
     const v = k === 'personal' ? r.purposes.personal.value : (r[k] as { value: number }).value;
-    return { system: 'matrix', key: `matrix.energy.${v}.${pos}`, themes: [theme], context: `${label}: năng lượng ${v}`, vars: { value: v, label } };
+    return { system: 'matrix', key: `matrix.energy.${v}.${pos}`, themes: [theme], context: `${label}: năng lượng ${v}`, contextEn: `${MATRIX_POS_EN[pos]}: energy ${v}`, vars: { value: v, label } };
   });
 }
 
 /** What one of the three charts (ngày sinh, tên, tổng hợp) shows: its arrows, then how often each number appears
  *  (1, 2, 3, or 4+ times), read in the Thần số học tab under the chart chosen there. */
 export const NUM_GRIDS = { birth: 'biểu đồ ngày sinh', name: 'biểu đồ tên', combined: 'biểu đồ tổng hợp' } as const;
+const NUM_GRIDS_EN = { birth: 'birth chart', name: 'name chart', combined: 'combined chart' } as const;
 export function numerologyGridRequests(r: NumerologyResult, which: keyof typeof NUM_GRIDS): Request[] {
   const chart = which === 'birth' ? r.chart : which === 'name' ? r.nameChart : r.combinedChart;
   const arrows = which === 'birth' ? r.arrows : which === 'name' ? r.nameArrows : r.combinedArrows;
   const out: Request[] = arrows.map((a) => {
     const [kind, digits] = a.split(':') as [string, string];
-    return { system: 'numerology', key: `numerology.arrow.${kind}.${digits}`, themes: ['mind'], context: `trên ${NUM_GRIDS[which]}`, vars: { value: digits, label: 'Mũi tên' } };
+    return { system: 'numerology', key: `numerology.arrow.${kind}.${digits}`, themes: ['mind'], context: `trên ${NUM_GRIDS[which]}`, contextEn: `on the ${NUM_GRIDS_EN[which]}`, vars: { value: digits, label: 'Mũi tên' } };
   });
   for (let d = 1; d <= 9; d++) {
     const c = chart[d] ?? 0;
-    if (c) out.push({ system: 'numerology', key: `numerology.grid.${d}.${Math.min(c, 4)}`, themes: ['core'], context: `${c > 4 ? `${d}×${c}` : String(d).repeat(c)} trên ${NUM_GRIDS[which]}`, vars: {} });
+    if (c) out.push({ system: 'numerology', key: `numerology.grid.${d}.${Math.min(c, 4)}`, themes: ['core'], context: `${c > 4 ? `${d}×${c}` : String(d).repeat(c)} trên ${NUM_GRIDS[which]}`, contextEn: `${c > 4 ? `${d}×${c}` : String(d).repeat(c)} on the ${NUM_GRIDS_EN[which]}`, vars: {} });
   }
   return out;
 }
@@ -120,21 +131,21 @@ export function numerologyGridRequests(r: NumerologyResult, which: keyof typeof 
 export function baziRequests(r: BaziResult): Request[] {
   const s = r.pillars.day.stem;
   const out: Request[] = [
-    { system: 'bazi', key: `bazi.day_master.${STEM_SLUG[s]}`, themes: ['core'], context: `Nhật chủ ${STEM_VI[s]} (${r.dayMaster.element})`, vars: { value: STEM_VI[s]! } },
-    { system: 'bazi', key: `bazi.strength.${r.strength.verdict === 'vượng' ? 'vuong' : 'nhuoc'}`, themes: ['growth'], context: `Nhật chủ ${r.strength.verdict}`, vars: { value: r.strength.verdict, elements: r.usefulElements.elements.join(', ') } },
+    { system: 'bazi', key: `bazi.day_master.${STEM_SLUG[s]}`, themes: ['core'], context: `Nhật chủ ${STEM_VI[s]} (${r.dayMaster.element})`, contextEn: `Day master ${STEM_VI[s]} (${EL_EN[r.dayMaster.element] ?? r.dayMaster.element})`, vars: { value: STEM_VI[s]! } },
+    { system: 'bazi', key: `bazi.strength.${r.strength.verdict === 'vượng' ? 'vuong' : 'nhuoc'}`, themes: ['growth'], context: `Nhật chủ ${r.strength.verdict}`, contextEn: `Day master ${r.strength.verdict === 'vượng' ? 'strong' : 'weak'}`, vars: { value: r.strength.verdict, elements: r.usefulElements.elements.join(', ') } },
   ];
   for (const [el, count] of Object.entries(r.elements))
-    if (count === 0) out.push({ system: 'bazi', key: `bazi.element.lacking.${ELEMENT_SLUG[el]}`, themes: ['growth'], context: `Thiếu hành ${el}`, vars: { value: el } });
+    if (count === 0) out.push({ system: 'bazi', key: `bazi.element.lacking.${ELEMENT_SLUG[el]}`, themes: ['growth'], context: `Thiếu hành ${el}`, contextEn: `No ${EL_EN[el] ?? el}`, vars: { value: el } });
   if (r.annual) {
     const stem = (((r.annual.year - 4) % 10) + 10) % 10;
     const god = tenGodName(s, stem);
-    out.push({ system: 'bazi', key: `bazi.annual.ten_god.${TEN_GOD_SLUG[god]}`, themes: ['now'], context: `Năm ${r.annual.name}: ${god}`, vars: { value: god, year: r.annual.year } });
+    out.push({ system: 'bazi', key: `bazi.annual.ten_god.${TEN_GOD_SLUG[god]}`, themes: ['now'], context: `Năm ${r.annual.name}: ${god}`, contextEn: `Year ${r.annual.name}: ${GOD_EN[god] ?? god}`, vars: { value: god, year: r.annual.year } });
     // the luck pillar running in the year viewed
     const run = [...r.luck.periods].reverse().find((p) => p.startYear <= r.annual!.year);
     const ls = run ? STEM_VI.indexOf(run.name.split(' ')[0]!) : -1;
     if (run && ls >= 0) {
       const lg = tenGodName(s, ls);
-      out.push({ system: 'bazi', key: `bazi.luck.ten_god.${TEN_GOD_SLUG[lg]}`, themes: ['now'], context: `Đại vận ${run.name} (từ ${Math.floor(run.startAge)} tuổi): ${lg}`, vars: { value: lg } });
+      out.push({ system: 'bazi', key: `bazi.luck.ten_god.${TEN_GOD_SLUG[lg]}`, themes: ['now'], context: `Đại vận ${run.name} (từ ${Math.floor(run.startAge)} tuổi): ${lg}`, contextEn: `Luck pillar ${run.name} (from age ${Math.floor(run.startAge)}): ${GOD_EN[lg] ?? lg}`, vars: { value: lg } });
     }
   }
   return out;
@@ -145,7 +156,7 @@ export function baziPillarRequests(r: BaziResult): Record<string, Request[]> {
   const out: Record<string, Request[]> = {};
   for (const k of ['year', 'month', 'hour'] as const) {
     const p = r.pillars[k], slug = p?.tenGod ? TEN_GOD_SLUG[p.tenGod] : undefined;
-    out[k] = p && slug ? [{ system: 'bazi', key: `bazi.pillar.${k}.${slug}`, themes: ['core'], context: `Trụ ${{ year: 'năm', month: 'tháng', hour: 'giờ' }[k]} ${p.name}: ${p.tenGod}`, vars: {} }] : [];
+    out[k] = p && slug ? [{ system: 'bazi', key: `bazi.pillar.${k}.${slug}`, themes: ['core'], context: `Trụ ${{ year: 'năm', month: 'tháng', hour: 'giờ' }[k]} ${p.name}: ${p.tenGod}`, contextEn: `${{ year: 'Year', month: 'Month', hour: 'Hour' }[k]} pillar ${p.name}: ${GOD_EN[p.tenGod!] ?? p.tenGod}`, vars: {} }] : [];
   }
   return out;
 }
@@ -155,7 +166,7 @@ export function matrixYearRequests(r: MatrixResult, year: number, birthYear: num
   const age = year - birthYear;
   const cur = [...r.ageCycle].sort((a, b) => a.age - b.age).filter((a) => a.age <= age + 0.5).pop();
   if (!cur || age < 0) return [];
-  return [{ system: 'matrix', key: `matrix.energy.${cur.value}.year`, themes: ['now'], context: `Năm ${year} (khoảng ${age} tuổi): năng lượng ${cur.value}`, vars: { value: cur.value } }];
+  return [{ system: 'matrix', key: `matrix.energy.${cur.value}.year`, themes: ['now'], context: `Năm ${year} (khoảng ${age} tuổi): năng lượng ${cur.value}`, contextEn: `${year} (about age ${age}): energy ${cur.value}`, vars: { value: cur.value } }];
 }
 const GODS = Object.keys(TEN_GOD_SLUG);
 function tenGodName(dm: number, other: number) {
@@ -168,14 +179,14 @@ export function westernRequests(r: WesternResult): Request[] {
   const out: Request[] = [];
   for (const p of r.positions) {
     const theme = WESTERN_PLANETS[p.body];
-    if (theme) out.push({ system: 'western', key: `western.planet.${p.body.toLowerCase()}.${SIGN_SLUG[p.sign]}`, themes: [theme], context: `${p.name} ở ${p.signName}`, vars: { value: p.signName, planet: p.name } });
+    if (theme) out.push({ system: 'western', key: `western.planet.${p.body.toLowerCase()}.${SIGN_SLUG[p.sign]}`, themes: [theme], context: `${p.name} ở ${p.signName}`, contextEn: `${BODY_EN[p.body]} in ${SIGN_EN[p.sign]}`, vars: { value: p.signName, planet: p.name } });
   }
   if (r.angles) {
     const s = Math.floor(r.angles.asc / 30), name = SIGN_NAMES[s]!;
-    out.push({ system: 'western', key: `western.asc.${SIGN_SLUG[s]}`, themes: ['relationships'], context: `Cung Mọc ở ${name}`, vars: { value: name } });
+    out.push({ system: 'western', key: `western.asc.${SIGN_SLUG[s]}`, themes: ['relationships'], context: `Cung Mọc ở ${name}`, contextEn: `Ascendant in ${SIGN_EN[s]}`, vars: { value: name } });
   }
   const els = Object.entries(r.distribution.element).sort((a, b) => b[1] - a[1]);
-  if (els[0] && els[1] && els[0][1] > els[1][1]) out.push({ system: 'western', key: `western.element.dominant.${els[0][0]}`, themes: ['core'], context: `Nguyên tố ${ELEMENT_VI[els[0][0]]} nổi trội`, vars: { value: ELEMENT_VI[els[0][0]]! } });
+  if (els[0] && els[1] && els[0][1] > els[1][1]) out.push({ system: 'western', key: `western.element.dominant.${els[0][0]}`, themes: ['core'], context: `Nguyên tố ${ELEMENT_VI[els[0][0]]} nổi trội`, contextEn: `${els[0][0][0]!.toUpperCase()}${els[0][0].slice(1)} dominant`, vars: { value: ELEMENT_VI[els[0][0]]! } });
   return out;
 }
 /** The deeper layers of the Western chart, read in the Bản đồ sao tab only (kept out of the cross-system synthesis so
@@ -194,20 +205,21 @@ const OUTER_BODIES = ['Uranus', 'Neptune', 'Pluto'];
 const baseName = (n: string) => n.replace(/ \(.*\)$/, '');
 export function westernMoreRequests(r: WesternResult): Request[] {
   const out: Request[] = [];
-  const add = (key: string, theme: Theme, context: string) => out.push({ system: 'western', key, themes: [theme], context, vars: {} });
+  const add = (key: string, theme: Theme, context: string, contextEn: string) => out.push({ system: 'western', key, themes: [theme], context, contextEn, vars: {} });
+  const en = (b: string) => BODY_EN[b] ?? b;
   for (const p of r.positions) {
     const sign = SIGN_SLUG[p.sign]!, name = baseName(p.name);
-    if (p.body === 'Jupiter' || p.body === 'Saturn') add(`western.planet.${p.body.toLowerCase()}.${sign}`, 'growth', `${name} ở ${p.signName}`);
-    else if (OUTER_BODIES.includes(p.body)) add(`western.outer.${p.body.toLowerCase()}.${sign}`, 'growth', `${name} ở ${p.signName}`);
-    else if (p.body === 'TrueNode') add(`western.node.${sign}`, 'growth', `${name} ở ${p.signName}`);
-    else if (p.body === 'MeanLilith') add(`western.lilith.${sign}`, 'growth', `${name} ở ${p.signName}`);
+    if (p.body === 'Jupiter' || p.body === 'Saturn') add(`western.planet.${p.body.toLowerCase()}.${sign}`, 'growth', `${name} ở ${p.signName}`, `${en(p.body)} in ${SIGN_EN[p.sign]}`);
+    else if (OUTER_BODIES.includes(p.body)) add(`western.outer.${p.body.toLowerCase()}.${sign}`, 'growth', `${name} ở ${p.signName}`, `${en(p.body)} in ${SIGN_EN[p.sign]}`);
+    else if (p.body === 'TrueNode') add(`western.node.${sign}`, 'growth', `${name} ở ${p.signName}`, `North Node in ${SIGN_EN[p.sign]}`);
+    else if (p.body === 'MeanLilith') add(`western.lilith.${sign}`, 'growth', `${name} ở ${p.signName}`, `Lilith in ${SIGN_EN[p.sign]}`);
   }
-  if (r.angles) { const s = Math.floor(r.angles.mc / 30); add(`western.mc.${SIGN_SLUG[s]}`, 'career', `Thiên đỉnh (MC) ở ${SIGN_NAMES[s]}`); }
-  for (const p of r.positions) if (PERSONAL.includes(p.body) && p.house) add(`western.house.${p.body.toLowerCase()}.${p.house}`, WESTERN_PLANETS[p.body]!, `${p.name} ở nhà ${p.house}`);
+  if (r.angles) { const s = Math.floor(r.angles.mc / 30); add(`western.mc.${SIGN_SLUG[s]}`, 'career', `Thiên đỉnh (MC) ở ${SIGN_NAMES[s]}`, `Midheaven in ${SIGN_EN[s]}`); }
+  for (const p of r.positions) if (PERSONAL.includes(p.body) && p.house) add(`western.house.${p.body.toLowerCase()}.${p.house}`, WESTERN_PLANETS[p.body]!, `${p.name} ở nhà ${p.house}`, `${en(p.body)} in house ${p.house}`);
   const pos = (b: string) => r.positions.find((p) => p.body === b);
   for (const [a, b, types] of ASPECT_PAIRS) {
     const asp = r.aspects.find((x) => ((x.a === a && x.b === b) || (x.a === b && x.b === a)) && types.includes(x.type));
-    if (asp) add(`western.aspect.${a.toLowerCase()}.${b.toLowerCase()}.${asp.type}`, WESTERN_PLANETS[a]!, `${pos(a)?.name} ${MAJOR_ASPECTS[asp.type]} ${pos(b)?.name}`);
+    if (asp) add(`western.aspect.${a.toLowerCase()}.${b.toLowerCase()}.${asp.type}`, WESTERN_PLANETS[a]!, `${pos(a)?.name} ${MAJOR_ASPECTS[asp.type]} ${pos(b)?.name}`, `${en(a)} ${asp.type} ${en(b)}`);
   }
   return out;
 }
@@ -219,13 +231,13 @@ export function tuviRequests(r: TuviResult): Request[] {
     const slug = PALACE_SLUG[p.name]!, theme = TUVI_PALACES[slug];
     if (!theme) continue;
     if (!p.majorStars.length) {
-      out.push({ system: 'tuvi', key: `tuvi.palace.${slug}.empty`, themes: [theme], context: `Cung ${p.name} (${p.branchName}) vô chính diệu`, vars: { palace: p.name } });
+      out.push({ system: 'tuvi', key: `tuvi.palace.${slug}.empty`, themes: [theme], context: `Cung ${p.name} (${p.branchName}) vô chính diệu`, contextEn: `${PALACE_EN[p.name] ?? p.name} palace (${p.branchName}): no major star`, vars: { palace: p.name } });
       continue;
     }
     for (const s of p.majorStars)
       out.push({
         system: 'tuvi', key: `tuvi.star.${snake(s.key)}.${slug}${s.brightness ? `.${BRIGHT_SLUG[s.brightness]}` : ''}`, themes: [theme],
-        context: `${s.name} ${s.brightness ? `(${BRIGHT_VI[s.brightness]}) ` : ''}tại cung ${p.name}`, vars: { star: s.name, palace: p.name },
+        context: `${s.name} ${s.brightness ? `(${BRIGHT_VI[s.brightness]}) ` : ''}tại cung ${p.name}`, contextEn: `${s.name} ${s.brightness ? `(${BRIGHT_EN[s.brightness]}) ` : ''}in the ${PALACE_EN[p.name] ?? p.name} palace`, vars: { star: s.name, palace: p.name },
       });
   }
   // Ngũ hành: Bản mệnh element vs each read palace's element; âm dương of year vs Mệnh palace.
@@ -233,16 +245,16 @@ export function tuviRequests(r: TuviResult): Request[] {
     const slug = PALACE_SLUG[p.name]!, theme = TUVI_PALACES[slug];
     if (!theme) continue;
     out.push({
-      system: 'tuvi', key: `tuvi.element.relation.${p.menhRelation}.${slug}`, themes: [theme], context: `Cung ${p.name}: hành ${p.element} · Bản mệnh hành ${r.banMenh.element}`,
+      system: 'tuvi', key: `tuvi.element.relation.${p.menhRelation}.${slug}`, themes: [theme], context: `Cung ${p.name}: hành ${p.element} · Bản mệnh hành ${r.banMenh.element}`, contextEn: `${PALACE_EN[p.name] ?? p.name} palace: ${EL_EN[p.element] ?? p.element} · birth element ${EL_EN[r.banMenh.element] ?? r.banMenh.element}`,
       vars: { palace: p.name, palaceElement: p.element, menhElement: r.banMenh.element, area: TUVI_AREA[slug]! },
     });
   }
-  out.push({ system: 'tuvi', key: `tuvi.amduong.${r.amDuongMenh === 'thuận lý' ? 'thuan' : 'nghich'}`, themes: ['core'], context: `Năm ${r.yearYang ? 'dương' : 'âm'}, cung Mệnh ${r.palaces[r.menhPalace]!.yang ? 'dương' : 'âm'}`, vars: {} });
+  out.push({ system: 'tuvi', key: `tuvi.amduong.${r.amDuongMenh === 'thuận lý' ? 'thuan' : 'nghich'}`, themes: ['core'], context: `Năm ${r.yearYang ? 'dương' : 'âm'}, cung Mệnh ${r.palaces[r.menhPalace]!.yang ? 'dương' : 'âm'}`, contextEn: `${r.yearYang ? 'Yang' : 'Yin'} year, ${r.palaces[r.menhPalace]!.yang ? 'yang' : 'yin'} Self palace`, vars: {} });
   if (r.annual) {
     const p = r.palaces[r.annual.tieuHanPalace]!;
-    out.push({ system: 'tuvi', key: `tuvi.annual.tieu_han.${PALACE_SLUG[p.name]}`, themes: ['now'], context: `Năm ${r.annual.year}: tiểu hạn tại cung ${p.name}`, vars: { palace: p.name, year: r.annual.year } });
+    out.push({ system: 'tuvi', key: `tuvi.annual.tieu_han.${PALACE_SLUG[p.name]}`, themes: ['now'], context: `Năm ${r.annual.year}: tiểu hạn tại cung ${p.name}`, contextEn: `${r.annual.year}: the year falls in the ${PALACE_EN[p.name] ?? p.name} palace`, vars: { palace: p.name, year: r.annual.year } });
     const d = r.palaces[r.annual.daiHanPalace];
-    if (d) out.push({ system: 'tuvi', key: `tuvi.decade.dai_han.${PALACE_SLUG[d.name]}`, themes: ['now'], context: `Đại hạn ${d.daiHan}–${d.daiHan + 9} tuổi tại cung ${d.name}`, vars: { palace: d.name } });
+    if (d) out.push({ system: 'tuvi', key: `tuvi.decade.dai_han.${PALACE_SLUG[d.name]}`, themes: ['now'], context: `Đại hạn ${d.daiHan}–${d.daiHan + 9} tuổi tại cung ${d.name}`, contextEn: `10-year period, age ${d.daiHan}–${d.daiHan + 9}, in the ${PALACE_EN[d.name] ?? d.name} palace`, vars: { palace: d.name } });
   }
   return out;
 }
@@ -370,9 +382,9 @@ export function karmicLessonsFor(tail: [number, number, number]) {
 }
 /** Requests for one zone: the energy of each point, its role as the context line. */
 export function matrixZoneRequests(r: MatrixResult, z: MatrixZone): Request[] {
-  return z.points.map(([id, role, pos]) => {
+  return z.points.map(([id, role, pos], i) => {
     const v = MATRIX_POINT_VALUE[id](r);
-    return { system: 'matrix', key: pos ? `matrix.energy.${v}.${pos}` : `matrix.energy.${v}`, themes: [z.theme], context: role, vars: { value: v, label: z.title } };
+    return { system: 'matrix', key: pos ? `matrix.energy.${v}.${pos}` : `matrix.energy.${v}`, themes: [z.theme], context: role, contextEn: ZONE_EN[z.id]?.roles[i] ?? role, vars: { value: v, label: z.title } };
   });
 }
 
@@ -407,3 +419,4 @@ export const KARMIC_TAILS: Record<string, { name: string; past: string; present:
   '21-10-16': { name: 'Giáo sĩ tâm linh', past: 'Tu sĩ, pháp sư áp đặt niềm tin, phán xét, kiểm soát nhân danh thần linh.', present: 'Trực giác cao, tìm kiếm tâm linh mạnh nhưng dễ tự dằn vặt, khổ hạnh, thiếu niềm vui.', lesson: 'Sống với niềm tin tự nhiên, không ép buộc; lan toả tình yêu thay vì nỗi sợ.' },
 };
 export const karmicTailOf = (tail: [number, number, number]) => KARMIC_TAILS[[...tail].reverse().join('-')];
+export { ZONE_EN, KARMIC_LESSONS_EN, KARMIC_TAILS_EN } from './matrix-en.js';

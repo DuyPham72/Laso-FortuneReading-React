@@ -28,7 +28,7 @@ export function App() {
   const nav = (r: Route) => { history.pushState(null, '', r === 'app' ? '/' : `/${r}`); setRoute(r); scrollTo(0, 0); };
 
   const req = useMemo(() => (input && !editing ? {
-    input, forYear: opts.year, western: { houseSystem: opts.houseSystem },
+    input, forYear: opts.year, lang: LANG, western: { houseSystem: opts.houseSystem },
     tuviOptions: { tuHoa: opts.tuHoa, khoiViet: opts.khoiViet, leapMonth: opts.leapMonth }, ...(opts.tuviHour !== undefined ? { tuviHour: opts.tuviHour } : {}),
     numerologyOptions: { lifePath: opts.numLifePath, y: opts.numY, keepMasters: true },
   } : null), [input, editing, opts]);

@@ -6,6 +6,11 @@ import matrix from '../data/matrix.json' with { type: 'json' };
 import bazi from '../data/bazi.json' with { type: 'json' };
 import western from '../data/western.json' with { type: 'json' };
 import tuvi from '../data/tuvi.json' with { type: 'json' };
+import enNumerology from '../data/en/numerology.json' with { type: 'json' };
+import enMatrix from '../data/en/matrix.json' with { type: 'json' };
+import enBazi from '../data/en/bazi.json' with { type: 'json' };
+import enWestern from '../data/en/western.json' with { type: 'json' };
+import enTuvi from '../data/en/tuvi.json' with { type: 'json' };
 
 export * from './schema.js';
 export * from './rules.js';
@@ -24,13 +29,27 @@ export function resolve(key: string): KbEntry | undefined {
 
 const fill = (s: string, vars: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (m, k: string) => (k in vars ? String(vars[k]) : m));
 
-export function read(requests: Request[]): Reading[] {
+/** English texts by entry key (readings/data/en), the same title/summary/detail an entry has in Vietnamese. */
+export type EnText = { title: string; summary: string; detail: string };
+export const EN: Record<string, EnText> = { ...enNumerology, ...enMatrix, ...enBazi, ...enWestern, ...enTuvi } as Record<string, EnText>;
+/** Values filled into templates come from the engines in Vietnamese; their English names for the English texts. */
+const VAR_EN: Record<string, string> = {
+  Mộc: 'Wood', Hỏa: 'Fire', Hoả: 'Fire', Thổ: 'Earth', Kim: 'Metal', Thủy: 'Water', Thuỷ: 'Water', 'Mộc, Hỏa': 'Wood, Fire',
+  Mệnh: 'Self', 'Phụ mẫu': 'Parents', 'Phúc đức': 'Fortune', 'Điền trạch': 'Property', 'Quan lộc': 'Career', 'Nô bộc': 'Friends', 'Thiên di': 'Travel',
+  'Tật ách': 'Health', 'Tài bạch': 'Wealth', 'Tử tức': 'Children', 'Phu thê': 'Spouse', 'Huynh đệ': 'Siblings',
+  vượng: 'strong', nhược: 'weak', 'Mũi tên': 'Arrow',
+};
+const enVars = (vars: Record<string, string | number>) => Object.fromEntries(Object.entries(vars).map(([k, v]) => [k, typeof v === 'number' ? v : String(v).split(', ').map((x) => VAR_EN[x] ?? x).join(', ')]));
+
+export function read(requests: Request[], lang: 'vi' | 'en' = 'vi'): Reading[] {
   return requests.map((r) => {
     const entry = resolve(r.key);
     if (!entry) throw new Error(`kb: no entry or fallback for ${r.key}`);
+    const en = lang === 'en' ? EN[entry.key] : undefined, vars = en ? enVars(r.vars) : r.vars, text = en ?? entry;
     return {
       system: r.system, requestedKey: r.key, entry, fallback: entry.key.endsWith('._fallback'), themes: r.themes, context: r.context,
-      title: fill(entry.title, r.vars), summary: fill(entry.summary, r.vars), detail: fill(entry.detail, r.vars),
+      ...(r.contextEn ? { contextEn: r.contextEn } : {}),
+      title: fill(text.title, vars), summary: fill(text.summary, vars), detail: fill(text.detail, vars),
     };
   });
 }

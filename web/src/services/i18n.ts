@@ -95,3 +95,8 @@ const REL_EN: Record<string, string> = {
 /** A BaZi relation kind, or the Tử Vi bureau–birth element relation, named by the engine in Vietnamese. */
 export const relation = (vi: string) => t(vi, REL_EN[vi] ?? vi);
 if (hasWindow && LANG === 'en') document.title = 'NurtuRealm — your birth chart';
+const TEN_GOD_ABBR: Record<string, string> = {
+  'Tỷ Kiên': 'F', 'Kiếp Tài': 'RW', 'Thực Thần': 'EG', 'Thương Quan': 'HO', 'Thiên Tài': 'IW', 'Chính Tài': 'DW', 'Thất Sát': '7K', 'Chính Quan': 'DO', 'Thiên Ấn': 'IR', 'Chính Ấn': 'DR',
+};
+/** The short form English BaZi readers use (IR for Indirect Resource), for the narrow hidden-stem cells. */
+export const tenGodShort = (vi: string) => t(vi, TEN_GOD_ABBR[vi] ?? vi);

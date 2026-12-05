@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import { LABELS } from '@laso/readings/vocab';
-import { t, label } from '../services/i18n';
+import { t, label, LANG } from '../services/i18n';
 import type { Reading } from '@laso/readings';
 import { SYSTEM_META } from '../services/systems';
 import { readingMark, type ReadingMark } from '../services/readingMark';
@@ -9,7 +9,7 @@ import { TarotIcon } from './TarotIcon';
 import { DrumMark } from '../charts/DrumMark';
 
 // The practical sentence of a reading ("Điều nên tập: …", "Bài học là …") is lifted out as its takeaway.
-const TAKEAWAY = /(?:Điều nên (?:tập|làm|nhớ)\s*:\s*|Bài học (?:xuyên suốt |lớn |thường )?là\s+)([^.]*\.)/;
+const TAKEAWAY = /(?:Điều nên (?:tập|làm|nhớ)\s*:\s*|Bài học (?:xuyên suốt |lớn |thường )?là\s+|Try this\s*:\s*|The lesson is\s+)([^.]*\.)/;
 function splitDetail(detail: string) {
   const m = TAKEAWAY.exec(detail);
   if (!m) return { explain: detail, takeaway: null };
@@ -65,7 +65,7 @@ export function Readings({ items, showSystem = false }: { items: Reading[]; show
     <ul className="readings">
       {items.map((r, i) => {
         const { explain, takeaway } = splitDetail(r.detail);
-        const term = termLine(r.title, r.context);
+        const term = termLine(r.title, LANG === 'en' ? (r.contextEn ?? '') : r.context);
         const mk = readingMark(r.requestedKey);
         return (
           <li className={`reading mk-${mk.kind}${i === 0 ? ' first' : ''}`} key={`${r.requestedKey}-${i}`} style={{ '--sys': SYSTEM_META[r.system].color } as CSSProperties}>

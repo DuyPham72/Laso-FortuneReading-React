@@ -35,8 +35,10 @@ export interface Reading {
   /** True when no specific entry exists and a family fallback was used. */
   fallback: boolean;
   themes: Theme[];
-  /** Short context shown with the reading, e.g. "Mặt Trời ở Sư Tử". */
+  /** Short context shown with the reading, e.g. "Mặt Trời ở Sư Tử" (Vietnamese; the app also matches on it). */
   context: string;
+  /** The same context in English, where the rules give one. */
+  contextEn?: string;
   title: string;
   summary: string;
   detail: string;
