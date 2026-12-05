@@ -21,7 +21,7 @@ they disagree, with plain-language readings written for people who know nothing 
 8. **Vietnamese Numerology** – Vietnamese vowels (Y included), every step shown.
 9. **Private and Offline** – Runs in the browser: no server, no login, installable.
 10. **Transparent and Safe** – Method pages; no health, money or death predictions.
-11. **Vietnamese and English** – Vietnamese by default, English with one tap (`?lang=en`): readings, charts and guides in plain English. The screenshots below show the English mode.
+11. **Vietnamese and English** – Vietnamese by default, with an English mode.
 
 ---
 
@@ -120,7 +120,6 @@ Reference charts were fetched with made-up birth dates only (`tools/reference-ch
 | Unit, golden and property tests | 1,591 passing |
 | End-to-end tests (desktop + phone, real CSP, offline) | 37 passing |
 | Reading coverage | 1,675 / 1,675 possible results have their own text |
-| English mode | 633 / 633 reading texts and the Tử Vi glossary in plain English |
 | Tử Vi vs tuvi.cohoc.net | 40 / 40 charts match on every star position |
 | Thần số học vs hand-worked worksheets | 3 / 3 people match on all 7 numbers |
 | Ma Trận Định Mệnh vs bandosao.me | 13 / 13 charts match on every point |
